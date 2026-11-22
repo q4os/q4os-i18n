@@ -33,7 +33,7 @@ msgstr "Danke, dass Sie sich für uns entschieden haben."
 
 msgctxt "show|"
 msgid "A great desktop OS"
-msgstr "Ein großartiges Compter-Betriebssystem"
+msgstr "Ein großartiges Computer-Betriebssystem"
 
 msgctxt "show|"
 msgid "Q4OS is Free and Open Source."
