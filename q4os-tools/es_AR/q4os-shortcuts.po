@@ -90,7 +90,7 @@ msgid "Q4OS Software Centre"
 msgstr "Centro de Software de Q4OS"
 
 msgid "Q4OS Update Notifier"
-msgstr ""
+msgstr "Notificador de actualizaciones de Q4OS"
 
 msgid "Q4OS Welcome Screen"
 msgstr "Pantalla de bienvenida de Q4OS"

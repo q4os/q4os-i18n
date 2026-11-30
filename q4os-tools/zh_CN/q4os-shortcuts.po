@@ -90,7 +90,7 @@ msgid "Q4OS Software Centre"
 msgstr ""
 
 msgid "Q4OS Update Notifier"
-msgstr ""
+msgstr "Q4OS 更新通知程序"
 
 msgid "Q4OS Welcome Screen"
 msgstr ""
@@ -132,7 +132,7 @@ msgid "Uninstall Chromium"
 msgstr ""
 
 msgid "Update Manager"
-msgstr ""
+msgstr "更新管理器"
 
 msgid "Update Manager Settings"
 msgstr ""

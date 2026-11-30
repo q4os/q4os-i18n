@@ -91,7 +91,7 @@ msgid "Q4OS Software Centre"
 msgstr "Q4OS Szoftverközpont"
 
 msgid "Q4OS Update Notifier"
-msgstr ""
+msgstr "Q4OS Frissítésértesítő"
 
 msgid "Q4OS Welcome Screen"
 msgstr "Q4OS Üdvözlő Képernyő"

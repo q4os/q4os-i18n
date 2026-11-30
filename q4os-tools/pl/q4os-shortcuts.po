@@ -21,8 +21,9 @@ msgstr ""
 msgid "Accessories"
 msgstr "Akcesoria"
 
+#, fuzzy
 msgid "Configure the Q4OS Update Manager"
-msgstr ""
+msgstr "Konfiguracja Menedżera Aktualizacji Q4OS"
 
 msgid "Contains personal documents"
 msgstr ""
@@ -33,8 +34,9 @@ msgstr "Panel Zarządzania"
 msgid "Control panel"
 msgstr "Panel Zarządzania"
 
+#, fuzzy
 msgid "Displays a tray icon when software updates are available"
-msgstr ""
+msgstr "Wyświetla ikonę w zasobniku systemowym, gdy dostępne są aktualizacje oprogramowania"
 
 msgid "Documents"
 msgstr "Dokumenty"
@@ -92,7 +94,7 @@ msgid "Q4OS Software Centre"
 msgstr "Centrum Oprogramowania Q4OS"
 
 msgid "Q4OS Update Notifier"
-msgstr ""
+msgstr "Powiadamiacz aktualizacji Q4OS"
 
 msgid "Q4OS Welcome Screen"
 msgstr "Ekran Powitalny Q4OS"
@@ -138,7 +140,7 @@ msgstr "Menedżer Aktualizacji"
 
 #, fuzzy
 msgid "Update Manager Settings"
-msgstr "Menedżer Aktualizacji"
+msgstr "Ustawienia Menedżera Aktualizacji"
 
 msgid "Users and groups"
 msgstr "Użytkownicy i grupy"
