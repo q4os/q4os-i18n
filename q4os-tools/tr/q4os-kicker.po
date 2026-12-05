@@ -1,0 +1,500 @@
+# Q4OS additions to the Trinity kicker start menu (bourbon menu).
+msgid ""
+msgstr ""
+"Project-Id-Version: q4os-kicker\n"
+"PO-Revision-Date: 2026-12-05 00:00+0000\n"
+"Last-Translator: Q4OS Team <q4os@q4os.org>\n"
+"Language-Team: tr\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "My Computer"
+msgstr "Bilgisayarım"
+
+msgid "History"
+msgstr "Geçmiş"
+
+msgid "Favorites"
+msgstr "Sık Kullanılanlar"
+
+msgid "switch to History"
+msgstr "Geçmişe geç"
+
+msgid "switch to Favorites"
+msgstr "Sık Kullanılanlara geç"
+
+msgid "Turn Off"
+msgstr "Kapat"
+
+msgid "Search ..."
+msgstr "Ara..."
+
+msgid "Search Index"
+msgstr "Arama Dizini"
+
+msgid "top %1 of %2"
+msgstr "%2 içinden ilk %1"
+
+msgid "Bookmarks"
+msgstr "Yer İmleri"
+
+msgid "Files"
+msgstr "Dosyalar"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "User&nbsp;<b>%1</b>&nbsp;on&nbsp;<b>%2</b>"
+msgstr "<b>%2</b>&nbsp;üzerinde&nbsp;<b>%1</b>&nbsp;kullanıcısı"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Most commonly used applications and documents"
+msgstr "En sık kullanılan uygulamalar ve belgeler"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "List of installed applications"
+msgstr "Kurulu uygulamaların listesi"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Information and configuration of your system, access to personal files, network resources and connected disk drives"
+msgstr "Sisteminizin bilgileri ve yapılandırması, kişisel dosyalara, ağ kaynaklarına ve bağlı disk sürücülerine erişim"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Recently used applications and documents"
+msgstr "Son kullanılan uygulamalar ve belgeler"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "<qt>Logout, switch user, switch off or reset, suspend of the system"
+msgstr "<qt>Oturumu kapatma, kullanıcı değiştirme, kapatma veya yeniden başlatma, sistemi askıya alma"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "<p align=\"center\"> <u>F</u>avorites</p>"
+msgstr "<p align=\"center\"> <u>S</u>ık Kullanılanlar</p>"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "<p align=\"center\"><u>H</u>istory</p>"
+msgstr "<p align=\"center\"><u>G</u>eçmiş</p>"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "<p align=\"center\"> <u>C</u>omputer</p>"
+msgstr "<p align=\"center\"> <u>B</u>ilgisayar</p>"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "<p align=\"center\"><u>A</u>pplications</p>"
+msgstr "<p align=\"center\"><u>U</u>ygulamalar</p>"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "<p align=\"center\"><u>L</u>eave</p>"
+msgstr "<p align=\"center\"><u>Ç</u>ıkış</p>"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Search Internet"
+msgstr "İnternette Ara"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Applications, Contacts and Documents"
+msgstr "Uygulamalar, Kişiler ve Belgeler"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Start '%1'"
+msgstr "'%1' Başlat"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Start '%1' (current)"
+msgstr "'%1' Başlat (geçerli)"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Restart and boot directly into '%1'"
+msgstr "Yeniden başlat ve doğrudan '%1' ile aç"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Start a parallel session"
+msgstr "Paralel bir oturum başlat"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Lock screen and start a parallel session"
+msgstr "Ekranı kilitle ve paralel bir oturum başlat"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Switch to Session of User '%1'"
+msgstr "'%1' Kullanıcısının Oturumuna Geç"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Session: %1"
+msgstr "Oturum: %1"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "New Applications"
+msgstr "Yeni Uygulamalar"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Session"
+msgstr "Oturum"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Log out"
+msgstr "Oturumu Kapat"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "End current session"
+msgstr "Geçerli oturumu sonlandır"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Lock"
+msgstr "Kilitle"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Lock computer screen"
+msgstr "Bilgisayar ekranını kilitle"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Save current Session for next login"
+msgstr "Geçerli oturumu bir sonraki giriş için kaydet"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Manage parallel sessions"
+msgstr "Paralel oturumları yönet"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "System"
+msgstr "Sistem"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Shutdown"
+msgstr "Kapat"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Turn off computer"
+msgstr "Bilgisayarı kapat"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "&Restart"
+msgstr "&Yeniden Başlat"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Restart computer and boot the default system"
+msgstr "Bilgisayarı yeniden başlat ve varsayılan sistemi aç"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Start Operating System"
+msgstr "İşletim Sistemini Başlat"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Restart and boot another operating system"
+msgstr "Yeniden başlat ve başka bir işletim sistemini aç"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "System Folders"
+msgstr "Sistem Klasörleri"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "My Documents"
+msgstr "Belgelerim"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Network Folders"
+msgstr "Ağ Klasörleri"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "<center><b>%1</b></center>\nYou do not have permission to execute this command."
+msgstr "<center><b>%1</b></center>\nBu komutu çalıştırma izniniz yok."
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "<center><b>%1</b></center>\nCould not run the specified command."
+msgstr "<center><b>%1</b></center>\nBelirtilen komut çalıştırılamadı."
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "<center><b>%1</b></center>\nThe specified command does not exist."
+msgstr "<center><b>%1</b></center>\nBelirtilen komut mevcut değil."
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Documents"
+msgstr "Belgeler"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Send Email to %1"
+msgstr "%1 adresine E-posta Gönder"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Open Addressbook at %1"
+msgstr "%1 Adres Defterini Aç"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "- Add ext:type to specify a file extension."
+msgstr "- Dosya uzantısı belirtmek için ext:tür ekleyin."
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "- When searching for a phrase, add quotes."
+msgstr "- Bir ifadeyi aramak için tırnak işareti kullanın."
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "- To exclude search terms, use the minus symbol in front."
+msgstr "- Arama terimlerini dışlamak için önüne eksi işareti koyun."
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "- To search for optional terms, use OR."
+msgstr "- İsteğe bağlı terimleri aramak için OR kullanın."
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "- You can use upper and lower case."
+msgstr "- Büyük ve küçük harf kullanabilirsiniz."
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Search Quick Tips"
+msgstr "Hızlı Arama İpuçları"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "%1 = %2"
+msgstr "%1 = %2"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Open Local File: %1"
+msgstr "Yerel Dosyayı Aç: %1"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Open Local Dir: %1"
+msgstr "Yerel Klasörü Aç: %1"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Open Remote Location: %1"
+msgstr "Uzak Konumu Aç: %1"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Run '%1'"
+msgstr "'%1' Çalıştır"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "No matches found"
+msgstr "Eşleşme bulunamadı"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "%1 (top %2 of %3)"
+msgstr "%1 (%3 içinden ilk %2)"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Do you really want to reset the computer and boot Microsoft Windows"
+msgstr "Bilgisayarı gerçekten yeniden başlatıp Microsoft Windows'u açmak istiyor musunuz"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Start Windows Confirmation"
+msgstr "Windows Başlatma Onayı"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Start Windows"
+msgstr "Windows'u Başlat"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Could not start Tomboy."
+msgstr "Tomboy başlatılamadı."
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Remove From Favorites"
+msgstr "Sık Kullanılanlardan Kaldır"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Add to Favorites"
+msgstr "Sık Kullanılanlara Ekle"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Advanced"
+msgstr "Gelişmiş"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Clear Recently Used Applications"
+msgstr "Son Kullanılan Uygulamaları Temizle"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Clear Recently Used Documents"
+msgstr "Son Kullanılan Belgeleri Temizle"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Media"
+msgstr "Ortam"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "(%1 available)"
+msgstr "(%1 boş)"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Directory: %1"
+msgstr "Klasör: %1"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Suspend"
+msgstr "Askıya Al"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Freeze"
+msgstr "Dondur"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Put the computer in software idle mode"
+msgstr "Bilgisayarı yazılımsal boşta moduna al"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Standby"
+msgstr "Beklemede"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Pause without logging out"
+msgstr "Oturumu kapatmadan duraklat"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Suspend to RAM"
+msgstr "RAM'e Askıya Al"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Hibernate"
+msgstr "Hazırda Beklet"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Suspend to Disk"
+msgstr "Diske Askıya Al"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Hybrid Suspend"
+msgstr "Karma Askıya Alma"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Suspend to RAM + Disk"
+msgstr "RAM ve Diske Askıya Al"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Suspend failed"
+msgstr "Askıya alma başarısız oldu"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Notes"
+msgstr "Notlar"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Emails"
+msgstr "E-postalar"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Music"
+msgstr "Müzik"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Browsing History"
+msgstr "Tarama Geçmişi"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Chat Logs"
+msgstr "Sohbet Kayıtları"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Feeds"
+msgstr "Beslemeler"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Pictures"
+msgstr "Resimler"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Videos"
+msgstr "Videolar"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Documentation"
+msgstr "Belgelendirme"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Others"
+msgstr "Diğerleri"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Search:"
+msgstr "Ara:"

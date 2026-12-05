@@ -1,0 +1,60 @@
+# Q4OS additions to the Trinity kicker start menu (bourbon menu).
+msgid ""
+msgstr ""
+"Project-Id-Version: q4os-kicker\n"
+"PO-Revision-Date: 2026-12-05 00:00+0000\n"
+"Last-Translator: Q4OS Team <q4os@q4os.org>\n"
+"Language-Team: id\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "My Computer"
+msgstr "Komputer Saya"
+
+msgid "History"
+msgstr "Riwayat"
+
+msgid "Favorites"
+msgstr "Favorit"
+
+msgid "switch to History"
+msgstr "beralih ke Riwayat"
+
+msgid "switch to Favorites"
+msgstr "beralih ke Favorit"
+
+msgid "Turn Off"
+msgstr "Matikan"
+
+msgid "Search ..."
+msgstr "Cari..."
+
+msgid "Search Index"
+msgstr "Indeks Pencarian"
+
+msgid "top %1 of %2"
+msgstr "%1 teratas dari %2"
+
+msgid "Bookmarks"
+msgstr "Markah"
+
+msgid "Files"
+msgstr "Berkas"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "My Documents"
+msgstr "Dokumen Saya"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Network Folders"
+msgstr "Folder Jaringan"
+
+#. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
+#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Lock"
+msgstr "Kunci"

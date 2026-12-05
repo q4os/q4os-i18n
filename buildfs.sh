@@ -63,6 +63,10 @@ find . -name q4os_lookswitcher.mo -execdir rm '{}' \;
 #them here with the rest - only the generated .mo output is dropped before
 #packaging, exactly as for cpuqinfo above.
 find . -name desktop-profiler.mo -execdir rm '{}' \;
+#remove q4os-kicker files - the catalog is tdebase's (q4os_tde_patches/tdebase/q4os_kicker_po,
+#shipped in kicker-trinity under /opt/trinity/share/locale), so this package must never produce it
+#too. Its .po sources are mirrored in q4os-tools/ for the volunteers only.
+find . -name q4os-kicker.mo -execdir rm '{}' \;
 #remove appsetup2 files - q4os-setup-common now compiles and ships this itself
 #(in /usr/share/locale, and the same /opt/trinity/share/locale path this package
 #used as symlinks), so this package must never produce it too. The .po sources

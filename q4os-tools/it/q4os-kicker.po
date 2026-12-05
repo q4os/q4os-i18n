@@ -1,0 +1,45 @@
+# Q4OS additions to the Trinity kicker start menu (bourbon menu).
+msgid ""
+msgstr ""
+"Project-Id-Version: q4os-kicker\n"
+"PO-Revision-Date: 2026-12-05 00:00+0000\n"
+"Last-Translator: Q4OS Team <q4os@q4os.org>\n"
+"Language-Team: it\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "My Computer"
+msgstr "Computer"
+
+msgid "History"
+msgstr "Cronologia"
+
+msgid "Favorites"
+msgstr "Preferiti"
+
+msgid "switch to History"
+msgstr "passa alla Cronologia"
+
+msgid "switch to Favorites"
+msgstr "passa ai Preferiti"
+
+msgid "Turn Off"
+msgstr "Spegni"
+
+msgid "Search ..."
+msgstr "Cerca..."
+
+msgid "Search Index"
+msgstr "Indice di ricerca"
+
+msgid "top %1 of %2"
+msgstr "primi %1 di %2"
+
+msgid "Bookmarks"
+msgstr "Segnalibri"
+
+msgid "Files"
+msgstr "File"

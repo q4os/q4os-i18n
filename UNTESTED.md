@@ -17,3 +17,7 @@ q4os-shortcuts: new tool `a_q4os/apply_shortcuts.sh` (the directory is git-ignor
 # Untested changes (2026-10-11)
 
 Edited pt_BR catalogs: appsetup2, calamares-debian, cpuqinfo, desktop-profiler, q4os-base, q4os-shortcuts, q4os_lookswitcher, q4os_screenscaler, software-centre, um_config, update-manager, and welcome-screen. All 13 catalogs pass `msgfmt -c --check-format`. Runtime behavior in Q4OS desktop sessions was not tested. The lookswitcher placeholder header fields were removed without adding authorship or revision metadata. These catalog copies require synchronization by their owning packages.
+
+- 2026-12-05 (a157): `q4os-kicker` catalog mirrored for volunteers (18 languages + `.pot_empty/q4os-kicker.pot`;
+  owner copy `q4os_tde_patches/tdebase/q4os_kicker_po`, byte-identical) and `buildfs.sh` drops `q4os-kicker.mo`.
+  q4os-i18n was not rebuilt: at its next build, check that no `q4os-kicker.mo` lands in the package.

@@ -1,0 +1,500 @@
+# Q4OS additions to the Trinity kicker start menu (bourbon menu).
+msgid ""
+msgstr ""
+"Project-Id-Version: q4os-kicker\n"
+"PO-Revision-Date: 2026-12-05 00:00+0000\n"
+"Last-Translator: Q4OS Team <q4os@q4os.org>\n"
+"Language-Team: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+msgid "My Computer"
+msgstr ""
+
+msgid "History"
+msgstr ""
+
+msgid "Favorites"
+msgstr ""
+
+msgid "switch to History"
+msgstr ""
+
+msgid "switch to Favorites"
+msgstr ""
+
+msgid "Turn Off"
+msgstr ""
+
+msgid "Search ..."
+msgstr ""
+
+msgid "Search Index"
+msgstr ""
+
+msgid "top %1 of %2"
+msgstr ""
+
+msgid "Bookmarks"
+msgstr ""
+
+msgid "Files"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "User&nbsp;<b>%1</b>&nbsp;on&nbsp;<b>%2</b>"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Most commonly used applications and documents"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "List of installed applications"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Information and configuration of your system, access to personal files, network resources and connected disk drives"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Recently used applications and documents"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "<qt>Logout, switch user, switch off or reset, suspend of the system"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "<p align=\"center\"> <u>F</u>avorites</p>"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "<p align=\"center\"><u>H</u>istory</p>"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "<p align=\"center\"> <u>C</u>omputer</p>"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "<p align=\"center\"><u>A</u>pplications</p>"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "<p align=\"center\"><u>L</u>eave</p>"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Search Internet"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Applications, Contacts and Documents"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Start '%1'"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Start '%1' (current)"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Restart and boot directly into '%1'"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Start a parallel session"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Lock screen and start a parallel session"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Switch to Session of User '%1'"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Session: %1"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "New Applications"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Session"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Log out"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "End current session"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Lock"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Lock computer screen"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Save current Session for next login"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Manage parallel sessions"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "System"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Shutdown"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Turn off computer"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "&Restart"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Restart computer and boot the default system"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Start Operating System"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Restart and boot another operating system"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "System Folders"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "My Documents"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Network Folders"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "<center><b>%1</b></center>\nYou do not have permission to execute this command."
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "<center><b>%1</b></center>\nCould not run the specified command."
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "<center><b>%1</b></center>\nThe specified command does not exist."
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Documents"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Send Email to %1"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Open Addressbook at %1"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "- Add ext:type to specify a file extension."
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "- When searching for a phrase, add quotes."
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "- To exclude search terms, use the minus symbol in front."
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "- To search for optional terms, use OR."
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "- You can use upper and lower case."
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Search Quick Tips"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "%1 = %2"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Open Local File: %1"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Open Local Dir: %1"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Open Remote Location: %1"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Run '%1'"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "No matches found"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "%1 (top %2 of %3)"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Do you really want to reset the computer and boot Microsoft Windows"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Start Windows Confirmation"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Start Windows"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Could not start Tomboy."
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Remove From Favorites"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Add to Favorites"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Advanced"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Clear Recently Used Applications"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Clear Recently Used Documents"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Media"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "(%1 available)"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Directory: %1"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Suspend"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Freeze"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Put the computer in software idle mode"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Standby"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Pause without logging out"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Suspend to RAM"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Hibernate"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Suspend to Disk"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Hybrid Suspend"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Suspend to RAM + Disk"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Suspend failed"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Notes"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Emails"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Music"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Browsing History"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Chat Logs"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Feeds"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Pictures"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Videos"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Documentation"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Others"
+msgstr ""
+
+#. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
+#. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
+msgid "Search:"
+msgstr ""
