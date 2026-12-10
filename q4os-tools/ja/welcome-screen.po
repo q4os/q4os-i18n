@@ -256,3 +256,15 @@ msgstr "テキストラベル1"
 
 msgid "<p>No web browser is installed yet.</p><p>Please install one first, for example with Install Applications.</p>"
 msgstr "<p>Web ブラウザーがまだインストールされていません。</p><p>まず「アプリケーションをインストール」などでインストールしてください。</p>"
+
+msgid "Sign in"
+msgstr "サインイン"
+
+msgid "Sign out"
+msgstr "サインアウト"
+
+msgid "signed in"
+msgstr "サインイン済み"
+
+msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
+msgstr "q4os.org アカウントツールがインストールされていません。q4os-account-trinity または q4os-account5 パッケージをインストールする必要があります。"

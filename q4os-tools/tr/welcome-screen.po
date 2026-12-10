@@ -249,3 +249,15 @@ msgstr "textLabel1"
 
 msgid "<p>No web browser is installed yet.</p><p>Please install one first, for example with Install Applications.</p>"
 msgstr "<p>Henüz bir web tarayıcısı kurulu değil.</p><p>Lütfen önce bir tane kurun, örneğin \"Uygulama Kur\" ile.</p>"
+
+msgid "Sign in"
+msgstr "Oturum aç"
+
+msgid "Sign out"
+msgstr "Oturumu kapat"
+
+msgid "signed in"
+msgstr "oturum açık"
+
+msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
+msgstr "q4os.org hesap aracı kurulu değil. q4os-account-trinity veya q4os-account5 paketini kurmanız gerekiyor."

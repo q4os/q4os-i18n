@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Q4OS Desktop Profiler\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-21 10:49+0100\n"
-"PO-Revision-Date: 2026-09-24 23:28+0200\n"
+"POT-Creation-Date: 2026-12-09 11:52+0000\n"
+"PO-Revision-Date: 2026-12-09 13:01+0100\n"
 "Last-Translator: Q4OS Team <devteam@q4os.org>\n"
 "Language-Team: Q4OS ja <devteam@q4os.org>\n"
 "Language: ja\n"
@@ -23,11 +23,14 @@ msgstr " インストール>"
 msgid "* select please *"
 msgstr "[選択してください]"
 
-msgid "--- General ---"
-msgstr "--- 全般 ---"
+msgid "--- Local ---"
+msgstr "--- ローカル ---"
 
 msgid "--- Miscellaneous ---"
 msgstr "--- その他 ---"
+
+msgid "--- Online ---"
+msgstr "--- オンライン ---"
 
 msgid "--- Selected profile ---"
 msgstr "--- 選択中のプロファイル ---"
@@ -98,20 +101,35 @@ msgstr "<p>警告: この段階でインストールをキャンセルすると�
 msgid ">"
 msgstr ">"
 
-msgid "A profile has been already applied for this system."
-msgstr "このシステムにはすでにプロファイルが適用されています。"
+msgid "A snapshot of this computer has been added to the list of profiles:"
+msgstr "このコンピューターのスナップショットをプロファイルの一覧に追加しました:"
+
+msgid "Add profile from a local file"
+msgstr "ローカルファイルからプロファイルを追加"
+
+msgid "Add profile via restore code or web address"
+msgstr "復元コードまたはウェブアドレスでプロファイルを追加"
+
+msgid "Additional desktops to install:"
+msgstr "追加でインストールするデスクトップ:"
 
 msgid "Additional repositories:"
 msgstr "追加リポジトリ:"
 
+msgid "All the details, the dependencies included: right click > Profile info."
+msgstr "依存関係を含むすべての詳細: 右クリック > プロファイル情報。"
+
+msgid "Also remove packages installed outside the profiler"
+msgstr "プロファイラー以外でインストールしたパッケージも削除する"
+
 msgid "Another instance of Desktop Profiler is running, leaving ..."
 msgstr "デスクトッププロファイラーはすでに実行されているようなので、起動しません。"
 
-msgid "Apply profile"
-msgstr "プロファイルを適用"
-
 msgid "Applying a profile within the live systems isn't supported."
 msgstr "ライブシステム内でのプロファイルの適用はサポートされていません。"
+
+msgid "Applying profile settings ..."
+msgstr "プロファイルの設定を適用しています ..."
 
 msgid "Apt configured, no additional action needed."
 msgstr "Apt は設定済みです。追加の操作は必要ありません。"
@@ -119,8 +137,11 @@ msgstr "Apt は設定済みです。追加の操作は必要ありません。"
 msgid "Apt plugin completed, Ok"
 msgstr "Apt プラグイン完了、OK"
 
-msgid "Are you really sure to overwrite the previous profile ?"
-msgstr "本当に以前のプロファイルを上書きしますか？"
+msgid "Authentication is required to import a desktop profile from the Internet."
+msgstr "インターネットからデスクトッププロファイルをインポートするには認証が必要です。"
+
+msgid "Authentication is required to use a desktop profile from a third-party source."
+msgstr "サードパーティのソースのデスクトッププロファイルを使用するには認証が必要です。"
 
 msgid "Cancel"
 msgstr "キャンセル"
@@ -131,8 +152,11 @@ msgstr "インストールを中止"
 msgid "Cancel menu"
 msgstr "メニューを閉じる"
 
-msgid "Choose a new filename to export current status to"
-msgstr "現在の状態をエクスポートする新しいファイル名を選択してください"
+msgid "Check to remove every package the selected profile doesn't contain, including software you have installed yourself."
+msgstr "選択したプロファイルに含まれないすべてのパッケージを、自分でインストールしたソフトウェアも含めて削除する場合はチェックします。"
+
+msgid "Checking ..."
+msgstr "確認しています ..."
 
 msgid "Choose a new filename to save the profile to"
 msgstr "プロファイルを保存する新しいファイル名を選択してください"
@@ -149,14 +173,29 @@ msgstr "デスクトップ環境を選択"
 msgid "Click to select profile"
 msgstr "クリックしてプロファイルを選択する"
 
+msgid "Close"
+msgstr "閉じる"
+
+msgid "Command to run after the installation:"
+msgstr "インストール後に実行するコマンド:"
+
+msgid "Command to run before the installation:"
+msgstr "インストール前に実行するコマンド:"
+
 msgid "Configuration file:"
 msgstr "設定ファイル:"
 
-msgid "Current desktop status has been saved to profile:"
-msgstr "現在のデスクトップの状態をプロファイルに保存しました:"
+msgid "DEB packages:"
+msgstr "DEB パッケージ:"
 
-msgid "DEB packages to install:"
-msgstr "インストールする DEB パッケージ:"
+msgid "Delete"
+msgstr "削除"
+
+msgid "Delete the selected profile"
+msgstr "選択したプロファイルを削除"
+
+msgid "Description:"
+msgstr "説明:"
 
 msgid "Desktop Profiler"
 msgstr "デスクトッププロファイラー"
@@ -176,8 +215,32 @@ msgstr "デスクトップ環境:"
 msgid "Desktop profiler - select default desktop environment"
 msgstr "デスクトッププロファイラー　デスクトップ環境の選択"
 
+msgid "Detailed description:"
+msgstr "詳しい説明:"
+
+msgid "Details"
+msgstr "詳細"
+
+msgid "Do you really want to delete the selected profile ?"
+msgstr "選択したプロファイルを本当に削除しますか?"
+
+msgid "Do you really want to delete the selected profile from your q4os.org account ? Its restore code stops working too."
+msgstr "選択したプロファイルを q4os.org アカウントから本当に削除しますか? その復元コードも使えなくなります。"
+
 msgid "Do you want to continue ?"
 msgstr "続行しますか？"
+
+msgid "Do you want to import it ?"
+msgstr "インポートしますか ?"
+
+msgid "Download here"
+msgstr "ここにダウンロード"
+
+msgid "Edit"
+msgstr "編集"
+
+msgid "Edit profile"
+msgstr "プロファイルを編集"
 
 msgid "Error: profile not found, file: "
 msgstr "エラー: プロファイルが見つかりません。ファイル: "
@@ -185,8 +248,8 @@ msgstr "エラー: プロファイルが見つかりません。ファイル: "
 msgid "Exit code: "
 msgstr "終了コード: "
 
-msgid "Export profile"
-msgstr "プロファイルをエクスポート"
+msgid "Export"
+msgstr "エクスポート"
 
 msgid "Failed to read packages list, file: "
 msgstr "パッケージ一覧を読み込めませんでした。ファイル: "
@@ -194,14 +257,29 @@ msgstr "パッケージ一覧を読み込めませんでした。ファイル: "
 msgid "Failed to read repositories list, file: "
 msgstr "リポジトリ一覧を読み込めませんでした。ファイル: "
 
-msgid "Flatpak applications to install:"
-msgstr "インストールする Flatpak アプリケーション:"
+msgid "Finish >"
+msgstr "完了 >"
+
+msgid "Flatpak applications:"
+msgstr "Flatpak アプリケーション:"
 
 msgid "Flatpak plugin completed, Ok"
 msgstr "Flatpak プラグイン完了、OK"
 
-msgid "Get snapshot profile"
-msgstr "スナップショットプロファイルを取得"
+msgid "For experts only. Ultimately minimal desktop, you will be free to set anything up by yourself."
+msgstr "上級者向け。最小限のデスクトップ。すべてを自分で自由に設定できます。"
+
+msgid "Full featured Desktop with Web Browser, Office Suite and recommended applications set."
+msgstr "Web ブラウザー、オフィススイート、推奨アプリケーション一式を備えたフル機能のデスクトップ。"
+
+msgid "Get a local copy of this online profile"
+msgstr "このオンラインプロファイルのローカルコピーを取得"
+
+msgid "Get a snapshot of this computer?"
+msgstr "このコンピューターのスナップショットを取得しますか?"
+
+msgid "Get snapshot"
+msgstr "スナップショットを取得"
 
 msgid "Help"
 msgstr "ヘルプ"
@@ -209,14 +287,20 @@ msgstr "ヘルプ"
 msgid "If you are not sure, just press <b>[ KDE Plasma ]</b> button to select the recommended option."
 msgstr "よくわからないのであれば、[KDE Plasma]を選択するのが良いでしょう。"
 
-msgid "If you continue, the selected new profile replaces the previous one and system will be configured accordingly."
-msgstr "続行すると、選択した新しいプロファイルが以前のものを置き換え、システムはそれに従って設定されます。"
+msgid "Import"
+msgstr "インポート"
 
 msgid "Import a profile"
 msgstr "プロファイルをインポート"
 
-msgid "Import local profile"
-msgstr "ローカルのプロファイルをインポート"
+msgid "Import from file"
+msgstr "ファイルからインポート"
+
+msgid "Import it only if you trust where it came from."
+msgstr "入手元を信頼できる場合にのみインポートしてください。"
+
+msgid "Import shared"
+msgstr "共有をインポート"
 
 msgid "Import shared profile"
 msgstr "共有プロファイルをインポート"
@@ -224,8 +308,35 @@ msgstr "共有プロファイルをインポート"
 msgid "Initializing environment ..."
 msgstr "環境を初期化しています ..."
 
+msgid "Install"
+msgstr "インストール"
+
+msgid "Install profile"
+msgstr "プロファイルをインストール"
+
 msgid "Installation process has requested to logoff this session. Do you want re-login just now ?"
 msgstr "インストールの処理を完了するためにログオフする必要があります。今ログインしなおしますか？"
+
+msgid "Installing it on this computer:"
+msgstr "このコンピューターへのインストール:"
+
+msgid "Installing this profile on this computer:"
+msgstr "このプロファイルをこのコンピューターにインストールします:"
+
+msgid "It installs packages only - it contains no commands, no settings and no additional repositories."
+msgstr "パッケージをインストールするだけです - コマンド、設定、追加リポジトリは含まれていません。"
+
+msgid "It is kept in your q4os.org account:"
+msgstr "q4os.org アカウントに保存されます:"
+
+msgid "It replaces the previous profile."
+msgstr "以前のプロファイルを置き換えます。"
+
+msgid "It replaces the previous profile:"
+msgstr "以前のプロファイルを置き換えます:"
+
+msgid "It:"
+msgstr "このプロファイルは:"
 
 msgid "KDE Plasma"
 msgstr "KDE Plasma"
@@ -242,8 +353,26 @@ msgstr "Apt プラグインを起動しています ..."
 msgid "Launching Flatpak plugin ..."
 msgstr "Flatpak プラグインを起動しています ..."
 
+msgid "List all dependencies"
+msgstr "すべての依存関係を一覧表示"
+
+msgid "List the online profiles saved in your q4os.org account"
+msgstr "q4os.org アカウントに保存されたオンラインプロファイルを一覧表示"
+
+msgid "Manage online profiles"
+msgstr "オンラインプロファイルを管理"
+
+msgid "Modify the selected profile"
+msgstr "選択したプロファイルを変更"
+
+msgid "Next"
+msgstr "次へ"
+
 msgid "Next >"
 msgstr "次 >"
+
+msgid "No Internet connection, the profile cannot be installed."
+msgstr "インターネットに接続されていないため、プロファイルをインストールできません。"
 
 msgid "No configuration found."
 msgstr "設定が見つかりません。"
@@ -254,20 +383,44 @@ msgstr "プロファイルが選択されていません。プロファイルを
 msgid "None selected"
 msgstr "選択が空です"
 
+msgid "Not authenticated, the profile has not been imported."
+msgstr "認証されなかったため、プロファイルはインポートされませんでした。"
+
+msgid "Not authenticated, the profile has not been used."
+msgstr "認証されなかったため、プロファイルは使用されませんでした。"
+
 msgid "Not implemented yet."
 msgstr "まだ実装されていません。"
 
 msgid "Note "
 msgstr "注意 "
 
+msgid "Nothing to install or remove: this computer already has what the profile asks for."
+msgstr "インストールや削除するものはありません: このコンピューターにはプロファイルが求めるものがすでにあります。"
+
 msgid "Ok"
 msgstr "OK"
+
+msgid "Online"
+msgstr "オンライン"
+
+msgid "Online profiles cannot be edited here."
+msgstr "オンラインプロファイルはここでは編集できません。"
+
+msgid "Only profiles you made yourself can be edited."
+msgstr "編集できるのは自分で作成したプロファイルだけです。"
+
+msgid "Open your q4os.org account page in the web browser"
+msgstr "q4os.org アカウントのページをウェブブラウザーで開く"
 
 msgid "Options"
 msgstr "オプション"
 
-msgid "Please enter shared profile code, or Internet address:"
-msgstr "共有プロファイルのコード、またはインターネットアドレスを入力してください:"
+msgid "Please connect to the Internet and try again."
+msgstr "インターネットに接続してから、もう一度お試しください。"
+
+msgid "Please enter restore code, or Internet address:"
+msgstr "復元コード、またはインターネットアドレスを入力してください:"
 
 msgid "Please re-login active session as soon as possible."
 msgstr "できるだけ早く現在のセッションに再ログインしてください。"
@@ -287,8 +440,8 @@ msgstr "既定のデスクトップ環境を選択してください。"
 msgid "Please select default desktop environment. The lightweight and efficient Trinity desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced KDE Plasma desktop environment."
 msgstr "既定のデスクトップ環境を選択してください。現在は軽量で効率的な Trinity デスクトップがインストールされ、既定として設定されています。しかし Q4OS インストーラーは、お使いのコンピュータがより高機能な KDE Plasma デスクトップ環境を動作させるのに十分な性能を持っていることを検出しました。"
 
-msgid "Previous profile:"
-msgstr "以前のプロファイル:"
+msgid "Profile applied, but some flatpak applications were not installed or removed. You need to check the Internet connection and install the profile again."
+msgstr "プロファイルを適用しましたが、一部の Flatpak アプリケーションはインストールまたは削除されませんでした。インターネット接続を確認して、プロファイルをもう一度インストールする必要があります。"
 
 msgid "Profile applied, installation successful."
 msgstr "プロファイルを適用しました。インストールは成功しました。"
@@ -299,11 +452,14 @@ msgstr "プロファイルの説明"
 msgid "Profile export"
 msgstr "プロファイルのエクスポート"
 
+msgid "Profile has been deleted."
+msgstr "プロファイルを削除しました。"
+
+msgid "Profile has been downloaded."
+msgstr "プロファイルをダウンロードしました。"
+
 msgid "Profile has been imported."
 msgstr "プロファイルをインポートしました。"
-
-msgid "Profile has been removed."
-msgstr "プロファイルを削除しました。"
 
 msgid "Profile info"
 msgstr "プロファイル情報"
@@ -311,20 +467,38 @@ msgstr "プロファイル情報"
 msgid "Profile name:"
 msgstr "プロファイル名:"
 
-msgid "QSI applications to install:"
-msgstr "インストールする QSI アプリケーション:"
+msgid "Profile script failed, continuing anyway: "
+msgstr "プロファイルスクリプトが失敗しましたが、続行します: "
+
+msgid "Profile scripts never run as root, skipped: "
+msgstr "プロファイルスクリプトは root では実行されません。スキップ: "
+
+msgid "Profile settings completed."
+msgstr "プロファイルの設定が完了しました。"
+
+msgid "QSI applications:"
+msgstr "QSI アプリケーション:"
+
+msgid "Recommended for regular users. Full featured Desktop with Web Browser, Office Suite and recommended applications set. Installation could take a while."
+msgstr "一般ユーザーにお勧めします。Web ブラウザー、オフィススイート、推奨アプリケーション一式を備えたフル機能のデスクトップ。インストールにはしばらく時間がかかる場合があります。"
 
 msgid "Remote profile not found."
 msgstr "リモートのプロファイルが見つかりません。"
 
-msgid "Remove profile"
-msgstr "プロファイルを削除"
-
-msgid "Remove superfluous packages"
-msgstr "不要なパッケージを削除する"
+msgid "Remove packages left over from the previous profile"
+msgstr "以前のプロファイルの残りのパッケージを削除する"
 
 msgid "Root permissions needed, exiting ..."
 msgstr "root 権限が必要です。終了します ..."
+
+msgid "Running profile script: "
+msgstr "プロファイルスクリプトを実行しています: "
+
+msgid "Save the selected profile to a local file"
+msgstr "選択したプロファイルをローカルファイルに保存"
+
+msgid "Save the software of this computer as a new local profile"
+msgstr "このコンピューターのソフトウェアを新しいローカルプロファイルとして保存"
 
 msgid "Select a profile from the list please."
 msgstr "一覧からプロファイルを選択してください。"
@@ -332,20 +506,95 @@ msgstr "一覧からプロファイルを選択してください。"
 msgid "Selected profile has been saved to file:"
 msgstr "選択したプロファイルをファイルに保存しました:"
 
+msgid "Settings to apply:"
+msgstr "適用する設定:"
+
+msgid "Show what the selected profile contains"
+msgstr "選択したプロファイルの内容を表示"
+
+msgid "Sign in"
+msgstr "サインイン"
+
+msgid "Sign out"
+msgstr "サインアウト"
+
+msgid "Signing out removes the account's profiles from this computer, they stay saved online."
+msgstr "サインアウトすると、このコンピューターからアカウントのプロファイルが削除されます。オンラインには保存されたままです。"
+
 msgid "Software profile:"
 msgstr "ソフトウェアプロファイル："
+
+msgid "Source:"
+msgstr "入手元:"
+
+msgid "Special profile for live media."
+msgstr "ライブメディア用の特別なプロファイル。"
+
+msgid "Starting configuration for users who want to install desktop applications of their choice. Lightweight slim desktop with common utilities, system tools and libraries."
+msgstr "好みのデスクトップアプリケーションを自分でインストールしたいユーザー向けの初期構成。一般的なユーティリティ、システムツール、ライブラリを備えた軽量でスリムなデスクトップ。"
 
 msgid "Starting profile installation ... "
 msgstr "プロファイルのインストールを開始しています ... "
 
-msgid "System profiles cannot be removed."
+msgid "Stop listing the profiles saved in your q4os.org account"
+msgstr "q4os.org アカウントに保存されたプロファイルの一覧表示をやめる"
+
+msgid "System profiles cannot be deleted."
 msgstr "システムプロファイルは削除できません。"
+
+msgid "That is not a valid restore code or Internet address."
+msgstr "有効な復元コードまたはインターネットアドレスではありません。"
+
+msgid "The Basic Q4OS Desktop with common utilities, system tools and libraries."
+msgstr "一般的なユーティリティ、システムツール、ライブラリを備えた基本の Q4OS デスクトップ。"
+
+msgid "The description cannot be empty."
+msgstr "説明は空にできません。"
 
 msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced <b>KDE Plasma</b> desktop environment."
 msgstr "現在は軽量で効率的な <b>Trinity</b> デスクトップがインストールされ、既定として設定されています。しかし Q4OS インストーラーは、お使いのコンピュータがより高機能な <b>KDE Plasma</b> デスクトップ環境を動作させるのに十分な性能を持っていることを検出しました。"
 
+msgid "The list of installed software packages, the software repositories and the profile settings are added to your list of profiles. Install it later to restore this state, here or on another computer after exporting it."
+msgstr "インストール済みのソフトウェアパッケージの一覧、ソフトウェアリポジトリ、プロファイルの設定がプロファイルの一覧に追加されます。後でこれをインストールすると、この状態を復元できます。ここで、またはエクスポートした後に別のコンピューターで。"
+
+msgid "The online profile could not be downloaded."
+msgstr "オンラインプロファイルをダウンロードできませんでした。"
+
+msgid "The online profiles at q4os.org reported a problem:"
+msgstr "q4os.org のオンラインプロファイルから問題が報告されました:"
+
+msgid "The package system could not work it out completely, the installation may differ."
+msgstr "パッケージシステムが完全には算出できなかったため、インストール内容が異なる場合があります。"
+
+msgid "The profile has been saved in your q4os.org account:"
+msgstr "プロファイルを q4os.org アカウントに保存しました:"
+
+msgid "The profile is sent to q4os.org as it is: its software packages, repositories, settings and commands."
+msgstr "プロファイルはそのまま q4os.org に送信されます: ソフトウェアパッケージ、リポジトリ、設定、コマンド。"
+
+msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
+msgstr "q4os.org アカウントツールがインストールされていません。q4os-account-trinity または q4os-account5 パッケージをインストールする必要があります。"
+
+msgid "The restore point could not be made, the state before installing cannot be restored."
+msgstr "復元ポイントを作成できませんでした。インストール前の状態は復元できません。"
+
+msgid "The state before installing:"
+msgstr "インストール前の状態:"
+
+msgid "This computer is signed in to q4os.org as:"
+msgstr "このコンピューターは次のユーザーとして q4os.org にサインインしています:"
+
+msgid "This is not available while the system is being installed. You can use it later in the Desktop Profiler."
+msgstr "システムのインストール中は利用できません。後でデスクトッププロファイラーで使用できます。"
+
+msgid "This profile does more than install packages. Applying it will:"
+msgstr "このプロファイルはパッケージのインストール以外のことも行います。適用すると:"
+
 msgid "This profile has been already imported."
 msgstr "このプロファイルはすでにインポートされています。"
+
+msgid "To restore it on any computer, sign in there: it appears in the list of profiles."
+msgstr "どのコンピューターでも復元するには、そこでサインインしてください: プロファイルの一覧に表示されます。"
 
 msgid "Trinity"
 msgstr "Trinity"
@@ -353,8 +602,32 @@ msgstr "Trinity"
 msgid "Trinity >"
 msgstr "Trinity >"
 
-msgid "Uncheck to preserve currently installed packages."
-msgstr "現在インストールされているパッケージを保持するにはチェックを外してください。"
+msgid "Ultimately minimal desktop, you will be free to set anything up by yourself."
+msgstr "最小限のデスクトップ。すべてを自分で自由に設定できます。"
+
+msgid "Uncheck to preserve all currently installed packages."
+msgstr "インストール済みのすべてのパッケージを残す場合はチェックを外します。"
+
+msgid "Unverified source"
+msgstr "未検証のソース"
+
+msgid "Upload"
+msgstr "アップロード"
+
+msgid "Upload online"
+msgstr "オンラインにアップロード"
+
+msgid "Upload the selected profile to your q4os.org account and make it online"
+msgstr "選択したプロファイルを q4os.org アカウントにアップロードしてオンラインにする"
+
+msgid "Upload the selected profile to your q4os.org account?"
+msgstr "選択したプロファイルを q4os.org アカウントにアップロードしますか?"
+
+msgid "Use it only if you trust where it came from."
+msgstr "入手元を信頼できる場合にのみ使用してください。"
+
+msgid "Without signing in, the restore code works too - for anyone who has it:"
+msgstr "サインインしなくても、復元コードは使えます - それを持っている人なら誰でも:"
 
 msgid "Writing log info ..."
 msgstr "ログ情報を書き込んでいます ..."
@@ -365,11 +638,11 @@ msgstr "プロファイルの状態を書き込んでいます ..."
 msgid "Yes, I really want to install additional DE"
 msgstr "はい、私は本当に追加のデスクトップ環境を導入したいです"
 
-msgid "Yes, still apply"
-msgstr "はい、それでも適用する"
-
 msgid "You are about to cancel desktop profiler without installing a profile. Are you sure ?"
 msgstr "プロファイルをインストールせずに Desktop Profiler を終了しようとしています。よろしいですか？"
+
+msgid "You are about to import a profile downloaded from the Internet:"
+msgstr "インターネットからダウンロードしたプロファイルをインポートしようとしています:"
 
 msgid "You are calling for an alternative desktop installation, but it's not compatible with the profile selected. Please select another profile or desktop."
 msgstr "代替デスクトップのインストールが要求されていますが、選択したプロファイルとは互換性がありません。別のプロファイルまたはデスクトップを選択してください。"
@@ -377,38 +650,236 @@ msgstr "代替デスクトップのインストールが要求されています
 msgid "You can now edit the file to your preferences."
 msgstr "ファイルを好みに合わせて編集できます。"
 
+msgid "You need a web browser to open the account page. Please install one and try again."
+msgstr "アカウントのページを開くにはウェブブラウザーが必要です。インストールしてからもう一度お試しください。"
+
+msgid "add these software repositories:"
+msgstr "次のソフトウェアリポジトリを追加します:"
+
+msgid "adds %1 new software repositories"
+msgstr "新しいソフトウェアリポジトリを %1 個追加"
+
+msgid "adds 1 new software repository"
+msgstr "新しいソフトウェアリポジトリを 1 個追加"
+
+msgid "and %1 dependencies"
+msgstr "と依存関係 %1 個"
+
+msgid "and 1 dependency"
+msgstr "と依存関係 1 個"
+
+msgid "change these settings:"
+msgstr "次の設定を変更します:"
+
+msgid "changes %1 settings"
+msgstr "設定を %1 個変更"
+
+msgid "changes 1 setting"
+msgstr "設定を 1 個変更"
+
+msgid "installs %1 flatpak applications"
+msgstr "Flatpak アプリケーションを %1 個インストール"
+
+msgid "installs %1 new packages"
+msgstr "新しいパッケージを %1 個インストール"
+
+msgid "installs %1 new packages with their dependencies"
+msgstr "新しいパッケージ %1 個を依存関係とともにインストール"
+
+msgid "installs %1 packages from the software repositories it adds, with what they need"
+msgstr "追加するソフトウェアリポジトリからパッケージ %1 個を必要なものとともにインストール"
+
+msgid "installs 1 flatpak application"
+msgstr "Flatpak アプリケーションを 1 個インストール"
+
+msgid "installs 1 new package"
+msgstr "新しいパッケージを 1 個インストール"
+
+msgid "installs 1 new package with its dependencies"
+msgstr "新しいパッケージ 1 個を依存関係とともにインストール"
+
+msgid "installs 1 package from the software repositories it adds, with what it needs"
+msgstr "追加するソフトウェアリポジトリからパッケージ 1 個を必要なものとともにインストール"
+
+msgid "removes %1 flatpak applications"
+msgstr "Flatpak アプリケーションを %1 個削除"
+
+msgid "removes %1 packages left over from the previous profile"
+msgstr "以前のプロファイルの残りのパッケージを %1 個削除"
+
+msgid "removes 1 flatpak application"
+msgstr "Flatpak アプリケーションを 1 個削除"
+
+msgid "removes 1 package left over from the previous profile"
+msgstr "以前のプロファイルの残りのパッケージを 1 個削除"
+
+msgid "removes the packages installed outside the profiler too"
+msgstr "プロファイラー以外でインストールしたパッケージも削除"
+
+msgid "run this command after the installation:"
+msgstr "インストール後に次のコマンドを実行します:"
+
+msgid "run this command before the installation:"
+msgstr "インストール前に次のコマンドを実行します:"
+
+msgid "runs %1 application installers"
+msgstr "アプリケーションインストーラーを %1 個実行"
+
+msgid "runs %1 commands"
+msgstr "コマンドを %1 個実行"
+
+msgid "runs 1 application installer"
+msgstr "アプリケーションインストーラーを 1 個実行"
+
+msgid "runs 1 command"
+msgstr "コマンドを 1 個実行"
+
+msgid "signed in"
+msgstr "サインイン中"
+
+msgid "skips %1 packages not available for this system"
+msgstr "このシステムで利用できないパッケージ %1 個をスキップ"
+
+msgid "skips 1 package not available for this system"
+msgstr "このシステムで利用できないパッケージ 1 個をスキップ"
+
 msgid "some installed applications and packages may be removed as they are not part of the new profile."
 msgstr "インストール済みのアプリケーションやパッケージのうち、新しいプロファイルに含まれないものは削除されることがあります。"
 
+msgid "upgrades the system (%1 packages)"
+msgstr "システムをアップグレード (パッケージ %1 個)"
+
+msgid "upgrades the system (1 package)"
+msgstr "システムをアップグレード (パッケージ 1 個)"
+
+#~ msgid "--- General ---"
+#~ msgstr "--- 全般 ---"
+
+#~ msgid "A profile has been already applied for this system."
+#~ msgstr "このシステムにはすでにプロファイルが適用されています。"
+
+#~ msgid "Apply profile"
+#~ msgstr "プロファイルを適用"
+
+#~ msgid "Are you really sure to overwrite the previous profile ?"
+#~ msgstr "本当に以前のプロファイルを上書きしますか？"
+
+#~ msgid "Choose a new filename to export current status to"
+#~ msgstr "現在の状態をエクスポートする新しいファイル名を選択してください"
+
+#~ msgid "Choose a profile to restore:"
+#~ msgstr "復元するプロファイルを選択してください:"
+
+#~ msgid "Current desktop status has been saved to profile:"
+#~ msgstr "現在のデスクトップの状態をプロファイルに保存しました:"
+
+#~ msgid "DEB packages to install:"
+#~ msgstr "インストールする DEB パッケージ:"
+
+#~ msgid "Do you really want to remove the selected profile ?"
+#~ msgstr "選択したプロファイルを本当に削除しますか?"
+
+#~ msgid "Export profile"
+#~ msgstr "プロファイルをエクスポート"
+
+#~ msgid "Flatpak applications to install:"
+#~ msgstr "インストールする Flatpak アプリケーション:"
+
+#~ msgid "Get snapshot profile"
+#~ msgstr "スナップショットプロファイルを取得"
+
+#~ msgid "If the browser did not open, go to this address:"
+#~ msgstr "ブラウザーが開かなかった場合は、次のアドレスにアクセスしてください:"
+
+#~ msgid "If you continue, the selected new profile replaces the previous one and system will be configured accordingly."
+#~ msgstr "続行すると、選択した新しいプロファイルが以前のものを置き換え、システムはそれに従って設定されます。"
+
+#~ msgid "Import local profile"
+#~ msgstr "ローカルのプロファイルをインポート"
+
+#~ msgid "Keep the code: entered under \"Import shared profile\", it restores this profile on any computer."
+#~ msgstr "コードは保管しておいてください。「共有プロファイルをインポート」に入力すると、どのコンピューターでもこのプロファイルを復元できます。"
+
+#~ msgid "Log in on the q4os.org page in your web browser and confirm this code:"
+#~ msgstr "Web ブラウザーで q4os.org のページにログインし、次のコードを確認してください:"
+
+#~ msgid "My online profiles"
+#~ msgstr "マイオンラインプロファイル"
+
+#~ msgid "No profiles are saved in your q4os.org account yet."
+#~ msgstr "q4os.org アカウントにはまだプロファイルが保存されていません。"
+
+#~ msgid "Please enter shared profile code, or Internet address:"
+#~ msgstr "共有プロファイルのコード、またはインターネットアドレスを入力してください:"
+
+#~ msgid "Previous profile:"
+#~ msgstr "以前のプロファイル:"
+
+#~ msgid "Profile has been removed."
+#~ msgstr "プロファイルを削除しました。"
+
+#~ msgid "Profiles you save online are kept in this account."
+#~ msgstr "オンラインに保存したプロファイルはこのアカウントに保管されます。"
+
+#~ msgid "QSI applications to install:"
+#~ msgstr "インストールする QSI アプリケーション:"
+
+#~ msgid "Remove profile"
+#~ msgstr "プロファイルを削除"
+
+#~ msgid "Remove superfluous packages"
+#~ msgstr "不要なパッケージを削除する"
+
+#~ msgid "Save"
+#~ msgstr "保存"
+
+#~ msgid "Save a snapshot of this computer online?"
+#~ msgstr "このコンピューターのスナップショットをオンラインに保存しますか?"
+
+#~ msgid "Save snapshot online"
+#~ msgstr "スナップショットをオンラインに保存"
+
+#~ msgid "Sign in with your q4os.org forum account to keep your profiles online and restore them on any computer."
+#~ msgstr "q4os.org フォーラムのアカウントでサインインすると、プロファイルをオンラインに保管し、どのコンピューターでも復元できます。"
+
+#~ msgid "System profiles cannot be removed."
+#~ msgstr "システムプロファイルは削除できません。"
+
+#~ msgid "That is not a valid profile code or Internet address."
+#~ msgstr "有効なプロファイルコードまたはインターネットアドレスではありません。"
+
+#~ msgid "The list of installed software packages, the software repositories and the profile settings are sent to q4os.org - no personal files and no passwords."
+#~ msgstr "インストール済みソフトウェアパッケージの一覧、ソフトウェアリポジトリ、プロファイル設定が q4os.org に送信されます。個人のファイルやパスワードは送信されません。"
+
+#~ msgid "The snapshot has been saved online. Its restore code:"
+#~ msgstr "スナップショットをオンラインに保存しました。復元コード:"
+
+#~ msgid "This computer has been signed out."
+#~ msgstr "このコンピューターはサインアウトしました。"
+
+#~ msgid "Uncheck to preserve currently installed packages."
+#~ msgstr "現在インストールされているパッケージを保持するにはチェックを外してください。"
+
+#~ msgid "Waiting for the confirmation ..."
+#~ msgstr "確認を待っています ..."
+
+#~ msgid "Yes, still apply"
+#~ msgstr "はい、それでも適用する"
+
+#~ msgid "You are about to restore a profile from your q4os.org account:"
+#~ msgstr "q4os.org アカウントからプロファイルを復元しようとしています:"
+
+#~ msgid "You are about to use an online profile:"
+#~ msgstr "オンラインプロファイルを使用しようとしています:"
+
+#~ msgid "You are not signed in: anyone who has the restore code can use the profile. A profile unused for two years is deleted."
+#~ msgstr "サインインしていません。復元コードを持っている人なら誰でもプロファイルを使用できます。2 年間使用されなかったプロファイルは削除されます。"
+
+#~ msgid "Your web browser opens the q4os.org page where you confirm a code. The Desktop Profiler never asks for your password."
+#~ msgstr "Web ブラウザーで q4os.org のページが開き、そこでコードを確認します。Desktop Profiler がパスワードを尋ねることはありません。"
+
+#~ msgid "q4os.org account"
+#~ msgstr "q4os.org アカウント"
+
 #~ msgid "Default (TDE)"
 #~ msgstr "標準（TDE）"
-
-msgid "Do you really want to remove the selected profile ?"
-msgstr "選択したプロファイルを本当に削除しますか?"
-
-msgid "No Internet connection, the profile cannot be installed."
-msgstr "インターネットに接続されていないため、プロファイルをインストールできません。"
-
-msgid "Please connect to the Internet and try again."
-msgstr "インターネットに接続してから、もう一度お試しください。"
-
-msgid "Full featured Desktop with Web Browser, Office Suite and recommended applications set."
-msgstr "Web ブラウザー、オフィススイート、推奨アプリケーション一式を備えたフル機能のデスクトップ。"
-
-msgid "Recommended for regular users. Full featured Desktop with Web Browser, Office Suite and recommended applications set. Installation could take a while."
-msgstr "一般ユーザーにお勧めします。Web ブラウザー、オフィススイート、推奨アプリケーション一式を備えたフル機能のデスクトップ。インストールにはしばらく時間がかかる場合があります。"
-
-msgid "The Basic Q4OS Desktop with common utilities, system tools and libraries."
-msgstr "一般的なユーティリティ、システムツール、ライブラリを備えた基本の Q4OS デスクトップ。"
-
-msgid "Starting configuration for users who want to install desktop applications of their choice. Lightweight slim desktop with common utilities, system tools and libraries."
-msgstr "好みのデスクトップアプリケーションを自分でインストールしたいユーザー向けの初期構成。一般的なユーティリティ、システムツール、ライブラリを備えた軽量でスリムなデスクトップ。"
-
-msgid "Ultimately minimal desktop, you will be free to set anything up by yourself."
-msgstr "最小限のデスクトップ。すべてを自分で自由に設定できます。"
-
-msgid "For experts only. Ultimately minimal desktop, you will be free to set anything up by yourself."
-msgstr "上級者向け。最小限のデスクトップ。すべてを自分で自由に設定できます。"
-
-msgid "Special profile for live media."
-msgstr "ライブメディア用の特別なプロファイル。"

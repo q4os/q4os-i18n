@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Q4OS Desktop Profiler\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-21 10:49+0100\n"
-"PO-Revision-Date: 2025-11-19 14:28+0100\n"
+"POT-Creation-Date: 2026-12-09 11:52+0000\n"
+"PO-Revision-Date: 2026-12-09 13:01+0100\n"
 "Last-Translator: vendobici2010@gmail.com <vendobici2010@gmail.com>\n"
 "Language-Team: \n"
 "Language: it\n"
@@ -23,11 +23,14 @@ msgstr "  Installazione >"
 msgid "* select please *"
 msgstr "* seleziona, per favore *"
 
-msgid "--- General ---"
-msgstr "--- GeneralE ---"
+msgid "--- Local ---"
+msgstr "--- Locali ---"
 
 msgid "--- Miscellaneous ---"
 msgstr "--- Vari ---"
+
+msgid "--- Online ---"
+msgstr "--- Online ---"
 
 msgid "--- Selected profile ---"
 msgstr "--- Profilo selezionato ---"
@@ -98,20 +101,35 @@ msgstr "<p>Attenzione: annullare l'installazione durante questa fase potrebbe ca
 msgid ">"
 msgstr ">"
 
-msgid "A profile has been already applied for this system."
-msgstr "Un profilo è già stato applicato per questo sistema."
+msgid "A snapshot of this computer has been added to the list of profiles:"
+msgstr "Un'istantanea di questo computer è stata aggiunta all'elenco dei profili:"
+
+msgid "Add profile from a local file"
+msgstr "Aggiungi profilo da un file locale"
+
+msgid "Add profile via restore code or web address"
+msgstr "Aggiungi profilo tramite codice di ripristino o indirizzo web"
+
+msgid "Additional desktops to install:"
+msgstr "Desktop aggiuntivi da installare:"
 
 msgid "Additional repositories:"
 msgstr "Repositories aggiuntivi:"
 
+msgid "All the details, the dependencies included: right click > Profile info."
+msgstr "Tutti i dettagli, dipendenze incluse: clic destro > Descrizione profilo."
+
+msgid "Also remove packages installed outside the profiler"
+msgstr "Rimuovi anche i pacchetti installati al di fuori del profiler"
+
 msgid "Another instance of Desktop Profiler is running, leaving ..."
 msgstr "Un'altra finestra del Desktop Profiler è già aperta, annullamento dell'operazione ..."
 
-msgid "Apply profile"
-msgstr "Applica profilo"
-
 msgid "Applying a profile within the live systems isn't supported."
 msgstr "L’applicazione di un profilo all’interno del sistema live non è supportata."
+
+msgid "Applying profile settings ..."
+msgstr "Applicazione delle impostazioni del profilo ..."
 
 msgid "Apt configured, no additional action needed."
 msgstr "Apt è stato configurato correttamente, nessuna azione aggiuntiva richiesta."
@@ -119,8 +137,11 @@ msgstr "Apt è stato configurato correttamente, nessuna azione aggiuntiva richie
 msgid "Apt plugin completed, Ok"
 msgstr "Apt plugin completato, Ok"
 
-msgid "Are you really sure to overwrite the previous profile ?"
-msgstr "Sei davvero sicuro di sovrascrivere il profilo precedente ?"
+msgid "Authentication is required to import a desktop profile from the Internet."
+msgstr "È necessaria l'autenticazione per importare un profilo desktop da Internet."
+
+msgid "Authentication is required to use a desktop profile from a third-party source."
+msgstr "È necessaria l'autenticazione per usare un profilo desktop di una fonte di terze parti."
 
 msgid "Cancel"
 msgstr "Annulla"
@@ -131,8 +152,11 @@ msgstr "Annulla l'installazione"
 msgid "Cancel menu"
 msgstr "Annulla menu"
 
-msgid "Choose a new filename to export current status to"
-msgstr "Scegli un nuovo nome file per salvare lo stato corrente"
+msgid "Check to remove every package the selected profile doesn't contain, including software you have installed yourself."
+msgstr "Seleziona per rimuovere ogni pacchetto non contenuto nel profilo scelto, compreso il software installato da te."
+
+msgid "Checking ..."
+msgstr "Verifica in corso ..."
 
 msgid "Choose a new filename to save the profile to"
 msgstr "Scegli un nuovo nome file per salvare il profilo"
@@ -149,14 +173,29 @@ msgstr "Scegli l'ambiente desktop"
 msgid "Click to select profile"
 msgstr "Clicca per selezionare il profilo"
 
+msgid "Close"
+msgstr "Chiudi"
+
+msgid "Command to run after the installation:"
+msgstr "Comando da eseguire dopo l'installazione:"
+
+msgid "Command to run before the installation:"
+msgstr "Comando da eseguire prima dell'installazione:"
+
 msgid "Configuration file:"
 msgstr "File di confirazione:"
 
-msgid "Current desktop status has been saved to profile:"
-msgstr "Lo stato attuale del desktop è stato salvato nel profilo:"
+msgid "DEB packages:"
+msgstr "Pacchetti DEB:"
 
-msgid "DEB packages to install:"
-msgstr "Pacchetti DEB da installare:"
+msgid "Delete"
+msgstr "Elimina"
+
+msgid "Delete the selected profile"
+msgstr "Elimina il profilo selezionato"
+
+msgid "Description:"
+msgstr "Descrizione:"
 
 msgid "Desktop Profiler"
 msgstr "Desktop Profiler"
@@ -176,8 +215,32 @@ msgstr "Ambienti desktop:"
 msgid "Desktop profiler - select default desktop environment"
 msgstr "Desktop profiler - seleziona l'ambiente desktop predefinito"
 
+msgid "Detailed description:"
+msgstr "Descrizione dettagliata:"
+
+msgid "Details"
+msgstr "Dettagli"
+
+msgid "Do you really want to delete the selected profile ?"
+msgstr "Vuoi davvero eliminare il profilo selezionato?"
+
+msgid "Do you really want to delete the selected profile from your q4os.org account ? Its restore code stops working too."
+msgstr "Vuoi davvero eliminare il profilo selezionato dal tuo account q4os.org? Anche il suo codice di ripristino smetterà di funzionare."
+
 msgid "Do you want to continue ?"
 msgstr "Vuoi continuare ?"
+
+msgid "Do you want to import it ?"
+msgstr "Vuoi importarlo ?"
+
+msgid "Download here"
+msgstr "Scarica qui"
+
+msgid "Edit"
+msgstr "Modifica"
+
+msgid "Edit profile"
+msgstr "Modifica profilo"
 
 msgid "Error: profile not found, file: "
 msgstr "Errore: profilo non trovato, file: "
@@ -185,8 +248,8 @@ msgstr "Errore: profilo non trovato, file: "
 msgid "Exit code: "
 msgstr "Lo script prerun ha richiesto l’uscita. Codice di uscita: "
 
-msgid "Export profile"
-msgstr "Esporta profilo"
+msgid "Export"
+msgstr "Esporta"
 
 msgid "Failed to read packages list, file: "
 msgstr "Errore nella lettura della lista dei pacchetti, file: "
@@ -194,14 +257,29 @@ msgstr "Errore nella lettura della lista dei pacchetti, file: "
 msgid "Failed to read repositories list, file: "
 msgstr "Errore nella lettura della lista dei repositories, file: "
 
-msgid "Flatpak applications to install:"
-msgstr "elenco applicazioni Flatpak da installare:"
+msgid "Finish >"
+msgstr "Fine >"
+
+msgid "Flatpak applications:"
+msgstr "Applicazioni Flatpak:"
 
 msgid "Flatpak plugin completed, Ok"
 msgstr "Installazione del plugin per Flatpak completata, Ok"
 
-msgid "Get snapshot profile"
-msgstr "Ottieni profilo snapshop"
+msgid "For experts only. Ultimately minimal desktop, you will be free to set anything up by yourself."
+msgstr "Solo per esperti. Desktop ridotto al minimo, potrai configurare tutto da solo."
+
+msgid "Full featured Desktop with Web Browser, Office Suite and recommended applications set."
+msgstr "Desktop completo con browser web, suite per l'ufficio e un insieme di applicazioni consigliate."
+
+msgid "Get a local copy of this online profile"
+msgstr "Ottieni una copia locale di questo profilo online"
+
+msgid "Get a snapshot of this computer?"
+msgstr "Creare un'istantanea di questo computer?"
+
+msgid "Get snapshot"
+msgstr "Crea istantanea"
 
 msgid "Help"
 msgstr "Aiuto"
@@ -209,14 +287,20 @@ msgstr "Aiuto"
 msgid "If you are not sure, just press <b>[ KDE Plasma ]</b> button to select the recommended option."
 msgstr "Se non si è sicuri, cliccare su <b>[ KDE Plasma ]</b> per selezionare l'opzione consigliata."
 
-msgid "If you continue, the selected new profile replaces the previous one and system will be configured accordingly."
-msgstr "Se continui, il nuovo profilo selezionato sostituirà quello precedente e il sistema sarà configurato di conseguenza."
+msgid "Import"
+msgstr "Importa"
 
 msgid "Import a profile"
 msgstr "Importa un profilo"
 
-msgid "Import local profile"
-msgstr "Importa un profilo locale"
+msgid "Import from file"
+msgstr "Importa da file"
+
+msgid "Import it only if you trust where it came from."
+msgstr "Importalo solo se ti fidi della sua provenienza."
+
+msgid "Import shared"
+msgstr "Importa condiviso"
 
 msgid "Import shared profile"
 msgstr "Importa un profilo condiviso"
@@ -224,8 +308,35 @@ msgstr "Importa un profilo condiviso"
 msgid "Initializing environment ..."
 msgstr "Inizializzazione ambiente ..."
 
+msgid "Install"
+msgstr "Installa"
+
+msgid "Install profile"
+msgstr "Installa profilo"
+
 msgid "Installation process has requested to logoff this session. Do you want re-login just now ?"
 msgstr "Il processo di installazione richiede di terminare la sessione ora. Vuoi terminare la sessione e rientrare adesso?"
+
+msgid "Installing it on this computer:"
+msgstr "Installandolo su questo computer:"
+
+msgid "Installing this profile on this computer:"
+msgstr "Installazione di questo profilo su questo computer:"
+
+msgid "It installs packages only - it contains no commands, no settings and no additional repositories."
+msgstr "Installa solo pacchetti: non contiene comandi, impostazioni né repository aggiuntivi."
+
+msgid "It is kept in your q4os.org account:"
+msgstr "Viene conservato nel tuo account q4os.org:"
+
+msgid "It replaces the previous profile."
+msgstr "Sostituisce il profilo precedente."
+
+msgid "It replaces the previous profile:"
+msgstr "Sostituisce il profilo precedente:"
+
+msgid "It:"
+msgstr "Il profilo:"
 
 msgid "KDE Plasma"
 msgstr "KDE Plasma"
@@ -242,8 +353,26 @@ msgstr "Esecuzione in corso di Apt plugin ..."
 msgid "Launching Flatpak plugin ..."
 msgstr "Esecuzione in corso di Flatpak plugin ..."
 
+msgid "List all dependencies"
+msgstr "Elenca tutte le dipendenze"
+
+msgid "List the online profiles saved in your q4os.org account"
+msgstr "Elenca i profili online salvati nel tuo account q4os.org"
+
+msgid "Manage online profiles"
+msgstr "Gestisci profili online"
+
+msgid "Modify the selected profile"
+msgstr "Modifica il profilo selezionato"
+
+msgid "Next"
+msgstr "Avanti"
+
 msgid "Next >"
 msgstr "Avanti >"
+
+msgid "No Internet connection, the profile cannot be installed."
+msgstr "Nessuna connessione a Internet, impossibile installare il profilo."
 
 msgid "No configuration found."
 msgstr "Nessuna configurazione trovata."
@@ -254,20 +383,44 @@ msgstr "Nessun profilo selezionato. Seleziona un profilo per favore."
 msgid "None selected"
 msgstr "Non è stato selezionato nulla"
 
+msgid "Not authenticated, the profile has not been imported."
+msgstr "Non autenticato, il profilo non è stato importato."
+
+msgid "Not authenticated, the profile has not been used."
+msgstr "Non autenticato, il profilo non è stato usato."
+
 msgid "Not implemented yet."
 msgstr "Non ancora implementato."
 
 msgid "Note "
 msgstr "Nota "
 
+msgid "Nothing to install or remove: this computer already has what the profile asks for."
+msgstr "Niente da installare o rimuovere: questo computer ha già tutto ciò che il profilo richiede."
+
 msgid "Ok"
 msgstr "Ok"
+
+msgid "Online"
+msgstr "Online"
+
+msgid "Online profiles cannot be edited here."
+msgstr "I profili online non possono essere modificati qui."
+
+msgid "Only profiles you made yourself can be edited."
+msgstr "Si possono modificare solo i profili creati da te."
+
+msgid "Open your q4os.org account page in the web browser"
+msgstr "Apri la pagina del tuo account q4os.org nel browser web"
 
 msgid "Options"
 msgstr "Opzioni"
 
-msgid "Please enter shared profile code, or Internet address:"
-msgstr "Immetti il codice del profilo condiviso o l’URL:"
+msgid "Please connect to the Internet and try again."
+msgstr "Connettiti a Internet e riprova."
+
+msgid "Please enter restore code, or Internet address:"
+msgstr "Inserisci il codice di ripristino o l'indirizzo Internet:"
 
 msgid "Please re-login active session as soon as possible."
 msgstr "Per favore riavvia il server X il prima possibile."
@@ -291,8 +444,8 @@ msgstr ""
 "<p align=justify>L'ambiente desktop <b>Trinity</b> , leggero ed efficiente, è stato installato e selezionato come ambiente desktop predefinito. Tuttavia, il programma di installazione di Q4OS ha rilevato automaticamente che il computer è abbastanza potente da utilizzare l'ambiente desktop<b>KDE Plasma</b> più avanzato.</p>\n"
 "</html>."
 
-msgid "Previous profile:"
-msgstr "Profilo precedente:"
+msgid "Profile applied, but some flatpak applications were not installed or removed. You need to check the Internet connection and install the profile again."
+msgstr "Profilo applicato, ma alcune applicazioni Flatpak non sono state installate o rimosse. Devi controllare la connessione a Internet e installare di nuovo il profilo."
 
 msgid "Profile applied, installation successful."
 msgstr "Profilo applicato, installazione eseguita con successo."
@@ -303,11 +456,14 @@ msgstr "Descrizione profilo"
 msgid "Profile export"
 msgstr "Esporta profilo"
 
+msgid "Profile has been deleted."
+msgstr "Il profilo è stato eliminato."
+
+msgid "Profile has been downloaded."
+msgstr "Il profilo è stato scaricato."
+
 msgid "Profile has been imported."
 msgstr "Il profilo è stato importato."
-
-msgid "Profile has been removed."
-msgstr "Il profilo è stato rimosso."
 
 msgid "Profile info"
 msgstr "Descrizione profilo"
@@ -315,20 +471,38 @@ msgstr "Descrizione profilo"
 msgid "Profile name:"
 msgstr "Nome profilo:"
 
-msgid "QSI applications to install:"
-msgstr "Applicazioni QSI da installare:"
+msgid "Profile script failed, continuing anyway: "
+msgstr "Script del profilo non riuscito, si continua comunque: "
+
+msgid "Profile scripts never run as root, skipped: "
+msgstr "Gli script del profilo non vengono mai eseguiti come root, saltato: "
+
+msgid "Profile settings completed."
+msgstr "Impostazioni del profilo completate."
+
+msgid "QSI applications:"
+msgstr "Applicazioni QSI:"
+
+msgid "Recommended for regular users. Full featured Desktop with Web Browser, Office Suite and recommended applications set. Installation could take a while."
+msgstr "Consigliato per gli utenti comuni. Desktop completo con browser web, suite per l'ufficio e un insieme di applicazioni consigliate. L'installazione potrebbe richiedere un po' di tempo."
 
 msgid "Remote profile not found."
 msgstr "Profilo remoto non trovato."
 
-msgid "Remove profile"
-msgstr "Rimuovi profilo"
-
-msgid "Remove superfluous packages"
-msgstr "Rimuovi pacchetti superflui"
+msgid "Remove packages left over from the previous profile"
+msgstr "Rimuovi i pacchetti rimasti dal profilo precedente"
 
 msgid "Root permissions needed, exiting ..."
 msgstr "Permessi di amministratore richiesti, uscita ..."
+
+msgid "Running profile script: "
+msgstr "Esecuzione dello script del profilo: "
+
+msgid "Save the selected profile to a local file"
+msgstr "Salva il profilo selezionato in un file locale"
+
+msgid "Save the software of this computer as a new local profile"
+msgstr "Salva il software di questo computer come nuovo profilo locale"
 
 msgid "Select a profile from the list please."
 msgstr "Seleziona un profilo dalla lista, per favore."
@@ -336,20 +510,95 @@ msgstr "Seleziona un profilo dalla lista, per favore."
 msgid "Selected profile has been saved to file:"
 msgstr "Il profilo selezionato è stato salvato nel file:"
 
+msgid "Settings to apply:"
+msgstr "Impostazioni da applicare:"
+
+msgid "Show what the selected profile contains"
+msgstr "Mostra il contenuto del profilo selezionato"
+
+msgid "Sign in"
+msgstr "Accedi"
+
+msgid "Sign out"
+msgstr "Esci"
+
+msgid "Signing out removes the account's profiles from this computer, they stay saved online."
+msgstr "La disconnessione rimuove da questo computer i profili dell'account, che restano salvati online."
+
 msgid "Software profile:"
 msgstr "Profilo software:"
+
+msgid "Source:"
+msgstr "Origine:"
+
+msgid "Special profile for live media."
+msgstr "Profilo speciale per i supporti live."
+
+msgid "Starting configuration for users who want to install desktop applications of their choice. Lightweight slim desktop with common utilities, system tools and libraries."
+msgstr "Configurazione di partenza per gli utenti che vogliono installare le applicazioni desktop di loro scelta. Desktop leggero e snello con le utilità comuni, gli strumenti di sistema e le librerie."
 
 msgid "Starting profile installation ... "
 msgstr "Esecuzione dell'installazione del profilo richiesto ... "
 
-msgid "System profiles cannot be removed."
-msgstr "I profili di sistema non possono essere rimossi."
+msgid "Stop listing the profiles saved in your q4os.org account"
+msgstr "Smetti di elencare i profili salvati nel tuo account q4os.org"
+
+msgid "System profiles cannot be deleted."
+msgstr "I profili di sistema non possono essere eliminati."
+
+msgid "That is not a valid restore code or Internet address."
+msgstr "Non è un codice di ripristino né un indirizzo Internet valido."
+
+msgid "The Basic Q4OS Desktop with common utilities, system tools and libraries."
+msgstr "Il desktop Q4OS di base con le utilità comuni, gli strumenti di sistema e le librerie."
+
+msgid "The description cannot be empty."
+msgstr "La descrizione non può essere vuota."
 
 msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced <b>KDE Plasma</b> desktop environment."
 msgstr "Il leggero ed efficiente <b> Trinity</b> desktop è installato e preconfigurato come profilo di default al momento. Tuttavia, l'installatore di Q4OS ha rilevato che il computer è abbastanzapotente per poter eseguire una versione più avanzata <b> KDE Plasma</b> ambiente desktop."
 
+msgid "The list of installed software packages, the software repositories and the profile settings are added to your list of profiles. Install it later to restore this state, here or on another computer after exporting it."
+msgstr "L'elenco dei pacchetti software installati, i repository software e le impostazioni del profilo vengono aggiunti al tuo elenco di profili. Installalo più tardi per ripristinare questo stato, qui o su un altro computer dopo averlo esportato."
+
+msgid "The online profile could not be downloaded."
+msgstr "Impossibile scaricare il profilo online."
+
+msgid "The online profiles at q4os.org reported a problem:"
+msgstr "I profili online di q4os.org hanno segnalato un problema:"
+
+msgid "The package system could not work it out completely, the installation may differ."
+msgstr "Il sistema dei pacchetti non è riuscito a calcolarlo completamente, l'installazione potrebbe differire."
+
+msgid "The profile has been saved in your q4os.org account:"
+msgstr "Il profilo è stato salvato nel tuo account q4os.org:"
+
+msgid "The profile is sent to q4os.org as it is: its software packages, repositories, settings and commands."
+msgstr "Il profilo viene inviato a q4os.org così com'è: i suoi pacchetti software, repository, impostazioni e comandi."
+
+msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
+msgstr "Lo strumento dell'account q4os.org non è installato. Devi installare il pacchetto q4os-account-trinity o q4os-account5."
+
+msgid "The restore point could not be made, the state before installing cannot be restored."
+msgstr "Non è stato possibile creare il punto di ripristino, lo stato precedente all'installazione non potrà essere ripristinato."
+
+msgid "The state before installing:"
+msgstr "Lo stato prima dell'installazione:"
+
+msgid "This computer is signed in to q4os.org as:"
+msgstr "Questo computer è connesso a q4os.org come:"
+
+msgid "This is not available while the system is being installed. You can use it later in the Desktop Profiler."
+msgstr "Non è disponibile durante l'installazione del sistema. Potrai usarlo più tardi in Desktop Profiler."
+
+msgid "This profile does more than install packages. Applying it will:"
+msgstr "Questo profilo non si limita a installare pacchetti. Applicandolo:"
+
 msgid "This profile has been already imported."
 msgstr "Questo profilo è già stato importato."
+
+msgid "To restore it on any computer, sign in there: it appears in the list of profiles."
+msgstr "Per ripristinarlo su qualsiasi computer, accedi lì: compare nell'elenco dei profili."
 
 msgid "Trinity"
 msgstr "Trinity"
@@ -357,8 +606,32 @@ msgstr "Trinity"
 msgid "Trinity >"
 msgstr "Trinity >"
 
-msgid "Uncheck to preserve currently installed packages."
-msgstr "Deseleziona questa opzione per mantenere i pacchetti già installati."
+msgid "Ultimately minimal desktop, you will be free to set anything up by yourself."
+msgstr "Desktop ridotto al minimo, potrai configurare tutto da solo."
+
+msgid "Uncheck to preserve all currently installed packages."
+msgstr "Deseleziona per mantenere tutti i pacchetti installati."
+
+msgid "Unverified source"
+msgstr "Origine non verificata"
+
+msgid "Upload"
+msgstr "Carica"
+
+msgid "Upload online"
+msgstr "Carica online"
+
+msgid "Upload the selected profile to your q4os.org account and make it online"
+msgstr "Carica il profilo selezionato nel tuo account q4os.org e rendilo online"
+
+msgid "Upload the selected profile to your q4os.org account?"
+msgstr "Caricare il profilo selezionato nel tuo account q4os.org?"
+
+msgid "Use it only if you trust where it came from."
+msgstr "Usalo solo se ti fidi della sua provenienza."
+
+msgid "Without signing in, the restore code works too - for anyone who has it:"
+msgstr "Anche senza accedere, il codice di ripristino funziona - per chiunque lo abbia:"
 
 msgid "Writing log info ..."
 msgstr "Scrittura informazioni di log in corso ..."
@@ -369,11 +642,11 @@ msgstr "Scrittura stato del profilo in corso ..."
 msgid "Yes, I really want to install additional DE"
 msgstr "Sì, voglio davvero installare un altro ambiente desktop"
 
-msgid "Yes, still apply"
-msgstr "Sì, applica comunque"
-
 msgid "You are about to cancel desktop profiler without installing a profile. Are you sure ?"
 msgstr "Si sta per cancellareun profilo deskot senza averne installato un altro. Continuare ?"
+
+msgid "You are about to import a profile downloaded from the Internet:"
+msgstr "Stai per importare un profilo scaricato da Internet:"
 
 msgid "You are calling for an alternative desktop installation, but it's not compatible with the profile selected. Please select another profile or desktop."
 msgstr "<p>Stai cercando di installare un ambiente desktop alternativo, ma non è compatibile con il profilo selezionato. Per favore, seleziona un altro profilo dallo strumento Desktop Profiler.</p>."
@@ -381,8 +654,236 @@ msgstr "<p>Stai cercando di installare un ambiente desktop alternativo, ma non �
 msgid "You can now edit the file to your preferences."
 msgstr "Adesso puoi modificare il file in base alle tue preferenze."
 
+msgid "You need a web browser to open the account page. Please install one and try again."
+msgstr "Ti serve un browser web per aprire la pagina dell'account. Installane uno e riprova."
+
+msgid "add these software repositories:"
+msgstr "aggiungerà questi repository software:"
+
+msgid "adds %1 new software repositories"
+msgstr "aggiunge %1 nuovi repository software"
+
+msgid "adds 1 new software repository"
+msgstr "aggiunge 1 nuovo repository software"
+
+msgid "and %1 dependencies"
+msgstr "e %1 dipendenze"
+
+msgid "and 1 dependency"
+msgstr "e 1 dipendenza"
+
+msgid "change these settings:"
+msgstr "modificherà queste impostazioni:"
+
+msgid "changes %1 settings"
+msgstr "modifica %1 impostazioni"
+
+msgid "changes 1 setting"
+msgstr "modifica 1 impostazione"
+
+msgid "installs %1 flatpak applications"
+msgstr "installa %1 applicazioni Flatpak"
+
+msgid "installs %1 new packages"
+msgstr "installa %1 nuovi pacchetti"
+
+msgid "installs %1 new packages with their dependencies"
+msgstr "installa %1 nuovi pacchetti con le loro dipendenze"
+
+msgid "installs %1 packages from the software repositories it adds, with what they need"
+msgstr "installa %1 pacchetti dai repository software che aggiunge, con ciò di cui hanno bisogno"
+
+msgid "installs 1 flatpak application"
+msgstr "installa 1 applicazione Flatpak"
+
+msgid "installs 1 new package"
+msgstr "installa 1 nuovo pacchetto"
+
+msgid "installs 1 new package with its dependencies"
+msgstr "installa 1 nuovo pacchetto con le sue dipendenze"
+
+msgid "installs 1 package from the software repositories it adds, with what it needs"
+msgstr "installa 1 pacchetto dai repository software che aggiunge, con ciò di cui ha bisogno"
+
+msgid "removes %1 flatpak applications"
+msgstr "rimuove %1 applicazioni Flatpak"
+
+msgid "removes %1 packages left over from the previous profile"
+msgstr "rimuove %1 pacchetti rimasti dal profilo precedente"
+
+msgid "removes 1 flatpak application"
+msgstr "rimuove 1 applicazione Flatpak"
+
+msgid "removes 1 package left over from the previous profile"
+msgstr "rimuove 1 pacchetto rimasto dal profilo precedente"
+
+msgid "removes the packages installed outside the profiler too"
+msgstr "rimuove anche i pacchetti installati al di fuori del profiler"
+
+msgid "run this command after the installation:"
+msgstr "eseguirà questo comando dopo l'installazione:"
+
+msgid "run this command before the installation:"
+msgstr "eseguirà questo comando prima dell'installazione:"
+
+msgid "runs %1 application installers"
+msgstr "esegue %1 programmi di installazione di applicazioni"
+
+msgid "runs %1 commands"
+msgstr "esegue %1 comandi"
+
+msgid "runs 1 application installer"
+msgstr "esegue 1 programma di installazione di applicazioni"
+
+msgid "runs 1 command"
+msgstr "esegue 1 comando"
+
+msgid "signed in"
+msgstr "connesso"
+
+msgid "skips %1 packages not available for this system"
+msgstr "salta %1 pacchetti non disponibili per questo sistema"
+
+msgid "skips 1 package not available for this system"
+msgstr "salta 1 pacchetto non disponibile per questo sistema"
+
 msgid "some installed applications and packages may be removed as they are not part of the new profile."
 msgstr "Alcune applicazioni e pacchetti installati potrebbero essere rimossi, in quanto non fanno parte del nuovo profilo."
+
+msgid "upgrades the system (%1 packages)"
+msgstr "aggiorna il sistema (%1 pacchetti)"
+
+msgid "upgrades the system (1 package)"
+msgstr "aggiorna il sistema (1 pacchetto)"
+
+#~ msgid "--- General ---"
+#~ msgstr "--- GeneralE ---"
+
+#~ msgid "A profile has been already applied for this system."
+#~ msgstr "Un profilo è già stato applicato per questo sistema."
+
+#~ msgid "Apply profile"
+#~ msgstr "Applica profilo"
+
+#~ msgid "Are you really sure to overwrite the previous profile ?"
+#~ msgstr "Sei davvero sicuro di sovrascrivere il profilo precedente ?"
+
+#~ msgid "Choose a new filename to export current status to"
+#~ msgstr "Scegli un nuovo nome file per salvare lo stato corrente"
+
+#~ msgid "Choose a profile to restore:"
+#~ msgstr "Scegli un profilo da ripristinare:"
+
+#~ msgid "Current desktop status has been saved to profile:"
+#~ msgstr "Lo stato attuale del desktop è stato salvato nel profilo:"
+
+#~ msgid "DEB packages to install:"
+#~ msgstr "Pacchetti DEB da installare:"
+
+#~ msgid "Do you really want to remove the selected profile ?"
+#~ msgstr "Vuoi davvero rimuovere il profilo selezionato?"
+
+#~ msgid "Export profile"
+#~ msgstr "Esporta profilo"
+
+#~ msgid "Flatpak applications to install:"
+#~ msgstr "elenco applicazioni Flatpak da installare:"
+
+#~ msgid "Get snapshot profile"
+#~ msgstr "Ottieni profilo snapshop"
+
+#~ msgid "If the browser did not open, go to this address:"
+#~ msgstr "Se il browser non si è aperto, vai a questo indirizzo:"
+
+#~ msgid "If you continue, the selected new profile replaces the previous one and system will be configured accordingly."
+#~ msgstr "Se continui, il nuovo profilo selezionato sostituirà quello precedente e il sistema sarà configurato di conseguenza."
+
+#~ msgid "Import local profile"
+#~ msgstr "Importa un profilo locale"
+
+#~ msgid "Keep the code: entered under \"Import shared profile\", it restores this profile on any computer."
+#~ msgstr "Conserva il codice: inserito in «Importa un profilo condiviso», ripristina questo profilo su qualsiasi computer."
+
+#~ msgid "Log in on the q4os.org page in your web browser and confirm this code:"
+#~ msgstr "Accedi alla pagina di q4os.org nel browser web e conferma questo codice:"
+
+#~ msgid "My online profiles"
+#~ msgstr "I miei profili online"
+
+#~ msgid "No profiles are saved in your q4os.org account yet."
+#~ msgstr "Nel tuo account q4os.org non ci sono ancora profili salvati."
+
+#~ msgid "Please enter shared profile code, or Internet address:"
+#~ msgstr "Immetti il codice del profilo condiviso o l’URL:"
+
+#~ msgid "Previous profile:"
+#~ msgstr "Profilo precedente:"
+
+#~ msgid "Profile has been removed."
+#~ msgstr "Il profilo è stato rimosso."
+
+#~ msgid "Profiles you save online are kept in this account."
+#~ msgstr "I profili che salvi online vengono conservati in questo account."
+
+#~ msgid "QSI applications to install:"
+#~ msgstr "Applicazioni QSI da installare:"
+
+#~ msgid "Remove profile"
+#~ msgstr "Rimuovi profilo"
+
+#~ msgid "Remove superfluous packages"
+#~ msgstr "Rimuovi pacchetti superflui"
+
+#~ msgid "Save"
+#~ msgstr "Salva"
+
+#~ msgid "Save a snapshot of this computer online?"
+#~ msgstr "Salvare online un'istantanea di questo computer?"
+
+#~ msgid "Save snapshot online"
+#~ msgstr "Salva istantanea online"
+
+#~ msgid "Sign in with your q4os.org forum account to keep your profiles online and restore them on any computer."
+#~ msgstr "Accedi con il tuo account del forum q4os.org per conservare i tuoi profili online e ripristinarli su qualsiasi computer."
+
+#~ msgid "System profiles cannot be removed."
+#~ msgstr "I profili di sistema non possono essere rimossi."
+
+#~ msgid "That is not a valid profile code or Internet address."
+#~ msgstr "Non è un codice profilo né un indirizzo Internet valido."
+
+#~ msgid "The list of installed software packages, the software repositories and the profile settings are sent to q4os.org - no personal files and no passwords."
+#~ msgstr "A q4os.org vengono inviati l'elenco dei pacchetti software installati, i repository software e le impostazioni del profilo - nessun file personale e nessuna password."
+
+#~ msgid "The snapshot has been saved online. Its restore code:"
+#~ msgstr "L'istantanea è stata salvata online. Il suo codice di ripristino:"
+
+#~ msgid "This computer has been signed out."
+#~ msgstr "Questo computer è stato disconnesso."
+
+#~ msgid "Uncheck to preserve currently installed packages."
+#~ msgstr "Deseleziona questa opzione per mantenere i pacchetti già installati."
+
+#~ msgid "Waiting for the confirmation ..."
+#~ msgstr "In attesa della conferma ..."
+
+#~ msgid "Yes, still apply"
+#~ msgstr "Sì, applica comunque"
+
+#~ msgid "You are about to restore a profile from your q4os.org account:"
+#~ msgstr "Stai per ripristinare un profilo dal tuo account q4os.org:"
+
+#~ msgid "You are about to use an online profile:"
+#~ msgstr "Stai per usare un profilo online:"
+
+#~ msgid "You are not signed in: anyone who has the restore code can use the profile. A profile unused for two years is deleted."
+#~ msgstr "Non hai effettuato l'accesso: chiunque abbia il codice di ripristino può usare il profilo. Un profilo non usato per due anni viene eliminato."
+
+#~ msgid "Your web browser opens the q4os.org page where you confirm a code. The Desktop Profiler never asks for your password."
+#~ msgstr "Il browser web apre la pagina di q4os.org in cui confermi un codice. Desktop Profiler non chiede mai la tua password."
+
+#~ msgid "q4os.org account"
+#~ msgstr "Account q4os.org"
 
 #~ msgid "Default (TDE)"
 #~ msgstr "Predefinito (TDE)"
@@ -425,33 +926,3 @@ msgstr "Alcune applicazioni e pacchetti installati potrebbero essere rimossi, in
 
 #~ msgid "Full featured Desktop with Web Browser, Office Suite and recommended applications set"
 #~ msgstr "Desktop completo con programma di navigazione internet, programma per l'ufficio e applicazioni raccomandate"
-
-msgid "Do you really want to remove the selected profile ?"
-msgstr "Vuoi davvero rimuovere il profilo selezionato?"
-
-msgid "No Internet connection, the profile cannot be installed."
-msgstr "Nessuna connessione a Internet, impossibile installare il profilo."
-
-msgid "Please connect to the Internet and try again."
-msgstr "Connettiti a Internet e riprova."
-
-msgid "Full featured Desktop with Web Browser, Office Suite and recommended applications set."
-msgstr "Desktop completo con browser web, suite per l'ufficio e un insieme di applicazioni consigliate."
-
-msgid "Recommended for regular users. Full featured Desktop with Web Browser, Office Suite and recommended applications set. Installation could take a while."
-msgstr "Consigliato per gli utenti comuni. Desktop completo con browser web, suite per l'ufficio e un insieme di applicazioni consigliate. L'installazione potrebbe richiedere un po' di tempo."
-
-msgid "The Basic Q4OS Desktop with common utilities, system tools and libraries."
-msgstr "Il desktop Q4OS di base con le utilità comuni, gli strumenti di sistema e le librerie."
-
-msgid "Starting configuration for users who want to install desktop applications of their choice. Lightweight slim desktop with common utilities, system tools and libraries."
-msgstr "Configurazione di partenza per gli utenti che vogliono installare le applicazioni desktop di loro scelta. Desktop leggero e snello con le utilità comuni, gli strumenti di sistema e le librerie."
-
-msgid "Ultimately minimal desktop, you will be free to set anything up by yourself."
-msgstr "Desktop ridotto al minimo, potrai configurare tutto da solo."
-
-msgid "For experts only. Ultimately minimal desktop, you will be free to set anything up by yourself."
-msgstr "Solo per esperti. Desktop ridotto al minimo, potrai configurare tutto da solo."
-
-msgid "Special profile for live media."
-msgstr "Profilo speciale per i supporti live."

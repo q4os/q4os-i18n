@@ -271,3 +271,15 @@ msgstr "Libellé 1"
 
 msgid "<p>No web browser is installed yet.</p><p>Please install one first, for example with Install Applications.</p>"
 msgstr "<p>Aucun navigateur web n'est encore installé.</p><p>Veuillez d'abord en installer un, par exemple avec « Installer des applications ».</p>"
+
+msgid "Sign in"
+msgstr "Se connecter"
+
+msgid "Sign out"
+msgstr "Se déconnecter"
+
+msgid "signed in"
+msgstr "connecté"
+
+msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
+msgstr "L'outil de compte q4os.org n'est pas installé. Vous devez installer le paquet q4os-account-trinity ou q4os-account5."

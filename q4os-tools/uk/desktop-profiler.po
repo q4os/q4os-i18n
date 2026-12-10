@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Q4OS Desktop Profiler\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-21 10:49+0100\n"
-"PO-Revision-Date: 2026-09-24 23:28+0200\n"
+"POT-Creation-Date: 2026-12-09 11:52+0000\n"
+"PO-Revision-Date: 2026-12-09 13:01+0100\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Q4OS uk <devteam@q4os.org>\n"
 "Language: uk\n"
@@ -22,11 +22,14 @@ msgstr "  Встановити >"
 msgid "* select please *"
 msgstr "* виберіть, будь ласка *"
 
-msgid "--- General ---"
-msgstr "--- Загальне ---"
+msgid "--- Local ---"
+msgstr "--- Локальні ---"
 
 msgid "--- Miscellaneous ---"
 msgstr "--- Різне ---"
+
+msgid "--- Online ---"
+msgstr "--- Онлайн ---"
 
 msgid "--- Selected profile ---"
 msgstr "--- Вибраний профіль ---"
@@ -97,20 +100,35 @@ msgstr "<p>Попередження: скасування встановленн
 msgid ">"
 msgstr ">"
 
-msgid "A profile has been already applied for this system."
-msgstr "Для цієї системи вже застосовано профіль."
+msgid "A snapshot of this computer has been added to the list of profiles:"
+msgstr "Знімок цього комп'ютера додано до списку профілів:"
+
+msgid "Add profile from a local file"
+msgstr "Додати профіль із локального файла"
+
+msgid "Add profile via restore code or web address"
+msgstr "Додати профіль за кодом відновлення або веб-адресою"
+
+msgid "Additional desktops to install:"
+msgstr "Додаткові робочі середовища для встановлення:"
 
 msgid "Additional repositories:"
 msgstr "Додаткові сховища:"
 
+msgid "All the details, the dependencies included: right click > Profile info."
+msgstr "Усі подробиці, разом із залежностями: правий клік > Відомості про профіль."
+
+msgid "Also remove packages installed outside the profiler"
+msgstr "Також вилучити пакунки, встановлені не через профайлер"
+
 msgid "Another instance of Desktop Profiler is running, leaving ..."
 msgstr "Уже запущено інший екземпляр Desktop Profiler, виходимо ..."
 
-msgid "Apply profile"
-msgstr "Застосувати профіль"
-
 msgid "Applying a profile within the live systems isn't supported."
 msgstr "Застосування профілю у live-системі не підтримується."
+
+msgid "Applying profile settings ..."
+msgstr "Застосування налаштувань профілю ..."
 
 msgid "Apt configured, no additional action needed."
 msgstr "Apt налаштовано, додаткових дій не потрібно."
@@ -118,8 +136,11 @@ msgstr "Apt налаштовано, додаткових дій не потрі�
 msgid "Apt plugin completed, Ok"
 msgstr "Модуль Apt завершив роботу, Гаразд"
 
-msgid "Are you really sure to overwrite the previous profile ?"
-msgstr "Ви справді бажаєте перезаписати попередній профіль?"
+msgid "Authentication is required to import a desktop profile from the Internet."
+msgstr "Для імпорту профілю робочого столу з Інтернету потрібна автентифікація."
+
+msgid "Authentication is required to use a desktop profile from a third-party source."
+msgstr "Для використання профілю робочого столу зі стороннього джерела потрібна автентифікація."
 
 msgid "Cancel"
 msgstr "Скасувати"
@@ -130,8 +151,11 @@ msgstr "Скасувати встановлення"
 msgid "Cancel menu"
 msgstr "Закрити меню"
 
-msgid "Choose a new filename to export current status to"
-msgstr "Виберіть нову назву файла для експорту поточного стану"
+msgid "Check to remove every package the selected profile doesn't contain, including software you have installed yourself."
+msgstr "Позначте, щоб вилучити всі пакунки, яких немає у вибраному профілі, зокрема програми, які ви встановили самостійно."
+
+msgid "Checking ..."
+msgstr "Перевірка ..."
 
 msgid "Choose a new filename to save the profile to"
 msgstr "Виберіть нову назву файла для збереження профілю"
@@ -148,14 +172,29 @@ msgstr "Виберіть стільничне середовище"
 msgid "Click to select profile"
 msgstr "Клацніть, щоб вибрати профіль"
 
+msgid "Close"
+msgstr "Закрити"
+
+msgid "Command to run after the installation:"
+msgstr "Команда, яку буде виконано після встановлення:"
+
+msgid "Command to run before the installation:"
+msgstr "Команда, яку буде виконано перед встановленням:"
+
 msgid "Configuration file:"
 msgstr "Файл налаштувань:"
 
-msgid "Current desktop status has been saved to profile:"
-msgstr "Поточний стан стільниці збережено до профілю:"
+msgid "DEB packages:"
+msgstr "Пакунки DEB:"
 
-msgid "DEB packages to install:"
-msgstr "Пакунки DEB для встановлення:"
+msgid "Delete"
+msgstr "Видалити"
+
+msgid "Delete the selected profile"
+msgstr "Видалити вибраний профіль"
+
+msgid "Description:"
+msgstr "Опис:"
 
 msgid "Desktop Profiler"
 msgstr "Desktop Profiler"
@@ -175,8 +214,32 @@ msgstr "Стільничні середовища:"
 msgid "Desktop profiler - select default desktop environment"
 msgstr "Desktop Profiler - виберіть типове стільничне середовище"
 
+msgid "Detailed description:"
+msgstr "Докладний опис:"
+
+msgid "Details"
+msgstr "Подробиці"
+
+msgid "Do you really want to delete the selected profile ?"
+msgstr "Ви справді бажаєте видалити вибраний профіль?"
+
+msgid "Do you really want to delete the selected profile from your q4os.org account ? Its restore code stops working too."
+msgstr "Ви справді бажаєте видалити вибраний профіль зі свого облікового запису q4os.org? Його код відновлення теж перестане працювати."
+
 msgid "Do you want to continue ?"
 msgstr "Продовжити?"
+
+msgid "Do you want to import it ?"
+msgstr "Імпортувати його ?"
+
+msgid "Download here"
+msgstr "Завантажити сюди"
+
+msgid "Edit"
+msgstr "Змінити"
+
+msgid "Edit profile"
+msgstr "Змінити профіль"
 
 msgid "Error: profile not found, file: "
 msgstr "Помилка: профіль не знайдено, файл: "
@@ -184,8 +247,8 @@ msgstr "Помилка: профіль не знайдено, файл: "
 msgid "Exit code: "
 msgstr "Код завершення: "
 
-msgid "Export profile"
-msgstr "Експортувати профіль"
+msgid "Export"
+msgstr "Експортувати"
 
 msgid "Failed to read packages list, file: "
 msgstr "Не вдалося прочитати список пакунків, файл: "
@@ -193,14 +256,29 @@ msgstr "Не вдалося прочитати список пакунків, ф
 msgid "Failed to read repositories list, file: "
 msgstr "Не вдалося прочитати список сховищ, файл: "
 
-msgid "Flatpak applications to install:"
-msgstr "Програми Flatpak для встановлення:"
+msgid "Finish >"
+msgstr "Завершити >"
+
+msgid "Flatpak applications:"
+msgstr "Програми Flatpak:"
 
 msgid "Flatpak plugin completed, Ok"
 msgstr "Модуль Flatpak завершив роботу, Гаразд"
 
-msgid "Get snapshot profile"
-msgstr "Отримати профіль-знімок системи"
+msgid "For experts only. Ultimately minimal desktop, you will be free to set anything up by yourself."
+msgstr "Лише для досвідчених користувачів. Гранично мінімальна стільниця, усе можна налаштувати самостійно."
+
+msgid "Full featured Desktop with Web Browser, Office Suite and recommended applications set."
+msgstr "Повнофункціональна стільниця з веббраузером, офісним пакетом і набором рекомендованих застосунків."
+
+msgid "Get a local copy of this online profile"
+msgstr "Отримати локальну копію цього онлайн-профілю"
+
+msgid "Get a snapshot of this computer?"
+msgstr "Зробити знімок цього комп'ютера?"
+
+msgid "Get snapshot"
+msgstr "Зробити знімок"
 
 msgid "Help"
 msgstr "Довідка"
@@ -208,14 +286,20 @@ msgstr "Довідка"
 msgid "If you are not sure, just press <b>[ KDE Plasma ]</b> button to select the recommended option."
 msgstr "Якщо ви не впевнені, просто натисніть кнопку <b>[ KDE Plasma ]</b>, щоб вибрати рекомендований варіант."
 
-msgid "If you continue, the selected new profile replaces the previous one and system will be configured accordingly."
-msgstr "Якщо ви продовжите, вибраний новий профіль замінить попередній, і систему буде налаштовано відповідно."
+msgid "Import"
+msgstr "Імпортувати"
 
 msgid "Import a profile"
 msgstr "Імпортувати профіль"
 
-msgid "Import local profile"
-msgstr "Імпортувати локальний профіль"
+msgid "Import from file"
+msgstr "Імпортувати з файла"
+
+msgid "Import it only if you trust where it came from."
+msgstr "Імпортуйте його, лише якщо довіряєте джерелу."
+
+msgid "Import shared"
+msgstr "Імпортувати спільний"
 
 msgid "Import shared profile"
 msgstr "Імпортувати спільний профіль"
@@ -223,8 +307,35 @@ msgstr "Імпортувати спільний профіль"
 msgid "Initializing environment ..."
 msgstr "Ініціалізація середовища ..."
 
+msgid "Install"
+msgstr "Встановити"
+
+msgid "Install profile"
+msgstr "Встановити профіль"
+
 msgid "Installation process has requested to logoff this session. Do you want re-login just now ?"
 msgstr "Процес встановлення вимагає завершити цей сеанс. Увійти повторно просто зараз?"
+
+msgid "Installing it on this computer:"
+msgstr "Встановлення на цей комп'ютер:"
+
+msgid "Installing this profile on this computer:"
+msgstr "Встановлення цього профілю на цей комп'ютер:"
+
+msgid "It installs packages only - it contains no commands, no settings and no additional repositories."
+msgstr "Він лише встановлює пакунки - у ньому немає команд, налаштувань і додаткових репозиторіїв."
+
+msgid "It is kept in your q4os.org account:"
+msgstr "Він зберігається у вашому обліковому записі q4os.org:"
+
+msgid "It replaces the previous profile."
+msgstr "Він замінює попередній профіль."
+
+msgid "It replaces the previous profile:"
+msgstr "Він замінює попередній профіль:"
+
+msgid "It:"
+msgstr "Профіль:"
 
 msgid "KDE Plasma"
 msgstr "KDE Plasma"
@@ -241,8 +352,26 @@ msgstr "Запуск модуля Apt ..."
 msgid "Launching Flatpak plugin ..."
 msgstr "Запуск модуля Flatpak ..."
 
+msgid "List all dependencies"
+msgstr "Показати всі залежності"
+
+msgid "List the online profiles saved in your q4os.org account"
+msgstr "Показати онлайн-профілі, збережені у вашому обліковому записі q4os.org"
+
+msgid "Manage online profiles"
+msgstr "Керувати онлайн-профілями"
+
+msgid "Modify the selected profile"
+msgstr "Змінити вибраний профіль"
+
+msgid "Next"
+msgstr "Далі"
+
 msgid "Next >"
 msgstr "Далі >"
+
+msgid "No Internet connection, the profile cannot be installed."
+msgstr "Немає з'єднання з Інтернетом, профіль неможливо встановити."
 
 msgid "No configuration found."
 msgstr "Налаштувань не знайдено."
@@ -253,20 +382,44 @@ msgstr "Профіль не вибрано. Виберіть, будь ласк�
 msgid "None selected"
 msgstr "Нічого не вибрано"
 
+msgid "Not authenticated, the profile has not been imported."
+msgstr "Автентифікацію не пройдено, профіль не імпортовано."
+
+msgid "Not authenticated, the profile has not been used."
+msgstr "Автентифікацію не пройдено, профіль не використано."
+
 msgid "Not implemented yet."
 msgstr "Ще не реалізовано."
 
 msgid "Note "
 msgstr "Примітка "
 
+msgid "Nothing to install or remove: this computer already has what the profile asks for."
+msgstr "Нічого встановлювати чи вилучати: на цьому комп'ютері вже є все, чого вимагає профіль."
+
 msgid "Ok"
 msgstr "Гаразд"
+
+msgid "Online"
+msgstr "Онлайн"
+
+msgid "Online profiles cannot be edited here."
+msgstr "Онлайн-профілі тут змінювати не можна."
+
+msgid "Only profiles you made yourself can be edited."
+msgstr "Змінювати можна лише профілі, які ви створили самі."
+
+msgid "Open your q4os.org account page in the web browser"
+msgstr "Відкрити сторінку вашого облікового запису q4os.org у веб-браузері"
 
 msgid "Options"
 msgstr "Параметри"
 
-msgid "Please enter shared profile code, or Internet address:"
-msgstr "Введіть, будь ласка, код спільного профілю або адресу в Інтернеті:"
+msgid "Please connect to the Internet and try again."
+msgstr "Підключіться до Інтернету та спробуйте ще раз."
+
+msgid "Please enter restore code, or Internet address:"
+msgstr "Введіть, будь ласка, код відновлення або адресу в Інтернеті:"
 
 msgid "Please re-login active session as soon as possible."
 msgstr "Будь ласка, якомога швидше увійдіть повторно до активного сеансу."
@@ -286,8 +439,8 @@ msgstr "Виберіть, будь ласка, типове стільничне
 msgid "Please select default desktop environment. The lightweight and efficient Trinity desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced KDE Plasma desktop environment."
 msgstr "Виберіть, будь ласка, типове стільничне середовище. Наразі встановлено і попередньо налаштовано як типову легку та ефективну стільницю Trinity. Проте засіб встановлення Q4OS виявив, що ваш комп'ютер достатньо потужний для роботи з досконалішим стільничним середовищем KDE Plasma."
 
-msgid "Previous profile:"
-msgstr "Попередній профіль:"
+msgid "Profile applied, but some flatpak applications were not installed or removed. You need to check the Internet connection and install the profile again."
+msgstr "Профіль застосовано, але деякі програми Flatpak не було встановлено або вилучено. Потрібно перевірити з'єднання з Інтернетом і встановити профіль ще раз."
 
 msgid "Profile applied, installation successful."
 msgstr "Профіль застосовано, встановлення успішне."
@@ -298,11 +451,14 @@ msgstr "Опис профілю"
 msgid "Profile export"
 msgstr "Експорт профілю"
 
+msgid "Profile has been deleted."
+msgstr "Профіль видалено."
+
+msgid "Profile has been downloaded."
+msgstr "Профіль завантажено."
+
 msgid "Profile has been imported."
 msgstr "Профіль імпортовано."
-
-msgid "Profile has been removed."
-msgstr "Профіль вилучено."
 
 msgid "Profile info"
 msgstr "Відомості про профіль"
@@ -310,20 +466,38 @@ msgstr "Відомості про профіль"
 msgid "Profile name:"
 msgstr "Назва профілю:"
 
-msgid "QSI applications to install:"
-msgstr "Програми QSI для встановлення:"
+msgid "Profile script failed, continuing anyway: "
+msgstr "Помилка скрипту профілю, роботу продовжено: "
+
+msgid "Profile scripts never run as root, skipped: "
+msgstr "Скрипти профілю ніколи не запускаються від root, пропущено: "
+
+msgid "Profile settings completed."
+msgstr "Налаштування профілю застосовано."
+
+msgid "QSI applications:"
+msgstr "Програми QSI:"
+
+msgid "Recommended for regular users. Full featured Desktop with Web Browser, Office Suite and recommended applications set. Installation could take a while."
+msgstr "Рекомендовано для звичайних користувачів. Повнофункціональна стільниця з веббраузером, офісним пакетом і набором рекомендованих застосунків. Встановлення може тривати деякий час."
 
 msgid "Remote profile not found."
 msgstr "Віддалений профіль не знайдено."
 
-msgid "Remove profile"
-msgstr "Вилучити профіль"
-
-msgid "Remove superfluous packages"
-msgstr "Вилучити зайві пакунки"
+msgid "Remove packages left over from the previous profile"
+msgstr "Вилучити пакунки, що залишилися від попереднього профілю"
 
 msgid "Root permissions needed, exiting ..."
 msgstr "Потрібні права root, виходимо ..."
+
+msgid "Running profile script: "
+msgstr "Виконується скрипт профілю: "
+
+msgid "Save the selected profile to a local file"
+msgstr "Зберегти вибраний профіль у локальний файл"
+
+msgid "Save the software of this computer as a new local profile"
+msgstr "Зберегти програми цього комп'ютера як новий локальний профіль"
 
 msgid "Select a profile from the list please."
 msgstr "Виберіть, будь ласка, профіль зі списку."
@@ -331,20 +505,95 @@ msgstr "Виберіть, будь ласка, профіль зі списку.
 msgid "Selected profile has been saved to file:"
 msgstr "Вибраний профіль збережено до файла:"
 
+msgid "Settings to apply:"
+msgstr "Налаштування для застосування:"
+
+msgid "Show what the selected profile contains"
+msgstr "Показати, що містить вибраний профіль"
+
+msgid "Sign in"
+msgstr "Увійти"
+
+msgid "Sign out"
+msgstr "Вийти"
+
+msgid "Signing out removes the account's profiles from this computer, they stay saved online."
+msgstr "Вихід з облікового запису вилучає його профілі з цього комп'ютера, онлайн вони залишаються збереженими."
+
 msgid "Software profile:"
 msgstr "Профіль програмного забезпечення:"
+
+msgid "Source:"
+msgstr "Джерело:"
+
+msgid "Special profile for live media."
+msgstr "Спеціальний профіль для live-носіїв."
+
+msgid "Starting configuration for users who want to install desktop applications of their choice. Lightweight slim desktop with common utilities, system tools and libraries."
+msgstr "Початкова конфігурація для користувачів, які хочуть самі встановити потрібні їм застосунки. Легка й компактна стільниця з поширеними утилітами, системними інструментами та бібліотеками."
 
 msgid "Starting profile installation ... "
 msgstr "Розпочинаємо встановлення профілю ... "
 
-msgid "System profiles cannot be removed."
-msgstr "Системні профілі не можна вилучати."
+msgid "Stop listing the profiles saved in your q4os.org account"
+msgstr "Більше не показувати профілі, збережені у вашому обліковому записі q4os.org"
+
+msgid "System profiles cannot be deleted."
+msgstr "Системні профілі не можна видалити."
+
+msgid "That is not a valid restore code or Internet address."
+msgstr "Це не дійсний код відновлення і не адреса в Інтернеті."
+
+msgid "The Basic Q4OS Desktop with common utilities, system tools and libraries."
+msgstr "Базова стільниця Q4OS із поширеними утилітами, системними інструментами та бібліотеками."
+
+msgid "The description cannot be empty."
+msgstr "Опис не може бути порожнім."
 
 msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced <b>KDE Plasma</b> desktop environment."
 msgstr "Наразі встановлено і попередньо налаштовано як типову легку та ефективну стільницю <b>Trinity</b>. Проте засіб встановлення Q4OS виявив, що ваш комп'ютер достатньо потужний для роботи з досконалішим стільничним середовищем <b>KDE Plasma</b>."
 
+msgid "The list of installed software packages, the software repositories and the profile settings are added to your list of profiles. Install it later to restore this state, here or on another computer after exporting it."
+msgstr "Список встановлених пакунків програм, репозиторії програм і налаштування профілю буде додано до вашого списку профілів. Встановіть його пізніше, щоб відновити цей стан, тут або на іншому комп'ютері після експорту."
+
+msgid "The online profile could not be downloaded."
+msgstr "Не вдалося завантажити онлайн-профіль."
+
+msgid "The online profiles at q4os.org reported a problem:"
+msgstr "Онлайн-профілі на q4os.org повідомили про проблему:"
+
+msgid "The package system could not work it out completely, the installation may differ."
+msgstr "Система пакунків не змогла розрахувати все повністю, встановлення може відрізнятися."
+
+msgid "The profile has been saved in your q4os.org account:"
+msgstr "Профіль збережено у вашому обліковому записі q4os.org:"
+
+msgid "The profile is sent to q4os.org as it is: its software packages, repositories, settings and commands."
+msgstr "Профіль надсилається на q4os.org таким, як є: його пакунки програм, репозиторії, налаштування і команди."
+
+msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
+msgstr "Інструмент облікового запису q4os.org не встановлено. Потрібно встановити пакунок q4os-account-trinity або q4os-account5."
+
+msgid "The restore point could not be made, the state before installing cannot be restored."
+msgstr "Не вдалося створити точку відновлення, стан до встановлення не можна буде відновити."
+
+msgid "The state before installing:"
+msgstr "Стан до встановлення:"
+
+msgid "This computer is signed in to q4os.org as:"
+msgstr "Цей комп'ютер увійшов до q4os.org як:"
+
+msgid "This is not available while the system is being installed. You can use it later in the Desktop Profiler."
+msgstr "Це недоступно під час встановлення системи. Ви зможете скористатися цим пізніше в Desktop Profiler."
+
+msgid "This profile does more than install packages. Applying it will:"
+msgstr "Цей профіль не лише встановлює пакунки. Під час застосування він:"
+
 msgid "This profile has been already imported."
 msgstr "Цей профіль уже імпортовано."
+
+msgid "To restore it on any computer, sign in there: it appears in the list of profiles."
+msgstr "Щоб відновити його на будь-якому комп'ютері, увійдіть там до облікового запису: він з'явиться у списку профілів."
 
 msgid "Trinity"
 msgstr "Trinity"
@@ -352,8 +601,32 @@ msgstr "Trinity"
 msgid "Trinity >"
 msgstr "Trinity >"
 
-msgid "Uncheck to preserve currently installed packages."
-msgstr "Зніміть позначку, щоб зберегти встановлені зараз пакунки."
+msgid "Ultimately minimal desktop, you will be free to set anything up by yourself."
+msgstr "Гранично мінімальна стільниця, усе можна налаштувати самостійно."
+
+msgid "Uncheck to preserve all currently installed packages."
+msgstr "Зніміть позначку, щоб зберегти всі встановлені пакунки."
+
+msgid "Unverified source"
+msgstr "Неперевірене джерело"
+
+msgid "Upload"
+msgstr "Надіслати"
+
+msgid "Upload online"
+msgstr "Надіслати онлайн"
+
+msgid "Upload the selected profile to your q4os.org account and make it online"
+msgstr "Надіслати вибраний профіль до вашого облікового запису q4os.org і зробити його онлайн-профілем"
+
+msgid "Upload the selected profile to your q4os.org account?"
+msgstr "Надіслати вибраний профіль до вашого облікового запису q4os.org?"
+
+msgid "Use it only if you trust where it came from."
+msgstr "Використовуйте його, лише якщо довіряєте джерелу."
+
+msgid "Without signing in, the restore code works too - for anyone who has it:"
+msgstr "І без входу код відновлення працює - для будь-кого, хто його має:"
 
 msgid "Writing log info ..."
 msgstr "Записуємо дані журналу ..."
@@ -364,11 +637,11 @@ msgstr "Записуємо стан профілю ..."
 msgid "Yes, I really want to install additional DE"
 msgstr "Так, я справді хочу встановити додаткове DE"
 
-msgid "Yes, still apply"
-msgstr "Так, усе одно застосувати"
-
 msgid "You are about to cancel desktop profiler without installing a profile. Are you sure ?"
 msgstr "Ви збираєтеся закрити Desktop Profiler, не встановивши профіль. Ви впевнені?"
+
+msgid "You are about to import a profile downloaded from the Internet:"
+msgstr "Ви збираєтеся імпортувати профіль, завантажений з Інтернету:"
 
 msgid "You are calling for an alternative desktop installation, but it's not compatible with the profile selected. Please select another profile or desktop."
 msgstr "Ви запитуєте встановлення альтернативної стільниці, але вона несумісна з вибраним профілем. Виберіть, будь ласка, інший профіль або стільницю."
@@ -376,35 +649,104 @@ msgstr "Ви запитуєте встановлення альтернатив�
 msgid "You can now edit the file to your preferences."
 msgstr "Тепер ви можете відредагувати файл відповідно до своїх уподобань."
 
+msgid "You need a web browser to open the account page. Please install one and try again."
+msgstr "Щоб відкрити сторінку облікового запису, потрібен веб-браузер. Встановіть його і спробуйте ще раз."
+
+msgid "add these software repositories:"
+msgstr "додасть ці репозиторії програм:"
+
+msgid "adds %1 new software repositories"
+msgstr "додасть нові репозиторії програм (%1)"
+
+msgid "adds 1 new software repository"
+msgstr "додасть 1 новий репозиторій програм"
+
+msgid "and %1 dependencies"
+msgstr "і залежності (%1)"
+
+msgid "and 1 dependency"
+msgstr "і 1 залежність"
+
+msgid "change these settings:"
+msgstr "змінить ці налаштування:"
+
+msgid "changes %1 settings"
+msgstr "змінить налаштування (%1)"
+
+msgid "changes 1 setting"
+msgstr "змінить 1 налаштування"
+
+msgid "installs %1 flatpak applications"
+msgstr "встановить програми Flatpak (%1)"
+
+msgid "installs %1 new packages"
+msgstr "встановить нові пакунки (%1)"
+
+msgid "installs %1 new packages with their dependencies"
+msgstr "встановить нові пакунки (%1) з їхніми залежностями"
+
+msgid "installs %1 packages from the software repositories it adds, with what they need"
+msgstr "встановить пакунки (%1) з репозиторіїв програм, які додає, з усім потрібним"
+
+msgid "installs 1 flatpak application"
+msgstr "встановить 1 програму Flatpak"
+
+msgid "installs 1 new package"
+msgstr "встановить 1 новий пакунок"
+
+msgid "installs 1 new package with its dependencies"
+msgstr "встановить 1 новий пакунок з його залежностями"
+
+msgid "installs 1 package from the software repositories it adds, with what it needs"
+msgstr "встановить 1 пакунок з репозиторіїв програм, які додає, з усім потрібним"
+
+msgid "removes %1 flatpak applications"
+msgstr "вилучить програми Flatpak (%1)"
+
+msgid "removes %1 packages left over from the previous profile"
+msgstr "вилучить пакунки, що залишилися від попереднього профілю (%1)"
+
+msgid "removes 1 flatpak application"
+msgstr "вилучить 1 програму Flatpak"
+
+msgid "removes 1 package left over from the previous profile"
+msgstr "вилучить 1 пакунок, що залишився від попереднього профілю"
+
+msgid "removes the packages installed outside the profiler too"
+msgstr "вилучить також пакунки, встановлені не через профайлер"
+
+msgid "run this command after the installation:"
+msgstr "виконає цю команду після встановлення:"
+
+msgid "run this command before the installation:"
+msgstr "виконає цю команду перед встановленням:"
+
+msgid "runs %1 application installers"
+msgstr "запустить встановлювачі програм (%1)"
+
+msgid "runs %1 commands"
+msgstr "виконає команди (%1)"
+
+msgid "runs 1 application installer"
+msgstr "запустить 1 встановлювач програми"
+
+msgid "runs 1 command"
+msgstr "виконає 1 команду"
+
+msgid "signed in"
+msgstr "вхід виконано"
+
+msgid "skips %1 packages not available for this system"
+msgstr "пропустить пакунки, недоступні для цієї системи (%1)"
+
+msgid "skips 1 package not available for this system"
+msgstr "пропустить 1 пакунок, недоступний для цієї системи"
+
 msgid "some installed applications and packages may be removed as they are not part of the new profile."
 msgstr "деякі встановлені програми та пакунки може бути вилучено, оскільки вони не входять до нового профілю."
 
-msgid "Do you really want to remove the selected profile ?"
-msgstr "Ви дійсно бажаєте видалити вибраний профіль?"
+msgid "upgrades the system (%1 packages)"
+msgstr "оновить систему (пакунків: %1)"
 
-msgid "No Internet connection, the profile cannot be installed."
-msgstr "Немає з'єднання з Інтернетом, профіль неможливо встановити."
-
-msgid "Please connect to the Internet and try again."
-msgstr "Підключіться до Інтернету та спробуйте ще раз."
-
-msgid "Full featured Desktop with Web Browser, Office Suite and recommended applications set."
-msgstr "Повнофункціональна стільниця з веббраузером, офісним пакетом і набором рекомендованих застосунків."
-
-msgid "Recommended for regular users. Full featured Desktop with Web Browser, Office Suite and recommended applications set. Installation could take a while."
-msgstr "Рекомендовано для звичайних користувачів. Повнофункціональна стільниця з веббраузером, офісним пакетом і набором рекомендованих застосунків. Встановлення може тривати деякий час."
-
-msgid "The Basic Q4OS Desktop with common utilities, system tools and libraries."
-msgstr "Базова стільниця Q4OS із поширеними утилітами, системними інструментами та бібліотеками."
-
-msgid "Starting configuration for users who want to install desktop applications of their choice. Lightweight slim desktop with common utilities, system tools and libraries."
-msgstr "Початкова конфігурація для користувачів, які хочуть самі встановити потрібні їм застосунки. Легка й компактна стільниця з поширеними утилітами, системними інструментами та бібліотеками."
-
-msgid "Ultimately minimal desktop, you will be free to set anything up by yourself."
-msgstr "Гранично мінімальна стільниця, усе можна налаштувати самостійно."
-
-msgid "For experts only. Ultimately minimal desktop, you will be free to set anything up by yourself."
-msgstr "Лише для досвідчених користувачів. Гранично мінімальна стільниця, усе можна налаштувати самостійно."
-
-msgid "Special profile for live media."
-msgstr "Спеціальний профіль для live-носіїв."
+msgid "upgrades the system (1 package)"
+msgstr "оновить систему (1 пакунок)"

@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Q4OS Desktop Profiler\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-21 10:49+0100\n"
-"PO-Revision-Date: 2026-09-24 23:28+0200\n"
+"POT-Creation-Date: 2026-12-09 11:52+0000\n"
+"PO-Revision-Date: 2026-12-09 13:01+0100\n"
 "Last-Translator: Q4OS Team <devteam@q4os.org>\n"
 "Language-Team: Q4OS he <devteam@q4os.org>\n"
 "Language: he\n"
@@ -22,11 +22,14 @@ msgstr "  התקנה >"
 msgid "* select please *"
 msgstr "* נא לבחור *"
 
-msgid "--- General ---"
-msgstr "--- כללי ---"
+msgid "--- Local ---"
+msgstr "--- מקומי ---"
 
 msgid "--- Miscellaneous ---"
 msgstr "--- שונות ---"
+
+msgid "--- Online ---"
+msgstr "--- מקוון ---"
 
 msgid "--- Selected profile ---"
 msgstr "--- הפרופיל הנבחר ---"
@@ -97,20 +100,35 @@ msgstr "<p>אזהרה: ביטול ההתקנה בשלב זה עלול לגרום
 msgid ">"
 msgstr ">"
 
-msgid "A profile has been already applied for this system."
-msgstr "כבר הוחל פרופיל על מערכת זו."
+msgid "A snapshot of this computer has been added to the list of profiles:"
+msgstr "תמונת מצב של מחשב זה נוספה לרשימת הפרופילים:"
+
+msgid "Add profile from a local file"
+msgstr "הוספת פרופיל מקובץ מקומי"
+
+msgid "Add profile via restore code or web address"
+msgstr "הוספת פרופיל באמצעות קוד שחזור או כתובת אינטרנט"
+
+msgid "Additional desktops to install:"
+msgstr "סביבות עבודה נוספות להתקנה:"
 
 msgid "Additional repositories:"
 msgstr "מאגרים נוספים:"
 
+msgid "All the details, the dependencies included: right click > Profile info."
+msgstr "כל הפרטים, כולל התלויות: לחיצה ימנית > פרטי הפרופיל."
+
+msgid "Also remove packages installed outside the profiler"
+msgstr "להסיר גם חבילות שהותקנו מחוץ למנהל הפרופילים"
+
 msgid "Another instance of Desktop Profiler is running, leaving ..."
 msgstr "עותק נוסף של Desktop Profiler כבר פועל, יוצא ..."
 
-msgid "Apply profile"
-msgstr "החלת פרופיל"
-
 msgid "Applying a profile within the live systems isn't supported."
 msgstr "החלת פרופיל במערכת חיה אינה נתמכת."
+
+msgid "Applying profile settings ..."
+msgstr "מחיל את הגדרות הפרופיל ..."
 
 msgid "Apt configured, no additional action needed."
 msgstr "Apt מוגדר, לא נדרשת פעולה נוספת."
@@ -118,8 +136,11 @@ msgstr "Apt מוגדר, לא נדרשת פעולה נוספת."
 msgid "Apt plugin completed, Ok"
 msgstr "תוסף Apt הושלם, אישור"
 
-msgid "Are you really sure to overwrite the previous profile ?"
-msgstr "האם באמת לדרוס את הפרופיל הקודם?"
+msgid "Authentication is required to import a desktop profile from the Internet."
+msgstr "נדרש אימות כדי לייבא פרופיל שולחן עבודה מהאינטרנט."
+
+msgid "Authentication is required to use a desktop profile from a third-party source."
+msgstr "נדרש אימות כדי להשתמש בפרופיל שולחן עבודה ממקור צד שלישי."
 
 msgid "Cancel"
 msgstr "ביטול"
@@ -130,8 +151,11 @@ msgstr "ביטול ההתקנה"
 msgid "Cancel menu"
 msgstr "סגירת התפריט"
 
-msgid "Choose a new filename to export current status to"
-msgstr "נא לבחור שם קובץ חדש לייצוא המצב הנוכחי"
+msgid "Check to remove every package the selected profile doesn't contain, including software you have installed yourself."
+msgstr "סמן כדי להסיר כל חבילה שאינה כלולה בפרופיל שנבחר, כולל תוכנות שהתקנת בעצמך."
+
+msgid "Checking ..."
+msgstr "בודק ..."
 
 msgid "Choose a new filename to save the profile to"
 msgstr "נא לבחור שם קובץ חדש לשמירת הפרופיל"
@@ -148,14 +172,29 @@ msgstr "בחירת סביבת שולחן עבודה"
 msgid "Click to select profile"
 msgstr "יש ללחוץ כדי לבחור פרופיל"
 
+msgid "Close"
+msgstr "סגור"
+
+msgid "Command to run after the installation:"
+msgstr "פקודה להרצה אחרי ההתקנה:"
+
+msgid "Command to run before the installation:"
+msgstr "פקודה להרצה לפני ההתקנה:"
+
 msgid "Configuration file:"
 msgstr "קובץ הגדרות:"
 
-msgid "Current desktop status has been saved to profile:"
-msgstr "המצב הנוכחי של שולחן העבודה נשמר לפרופיל:"
+msgid "DEB packages:"
+msgstr "חבילות DEB:"
 
-msgid "DEB packages to install:"
-msgstr "חבילות DEB להתקנה:"
+msgid "Delete"
+msgstr "מחיקה"
+
+msgid "Delete the selected profile"
+msgstr "מחיקת הפרופיל הנבחר"
+
+msgid "Description:"
+msgstr "תיאור:"
 
 msgid "Desktop Profiler"
 msgstr "Desktop Profiler"
@@ -175,8 +214,32 @@ msgstr "סביבות שולחן עבודה:"
 msgid "Desktop profiler - select default desktop environment"
 msgstr "Desktop Profiler - בחירת סביבת שולחן העבודה שתשמש כברירת מחדל"
 
+msgid "Detailed description:"
+msgstr "תיאור מפורט:"
+
+msgid "Details"
+msgstr "פרטים"
+
+msgid "Do you really want to delete the selected profile ?"
+msgstr "האם באמת למחוק את הפרופיל הנבחר?"
+
+msgid "Do you really want to delete the selected profile from your q4os.org account ? Its restore code stops working too."
+msgstr "האם באמת למחוק את הפרופיל הנבחר מחשבון q4os.org שלך? גם קוד השחזור שלו יפסיק לעבוד."
+
 msgid "Do you want to continue ?"
 msgstr "האם להמשיך?"
+
+msgid "Do you want to import it ?"
+msgstr "האם לייבא אותו ?"
+
+msgid "Download here"
+msgstr "הורדה לכאן"
+
+msgid "Edit"
+msgstr "עריכה"
+
+msgid "Edit profile"
+msgstr "עריכת פרופיל"
 
 msgid "Error: profile not found, file: "
 msgstr "שגיאה: הפרופיל לא נמצא, קובץ: "
@@ -184,8 +247,8 @@ msgstr "שגיאה: הפרופיל לא נמצא, קובץ: "
 msgid "Exit code: "
 msgstr "קוד יציאה: "
 
-msgid "Export profile"
-msgstr "ייצוא פרופיל"
+msgid "Export"
+msgstr "ייצוא"
 
 msgid "Failed to read packages list, file: "
 msgstr "קריאת רשימת החבילות נכשלה, קובץ: "
@@ -193,14 +256,29 @@ msgstr "קריאת רשימת החבילות נכשלה, קובץ: "
 msgid "Failed to read repositories list, file: "
 msgstr "קריאת רשימת המאגרים נכשלה, קובץ: "
 
-msgid "Flatpak applications to install:"
-msgstr "יישומי Flatpak להתקנה:"
+msgid "Finish >"
+msgstr "סיום >"
+
+msgid "Flatpak applications:"
+msgstr "יישומי Flatpak:"
 
 msgid "Flatpak plugin completed, Ok"
 msgstr "תוסף Flatpak הושלם, אישור"
 
-msgid "Get snapshot profile"
-msgstr "יצירת פרופיל מתמונת המצב"
+msgid "For experts only. Ultimately minimal desktop, you will be free to set anything up by yourself."
+msgstr "למומחים בלבד. שולחן עבודה מינימלי ביותר, תוכלו להגדיר הכול בעצמכם."
+
+msgid "Full featured Desktop with Web Browser, Office Suite and recommended applications set."
+msgstr "שולחן עבודה מלא עם דפדפן אינטרנט, חבילה משרדית ומערך יישומים מומלצים."
+
+msgid "Get a local copy of this online profile"
+msgstr "קבלת עותק מקומי של פרופיל מקוון זה"
+
+msgid "Get a snapshot of this computer?"
+msgstr "ליצור תמונת מצב של מחשב זה?"
+
+msgid "Get snapshot"
+msgstr "יצירת תמונת מצב"
 
 msgid "Help"
 msgstr "עזרה"
@@ -208,14 +286,20 @@ msgstr "עזרה"
 msgid "If you are not sure, just press <b>[ KDE Plasma ]</b> button to select the recommended option."
 msgstr "אם אינך בטוח, פשוט לחץ על הכפתור <b>[ KDE Plasma ]</b> כדי לבחור את האפשרות המומלצת."
 
-msgid "If you continue, the selected new profile replaces the previous one and system will be configured accordingly."
-msgstr "אם תמשיך, הפרופיל החדש שנבחר יחליף את הקודם והמערכת תוגדר בהתאם."
+msgid "Import"
+msgstr "ייבוא"
 
 msgid "Import a profile"
 msgstr "ייבוא פרופיל"
 
-msgid "Import local profile"
-msgstr "ייבוא פרופיל מקומי"
+msgid "Import from file"
+msgstr "ייבוא מקובץ"
+
+msgid "Import it only if you trust where it came from."
+msgstr "ייבא אותו רק אם אתה סומך על המקור שלו."
+
+msgid "Import shared"
+msgstr "ייבוא משותף"
 
 msgid "Import shared profile"
 msgstr "ייבוא פרופיל משותף"
@@ -223,8 +307,35 @@ msgstr "ייבוא פרופיל משותף"
 msgid "Initializing environment ..."
 msgstr "מאתחל את הסביבה ..."
 
+msgid "Install"
+msgstr "התקנה"
+
+msgid "Install profile"
+msgstr "התקנת פרופיל"
+
 msgid "Installation process has requested to logoff this session. Do you want re-login just now ?"
 msgstr "תהליך ההתקנה ביקש לצאת מהפעלה זו. האם להתחבר מחדש כעת?"
+
+msgid "Installing it on this computer:"
+msgstr "התקנתו במחשב זה:"
+
+msgid "Installing this profile on this computer:"
+msgstr "התקנת פרופיל זה במחשב זה:"
+
+msgid "It installs packages only - it contains no commands, no settings and no additional repositories."
+msgstr "הוא מתקין חבילות בלבד - אין בו פקודות, הגדרות או מאגרים נוספים."
+
+msgid "It is kept in your q4os.org account:"
+msgstr "הוא נשמר בחשבון q4os.org שלך:"
+
+msgid "It replaces the previous profile."
+msgstr "הוא מחליף את הפרופיל הקודם."
+
+msgid "It replaces the previous profile:"
+msgstr "הוא מחליף את הפרופיל הקודם:"
+
+msgid "It:"
+msgstr "הפרופיל:"
 
 msgid "KDE Plasma"
 msgstr "KDE Plasma"
@@ -241,8 +352,26 @@ msgstr "מפעיל את תוסף Apt ..."
 msgid "Launching Flatpak plugin ..."
 msgstr "מפעיל את תוסף Flatpak ..."
 
+msgid "List all dependencies"
+msgstr "הצגת כל התלויות"
+
+msgid "List the online profiles saved in your q4os.org account"
+msgstr "הצגת הפרופילים המקוונים השמורים בחשבון q4os.org שלך"
+
+msgid "Manage online profiles"
+msgstr "ניהול פרופילים מקוונים"
+
+msgid "Modify the selected profile"
+msgstr "שינוי הפרופיל הנבחר"
+
+msgid "Next"
+msgstr "הבא"
+
 msgid "Next >"
 msgstr "הבא >"
+
+msgid "No Internet connection, the profile cannot be installed."
+msgstr "אין חיבור לאינטרנט, לא ניתן להתקין את הפרופיל."
 
 msgid "No configuration found."
 msgstr "לא נמצאו הגדרות."
@@ -253,20 +382,44 @@ msgstr "לא נבחר פרופיל. נא לבחור פרופיל."
 msgid "None selected"
 msgstr "לא נבחר דבר"
 
+msgid "Not authenticated, the profile has not been imported."
+msgstr "האימות נכשל, הפרופיל לא יובא."
+
+msgid "Not authenticated, the profile has not been used."
+msgstr "האימות נכשל, הפרופיל לא נוצל."
+
 msgid "Not implemented yet."
 msgstr "טרם מומש."
 
 msgid "Note "
 msgstr "הערה "
 
+msgid "Nothing to install or remove: this computer already has what the profile asks for."
+msgstr "אין מה להתקין או להסיר: במחשב זה כבר יש את כל מה שהפרופיל דורש."
+
 msgid "Ok"
 msgstr "אישור"
+
+msgid "Online"
+msgstr "מקוון"
+
+msgid "Online profiles cannot be edited here."
+msgstr "לא ניתן לערוך כאן פרופילים מקוונים."
+
+msgid "Only profiles you made yourself can be edited."
+msgstr "ניתן לערוך רק פרופילים שיצרת בעצמך."
+
+msgid "Open your q4os.org account page in the web browser"
+msgstr "פתיחת דף החשבון שלך ב-q4os.org בדפדפן האינטרנט"
 
 msgid "Options"
 msgstr "אפשרויות"
 
-msgid "Please enter shared profile code, or Internet address:"
-msgstr "נא להזין קוד פרופיל משותף או כתובת אינטרנט:"
+msgid "Please connect to the Internet and try again."
+msgstr "נא להתחבר לאינטרנט ולנסות שוב."
+
+msgid "Please enter restore code, or Internet address:"
+msgstr "נא להזין קוד שחזור או כתובת אינטרנט:"
 
 msgid "Please re-login active session as soon as possible."
 msgstr "נא להתחבר מחדש להפעלה הפעילה בהקדם האפשרי."
@@ -286,8 +439,8 @@ msgstr "נא לבחור את סביבת שולחן העבודה שתשמש כב�
 msgid "Please select default desktop environment. The lightweight and efficient Trinity desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced KDE Plasma desktop environment."
 msgstr "נא לבחור את סביבת שולחן העבודה שתשמש כברירת מחדל. שולחן העבודה הקל והיעיל Trinity מותקן כרגע ומוגדר מראש כברירת מחדל. עם זאת, מתקין Q4OS זיהה שהמחשב שלך חזק מספיק כדי להפעיל את סביבת שולחן העבודה המתקדמת יותר KDE Plasma."
 
-msgid "Previous profile:"
-msgstr "הפרופיל הקודם:"
+msgid "Profile applied, but some flatpak applications were not installed or removed. You need to check the Internet connection and install the profile again."
+msgstr "הפרופיל הוחל, אך חלק מיישומי ה-Flatpak לא הותקנו או לא הוסרו. יש לבדוק את החיבור לאינטרנט ולהתקין את הפרופיל שוב."
 
 msgid "Profile applied, installation successful."
 msgstr "הפרופיל הוחל, ההתקנה הצליחה."
@@ -298,11 +451,14 @@ msgstr "תיאור הפרופיל"
 msgid "Profile export"
 msgstr "ייצוא פרופיל"
 
+msgid "Profile has been deleted."
+msgstr "הפרופיל נמחק."
+
+msgid "Profile has been downloaded."
+msgstr "הפרופיל הורד."
+
 msgid "Profile has been imported."
 msgstr "הפרופיל יובא."
-
-msgid "Profile has been removed."
-msgstr "הפרופיל הוסר."
 
 msgid "Profile info"
 msgstr "פרטי הפרופיל"
@@ -310,20 +466,38 @@ msgstr "פרטי הפרופיל"
 msgid "Profile name:"
 msgstr "שם הפרופיל:"
 
-msgid "QSI applications to install:"
-msgstr "יישומי QSI להתקנה:"
+msgid "Profile script failed, continuing anyway: "
+msgstr "סקריפט הפרופיל נכשל, ממשיכים בכל זאת: "
+
+msgid "Profile scripts never run as root, skipped: "
+msgstr "סקריפטים של פרופיל לעולם אינם רצים כ-root, דולג: "
+
+msgid "Profile settings completed."
+msgstr "הגדרות הפרופיל הושלמו."
+
+msgid "QSI applications:"
+msgstr "יישומי QSI:"
+
+msgid "Recommended for regular users. Full featured Desktop with Web Browser, Office Suite and recommended applications set. Installation could take a while."
+msgstr "מומלץ למשתמשים רגילים. שולחן עבודה מלא עם דפדפן אינטרנט, חבילה משרדית ומערך יישומים מומלצים. ההתקנה עשויה להימשך זמן מה."
 
 msgid "Remote profile not found."
 msgstr "הפרופיל המרוחק לא נמצא."
 
-msgid "Remove profile"
-msgstr "הסרת פרופיל"
-
-msgid "Remove superfluous packages"
-msgstr "הסרת חבילות מיותרות"
+msgid "Remove packages left over from the previous profile"
+msgstr "להסיר חבילות שנותרו מהפרופיל הקודם"
 
 msgid "Root permissions needed, exiting ..."
 msgstr "נדרשות הרשאות root, יוצא ..."
+
+msgid "Running profile script: "
+msgstr "מריץ סקריפט פרופיל: "
+
+msgid "Save the selected profile to a local file"
+msgstr "שמירת הפרופיל הנבחר לקובץ מקומי"
+
+msgid "Save the software of this computer as a new local profile"
+msgstr "שמירת התוכנות של מחשב זה כפרופיל מקומי חדש"
 
 msgid "Select a profile from the list please."
 msgstr "נא לבחור פרופיל מהרשימה."
@@ -331,20 +505,95 @@ msgstr "נא לבחור פרופיל מהרשימה."
 msgid "Selected profile has been saved to file:"
 msgstr "הפרופיל שנבחר נשמר לקובץ:"
 
+msgid "Settings to apply:"
+msgstr "הגדרות להחלה:"
+
+msgid "Show what the selected profile contains"
+msgstr "הצגת התוכן של הפרופיל הנבחר"
+
+msgid "Sign in"
+msgstr "התחבר"
+
+msgid "Sign out"
+msgstr "התנתק"
+
+msgid "Signing out removes the account's profiles from this computer, they stay saved online."
+msgstr "התנתקות מסירה ממחשב זה את הפרופילים של החשבון, הם נשארים שמורים באופן מקוון."
+
 msgid "Software profile:"
 msgstr "פרופיל תוכנה:"
+
+msgid "Source:"
+msgstr "מקור:"
+
+msgid "Special profile for live media."
+msgstr "פרופיל מיוחד למדיה חיה."
+
+msgid "Starting configuration for users who want to install desktop applications of their choice. Lightweight slim desktop with common utilities, system tools and libraries."
+msgstr "תצורת התחלה למשתמשים שרוצים להתקין יישומי שולחן עבודה לפי בחירתם. שולחן עבודה קל ורזה עם כלים נפוצים, כלי מערכת וספריות."
 
 msgid "Starting profile installation ... "
 msgstr "מתחיל בהתקנת הפרופיל ... "
 
-msgid "System profiles cannot be removed."
-msgstr "לא ניתן להסיר פרופילי מערכת."
+msgid "Stop listing the profiles saved in your q4os.org account"
+msgstr "הפסקת ההצגה של הפרופילים השמורים בחשבון q4os.org שלך"
+
+msgid "System profiles cannot be deleted."
+msgstr "לא ניתן למחוק פרופילי מערכת."
+
+msgid "That is not a valid restore code or Internet address."
+msgstr "זה אינו קוד שחזור או כתובת אינטרנט תקינים."
+
+msgid "The Basic Q4OS Desktop with common utilities, system tools and libraries."
+msgstr "שולחן העבודה הבסיסי של Q4OS עם כלים נפוצים, כלי מערכת וספריות."
+
+msgid "The description cannot be empty."
+msgstr "התיאור אינו יכול להיות ריק."
 
 msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced <b>KDE Plasma</b> desktop environment."
 msgstr "שולחן העבודה הקל והיעיל <b>Trinity</b> מותקן כרגע ומוגדר מראש כברירת מחדל. עם זאת, מתקין Q4OS זיהה שהמחשב שלך חזק מספיק כדי להפעיל את סביבת שולחן העבודה המתקדמת יותר <b>KDE Plasma</b>."
 
+msgid "The list of installed software packages, the software repositories and the profile settings are added to your list of profiles. Install it later to restore this state, here or on another computer after exporting it."
+msgstr "רשימת חבילות התוכנה המותקנות, מאגרי התוכנה והגדרות הפרופיל מתווספים לרשימת הפרופילים שלך. אפשר להתקין אותו מאוחר יותר כדי לשחזר מצב זה, כאן או במחשב אחר לאחר ייצואו."
+
+msgid "The online profile could not be downloaded."
+msgstr "לא ניתן להוריד את הפרופיל המקוון."
+
+msgid "The online profiles at q4os.org reported a problem:"
+msgstr "הפרופילים המקוונים ב-q4os.org דיווחו על בעיה:"
+
+msgid "The package system could not work it out completely, the installation may differ."
+msgstr "מערכת החבילות לא הצליחה לחשב זאת במלואו, ההתקנה עשויה להיות שונה."
+
+msgid "The profile has been saved in your q4os.org account:"
+msgstr "הפרופיל נשמר בחשבון q4os.org שלך:"
+
+msgid "The profile is sent to q4os.org as it is: its software packages, repositories, settings and commands."
+msgstr "הפרופיל נשלח ל-q4os.org כפי שהוא: חבילות התוכנה, המאגרים, ההגדרות והפקודות שלו."
+
+msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
+msgstr "הכלי לחשבון q4os.org אינו מותקן. יש להתקין את החבילה q4os-account-trinity או q4os-account5."
+
+msgid "The restore point could not be made, the state before installing cannot be restored."
+msgstr "לא ניתן היה ליצור את נקודת השחזור, לא יהיה אפשר לשחזר את המצב שלפני ההתקנה."
+
+msgid "The state before installing:"
+msgstr "המצב לפני ההתקנה:"
+
+msgid "This computer is signed in to q4os.org as:"
+msgstr "מחשב זה מחובר ל-q4os.org בתור:"
+
+msgid "This is not available while the system is being installed. You can use it later in the Desktop Profiler."
+msgstr "אפשרות זו אינה זמינה בזמן התקנת המערכת. ניתן להשתמש בה מאוחר יותר ב-Desktop Profiler."
+
+msgid "This profile does more than install packages. Applying it will:"
+msgstr "פרופיל זה עושה יותר מהתקנת חבילות. החלתו:"
+
 msgid "This profile has been already imported."
 msgstr "פרופיל זה כבר יובא."
+
+msgid "To restore it on any computer, sign in there: it appears in the list of profiles."
+msgstr "כדי לשחזר אותו בכל מחשב, יש להתחבר שם: הוא יופיע ברשימת הפרופילים."
 
 msgid "Trinity"
 msgstr "Trinity"
@@ -352,8 +601,32 @@ msgstr "Trinity"
 msgid "Trinity >"
 msgstr "Trinity >"
 
-msgid "Uncheck to preserve currently installed packages."
-msgstr "יש לבטל את הסימון כדי לשמור על החבילות המותקנות כעת."
+msgid "Ultimately minimal desktop, you will be free to set anything up by yourself."
+msgstr "שולחן עבודה מינימלי ביותר, תוכלו להגדיר הכול בעצמכם."
+
+msgid "Uncheck to preserve all currently installed packages."
+msgstr "בטל את הסימון כדי לשמור את כל החבילות המותקנות."
+
+msgid "Unverified source"
+msgstr "מקור לא מאומת"
+
+msgid "Upload"
+msgstr "העלאה"
+
+msgid "Upload online"
+msgstr "העלאה לרשת"
+
+msgid "Upload the selected profile to your q4os.org account and make it online"
+msgstr "העלאת הפרופיל הנבחר לחשבון q4os.org שלך והפיכתו למקוון"
+
+msgid "Upload the selected profile to your q4os.org account?"
+msgstr "להעלות את הפרופיל הנבחר לחשבון q4os.org שלך?"
+
+msgid "Use it only if you trust where it came from."
+msgstr "השתמש בו רק אם אתה סומך על המקור שלו."
+
+msgid "Without signing in, the restore code works too - for anyone who has it:"
+msgstr "גם ללא התחברות קוד השחזור עובד - לכל מי שמחזיק בו:"
 
 msgid "Writing log info ..."
 msgstr "כותב פרטי יומן ..."
@@ -364,11 +637,11 @@ msgstr "כותב את מצב הפרופיל ..."
 msgid "Yes, I really want to install additional DE"
 msgstr "כן, אני באמת רוצה להתקין סביבת שולחן עבודה נוספת"
 
-msgid "Yes, still apply"
-msgstr "כן, להחיל בכל זאת"
-
 msgid "You are about to cancel desktop profiler without installing a profile. Are you sure ?"
 msgstr "אתה עומד לסגור את Desktop Profiler מבלי להתקין פרופיל. האם אתה בטוח?"
+
+msgid "You are about to import a profile downloaded from the Internet:"
+msgstr "אתה עומד לייבא פרופיל שהורד מהאינטרנט:"
 
 msgid "You are calling for an alternative desktop installation, but it's not compatible with the profile selected. Please select another profile or desktop."
 msgstr "ביקשת להתקין שולחן עבודה חלופי, אך הוא אינו תואם לפרופיל שנבחר. נא לבחור פרופיל או שולחן עבודה אחר."
@@ -376,35 +649,104 @@ msgstr "ביקשת להתקין שולחן עבודה חלופי, אך הוא א
 msgid "You can now edit the file to your preferences."
 msgstr "כעת ניתן לערוך את הקובץ לפי העדפותיך."
 
+msgid "You need a web browser to open the account page. Please install one and try again."
+msgstr "נדרש דפדפן אינטרנט כדי לפתוח את דף החשבון. נא להתקין דפדפן ולנסות שוב."
+
+msgid "add these software repositories:"
+msgstr "תוסיף את מאגרי התוכנה האלה:"
+
+msgid "adds %1 new software repositories"
+msgstr "מוסיף %1 מאגרי תוכנה חדשים"
+
+msgid "adds 1 new software repository"
+msgstr "מוסיף מאגר תוכנה חדש אחד"
+
+msgid "and %1 dependencies"
+msgstr "ו-%1 תלויות"
+
+msgid "and 1 dependency"
+msgstr "ותלות אחת"
+
+msgid "change these settings:"
+msgstr "תשנה את ההגדרות האלה:"
+
+msgid "changes %1 settings"
+msgstr "משנה %1 הגדרות"
+
+msgid "changes 1 setting"
+msgstr "משנה הגדרה אחת"
+
+msgid "installs %1 flatpak applications"
+msgstr "מתקין %1 יישומי Flatpak"
+
+msgid "installs %1 new packages"
+msgstr "מתקין %1 חבילות חדשות"
+
+msgid "installs %1 new packages with their dependencies"
+msgstr "מתקין %1 חבילות חדשות עם התלויות שלהן"
+
+msgid "installs %1 packages from the software repositories it adds, with what they need"
+msgstr "מתקין %1 חבילות ממאגרי התוכנה שהוא מוסיף, עם מה שהן צריכות"
+
+msgid "installs 1 flatpak application"
+msgstr "מתקין יישום Flatpak אחד"
+
+msgid "installs 1 new package"
+msgstr "מתקין חבילה חדשה אחת"
+
+msgid "installs 1 new package with its dependencies"
+msgstr "מתקין חבילה חדשה אחת עם התלויות שלה"
+
+msgid "installs 1 package from the software repositories it adds, with what it needs"
+msgstr "מתקין חבילה אחת ממאגרי התוכנה שהוא מוסיף, עם מה שהיא צריכה"
+
+msgid "removes %1 flatpak applications"
+msgstr "מסיר %1 יישומי Flatpak"
+
+msgid "removes %1 packages left over from the previous profile"
+msgstr "מסיר %1 חבילות שנותרו מהפרופיל הקודם"
+
+msgid "removes 1 flatpak application"
+msgstr "מסיר יישום Flatpak אחד"
+
+msgid "removes 1 package left over from the previous profile"
+msgstr "מסיר חבילה אחת שנותרה מהפרופיל הקודם"
+
+msgid "removes the packages installed outside the profiler too"
+msgstr "מסיר גם חבילות שהותקנו מחוץ למנהל הפרופילים"
+
+msgid "run this command after the installation:"
+msgstr "תריץ פקודה זו אחרי ההתקנה:"
+
+msgid "run this command before the installation:"
+msgstr "תריץ פקודה זו לפני ההתקנה:"
+
+msgid "runs %1 application installers"
+msgstr "מריץ %1 מתקיני יישומים"
+
+msgid "runs %1 commands"
+msgstr "מריץ %1 פקודות"
+
+msgid "runs 1 application installer"
+msgstr "מריץ מתקין יישום אחד"
+
+msgid "runs 1 command"
+msgstr "מריץ פקודה אחת"
+
+msgid "signed in"
+msgstr "מחובר"
+
+msgid "skips %1 packages not available for this system"
+msgstr "מדלג על %1 חבילות שאינן זמינות למערכת זו"
+
+msgid "skips 1 package not available for this system"
+msgstr "מדלג על חבילה אחת שאינה זמינה למערכת זו"
+
 msgid "some installed applications and packages may be removed as they are not part of the new profile."
 msgstr "ייתכן שיישומים וחבילות מותקנים מסוימים יוסרו, מכיוון שאינם חלק מהפרופיל החדש."
 
-msgid "Do you really want to remove the selected profile ?"
-msgstr "האם באמת להסיר את הפרופיל הנבחר?"
+msgid "upgrades the system (%1 packages)"
+msgstr "משדרג את המערכת (%1 חבילות)"
 
-msgid "No Internet connection, the profile cannot be installed."
-msgstr "אין חיבור לאינטרנט, לא ניתן להתקין את הפרופיל."
-
-msgid "Please connect to the Internet and try again."
-msgstr "נא להתחבר לאינטרנט ולנסות שוב."
-
-msgid "Full featured Desktop with Web Browser, Office Suite and recommended applications set."
-msgstr "שולחן עבודה מלא עם דפדפן אינטרנט, חבילה משרדית ומערך יישומים מומלצים."
-
-msgid "Recommended for regular users. Full featured Desktop with Web Browser, Office Suite and recommended applications set. Installation could take a while."
-msgstr "מומלץ למשתמשים רגילים. שולחן עבודה מלא עם דפדפן אינטרנט, חבילה משרדית ומערך יישומים מומלצים. ההתקנה עשויה להימשך זמן מה."
-
-msgid "The Basic Q4OS Desktop with common utilities, system tools and libraries."
-msgstr "שולחן העבודה הבסיסי של Q4OS עם כלים נפוצים, כלי מערכת וספריות."
-
-msgid "Starting configuration for users who want to install desktop applications of their choice. Lightweight slim desktop with common utilities, system tools and libraries."
-msgstr "תצורת התחלה למשתמשים שרוצים להתקין יישומי שולחן עבודה לפי בחירתם. שולחן עבודה קל ורזה עם כלים נפוצים, כלי מערכת וספריות."
-
-msgid "Ultimately minimal desktop, you will be free to set anything up by yourself."
-msgstr "שולחן עבודה מינימלי ביותר, תוכלו להגדיר הכול בעצמכם."
-
-msgid "For experts only. Ultimately minimal desktop, you will be free to set anything up by yourself."
-msgstr "למומחים בלבד. שולחן עבודה מינימלי ביותר, תוכלו להגדיר הכול בעצמכם."
-
-msgid "Special profile for live media."
-msgstr "פרופיל מיוחד למדיה חיה."
+msgid "upgrades the system (1 package)"
+msgstr "משדרג את המערכת (חבילה אחת)"

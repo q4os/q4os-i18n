@@ -274,3 +274,15 @@ msgstr "текстоваяМетка1"
 
 msgid "<p>No web browser is installed yet.</p><p>Please install one first, for example with Install Applications.</p>"
 msgstr "<p>Веб-браузер ещё не установлен.</p><p>Сначала установите его, например с помощью «Установить программы».</p>"
+
+msgid "Sign in"
+msgstr "Войти"
+
+msgid "Sign out"
+msgstr "Выйти"
+
+msgid "signed in"
+msgstr "вход выполнен"
+
+msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
+msgstr "Инструмент учётной записи q4os.org не установлен. Нужно установить пакет q4os-account-trinity или q4os-account5."

@@ -271,3 +271,15 @@ msgstr "textLabel1"
 
 msgid "<p>No web browser is installed yet.</p><p>Please install one first, for example with Install Applications.</p>"
 msgstr "<p>Es ist noch kein Webbrauser installiert.</p><p>Bitte installieren Sie zuerst einen, zum Beispiel über „Anwendungen installieren“.</p>"
+
+msgid "Sign in"
+msgstr "Anmelden"
+
+msgid "Sign out"
+msgstr "Abmelden"
+
+msgid "signed in"
+msgstr "angemeldet"
+
+msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
+msgstr "Das Werkzeug für das q4os.org-Konto ist nicht installiert. Sie müssen das Paket q4os-account-trinity oder q4os-account5 installieren."

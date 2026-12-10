@@ -1,0 +1,83 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Q4OS Account package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Q4OS Account\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-09 11:52+0000\n"
+"PO-Revision-Date: 2026-12-09 13:01+0100\n"
+"Last-Translator: Q4OS Team <devteam@q4os.org>\n"
+"Language-Team: Q4OS tr <devteam@q4os.org>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Account page"
+msgstr "Hesap sayfası"
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Close"
+msgstr "Kapat"
+
+msgid "Close once signed in"
+msgstr "Oturum açınca kapat"
+
+msgid "Close once signed out"
+msgstr "Oturum kapanınca kapat"
+
+msgid "Contacting q4os.org ..."
+msgstr "q4os.org'a bağlanılıyor ..."
+
+msgid "Enter your forum name and password."
+msgstr "Forum adınızı ve parolanızı girin."
+
+msgid "Forgot your password?"
+msgstr "Parolanızı mı unuttunuz?"
+
+msgid "Forum name:"
+msgstr "Forum adı:"
+
+msgid "No account yet?"
+msgstr "Henüz hesabınız yok mu?"
+
+msgid "Password:"
+msgstr "Parola:"
+
+msgid "Please log in once on the q4os.org forum with your web browser, then sign in here again."
+msgstr "Lütfen web tarayıcınızla q4os.org forumunda bir kez oturum açın, ardından burada yeniden oturum açın."
+
+msgid "Register on the forum"
+msgstr "Foruma kaydol"
+
+msgid "Sign in"
+msgstr "Oturum aç"
+
+msgid "Sign in with your q4os.org forum account to keep your desktop profiles online and restore them on any computer."
+msgstr "Masaüstü profillerinizi çevrimiçi saklamak ve herhangi bir bilgisayarda geri yüklemek için q4os.org forum hesabınızla oturum açın."
+
+msgid "Sign out"
+msgstr "Oturumu kapat"
+
+msgid "This computer is signed in to q4os.org as:"
+msgstr "Bu bilgisayar q4os.org'a şu kullanıcı olarak bağlı:"
+
+msgid "Too many attempts, please try again in an hour."
+msgstr "Çok fazla deneme, lütfen bir saat sonra yeniden deneyin."
+
+msgid "Wrong forum name or password."
+msgstr "Forum adı veya parola yanlış."
+
+msgid "You need a web browser to open this page. Please install one and try again."
+msgstr "Bu sayfayı açmak için bir web tarayıcısı gerekiyor. Lütfen bir tane kurup yeniden deneyin."
+
+msgid "q4os.org account"
+msgstr "q4os.org hesabı"
+
+msgid "q4os.org could not be reached. Check the internet connection."
+msgstr "q4os.org'a ulaşılamıyor. İnternet bağlantısını denetleyin."

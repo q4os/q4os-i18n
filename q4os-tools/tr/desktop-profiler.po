@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Q4OS Desktop Profiler\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-21 10:49+0100\n"
-"PO-Revision-Date: 2026-09-24 23:28+0200\n"
+"POT-Creation-Date: 2026-12-09 11:52+0000\n"
+"PO-Revision-Date: 2026-12-09 13:01+0100\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Q4OS tr <devteam@q4os.org>\n"
 "Language: tr\n"
@@ -22,11 +22,14 @@ msgstr "  Kur >"
 msgid "* select please *"
 msgstr "* lütfen seçin *"
 
-msgid "--- General ---"
-msgstr "--- Genel ---"
+msgid "--- Local ---"
+msgstr "--- Yerel ---"
 
 msgid "--- Miscellaneous ---"
 msgstr "--- Çeşitli ---"
+
+msgid "--- Online ---"
+msgstr "--- Çevrimiçi ---"
 
 msgid "--- Selected profile ---"
 msgstr "--- Seçili profil ---"
@@ -97,20 +100,35 @@ msgstr "<p>Uyarı: Kurulumun bu aşamada iptal edilmesi paket sisteminin bozulma
 msgid ">"
 msgstr ">"
 
-msgid "A profile has been already applied for this system."
-msgstr "Bu sistem için zaten bir profil uygulanmış."
+msgid "A snapshot of this computer has been added to the list of profiles:"
+msgstr "Bu bilgisayarın anlık görüntüsü profil listesine eklendi:"
+
+msgid "Add profile from a local file"
+msgstr "Yerel bir dosyadan profil ekle"
+
+msgid "Add profile via restore code or web address"
+msgstr "Geri yükleme kodu veya web adresiyle profil ekle"
+
+msgid "Additional desktops to install:"
+msgstr "Kurulacak ek masaüstleri:"
 
 msgid "Additional repositories:"
 msgstr "Ek depolar:"
 
+msgid "All the details, the dependencies included: right click > Profile info."
+msgstr "Bağımlılıklar dahil tüm ayrıntılar: sağ tık > Profil bilgisi."
+
+msgid "Also remove packages installed outside the profiler"
+msgstr "Profil aracı dışında kurulan paketleri de kaldır"
+
 msgid "Another instance of Desktop Profiler is running, leaving ..."
 msgstr "Desktop Profiler'ın başka bir örneği zaten çalışıyor, çıkılıyor ..."
 
-msgid "Apply profile"
-msgstr "Profili uygula"
-
 msgid "Applying a profile within the live systems isn't supported."
 msgstr "Canlı sistemlerde profil uygulanması desteklenmiyor."
+
+msgid "Applying profile settings ..."
+msgstr "Profil ayarları uygulanıyor ..."
 
 msgid "Apt configured, no additional action needed."
 msgstr "Apt yapılandırıldı, ek bir işlem gerekmiyor."
@@ -118,8 +136,11 @@ msgstr "Apt yapılandırıldı, ek bir işlem gerekmiyor."
 msgid "Apt plugin completed, Ok"
 msgstr "Apt eklentisi tamamlandı, Tamam"
 
-msgid "Are you really sure to overwrite the previous profile ?"
-msgstr "Önceki profilin üzerine yazmak istediğinizden gerçekten emin misiniz?"
+msgid "Authentication is required to import a desktop profile from the Internet."
+msgstr "İnternetten masaüstü profili içe aktarmak için kimlik doğrulaması gerekiyor."
+
+msgid "Authentication is required to use a desktop profile from a third-party source."
+msgstr "Üçüncü taraf bir kaynaktan masaüstü profili kullanmak için kimlik doğrulaması gerekiyor."
 
 msgid "Cancel"
 msgstr "İptal"
@@ -130,8 +151,11 @@ msgstr "Kurulumu iptal et"
 msgid "Cancel menu"
 msgstr "Menüyü kapat"
 
-msgid "Choose a new filename to export current status to"
-msgstr "Geçerli durumun dışa aktarılacağı yeni bir dosya adı seçin"
+msgid "Check to remove every package the selected profile doesn't contain, including software you have installed yourself."
+msgstr "Seçili profilin içermediği tüm paketleri, kendi kurduğunuz yazılımlar dahil kaldırmak için işaretleyin."
+
+msgid "Checking ..."
+msgstr "Denetleniyor ..."
 
 msgid "Choose a new filename to save the profile to"
 msgstr "Profilin kaydedileceği yeni bir dosya adı seçin"
@@ -148,14 +172,29 @@ msgstr "Masaüstü ortamını seçin"
 msgid "Click to select profile"
 msgstr "Profil seçmek için tıklayın"
 
+msgid "Close"
+msgstr "Kapat"
+
+msgid "Command to run after the installation:"
+msgstr "Kurulumdan sonra çalıştırılacak komut:"
+
+msgid "Command to run before the installation:"
+msgstr "Kurulumdan önce çalıştırılacak komut:"
+
 msgid "Configuration file:"
 msgstr "Yapılandırma dosyası:"
 
-msgid "Current desktop status has been saved to profile:"
-msgstr "Geçerli masaüstü durumu şu profile kaydedildi:"
+msgid "DEB packages:"
+msgstr "DEB paketleri:"
 
-msgid "DEB packages to install:"
-msgstr "Kurulacak DEB paketleri:"
+msgid "Delete"
+msgstr "Sil"
+
+msgid "Delete the selected profile"
+msgstr "Seçili profili sil"
+
+msgid "Description:"
+msgstr "Açıklama:"
 
 msgid "Desktop Profiler"
 msgstr "Desktop Profiler"
@@ -175,8 +214,32 @@ msgstr "Masaüstü ortamları:"
 msgid "Desktop profiler - select default desktop environment"
 msgstr "Desktop Profiler - varsayılan masaüstü ortamını seçin"
 
+msgid "Detailed description:"
+msgstr "Ayrıntılı açıklama:"
+
+msgid "Details"
+msgstr "Ayrıntılar"
+
+msgid "Do you really want to delete the selected profile ?"
+msgstr "Seçili profili gerçekten silmek istiyor musunuz?"
+
+msgid "Do you really want to delete the selected profile from your q4os.org account ? Its restore code stops working too."
+msgstr "Seçili profili q4os.org hesabınızdan gerçekten silmek istiyor musunuz? Geri yükleme kodu da çalışmayı durdurur."
+
 msgid "Do you want to continue ?"
 msgstr "Devam etmek istiyor musunuz?"
+
+msgid "Do you want to import it ?"
+msgstr "İçe aktarmak istiyor musunuz ?"
+
+msgid "Download here"
+msgstr "Buraya indir"
+
+msgid "Edit"
+msgstr "Düzenle"
+
+msgid "Edit profile"
+msgstr "Profili düzenle"
 
 msgid "Error: profile not found, file: "
 msgstr "Hata: profil bulunamadı, dosya: "
@@ -184,8 +247,8 @@ msgstr "Hata: profil bulunamadı, dosya: "
 msgid "Exit code: "
 msgstr "Çıkış kodu: "
 
-msgid "Export profile"
-msgstr "Profili dışa aktar"
+msgid "Export"
+msgstr "Dışa aktar"
 
 msgid "Failed to read packages list, file: "
 msgstr "Paket listesi okunamadı, dosya: "
@@ -193,14 +256,29 @@ msgstr "Paket listesi okunamadı, dosya: "
 msgid "Failed to read repositories list, file: "
 msgstr "Depo listesi okunamadı, dosya: "
 
-msgid "Flatpak applications to install:"
-msgstr "Kurulacak Flatpak uygulamaları:"
+msgid "Finish >"
+msgstr "Bitir >"
+
+msgid "Flatpak applications:"
+msgstr "Flatpak uygulamaları:"
 
 msgid "Flatpak plugin completed, Ok"
 msgstr "Flatpak eklentisi tamamlandı, Tamam"
 
-msgid "Get snapshot profile"
-msgstr "Anlık görüntü profili al"
+msgid "For experts only. Ultimately minimal desktop, you will be free to set anything up by yourself."
+msgstr "Yalnızca uzmanlar için. Son derece minimal masaüstü, her şeyi kendiniz ayarlayabilirsiniz."
+
+msgid "Full featured Desktop with Web Browser, Office Suite and recommended applications set."
+msgstr "Web tarayıcısı, ofis paketi ve önerilen uygulamalar setiyle tam donanımlı masaüstü."
+
+msgid "Get a local copy of this online profile"
+msgstr "Bu çevrimiçi profilin yerel bir kopyasını al"
+
+msgid "Get a snapshot of this computer?"
+msgstr "Bu bilgisayarın anlık görüntüsü alınsın mı?"
+
+msgid "Get snapshot"
+msgstr "Anlık görüntü al"
 
 msgid "Help"
 msgstr "Yardım"
@@ -208,14 +286,20 @@ msgstr "Yardım"
 msgid "If you are not sure, just press <b>[ KDE Plasma ]</b> button to select the recommended option."
 msgstr "Emin değilseniz önerilen seçeneği belirlemek için <b>[ KDE Plasma ]</b> düğmesine basmanız yeterlidir."
 
-msgid "If you continue, the selected new profile replaces the previous one and system will be configured accordingly."
-msgstr "Devam ederseniz seçilen yeni profil öncekinin yerini alır ve sistem buna göre yapılandırılır."
+msgid "Import"
+msgstr "İçe aktar"
 
 msgid "Import a profile"
 msgstr "Profil içe aktar"
 
-msgid "Import local profile"
-msgstr "Yerel profili içe aktar"
+msgid "Import from file"
+msgstr "Dosyadan içe aktar"
+
+msgid "Import it only if you trust where it came from."
+msgstr "Yalnızca kaynağına güveniyorsanız içe aktarın."
+
+msgid "Import shared"
+msgstr "Paylaşılanı içe aktar"
 
 msgid "Import shared profile"
 msgstr "Paylaşılan profili içe aktar"
@@ -223,8 +307,35 @@ msgstr "Paylaşılan profili içe aktar"
 msgid "Initializing environment ..."
 msgstr "Ortam hazırlanıyor ..."
 
+msgid "Install"
+msgstr "Kur"
+
+msgid "Install profile"
+msgstr "Profili kur"
+
 msgid "Installation process has requested to logoff this session. Do you want re-login just now ?"
 msgstr "Kurulum süreci bu oturumun kapatılmasını istedi. Şimdi yeniden oturum açmak istiyor musunuz?"
+
+msgid "Installing it on this computer:"
+msgstr "Bu bilgisayara kurulumu:"
+
+msgid "Installing this profile on this computer:"
+msgstr "Bu profil bu bilgisayara kuruluyor:"
+
+msgid "It installs packages only - it contains no commands, no settings and no additional repositories."
+msgstr "Yalnızca paket kurar - komut, ayar veya ek depo içermez."
+
+msgid "It is kept in your q4os.org account:"
+msgstr "q4os.org hesabınızda saklanır:"
+
+msgid "It replaces the previous profile."
+msgstr "Önceki profilin yerini alır."
+
+msgid "It replaces the previous profile:"
+msgstr "Şu önceki profilin yerini alır:"
+
+msgid "It:"
+msgstr "Bu profil:"
 
 msgid "KDE Plasma"
 msgstr "KDE Plasma"
@@ -241,8 +352,26 @@ msgstr "Apt eklentisi başlatılıyor ..."
 msgid "Launching Flatpak plugin ..."
 msgstr "Flatpak eklentisi başlatılıyor ..."
 
+msgid "List all dependencies"
+msgstr "Tüm bağımlılıkları listele"
+
+msgid "List the online profiles saved in your q4os.org account"
+msgstr "q4os.org hesabınızda kayıtlı çevrimiçi profilleri listele"
+
+msgid "Manage online profiles"
+msgstr "Çevrimiçi profilleri yönet"
+
+msgid "Modify the selected profile"
+msgstr "Seçili profili değiştir"
+
+msgid "Next"
+msgstr "İleri"
+
 msgid "Next >"
 msgstr "İleri >"
+
+msgid "No Internet connection, the profile cannot be installed."
+msgstr "İnternet bağlantısı yok, profil kurulamıyor."
 
 msgid "No configuration found."
 msgstr "Yapılandırma bulunamadı."
@@ -253,20 +382,44 @@ msgstr "Profil seçilmedi. Lütfen bir profil seçin."
 msgid "None selected"
 msgstr "Hiçbiri seçilmedi"
 
+msgid "Not authenticated, the profile has not been imported."
+msgstr "Kimlik doğrulanmadı, profil içe aktarılmadı."
+
+msgid "Not authenticated, the profile has not been used."
+msgstr "Kimlik doğrulanmadı, profil kullanılmadı."
+
 msgid "Not implemented yet."
 msgstr "Henüz uygulanmadı."
 
 msgid "Note "
 msgstr "Not "
 
+msgid "Nothing to install or remove: this computer already has what the profile asks for."
+msgstr "Kurulacak veya kaldırılacak bir şey yok: bu bilgisayarda profilin istediği her şey zaten var."
+
 msgid "Ok"
 msgstr "Tamam"
+
+msgid "Online"
+msgstr "Çevrimiçi"
+
+msgid "Online profiles cannot be edited here."
+msgstr "Çevrimiçi profiller burada düzenlenemez."
+
+msgid "Only profiles you made yourself can be edited."
+msgstr "Yalnızca kendi oluşturduğunuz profiller düzenlenebilir."
+
+msgid "Open your q4os.org account page in the web browser"
+msgstr "q4os.org hesap sayfanızı web tarayıcısında aç"
 
 msgid "Options"
 msgstr "Seçenekler"
 
-msgid "Please enter shared profile code, or Internet address:"
-msgstr "Lütfen paylaşılan profil kodunu veya İnternet adresini girin:"
+msgid "Please connect to the Internet and try again."
+msgstr "Lütfen İnternet'e bağlanıp tekrar deneyin."
+
+msgid "Please enter restore code, or Internet address:"
+msgstr "Lütfen geri yükleme kodunu veya İnternet adresini girin:"
 
 msgid "Please re-login active session as soon as possible."
 msgstr "Lütfen en kısa sürede etkin oturuma yeniden giriş yapın."
@@ -286,8 +439,8 @@ msgstr "Lütfen varsayılan masaüstü ortamını seçin."
 msgid "Please select default desktop environment. The lightweight and efficient Trinity desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced KDE Plasma desktop environment."
 msgstr "Lütfen varsayılan masaüstü ortamını seçin. Şu anda hafif ve verimli Trinity masaüstü kurulu ve varsayılan olarak önceden yapılandırılmış durumda. Bununla birlikte Q4OS kurucusu, bilgisayarınızın daha gelişmiş KDE Plasma masaüstü ortamını çalıştırabilecek kadar güçlü olduğunu algıladı."
 
-msgid "Previous profile:"
-msgstr "Önceki profil:"
+msgid "Profile applied, but some flatpak applications were not installed or removed. You need to check the Internet connection and install the profile again."
+msgstr "Profil uygulandı, ancak bazı Flatpak uygulamaları kurulmadı veya kaldırılmadı. İnternet bağlantısını denetlemeniz ve profili yeniden kurmanız gerekiyor."
 
 msgid "Profile applied, installation successful."
 msgstr "Profil uygulandı, kurulum başarılı."
@@ -298,11 +451,14 @@ msgstr "Profil açıklaması"
 msgid "Profile export"
 msgstr "Profil dışa aktarma"
 
+msgid "Profile has been deleted."
+msgstr "Profil silindi."
+
+msgid "Profile has been downloaded."
+msgstr "Profil indirildi."
+
 msgid "Profile has been imported."
 msgstr "Profil içe aktarıldı."
-
-msgid "Profile has been removed."
-msgstr "Profil kaldırıldı."
 
 msgid "Profile info"
 msgstr "Profil bilgisi"
@@ -310,20 +466,38 @@ msgstr "Profil bilgisi"
 msgid "Profile name:"
 msgstr "Profil adı:"
 
-msgid "QSI applications to install:"
-msgstr "Kurulacak QSI uygulamaları:"
+msgid "Profile script failed, continuing anyway: "
+msgstr "Profil betiği başarısız oldu, yine de devam ediliyor: "
+
+msgid "Profile scripts never run as root, skipped: "
+msgstr "Profil betikleri asla root olarak çalışmaz, atlandı: "
+
+msgid "Profile settings completed."
+msgstr "Profil ayarları tamamlandı."
+
+msgid "QSI applications:"
+msgstr "QSI uygulamaları:"
+
+msgid "Recommended for regular users. Full featured Desktop with Web Browser, Office Suite and recommended applications set. Installation could take a while."
+msgstr "Sıradan kullanıcılar için önerilir. Web tarayıcısı, ofis paketi ve önerilen uygulamalar setiyle tam donanımlı masaüstü. Kurulum biraz zaman alabilir."
 
 msgid "Remote profile not found."
 msgstr "Uzak profil bulunamadı."
 
-msgid "Remove profile"
-msgstr "Profili kaldır"
-
-msgid "Remove superfluous packages"
-msgstr "Gereksiz paketleri kaldır"
+msgid "Remove packages left over from the previous profile"
+msgstr "Önceki profilden kalan paketleri kaldır"
 
 msgid "Root permissions needed, exiting ..."
 msgstr "Root izinleri gerekli, çıkılıyor ..."
+
+msgid "Running profile script: "
+msgstr "Profil betiği çalıştırılıyor: "
+
+msgid "Save the selected profile to a local file"
+msgstr "Seçili profili yerel bir dosyaya kaydet"
+
+msgid "Save the software of this computer as a new local profile"
+msgstr "Bu bilgisayarın yazılımlarını yeni bir yerel profil olarak kaydet"
 
 msgid "Select a profile from the list please."
 msgstr "Lütfen listeden bir profil seçin."
@@ -331,20 +505,95 @@ msgstr "Lütfen listeden bir profil seçin."
 msgid "Selected profile has been saved to file:"
 msgstr "Seçili profil şu dosyaya kaydedildi:"
 
+msgid "Settings to apply:"
+msgstr "Uygulanacak ayarlar:"
+
+msgid "Show what the selected profile contains"
+msgstr "Seçili profilin içeriğini göster"
+
+msgid "Sign in"
+msgstr "Oturum aç"
+
+msgid "Sign out"
+msgstr "Oturumu kapat"
+
+msgid "Signing out removes the account's profiles from this computer, they stay saved online."
+msgstr "Oturumu kapatmak hesabın profillerini bu bilgisayardan kaldırır, çevrimiçi olarak kayıtlı kalırlar."
+
 msgid "Software profile:"
 msgstr "Yazılım profili:"
+
+msgid "Source:"
+msgstr "Kaynak:"
+
+msgid "Special profile for live media."
+msgstr "Canlı ortamlar için özel profil."
+
+msgid "Starting configuration for users who want to install desktop applications of their choice. Lightweight slim desktop with common utilities, system tools and libraries."
+msgstr "Masaüstü uygulamalarını kendi seçimine göre kurmak isteyen kullanıcılar için başlangıç yapılandırması. Yaygın yardımcı programlar, sistem araçları ve kütüphanelerle hafif ve sade masaüstü."
 
 msgid "Starting profile installation ... "
 msgstr "Profil kurulumu başlatılıyor ... "
 
-msgid "System profiles cannot be removed."
-msgstr "Sistem profilleri kaldırılamaz."
+msgid "Stop listing the profiles saved in your q4os.org account"
+msgstr "q4os.org hesabınızda kayıtlı profilleri listelemeyi durdur"
+
+msgid "System profiles cannot be deleted."
+msgstr "Sistem profilleri silinemez."
+
+msgid "That is not a valid restore code or Internet address."
+msgstr "Bu geçerli bir geri yükleme kodu veya İnternet adresi değil."
+
+msgid "The Basic Q4OS Desktop with common utilities, system tools and libraries."
+msgstr "Yaygın yardımcı programlar, sistem araçları ve kütüphanelerle temel Q4OS masaüstü."
+
+msgid "The description cannot be empty."
+msgstr "Açıklama boş olamaz."
 
 msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced <b>KDE Plasma</b> desktop environment."
 msgstr "Şu anda hafif ve verimli <b>Trinity</b> masaüstü kurulu ve varsayılan olarak önceden yapılandırılmış durumda. Bununla birlikte Q4OS kurucusu, bilgisayarınızın daha gelişmiş <b>KDE Plasma</b> masaüstü ortamını çalıştırabilecek kadar güçlü olduğunu algıladı."
 
+msgid "The list of installed software packages, the software repositories and the profile settings are added to your list of profiles. Install it later to restore this state, here or on another computer after exporting it."
+msgstr "Kurulu yazılım paketlerinin listesi, yazılım depoları ve profil ayarları profil listenize eklenir. Bu durumu geri yüklemek için daha sonra kurun, burada ya da dışa aktardıktan sonra başka bir bilgisayarda."
+
+msgid "The online profile could not be downloaded."
+msgstr "Çevrimiçi profil indirilemedi."
+
+msgid "The online profiles at q4os.org reported a problem:"
+msgstr "q4os.org'daki çevrimiçi profiller bir sorun bildirdi:"
+
+msgid "The package system could not work it out completely, the installation may differ."
+msgstr "Paket sistemi bunu tamamen hesaplayamadı, kurulum farklı olabilir."
+
+msgid "The profile has been saved in your q4os.org account:"
+msgstr "Profil q4os.org hesabınıza kaydedildi:"
+
+msgid "The profile is sent to q4os.org as it is: its software packages, repositories, settings and commands."
+msgstr "Profil q4os.org'a olduğu gibi gönderilir: yazılım paketleri, depoları, ayarları ve komutları."
+
+msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
+msgstr "q4os.org hesap aracı kurulu değil. q4os-account-trinity veya q4os-account5 paketini kurmanız gerekiyor."
+
+msgid "The restore point could not be made, the state before installing cannot be restored."
+msgstr "Geri yükleme noktası oluşturulamadı, kurulumdan önceki durum geri yüklenemeyecek."
+
+msgid "The state before installing:"
+msgstr "Kurulumdan önceki durum:"
+
+msgid "This computer is signed in to q4os.org as:"
+msgstr "Bu bilgisayar q4os.org'a şu kullanıcı olarak bağlı:"
+
+msgid "This is not available while the system is being installed. You can use it later in the Desktop Profiler."
+msgstr "Bu, sistem kurulurken kullanılamaz. Daha sonra Desktop Profiler'da kullanabilirsiniz."
+
+msgid "This profile does more than install packages. Applying it will:"
+msgstr "Bu profil paket kurmaktan fazlasını yapar. Uygulandığında:"
+
 msgid "This profile has been already imported."
 msgstr "Bu profil zaten içe aktarılmış."
+
+msgid "To restore it on any computer, sign in there: it appears in the list of profiles."
+msgstr "Herhangi bir bilgisayarda geri yüklemek için orada oturum açın: profil listesinde görünür."
 
 msgid "Trinity"
 msgstr "Trinity"
@@ -352,8 +601,32 @@ msgstr "Trinity"
 msgid "Trinity >"
 msgstr "Trinity >"
 
-msgid "Uncheck to preserve currently installed packages."
-msgstr "Şu anda kurulu paketleri korumak için işareti kaldırın."
+msgid "Ultimately minimal desktop, you will be free to set anything up by yourself."
+msgstr "Son derece minimal masaüstü, her şeyi kendiniz ayarlayabilirsiniz."
+
+msgid "Uncheck to preserve all currently installed packages."
+msgstr "Kurulu tüm paketleri korumak için işareti kaldırın."
+
+msgid "Unverified source"
+msgstr "Doğrulanmamış kaynak"
+
+msgid "Upload"
+msgstr "Yükle"
+
+msgid "Upload online"
+msgstr "Çevrimiçi yükle"
+
+msgid "Upload the selected profile to your q4os.org account and make it online"
+msgstr "Seçili profili q4os.org hesabınıza yükle ve çevrimiçi yap"
+
+msgid "Upload the selected profile to your q4os.org account?"
+msgstr "Seçili profil q4os.org hesabınıza yüklensin mi?"
+
+msgid "Use it only if you trust where it came from."
+msgstr "Yalnızca kaynağına güveniyorsanız kullanın."
+
+msgid "Without signing in, the restore code works too - for anyone who has it:"
+msgstr "Oturum açmadan da geri yükleme kodu çalışır - ona sahip olan herkes için:"
 
 msgid "Writing log info ..."
 msgstr "Günlük bilgileri yazılıyor ..."
@@ -364,11 +637,11 @@ msgstr "Profil durumu yazılıyor ..."
 msgid "Yes, I really want to install additional DE"
 msgstr "Evet, gerçekten ek bir DE kurmak istiyorum"
 
-msgid "Yes, still apply"
-msgstr "Evet, yine de uygula"
-
 msgid "You are about to cancel desktop profiler without installing a profile. Are you sure ?"
 msgstr "Bir profil kurmadan Desktop Profiler'dan çıkmak üzeresiniz. Emin misiniz?"
+
+msgid "You are about to import a profile downloaded from the Internet:"
+msgstr "İnternetten indirilmiş bir profili içe aktarmak üzeresiniz:"
 
 msgid "You are calling for an alternative desktop installation, but it's not compatible with the profile selected. Please select another profile or desktop."
 msgstr "Alternatif bir masaüstü kurulumu istiyorsunuz ancak bu, seçili profille uyumlu değil. Lütfen başka bir profil ya da masaüstü seçin."
@@ -376,35 +649,104 @@ msgstr "Alternatif bir masaüstü kurulumu istiyorsunuz ancak bu, seçili profil
 msgid "You can now edit the file to your preferences."
 msgstr "Artık dosyayı tercihlerinize göre düzenleyebilirsiniz."
 
+msgid "You need a web browser to open the account page. Please install one and try again."
+msgstr "Hesap sayfasını açmak için bir web tarayıcısı gerekiyor. Lütfen bir tane kurup yeniden deneyin."
+
+msgid "add these software repositories:"
+msgstr "şu yazılım depolarını ekler:"
+
+msgid "adds %1 new software repositories"
+msgstr "%1 yeni yazılım deposu ekler"
+
+msgid "adds 1 new software repository"
+msgstr "1 yeni yazılım deposu ekler"
+
+msgid "and %1 dependencies"
+msgstr "ve %1 bağımlılık"
+
+msgid "and 1 dependency"
+msgstr "ve 1 bağımlılık"
+
+msgid "change these settings:"
+msgstr "şu ayarları değiştirir:"
+
+msgid "changes %1 settings"
+msgstr "%1 ayarı değiştirir"
+
+msgid "changes 1 setting"
+msgstr "1 ayarı değiştirir"
+
+msgid "installs %1 flatpak applications"
+msgstr "%1 Flatpak uygulaması kurar"
+
+msgid "installs %1 new packages"
+msgstr "%1 yeni paket kurar"
+
+msgid "installs %1 new packages with their dependencies"
+msgstr "%1 yeni paketi bağımlılıklarıyla kurar"
+
+msgid "installs %1 packages from the software repositories it adds, with what they need"
+msgstr "eklediği yazılım depolarından %1 paketi, ihtiyaç duyduklarıyla birlikte kurar"
+
+msgid "installs 1 flatpak application"
+msgstr "1 Flatpak uygulaması kurar"
+
+msgid "installs 1 new package"
+msgstr "1 yeni paket kurar"
+
+msgid "installs 1 new package with its dependencies"
+msgstr "1 yeni paketi bağımlılıklarıyla kurar"
+
+msgid "installs 1 package from the software repositories it adds, with what it needs"
+msgstr "eklediği yazılım depolarından 1 paketi, ihtiyaç duyduklarıyla birlikte kurar"
+
+msgid "removes %1 flatpak applications"
+msgstr "%1 Flatpak uygulamasını kaldırır"
+
+msgid "removes %1 packages left over from the previous profile"
+msgstr "önceki profilden kalan %1 paketi kaldırır"
+
+msgid "removes 1 flatpak application"
+msgstr "1 Flatpak uygulamasını kaldırır"
+
+msgid "removes 1 package left over from the previous profile"
+msgstr "önceki profilden kalan 1 paketi kaldırır"
+
+msgid "removes the packages installed outside the profiler too"
+msgstr "profil aracı dışında kurulan paketleri de kaldırır"
+
+msgid "run this command after the installation:"
+msgstr "kurulumdan sonra şu komutu çalıştırır:"
+
+msgid "run this command before the installation:"
+msgstr "kurulumdan önce şu komutu çalıştırır:"
+
+msgid "runs %1 application installers"
+msgstr "%1 uygulama yükleyicisi çalıştırır"
+
+msgid "runs %1 commands"
+msgstr "%1 komut çalıştırır"
+
+msgid "runs 1 application installer"
+msgstr "1 uygulama yükleyicisi çalıştırır"
+
+msgid "runs 1 command"
+msgstr "1 komut çalıştırır"
+
+msgid "signed in"
+msgstr "oturum açık"
+
+msgid "skips %1 packages not available for this system"
+msgstr "bu sistem için mevcut olmayan %1 paketi atlar"
+
+msgid "skips 1 package not available for this system"
+msgstr "bu sistem için mevcut olmayan 1 paketi atlar"
+
 msgid "some installed applications and packages may be removed as they are not part of the new profile."
 msgstr "kurulu bazı uygulama ve paketler, yeni profilin parçası olmadıkları için kaldırılabilir."
 
-msgid "Do you really want to remove the selected profile ?"
-msgstr "Seçili profili gerçekten kaldırmak istiyor musunuz?"
+msgid "upgrades the system (%1 packages)"
+msgstr "sistemi yükseltir (%1 paket)"
 
-msgid "No Internet connection, the profile cannot be installed."
-msgstr "İnternet bağlantısı yok, profil kurulamıyor."
-
-msgid "Please connect to the Internet and try again."
-msgstr "Lütfen İnternet'e bağlanıp tekrar deneyin."
-
-msgid "Full featured Desktop with Web Browser, Office Suite and recommended applications set."
-msgstr "Web tarayıcısı, ofis paketi ve önerilen uygulamalar setiyle tam donanımlı masaüstü."
-
-msgid "Recommended for regular users. Full featured Desktop with Web Browser, Office Suite and recommended applications set. Installation could take a while."
-msgstr "Sıradan kullanıcılar için önerilir. Web tarayıcısı, ofis paketi ve önerilen uygulamalar setiyle tam donanımlı masaüstü. Kurulum biraz zaman alabilir."
-
-msgid "The Basic Q4OS Desktop with common utilities, system tools and libraries."
-msgstr "Yaygın yardımcı programlar, sistem araçları ve kütüphanelerle temel Q4OS masaüstü."
-
-msgid "Starting configuration for users who want to install desktop applications of their choice. Lightweight slim desktop with common utilities, system tools and libraries."
-msgstr "Masaüstü uygulamalarını kendi seçimine göre kurmak isteyen kullanıcılar için başlangıç yapılandırması. Yaygın yardımcı programlar, sistem araçları ve kütüphanelerle hafif ve sade masaüstü."
-
-msgid "Ultimately minimal desktop, you will be free to set anything up by yourself."
-msgstr "Son derece minimal masaüstü, her şeyi kendiniz ayarlayabilirsiniz."
-
-msgid "For experts only. Ultimately minimal desktop, you will be free to set anything up by yourself."
-msgstr "Yalnızca uzmanlar için. Son derece minimal masaüstü, her şeyi kendiniz ayarlayabilirsiniz."
-
-msgid "Special profile for live media."
-msgstr "Canlı ortamlar için özel profil."
+msgid "upgrades the system (1 package)"
+msgstr "sistemi yükseltir (1 paket)"

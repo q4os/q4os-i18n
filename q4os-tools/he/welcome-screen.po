@@ -268,3 +268,15 @@ msgstr "textLabel1"
 
 msgid "<p>No web browser is installed yet.</p><p>Please install one first, for example with Install Applications.</p>"
 msgstr "<p>עדיין לא מותקן דפדפן אינטרנט.</p><p>נא להתקין דפדפן תחילה, למשל באמצעות „התקנת אפליקציה”.</p>"
+
+msgid "Sign in"
+msgstr "התחבר"
+
+msgid "Sign out"
+msgstr "התנתק"
+
+msgid "signed in"
+msgstr "מחובר"
+
+msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
+msgstr "הכלי לחשבון q4os.org אינו מותקן. יש להתקין את החבילה q4os-account-trinity או q4os-account5."

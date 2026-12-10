@@ -83,6 +83,9 @@ find . -name q4os-base.mo -execdir rm '{}' \;
 #never shipped from here; its .po sources are mirrored in q4os-tools/ for the
 #volunteers only.
 find . -name wificonnect.mo -execdir rm '{}' \;
+#remove q4os-account files - the catalog is q4os-account-common's (a151, 2026-12-10), it was
+#never shipped from here; its .po sources are mirrored in q4os-tools/ for the volunteers only.
+find . -name q4os-account.mo -execdir rm '{}' \;
 
 #remove untranslated files - 1
 cd $BUILDDIR1/

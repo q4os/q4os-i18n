@@ -1,0 +1,83 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Q4OS Account package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Q4OS Account\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-09 11:52+0000\n"
+"PO-Revision-Date: 2026-12-09 13:01+0100\n"
+"Last-Translator: Q4OS Team <devteam@q4os.org>\n"
+"Language-Team: Q4OS uk <devteam@q4os.org>\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Account page"
+msgstr "Сторінка облікового запису"
+
+msgid "Cancel"
+msgstr "Скасувати"
+
+msgid "Close"
+msgstr "Закрити"
+
+msgid "Close once signed in"
+msgstr "Закрити після входу"
+
+msgid "Close once signed out"
+msgstr "Закрити після виходу"
+
+msgid "Contacting q4os.org ..."
+msgstr "З'єднання з q4os.org ..."
+
+msgid "Enter your forum name and password."
+msgstr "Введіть своє ім'я на форумі та пароль."
+
+msgid "Forgot your password?"
+msgstr "Забули пароль?"
+
+msgid "Forum name:"
+msgstr "Ім'я на форумі:"
+
+msgid "No account yet?"
+msgstr "Ще немає облікового запису?"
+
+msgid "Password:"
+msgstr "Пароль:"
+
+msgid "Please log in once on the q4os.org forum with your web browser, then sign in here again."
+msgstr "Будь ласка, один раз увійдіть на форум q4os.org у веб-браузері, а потім увійдіть тут знову."
+
+msgid "Register on the forum"
+msgstr "Зареєструватися на форумі"
+
+msgid "Sign in"
+msgstr "Увійти"
+
+msgid "Sign in with your q4os.org forum account to keep your desktop profiles online and restore them on any computer."
+msgstr "Увійдіть з обліковим записом форуму q4os.org, щоб зберігати профілі стільниці онлайн і відновлювати їх на будь-якому комп'ютері."
+
+msgid "Sign out"
+msgstr "Вийти"
+
+msgid "This computer is signed in to q4os.org as:"
+msgstr "Цей комп'ютер увійшов до q4os.org як:"
+
+msgid "Too many attempts, please try again in an hour."
+msgstr "Забагато спроб, спробуйте ще раз за годину."
+
+msgid "Wrong forum name or password."
+msgstr "Неправильне ім'я на форумі або пароль."
+
+msgid "You need a web browser to open this page. Please install one and try again."
+msgstr "Щоб відкрити цю сторінку, потрібен веб-браузер. Встановіть його і спробуйте ще раз."
+
+msgid "q4os.org account"
+msgstr "Обліковий запис q4os.org"
+
+msgid "q4os.org could not be reached. Check the internet connection."
+msgstr "Не вдається з'єднатися з q4os.org. Перевірте з'єднання з Інтернетом."

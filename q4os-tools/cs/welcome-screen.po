@@ -264,3 +264,15 @@ msgstr "textLabel1"
 
 msgid "<p>No web browser is installed yet.</p><p>Please install one first, for example with Install Applications.</p>"
 msgstr "<p>Zatím není nainstalován žádný webový prohlížeč.</p><p>Nejprve jej prosím nainstalujte, například pomocí „Instalovat aplikace“.</p>"
+
+msgid "Sign in"
+msgstr "Přihlásit se"
+
+msgid "Sign out"
+msgstr "Odhlásit se"
+
+msgid "signed in"
+msgstr "přihlášeno"
+
+msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
+msgstr "Nástroj pro účet q4os.org není nainstalován. Je potřeba nainstalovat balíček q4os-account-trinity nebo q4os-account5."

@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Q4OS Desktop Profiler\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-21 10:49+0100\n"
-"PO-Revision-Date: 2026-09-24 23:28+0200\n"
+"POT-Creation-Date: 2026-12-09 11:52+0000\n"
+"PO-Revision-Date: 2026-12-09 13:01+0100\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Q4OS id <devteam@q4os.org>\n"
 "Language: id\n"
@@ -22,11 +22,14 @@ msgstr "  Pasang >"
 msgid "* select please *"
 msgstr "* silakan pilih *"
 
-msgid "--- General ---"
-msgstr "--- Umum ---"
+msgid "--- Local ---"
+msgstr "--- Lokal ---"
 
 msgid "--- Miscellaneous ---"
 msgstr "--- Lain-lain ---"
+
+msgid "--- Online ---"
+msgstr "--- Daring ---"
 
 msgid "--- Selected profile ---"
 msgstr "--- Profil terpilih ---"
@@ -97,20 +100,35 @@ msgstr "<p>Peringatan: Membatalkan pemasangan pada tahap ini dapat mengakibatkan
 msgid ">"
 msgstr ">"
 
-msgid "A profile has been already applied for this system."
-msgstr "Sebuah profil sudah diterapkan pada sistem ini."
+msgid "A snapshot of this computer has been added to the list of profiles:"
+msgstr "Snapshot komputer ini telah ditambahkan ke daftar profil:"
+
+msgid "Add profile from a local file"
+msgstr "Tambah profil dari berkas lokal"
+
+msgid "Add profile via restore code or web address"
+msgstr "Tambah profil melalui kode pemulihan atau alamat web"
+
+msgid "Additional desktops to install:"
+msgstr "Desktop tambahan yang akan dipasang:"
 
 msgid "Additional repositories:"
 msgstr "Repositori tambahan:"
 
+msgid "All the details, the dependencies included: right click > Profile info."
+msgstr "Semua rincian, termasuk dependensi: klik kanan > Info profil."
+
+msgid "Also remove packages installed outside the profiler"
+msgstr "Hapus juga paket yang dipasang di luar profiler"
+
 msgid "Another instance of Desktop Profiler is running, leaving ..."
 msgstr "Desktop Profiler sudah berjalan di jendela lain, keluar ..."
 
-msgid "Apply profile"
-msgstr "Terapkan profil"
-
 msgid "Applying a profile within the live systems isn't supported."
 msgstr "Menerapkan profil di dalam sistem live tidak didukung."
+
+msgid "Applying profile settings ..."
+msgstr "Menerapkan pengaturan profil ..."
 
 msgid "Apt configured, no additional action needed."
 msgstr "Apt sudah dikonfigurasi, tidak ada tindakan tambahan yang diperlukan."
@@ -118,8 +136,11 @@ msgstr "Apt sudah dikonfigurasi, tidak ada tindakan tambahan yang diperlukan."
 msgid "Apt plugin completed, Ok"
 msgstr "Plugin Apt selesai, OK"
 
-msgid "Are you really sure to overwrite the previous profile ?"
-msgstr "Apakah Anda benar-benar yakin ingin menimpa profil sebelumnya?"
+msgid "Authentication is required to import a desktop profile from the Internet."
+msgstr "Otentikasi diperlukan untuk mengimpor profil desktop dari Internet."
+
+msgid "Authentication is required to use a desktop profile from a third-party source."
+msgstr "Otentikasi diperlukan untuk menggunakan profil desktop dari sumber pihak ketiga."
 
 msgid "Cancel"
 msgstr "Batal"
@@ -130,8 +151,11 @@ msgstr "Batalkan pemasangan"
 msgid "Cancel menu"
 msgstr "Tutup menu"
 
-msgid "Choose a new filename to export current status to"
-msgstr "Pilih nama berkas baru untuk mengekspor status saat ini"
+msgid "Check to remove every package the selected profile doesn't contain, including software you have installed yourself."
+msgstr "Centang untuk menghapus setiap paket yang tidak ada di profil terpilih, termasuk perangkat lunak yang Anda pasang sendiri."
+
+msgid "Checking ..."
+msgstr "Memeriksa ..."
 
 msgid "Choose a new filename to save the profile to"
 msgstr "Pilih nama berkas baru untuk menyimpan profil"
@@ -148,14 +172,29 @@ msgstr "Pilih lingkungan desktop"
 msgid "Click to select profile"
 msgstr "Klik untuk memilih profil"
 
+msgid "Close"
+msgstr "Tutup"
+
+msgid "Command to run after the installation:"
+msgstr "Perintah yang dijalankan setelah pemasangan:"
+
+msgid "Command to run before the installation:"
+msgstr "Perintah yang dijalankan sebelum pemasangan:"
+
 msgid "Configuration file:"
 msgstr "Berkas konfigurasi:"
 
-msgid "Current desktop status has been saved to profile:"
-msgstr "Status desktop saat ini telah disimpan ke profil:"
+msgid "DEB packages:"
+msgstr "Paket DEB:"
 
-msgid "DEB packages to install:"
-msgstr "Paket DEB yang akan dipasang:"
+msgid "Delete"
+msgstr "Hapus"
+
+msgid "Delete the selected profile"
+msgstr "Hapus profil yang dipilih"
+
+msgid "Description:"
+msgstr "Deskripsi:"
 
 msgid "Desktop Profiler"
 msgstr "Desktop Profiler"
@@ -175,8 +214,32 @@ msgstr "Lingkungan desktop:"
 msgid "Desktop profiler - select default desktop environment"
 msgstr "Desktop Profiler - pilih lingkungan desktop bawaan"
 
+msgid "Detailed description:"
+msgstr "Deskripsi rinci:"
+
+msgid "Details"
+msgstr "Rincian"
+
+msgid "Do you really want to delete the selected profile ?"
+msgstr "Apakah Anda yakin ingin menghapus profil yang dipilih?"
+
+msgid "Do you really want to delete the selected profile from your q4os.org account ? Its restore code stops working too."
+msgstr "Apakah Anda yakin ingin menghapus profil yang dipilih dari akun q4os.org Anda? Kode pemulihannya juga tidak akan berfungsi lagi."
+
 msgid "Do you want to continue ?"
 msgstr "Apakah Anda ingin melanjutkan?"
+
+msgid "Do you want to import it ?"
+msgstr "Apakah Anda ingin mengimpornya ?"
+
+msgid "Download here"
+msgstr "Unduh ke sini"
+
+msgid "Edit"
+msgstr "Sunting"
+
+msgid "Edit profile"
+msgstr "Sunting profil"
 
 msgid "Error: profile not found, file: "
 msgstr "Kesalahan: profil tidak ditemukan, berkas: "
@@ -184,8 +247,8 @@ msgstr "Kesalahan: profil tidak ditemukan, berkas: "
 msgid "Exit code: "
 msgstr "Kode keluar: "
 
-msgid "Export profile"
-msgstr "Ekspor profil"
+msgid "Export"
+msgstr "Ekspor"
 
 msgid "Failed to read packages list, file: "
 msgstr "Gagal membaca daftar paket, berkas: "
@@ -193,14 +256,29 @@ msgstr "Gagal membaca daftar paket, berkas: "
 msgid "Failed to read repositories list, file: "
 msgstr "Gagal membaca daftar repositori, berkas: "
 
-msgid "Flatpak applications to install:"
-msgstr "Aplikasi Flatpak yang akan dipasang:"
+msgid "Finish >"
+msgstr "Selesai >"
+
+msgid "Flatpak applications:"
+msgstr "Aplikasi Flatpak:"
 
 msgid "Flatpak plugin completed, Ok"
 msgstr "Plugin Flatpak selesai, OK"
 
-msgid "Get snapshot profile"
-msgstr "Buat profil dari keadaan sistem saat ini"
+msgid "For experts only. Ultimately minimal desktop, you will be free to set anything up by yourself."
+msgstr "Hanya untuk ahli. Desktop yang benar-benar minimal, Anda bebas mengatur semuanya sendiri."
+
+msgid "Full featured Desktop with Web Browser, Office Suite and recommended applications set."
+msgstr "Desktop lengkap dengan peramban web, paket perkantoran, dan kumpulan aplikasi yang direkomendasikan."
+
+msgid "Get a local copy of this online profile"
+msgstr "Dapatkan salinan lokal dari profil daring ini"
+
+msgid "Get a snapshot of this computer?"
+msgstr "Buat snapshot komputer ini?"
+
+msgid "Get snapshot"
+msgstr "Buat snapshot"
 
 msgid "Help"
 msgstr "Bantuan"
@@ -208,14 +286,20 @@ msgstr "Bantuan"
 msgid "If you are not sure, just press <b>[ KDE Plasma ]</b> button to select the recommended option."
 msgstr "Jika Anda tidak yakin, cukup tekan tombol <b>[ KDE Plasma ]</b> untuk memilih opsi yang disarankan."
 
-msgid "If you continue, the selected new profile replaces the previous one and system will be configured accordingly."
-msgstr "Jika Anda melanjutkan, profil baru yang dipilih akan menggantikan profil sebelumnya dan sistem akan dikonfigurasi sesuai dengannya."
+msgid "Import"
+msgstr "Impor"
 
 msgid "Import a profile"
 msgstr "Impor profil"
 
-msgid "Import local profile"
-msgstr "Impor profil lokal"
+msgid "Import from file"
+msgstr "Impor dari berkas"
+
+msgid "Import it only if you trust where it came from."
+msgstr "Impor hanya jika Anda memercayai sumbernya."
+
+msgid "Import shared"
+msgstr "Impor bersama"
 
 msgid "Import shared profile"
 msgstr "Impor profil bersama"
@@ -223,8 +307,35 @@ msgstr "Impor profil bersama"
 msgid "Initializing environment ..."
 msgstr "Menyiapkan lingkungan ..."
 
+msgid "Install"
+msgstr "Pasang"
+
+msgid "Install profile"
+msgstr "Pasang profil"
+
 msgid "Installation process has requested to logoff this session. Do you want re-login just now ?"
 msgstr "Proses pemasangan meminta untuk keluar dari sesi ini. Apakah Anda ingin masuk kembali sekarang?"
+
+msgid "Installing it on this computer:"
+msgstr "Memasangnya di komputer ini:"
+
+msgid "Installing this profile on this computer:"
+msgstr "Memasang profil ini di komputer ini:"
+
+msgid "It installs packages only - it contains no commands, no settings and no additional repositories."
+msgstr "Profil ini hanya memasang paket - tidak berisi perintah, pengaturan, maupun repositori tambahan."
+
+msgid "It is kept in your q4os.org account:"
+msgstr "Profil disimpan di akun q4os.org Anda:"
+
+msgid "It replaces the previous profile."
+msgstr "Profil ini menggantikan profil sebelumnya."
+
+msgid "It replaces the previous profile:"
+msgstr "Profil ini menggantikan profil sebelumnya:"
+
+msgid "It:"
+msgstr "Profil ini:"
 
 msgid "KDE Plasma"
 msgstr "KDE Plasma"
@@ -241,8 +352,26 @@ msgstr "Menjalankan plugin Apt ..."
 msgid "Launching Flatpak plugin ..."
 msgstr "Menjalankan plugin Flatpak ..."
 
+msgid "List all dependencies"
+msgstr "Daftar semua dependensi"
+
+msgid "List the online profiles saved in your q4os.org account"
+msgstr "Tampilkan profil daring yang disimpan di akun q4os.org Anda"
+
+msgid "Manage online profiles"
+msgstr "Kelola profil daring"
+
+msgid "Modify the selected profile"
+msgstr "Ubah profil yang dipilih"
+
+msgid "Next"
+msgstr "Berikutnya"
+
 msgid "Next >"
 msgstr "Berikutnya >"
+
+msgid "No Internet connection, the profile cannot be installed."
+msgstr "Tidak ada koneksi Internet, profil tidak dapat dipasang."
 
 msgid "No configuration found."
 msgstr "Tidak ada konfigurasi yang ditemukan."
@@ -253,20 +382,44 @@ msgstr "Tidak ada profil yang dipilih. Silakan pilih sebuah profil."
 msgid "None selected"
 msgstr "Tidak ada yang dipilih"
 
+msgid "Not authenticated, the profile has not been imported."
+msgstr "Tidak terotentikasi, profil tidak diimpor."
+
+msgid "Not authenticated, the profile has not been used."
+msgstr "Tidak terotentikasi, profil tidak digunakan."
+
 msgid "Not implemented yet."
 msgstr "Belum diimplementasikan."
 
 msgid "Note "
 msgstr "Catatan "
 
+msgid "Nothing to install or remove: this computer already has what the profile asks for."
+msgstr "Tidak ada yang perlu dipasang atau dihapus: komputer ini sudah memiliki semua yang diminta profil."
+
 msgid "Ok"
 msgstr "Ok"
+
+msgid "Online"
+msgstr "Daring"
+
+msgid "Online profiles cannot be edited here."
+msgstr "Profil daring tidak dapat disunting di sini."
+
+msgid "Only profiles you made yourself can be edited."
+msgstr "Hanya profil yang Anda buat sendiri yang dapat disunting."
+
+msgid "Open your q4os.org account page in the web browser"
+msgstr "Buka halaman akun q4os.org Anda di peramban web"
 
 msgid "Options"
 msgstr "Opsi"
 
-msgid "Please enter shared profile code, or Internet address:"
-msgstr "Masukkan kode profil bersama, atau alamat Internet:"
+msgid "Please connect to the Internet and try again."
+msgstr "Silakan sambungkan ke Internet dan coba lagi."
+
+msgid "Please enter restore code, or Internet address:"
+msgstr "Masukkan kode pemulihan, atau alamat Internet:"
 
 msgid "Please re-login active session as soon as possible."
 msgstr "Silakan masuk kembali ke sesi aktif sesegera mungkin."
@@ -286,8 +439,8 @@ msgstr "Silakan pilih lingkungan desktop bawaan."
 msgid "Please select default desktop environment. The lightweight and efficient Trinity desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced KDE Plasma desktop environment."
 msgstr "Silakan pilih lingkungan desktop bawaan. Saat ini desktop Trinity yang ringan dan efisien telah terpasang dan dikonfigurasi sebagai bawaan. Namun, pemasang Q4OS mendeteksi bahwa komputer Anda cukup kuat untuk menjalankan lingkungan desktop yang lebih canggih, KDE Plasma."
 
-msgid "Previous profile:"
-msgstr "Profil sebelumnya:"
+msgid "Profile applied, but some flatpak applications were not installed or removed. You need to check the Internet connection and install the profile again."
+msgstr "Profil diterapkan, tetapi beberapa aplikasi Flatpak tidak terpasang atau tidak terhapus. Anda perlu memeriksa koneksi Internet dan memasang profil lagi."
 
 msgid "Profile applied, installation successful."
 msgstr "Profil diterapkan, pemasangan berhasil."
@@ -298,11 +451,14 @@ msgstr "Deskripsi profil"
 msgid "Profile export"
 msgstr "Ekspor profil"
 
+msgid "Profile has been deleted."
+msgstr "Profil telah dihapus."
+
+msgid "Profile has been downloaded."
+msgstr "Profil telah diunduh."
+
 msgid "Profile has been imported."
 msgstr "Profil telah diimpor."
-
-msgid "Profile has been removed."
-msgstr "Profil telah dihapus."
 
 msgid "Profile info"
 msgstr "Info profil"
@@ -310,20 +466,38 @@ msgstr "Info profil"
 msgid "Profile name:"
 msgstr "Nama profil:"
 
-msgid "QSI applications to install:"
-msgstr "Aplikasi QSI yang akan dipasang:"
+msgid "Profile script failed, continuing anyway: "
+msgstr "Skrip profil gagal, tetap dilanjutkan: "
+
+msgid "Profile scripts never run as root, skipped: "
+msgstr "Skrip profil tidak pernah dijalankan sebagai root, dilewati: "
+
+msgid "Profile settings completed."
+msgstr "Pengaturan profil selesai."
+
+msgid "QSI applications:"
+msgstr "Aplikasi QSI:"
+
+msgid "Recommended for regular users. Full featured Desktop with Web Browser, Office Suite and recommended applications set. Installation could take a while."
+msgstr "Direkomendasikan untuk pengguna biasa. Desktop lengkap dengan peramban web, paket perkantoran, dan kumpulan aplikasi yang direkomendasikan. Pemasangan dapat memakan waktu cukup lama."
 
 msgid "Remote profile not found."
 msgstr "Profil jarak jauh tidak ditemukan."
 
-msgid "Remove profile"
-msgstr "Hapus profil"
-
-msgid "Remove superfluous packages"
-msgstr "Hapus paket yang tidak diperlukan"
+msgid "Remove packages left over from the previous profile"
+msgstr "Hapus paket sisa dari profil sebelumnya"
 
 msgid "Root permissions needed, exiting ..."
 msgstr "Diperlukan izin root, keluar ..."
+
+msgid "Running profile script: "
+msgstr "Menjalankan skrip profil: "
+
+msgid "Save the selected profile to a local file"
+msgstr "Simpan profil yang dipilih ke berkas lokal"
+
+msgid "Save the software of this computer as a new local profile"
+msgstr "Simpan perangkat lunak komputer ini sebagai profil lokal baru"
 
 msgid "Select a profile from the list please."
 msgstr "Silakan pilih sebuah profil dari daftar."
@@ -331,20 +505,95 @@ msgstr "Silakan pilih sebuah profil dari daftar."
 msgid "Selected profile has been saved to file:"
 msgstr "Profil yang dipilih telah disimpan ke berkas:"
 
+msgid "Settings to apply:"
+msgstr "Pengaturan yang akan diterapkan:"
+
+msgid "Show what the selected profile contains"
+msgstr "Tampilkan isi profil yang dipilih"
+
+msgid "Sign in"
+msgstr "Masuk"
+
+msgid "Sign out"
+msgstr "Keluar"
+
+msgid "Signing out removes the account's profiles from this computer, they stay saved online."
+msgstr "Keluar akan menghapus profil akun dari komputer ini, profil tersebut tetap tersimpan secara daring."
+
 msgid "Software profile:"
 msgstr "Profil perangkat lunak:"
+
+msgid "Source:"
+msgstr "Sumber:"
+
+msgid "Special profile for live media."
+msgstr "Profil khusus untuk media live."
+
+msgid "Starting configuration for users who want to install desktop applications of their choice. Lightweight slim desktop with common utilities, system tools and libraries."
+msgstr "Konfigurasi awal bagi pengguna yang ingin memasang aplikasi desktop pilihan sendiri. Desktop ringan dan ramping dengan utilitas umum, alat sistem, dan pustaka."
 
 msgid "Starting profile installation ... "
 msgstr "Memulai pemasangan profil ... "
 
-msgid "System profiles cannot be removed."
+msgid "Stop listing the profiles saved in your q4os.org account"
+msgstr "Berhenti menampilkan profil yang disimpan di akun q4os.org Anda"
+
+msgid "System profiles cannot be deleted."
 msgstr "Profil sistem tidak dapat dihapus."
+
+msgid "That is not a valid restore code or Internet address."
+msgstr "Itu bukan kode pemulihan atau alamat Internet yang valid."
+
+msgid "The Basic Q4OS Desktop with common utilities, system tools and libraries."
+msgstr "Desktop Q4OS dasar dengan utilitas umum, alat sistem, dan pustaka."
+
+msgid "The description cannot be empty."
+msgstr "Deskripsi tidak boleh kosong."
 
 msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced <b>KDE Plasma</b> desktop environment."
 msgstr "Saat ini desktop <b>Trinity</b> yang ringan dan efisien telah terpasang dan dikonfigurasi sebagai bawaan. Namun, pemasang Q4OS mendeteksi bahwa komputer Anda cukup kuat untuk menjalankan lingkungan desktop yang lebih canggih, <b>KDE Plasma</b>."
 
+msgid "The list of installed software packages, the software repositories and the profile settings are added to your list of profiles. Install it later to restore this state, here or on another computer after exporting it."
+msgstr "Daftar paket perangkat lunak yang terpasang, repositori perangkat lunak, dan pengaturan profil ditambahkan ke daftar profil Anda. Pasang nanti untuk memulihkan keadaan ini, di sini atau di komputer lain setelah mengekspornya."
+
+msgid "The online profile could not be downloaded."
+msgstr "Profil daring tidak dapat diunduh."
+
+msgid "The online profiles at q4os.org reported a problem:"
+msgstr "Profil daring di q4os.org melaporkan masalah:"
+
+msgid "The package system could not work it out completely, the installation may differ."
+msgstr "Sistem paket tidak dapat menghitungnya sepenuhnya, pemasangan mungkin berbeda."
+
+msgid "The profile has been saved in your q4os.org account:"
+msgstr "Profil telah disimpan di akun q4os.org Anda:"
+
+msgid "The profile is sent to q4os.org as it is: its software packages, repositories, settings and commands."
+msgstr "Profil dikirim ke q4os.org apa adanya: paket perangkat lunak, repositori, pengaturan, dan perintahnya."
+
+msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
+msgstr "Alat akun q4os.org belum terpasang. Anda perlu memasang paket q4os-account-trinity atau q4os-account5."
+
+msgid "The restore point could not be made, the state before installing cannot be restored."
+msgstr "Titik pemulihan tidak dapat dibuat, keadaan sebelum pemasangan tidak dapat dipulihkan."
+
+msgid "The state before installing:"
+msgstr "Keadaan sebelum pemasangan:"
+
+msgid "This computer is signed in to q4os.org as:"
+msgstr "Komputer ini masuk ke q4os.org sebagai:"
+
+msgid "This is not available while the system is being installed. You can use it later in the Desktop Profiler."
+msgstr "Ini tidak tersedia selama sistem sedang dipasang. Anda dapat menggunakannya nanti di Desktop Profiler."
+
+msgid "This profile does more than install packages. Applying it will:"
+msgstr "Profil ini melakukan lebih dari sekadar memasang paket. Menerapkannya akan:"
+
 msgid "This profile has been already imported."
 msgstr "Profil ini sudah diimpor."
+
+msgid "To restore it on any computer, sign in there: it appears in the list of profiles."
+msgstr "Untuk memulihkannya di komputer mana pun, masuklah di sana: profil akan muncul di daftar profil."
 
 msgid "Trinity"
 msgstr "Trinity"
@@ -352,8 +601,32 @@ msgstr "Trinity"
 msgid "Trinity >"
 msgstr "Trinity >"
 
-msgid "Uncheck to preserve currently installed packages."
-msgstr "Hapus centang untuk mempertahankan paket yang saat ini terpasang."
+msgid "Ultimately minimal desktop, you will be free to set anything up by yourself."
+msgstr "Desktop yang benar-benar minimal, Anda bebas mengatur semuanya sendiri."
+
+msgid "Uncheck to preserve all currently installed packages."
+msgstr "Hapus centang untuk mempertahankan semua paket yang terpasang."
+
+msgid "Unverified source"
+msgstr "Sumber tidak terverifikasi"
+
+msgid "Upload"
+msgstr "Unggah"
+
+msgid "Upload online"
+msgstr "Unggah daring"
+
+msgid "Upload the selected profile to your q4os.org account and make it online"
+msgstr "Unggah profil yang dipilih ke akun q4os.org Anda dan jadikan daring"
+
+msgid "Upload the selected profile to your q4os.org account?"
+msgstr "Unggah profil yang dipilih ke akun q4os.org Anda?"
+
+msgid "Use it only if you trust where it came from."
+msgstr "Gunakan hanya jika Anda memercayai sumbernya."
+
+msgid "Without signing in, the restore code works too - for anyone who has it:"
+msgstr "Tanpa masuk, kode pemulihan juga berfungsi - bagi siapa pun yang memilikinya:"
 
 msgid "Writing log info ..."
 msgstr "Menulis informasi log ..."
@@ -364,11 +637,11 @@ msgstr "Menulis status profil ..."
 msgid "Yes, I really want to install additional DE"
 msgstr "Ya, saya benar-benar ingin memasang DE tambahan"
 
-msgid "Yes, still apply"
-msgstr "Ya, tetap terapkan"
-
 msgid "You are about to cancel desktop profiler without installing a profile. Are you sure ?"
 msgstr "Anda akan menutup Desktop Profiler tanpa memasang profil. Apakah Anda yakin?"
+
+msgid "You are about to import a profile downloaded from the Internet:"
+msgstr "Anda akan mengimpor profil yang diunduh dari Internet:"
 
 msgid "You are calling for an alternative desktop installation, but it's not compatible with the profile selected. Please select another profile or desktop."
 msgstr "Anda meminta pemasangan desktop alternatif, tetapi desktop itu tidak kompatibel dengan profil yang dipilih. Silakan pilih profil atau desktop lain."
@@ -376,35 +649,104 @@ msgstr "Anda meminta pemasangan desktop alternatif, tetapi desktop itu tidak kom
 msgid "You can now edit the file to your preferences."
 msgstr "Sekarang Anda dapat menyunting berkas sesuai keinginan Anda."
 
+msgid "You need a web browser to open the account page. Please install one and try again."
+msgstr "Anda memerlukan peramban web untuk membuka halaman akun. Silakan pasang peramban lalu coba lagi."
+
+msgid "add these software repositories:"
+msgstr "menambahkan repositori perangkat lunak ini:"
+
+msgid "adds %1 new software repositories"
+msgstr "menambahkan %1 repositori perangkat lunak baru"
+
+msgid "adds 1 new software repository"
+msgstr "menambahkan 1 repositori perangkat lunak baru"
+
+msgid "and %1 dependencies"
+msgstr "dan %1 dependensi"
+
+msgid "and 1 dependency"
+msgstr "dan 1 dependensi"
+
+msgid "change these settings:"
+msgstr "mengubah pengaturan ini:"
+
+msgid "changes %1 settings"
+msgstr "mengubah %1 pengaturan"
+
+msgid "changes 1 setting"
+msgstr "mengubah 1 pengaturan"
+
+msgid "installs %1 flatpak applications"
+msgstr "memasang %1 aplikasi Flatpak"
+
+msgid "installs %1 new packages"
+msgstr "memasang %1 paket baru"
+
+msgid "installs %1 new packages with their dependencies"
+msgstr "memasang %1 paket baru beserta dependensinya"
+
+msgid "installs %1 packages from the software repositories it adds, with what they need"
+msgstr "memasang %1 paket dari repositori perangkat lunak yang ditambahkannya, beserta yang dibutuhkan"
+
+msgid "installs 1 flatpak application"
+msgstr "memasang 1 aplikasi Flatpak"
+
+msgid "installs 1 new package"
+msgstr "memasang 1 paket baru"
+
+msgid "installs 1 new package with its dependencies"
+msgstr "memasang 1 paket baru beserta dependensinya"
+
+msgid "installs 1 package from the software repositories it adds, with what it needs"
+msgstr "memasang 1 paket dari repositori perangkat lunak yang ditambahkannya, beserta yang dibutuhkan"
+
+msgid "removes %1 flatpak applications"
+msgstr "menghapus %1 aplikasi Flatpak"
+
+msgid "removes %1 packages left over from the previous profile"
+msgstr "menghapus %1 paket sisa dari profil sebelumnya"
+
+msgid "removes 1 flatpak application"
+msgstr "menghapus 1 aplikasi Flatpak"
+
+msgid "removes 1 package left over from the previous profile"
+msgstr "menghapus 1 paket sisa dari profil sebelumnya"
+
+msgid "removes the packages installed outside the profiler too"
+msgstr "juga menghapus paket yang dipasang di luar profiler"
+
+msgid "run this command after the installation:"
+msgstr "menjalankan perintah ini setelah pemasangan:"
+
+msgid "run this command before the installation:"
+msgstr "menjalankan perintah ini sebelum pemasangan:"
+
+msgid "runs %1 application installers"
+msgstr "menjalankan %1 pemasang aplikasi"
+
+msgid "runs %1 commands"
+msgstr "menjalankan %1 perintah"
+
+msgid "runs 1 application installer"
+msgstr "menjalankan 1 pemasang aplikasi"
+
+msgid "runs 1 command"
+msgstr "menjalankan 1 perintah"
+
+msgid "signed in"
+msgstr "sudah masuk"
+
+msgid "skips %1 packages not available for this system"
+msgstr "melewati %1 paket yang tidak tersedia untuk sistem ini"
+
+msgid "skips 1 package not available for this system"
+msgstr "melewati 1 paket yang tidak tersedia untuk sistem ini"
+
 msgid "some installed applications and packages may be removed as they are not part of the new profile."
 msgstr "beberapa aplikasi dan paket yang terpasang mungkin akan dihapus karena bukan bagian dari profil baru."
 
-msgid "Do you really want to remove the selected profile ?"
-msgstr "Apakah Anda yakin ingin menghapus profil yang dipilih?"
+msgid "upgrades the system (%1 packages)"
+msgstr "memperbarui sistem (%1 paket)"
 
-msgid "No Internet connection, the profile cannot be installed."
-msgstr "Tidak ada koneksi Internet, profil tidak dapat dipasang."
-
-msgid "Please connect to the Internet and try again."
-msgstr "Silakan sambungkan ke Internet dan coba lagi."
-
-msgid "Full featured Desktop with Web Browser, Office Suite and recommended applications set."
-msgstr "Desktop lengkap dengan peramban web, paket perkantoran, dan kumpulan aplikasi yang direkomendasikan."
-
-msgid "Recommended for regular users. Full featured Desktop with Web Browser, Office Suite and recommended applications set. Installation could take a while."
-msgstr "Direkomendasikan untuk pengguna biasa. Desktop lengkap dengan peramban web, paket perkantoran, dan kumpulan aplikasi yang direkomendasikan. Pemasangan dapat memakan waktu cukup lama."
-
-msgid "The Basic Q4OS Desktop with common utilities, system tools and libraries."
-msgstr "Desktop Q4OS dasar dengan utilitas umum, alat sistem, dan pustaka."
-
-msgid "Starting configuration for users who want to install desktop applications of their choice. Lightweight slim desktop with common utilities, system tools and libraries."
-msgstr "Konfigurasi awal bagi pengguna yang ingin memasang aplikasi desktop pilihan sendiri. Desktop ringan dan ramping dengan utilitas umum, alat sistem, dan pustaka."
-
-msgid "Ultimately minimal desktop, you will be free to set anything up by yourself."
-msgstr "Desktop yang benar-benar minimal, Anda bebas mengatur semuanya sendiri."
-
-msgid "For experts only. Ultimately minimal desktop, you will be free to set anything up by yourself."
-msgstr "Hanya untuk ahli. Desktop yang benar-benar minimal, Anda bebas mengatur semuanya sendiri."
-
-msgid "Special profile for live media."
-msgstr "Profil khusus untuk media live."
+msgid "upgrades the system (1 package)"
+msgstr "memperbarui sistem (1 paket)"

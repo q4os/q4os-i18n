@@ -1,0 +1,83 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Q4OS Account package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Q4OS Account\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-09 11:52+0000\n"
+"PO-Revision-Date: 2026-12-09 13:01+0100\n"
+"Last-Translator: Q4OS Team <devteam@q4os.org>\n"
+"Language-Team: Q4OS pt_BR <devteam@q4os.org>\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Account page"
+msgstr "Página da conta"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Close"
+msgstr "Fechar"
+
+msgid "Close once signed in"
+msgstr "Fechar ao entrar"
+
+msgid "Close once signed out"
+msgstr "Fechar ao sair"
+
+msgid "Contacting q4os.org ..."
+msgstr "Conectando ao q4os.org ..."
+
+msgid "Enter your forum name and password."
+msgstr "Digite seu nome no fórum e sua senha."
+
+msgid "Forgot your password?"
+msgstr "Esqueceu sua senha?"
+
+msgid "Forum name:"
+msgstr "Nome no fórum:"
+
+msgid "No account yet?"
+msgstr "Ainda não tem conta?"
+
+msgid "Password:"
+msgstr "Senha:"
+
+msgid "Please log in once on the q4os.org forum with your web browser, then sign in here again."
+msgstr "Entre uma vez no fórum do q4os.org com seu navegador web e depois entre aqui novamente."
+
+msgid "Register on the forum"
+msgstr "Cadastrar-se no fórum"
+
+msgid "Sign in"
+msgstr "Entrar"
+
+msgid "Sign in with your q4os.org forum account to keep your desktop profiles online and restore them on any computer."
+msgstr "Entre com sua conta do fórum q4os.org para manter seus perfis de área de trabalho online e restaurá-los em qualquer computador."
+
+msgid "Sign out"
+msgstr "Sair"
+
+msgid "This computer is signed in to q4os.org as:"
+msgstr "Este computador está conectado ao q4os.org como:"
+
+msgid "Too many attempts, please try again in an hour."
+msgstr "Tentativas demais, tente novamente em uma hora."
+
+msgid "Wrong forum name or password."
+msgstr "Nome no fórum ou senha incorretos."
+
+msgid "You need a web browser to open this page. Please install one and try again."
+msgstr "Você precisa de um navegador web para abrir esta página. Instale um e tente novamente."
+
+msgid "q4os.org account"
+msgstr "Conta do q4os.org"
+
+msgid "q4os.org could not be reached. Check the internet connection."
+msgstr "Não foi possível acessar o q4os.org. Verifique a conexão com a Internet."

@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Q4OS Desktop Profiler\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-21 10:49+0100\n"
-"PO-Revision-Date: 2026-09-24 23:28+0200\n"
+"POT-Creation-Date: 2026-12-09 11:52+0000\n"
+"PO-Revision-Date: 2026-12-09 13:01+0100\n"
 "Last-Translator: Q4OS Team <devteam@q4os.org>\n"
 "Language-Team: Q4OS cs <devteam@q4os.org>\n"
 "Language: cs\n"
@@ -22,11 +22,14 @@ msgstr "  Instalovat >"
 msgid "* select please *"
 msgstr "* vyberte prosím *"
 
-msgid "--- General ---"
-msgstr "--- Obecné ---"
+msgid "--- Local ---"
+msgstr "--- Místní ---"
 
 msgid "--- Miscellaneous ---"
 msgstr "--- Různé ---"
+
+msgid "--- Online ---"
+msgstr "--- Online ---"
 
 msgid "--- Selected profile ---"
 msgstr "--- Vybraný profil ---"
@@ -97,20 +100,35 @@ msgstr "<p>Varování: Přerušení instalace v této fázi může vést k pošk
 msgid ">"
 msgstr ">"
 
-msgid "A profile has been already applied for this system."
-msgstr "Pro tento systém již byl použit profil."
+msgid "A snapshot of this computer has been added to the list of profiles:"
+msgstr "Snímek tohoto počítače byl přidán do seznamu profilů:"
+
+msgid "Add profile from a local file"
+msgstr "Přidat profil z místního souboru"
+
+msgid "Add profile via restore code or web address"
+msgstr "Přidat profil pomocí kódu pro obnovení nebo webové adresy"
+
+msgid "Additional desktops to install:"
+msgstr "Další prostředí k instalaci:"
 
 msgid "Additional repositories:"
 msgstr "Další repozitáře:"
 
+msgid "All the details, the dependencies included: right click > Profile info."
+msgstr "Všechny podrobnosti včetně závislostí: pravé tlačítko myši > Informace o profilu."
+
+msgid "Also remove packages installed outside the profiler"
+msgstr "Odebrat i balíčky nainstalované mimo profiler"
+
 msgid "Another instance of Desktop Profiler is running, leaving ..."
 msgstr "Desktop Profiler už běží v jiné instanci, končím ..."
 
-msgid "Apply profile"
-msgstr "Použít profil"
-
 msgid "Applying a profile within the live systems isn't supported."
 msgstr "Použití profilu v živém systému není podporováno."
+
+msgid "Applying profile settings ..."
+msgstr "Použití nastavení profilu ..."
 
 msgid "Apt configured, no additional action needed."
 msgstr "Apt je nastaven, žádná další akce není potřeba."
@@ -118,8 +136,11 @@ msgstr "Apt je nastaven, žádná další akce není potřeba."
 msgid "Apt plugin completed, Ok"
 msgstr "Modul Apt dokončen, OK"
 
-msgid "Are you really sure to overwrite the previous profile ?"
-msgstr "Opravdu chcete přepsat předchozí profil?"
+msgid "Authentication is required to import a desktop profile from the Internet."
+msgstr "Pro import profilu pracovní plochy z internetu je nutné ověření."
+
+msgid "Authentication is required to use a desktop profile from a third-party source."
+msgstr "Pro použití profilu pracovní plochy ze zdroje třetí strany je nutné ověření."
 
 msgid "Cancel"
 msgstr "Zrušit"
@@ -130,8 +151,11 @@ msgstr "Zrušit instalaci"
 msgid "Cancel menu"
 msgstr "Zavřít nabídku"
 
-msgid "Choose a new filename to export current status to"
-msgstr "Zvolte nový název souboru pro export aktuálního stavu"
+msgid "Check to remove every package the selected profile doesn't contain, including software you have installed yourself."
+msgstr "Zaškrtněte pro odebrání všech balíčků, které vybraný profil neobsahuje, včetně softwaru, který jste si nainstalovali sami."
+
+msgid "Checking ..."
+msgstr "Kontroluji ..."
 
 msgid "Choose a new filename to save the profile to"
 msgstr "Zvolte nový název souboru pro uložení profilu"
@@ -148,14 +172,29 @@ msgstr "Zvolte desktopové prostředí"
 msgid "Click to select profile"
 msgstr "Klepnutím vyberte profil"
 
+msgid "Close"
+msgstr "Zavřít"
+
+msgid "Command to run after the installation:"
+msgstr "Příkaz spuštěný po instalaci:"
+
+msgid "Command to run before the installation:"
+msgstr "Příkaz spuštěný před instalací:"
+
 msgid "Configuration file:"
 msgstr "Konfigurační soubor:"
 
-msgid "Current desktop status has been saved to profile:"
-msgstr "Aktuální stav desktopu byl uložen do profilu:"
+msgid "DEB packages:"
+msgstr "Balíčky DEB:"
 
-msgid "DEB packages to install:"
-msgstr "Balíčky DEB k instalaci:"
+msgid "Delete"
+msgstr "Smazat"
+
+msgid "Delete the selected profile"
+msgstr "Smazat vybraný profil"
+
+msgid "Description:"
+msgstr "Popis:"
 
 msgid "Desktop Profiler"
 msgstr "Desktop Profiler"
@@ -175,8 +214,32 @@ msgstr "Desktopová prostředí:"
 msgid "Desktop profiler - select default desktop environment"
 msgstr "Desktop Profiler - výběr výchozího desktopového prostředí"
 
+msgid "Detailed description:"
+msgstr "Podrobný popis:"
+
+msgid "Details"
+msgstr "Podrobnosti"
+
+msgid "Do you really want to delete the selected profile ?"
+msgstr "Opravdu chcete vybraný profil smazat?"
+
+msgid "Do you really want to delete the selected profile from your q4os.org account ? Its restore code stops working too."
+msgstr "Opravdu chcete vybraný profil smazat ze svého účtu q4os.org? Přestane fungovat i jeho kód pro obnovení."
+
 msgid "Do you want to continue ?"
 msgstr "Chcete pokračovat?"
+
+msgid "Do you want to import it ?"
+msgstr "Chcete jej importovat ?"
+
+msgid "Download here"
+msgstr "Stáhnout sem"
+
+msgid "Edit"
+msgstr "Upravit"
+
+msgid "Edit profile"
+msgstr "Upravit profil"
 
 msgid "Error: profile not found, file: "
 msgstr "Chyba: profil nenalezen, soubor: "
@@ -184,8 +247,8 @@ msgstr "Chyba: profil nenalezen, soubor: "
 msgid "Exit code: "
 msgstr "Návratový kód: "
 
-msgid "Export profile"
-msgstr "Exportovat profil"
+msgid "Export"
+msgstr "Exportovat"
 
 msgid "Failed to read packages list, file: "
 msgstr "Nepodařilo se načíst seznam balíčků, soubor: "
@@ -193,14 +256,29 @@ msgstr "Nepodařilo se načíst seznam balíčků, soubor: "
 msgid "Failed to read repositories list, file: "
 msgstr "Nepodařilo se načíst seznam repozitářů, soubor: "
 
-msgid "Flatpak applications to install:"
-msgstr "Aplikace Flatpak k instalaci:"
+msgid "Finish >"
+msgstr "Dokončit >"
+
+msgid "Flatpak applications:"
+msgstr "Aplikace Flatpak:"
 
 msgid "Flatpak plugin completed, Ok"
 msgstr "Modul Flatpak dokončen, OK"
 
-msgid "Get snapshot profile"
-msgstr "Získat profil ze snímku systému"
+msgid "For experts only. Ultimately minimal desktop, you will be free to set anything up by yourself."
+msgstr "Pouze pro odborníky. Zcela minimální prostředí, vše si můžete nastavit sami."
+
+msgid "Full featured Desktop with Web Browser, Office Suite and recommended applications set."
+msgstr "Plnohodnotné prostředí s webovým prohlížečem, kancelářským balíkem a sadou doporučených aplikací."
+
+msgid "Get a local copy of this online profile"
+msgstr "Získat místní kopii tohoto online profilu"
+
+msgid "Get a snapshot of this computer?"
+msgstr "Získat snímek tohoto počítače?"
+
+msgid "Get snapshot"
+msgstr "Získat snímek"
 
 msgid "Help"
 msgstr "Nápověda"
@@ -208,14 +286,20 @@ msgstr "Nápověda"
 msgid "If you are not sure, just press <b>[ KDE Plasma ]</b> button to select the recommended option."
 msgstr "Pokud si nejste jisti, stiskněte tlačítko <b>[ KDE Plasma ]</b> a zvolte tak doporučenou možnost."
 
-msgid "If you continue, the selected new profile replaces the previous one and system will be configured accordingly."
-msgstr "Pokud budete pokračovat, vybraný nový profil nahradí předchozí a systém bude odpovídajícím způsobem nastaven."
+msgid "Import"
+msgstr "Importovat"
 
 msgid "Import a profile"
 msgstr "Importovat profil"
 
-msgid "Import local profile"
-msgstr "Importovat místní profil"
+msgid "Import from file"
+msgstr "Importovat ze souboru"
+
+msgid "Import it only if you trust where it came from."
+msgstr "Importujte jej, pouze pokud důvěřujete jeho původu."
+
+msgid "Import shared"
+msgstr "Importovat sdílený"
 
 msgid "Import shared profile"
 msgstr "Importovat sdílený profil"
@@ -223,8 +307,35 @@ msgstr "Importovat sdílený profil"
 msgid "Initializing environment ..."
 msgstr "Inicializace prostředí ..."
 
+msgid "Install"
+msgstr "Instalovat"
+
+msgid "Install profile"
+msgstr "Instalovat profil"
+
 msgid "Installation process has requested to logoff this session. Do you want re-login just now ?"
 msgstr "Instalační proces požaduje odhlášení této relace. Chcete se nyní znovu přihlásit?"
+
+msgid "Installing it on this computer:"
+msgstr "Instalace na tomto počítači:"
+
+msgid "Installing this profile on this computer:"
+msgstr "Instalace tohoto profilu na tento počítač:"
+
+msgid "It installs packages only - it contains no commands, no settings and no additional repositories."
+msgstr "Instaluje pouze balíčky - neobsahuje žádné příkazy, nastavení ani další repozitáře."
+
+msgid "It is kept in your q4os.org account:"
+msgstr "Uloží se do vašeho účtu q4os.org:"
+
+msgid "It replaces the previous profile."
+msgstr "Nahradí předchozí profil."
+
+msgid "It replaces the previous profile:"
+msgstr "Nahradí předchozí profil:"
+
+msgid "It:"
+msgstr "Profil:"
 
 msgid "KDE Plasma"
 msgstr "KDE Plasma"
@@ -241,8 +352,26 @@ msgstr "Spouštím modul Apt ..."
 msgid "Launching Flatpak plugin ..."
 msgstr "Spouštím modul Flatpak ..."
 
+msgid "List all dependencies"
+msgstr "Vypsat všechny závislosti"
+
+msgid "List the online profiles saved in your q4os.org account"
+msgstr "Vypsat online profily uložené ve vašem účtu q4os.org"
+
+msgid "Manage online profiles"
+msgstr "Spravovat online profily"
+
+msgid "Modify the selected profile"
+msgstr "Upravit vybraný profil"
+
+msgid "Next"
+msgstr "Další"
+
 msgid "Next >"
 msgstr "Další >"
+
+msgid "No Internet connection, the profile cannot be installed."
+msgstr "Chybí připojení k internetu, profil nelze nainstalovat."
 
 msgid "No configuration found."
 msgstr "Nebyla nalezena žádná konfigurace."
@@ -253,20 +382,44 @@ msgstr "Není vybrán žádný profil. Vyberte prosím profil."
 msgid "None selected"
 msgstr "Nic nevybráno"
 
+msgid "Not authenticated, the profile has not been imported."
+msgstr "Neověřeno, profil nebyl importován."
+
+msgid "Not authenticated, the profile has not been used."
+msgstr "Neověřeno, profil nebyl použit."
+
 msgid "Not implemented yet."
 msgstr "Zatím není implementováno."
 
 msgid "Note "
 msgstr "Poznámka "
 
+msgid "Nothing to install or remove: this computer already has what the profile asks for."
+msgstr "Není co instalovat ani odebírat: tento počítač už má vše, co profil vyžaduje."
+
 msgid "Ok"
 msgstr "OK"
+
+msgid "Online"
+msgstr "Online"
+
+msgid "Online profiles cannot be edited here."
+msgstr "Online profily zde nelze upravovat."
+
+msgid "Only profiles you made yourself can be edited."
+msgstr "Upravovat lze jen profily, které jste vytvořili sami."
+
+msgid "Open your q4os.org account page in the web browser"
+msgstr "Otevřít stránku vašeho účtu q4os.org ve webovém prohlížeči"
 
 msgid "Options"
 msgstr "Volby"
 
-msgid "Please enter shared profile code, or Internet address:"
-msgstr "Zadejte prosím kód sdíleného profilu nebo internetovou adresu:"
+msgid "Please connect to the Internet and try again."
+msgstr "Připojte se prosím k internetu a zkuste to znovu."
+
+msgid "Please enter restore code, or Internet address:"
+msgstr "Zadejte prosím kód pro obnovení nebo internetovou adresu:"
 
 msgid "Please re-login active session as soon as possible."
 msgstr "Co nejdříve se prosím znovu přihlaste do aktivní relace."
@@ -286,8 +439,8 @@ msgstr "Vyberte prosím výchozí desktopové prostředí."
 msgid "Please select default desktop environment. The lightweight and efficient Trinity desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced KDE Plasma desktop environment."
 msgstr "Vyberte prosím výchozí desktopové prostředí. V tuto chvíli je nainstalován a jako výchozí přednastaven lehký a efektivní desktop Trinity. Instalátor Q4OS však zjistil, že váš počítač je dostatečně výkonný pro pokročilejší desktopové prostředí KDE Plasma."
 
-msgid "Previous profile:"
-msgstr "Předchozí profil:"
+msgid "Profile applied, but some flatpak applications were not installed or removed. You need to check the Internet connection and install the profile again."
+msgstr "Profil byl použit, ale některé aplikace Flatpak nebyly nainstalovány nebo odebrány. Je potřeba zkontrolovat připojení k internetu a profil nainstalovat znovu."
 
 msgid "Profile applied, installation successful."
 msgstr "Profil použit, instalace proběhla úspěšně."
@@ -298,11 +451,14 @@ msgstr "Popis profilu"
 msgid "Profile export"
 msgstr "Export profilu"
 
+msgid "Profile has been deleted."
+msgstr "Profil byl smazán."
+
+msgid "Profile has been downloaded."
+msgstr "Profil byl stažen."
+
 msgid "Profile has been imported."
 msgstr "Profil byl importován."
-
-msgid "Profile has been removed."
-msgstr "Profil byl odstraněn."
 
 msgid "Profile info"
 msgstr "Informace o profilu"
@@ -310,20 +466,38 @@ msgstr "Informace o profilu"
 msgid "Profile name:"
 msgstr "Název profilu:"
 
-msgid "QSI applications to install:"
-msgstr "Aplikace QSI k instalaci:"
+msgid "Profile script failed, continuing anyway: "
+msgstr "Skript profilu selhal, pokračuje se dál: "
+
+msgid "Profile scripts never run as root, skipped: "
+msgstr "Skripty profilu se nikdy nespouštějí jako root, přeskočeno: "
+
+msgid "Profile settings completed."
+msgstr "Nastavení profilu dokončeno."
+
+msgid "QSI applications:"
+msgstr "Aplikace QSI:"
+
+msgid "Recommended for regular users. Full featured Desktop with Web Browser, Office Suite and recommended applications set. Installation could take a while."
+msgstr "Doporučeno pro běžné uživatele. Plnohodnotné prostředí s webovým prohlížečem, kancelářským balíkem a sadou doporučených aplikací. Instalace může chvíli trvat."
 
 msgid "Remote profile not found."
 msgstr "Vzdálený profil nenalezen."
 
-msgid "Remove profile"
-msgstr "Odstranit profil"
-
-msgid "Remove superfluous packages"
-msgstr "Odstranit nadbytečné balíčky"
+msgid "Remove packages left over from the previous profile"
+msgstr "Odebrat balíčky zbylé z předchozího profilu"
 
 msgid "Root permissions needed, exiting ..."
 msgstr "Jsou potřeba oprávnění roota, končím ..."
+
+msgid "Running profile script: "
+msgstr "Spouští se skript profilu: "
+
+msgid "Save the selected profile to a local file"
+msgstr "Uložit vybraný profil do místního souboru"
+
+msgid "Save the software of this computer as a new local profile"
+msgstr "Uložit software tohoto počítače jako nový místní profil"
 
 msgid "Select a profile from the list please."
 msgstr "Vyberte prosím profil ze seznamu."
@@ -331,20 +505,95 @@ msgstr "Vyberte prosím profil ze seznamu."
 msgid "Selected profile has been saved to file:"
 msgstr "Vybraný profil byl uložen do souboru:"
 
+msgid "Settings to apply:"
+msgstr "Nastavení k použití:"
+
+msgid "Show what the selected profile contains"
+msgstr "Ukázat, co vybraný profil obsahuje"
+
+msgid "Sign in"
+msgstr "Přihlásit se"
+
+msgid "Sign out"
+msgstr "Odhlásit se"
+
+msgid "Signing out removes the account's profiles from this computer, they stay saved online."
+msgstr "Odhlášení odebere profily účtu z tohoto počítače, online zůstanou uloženy."
+
 msgid "Software profile:"
 msgstr "Softwarový profil:"
+
+msgid "Source:"
+msgstr "Zdroj:"
+
+msgid "Special profile for live media."
+msgstr "Zvláštní profil pro živá média."
+
+msgid "Starting configuration for users who want to install desktop applications of their choice. Lightweight slim desktop with common utilities, system tools and libraries."
+msgstr "Výchozí konfigurace pro uživatele, kteří si chtějí nainstalovat aplikace podle vlastního výběru. Lehké a úsporné prostředí s běžnými nástroji, systémovými utilitami a knihovnami."
 
 msgid "Starting profile installation ... "
 msgstr "Spouštím instalaci profilu ... "
 
-msgid "System profiles cannot be removed."
-msgstr "Systémové profily nelze odstranit."
+msgid "Stop listing the profiles saved in your q4os.org account"
+msgstr "Přestat vypisovat profily uložené ve vašem účtu q4os.org"
+
+msgid "System profiles cannot be deleted."
+msgstr "Systémové profily nelze smazat."
+
+msgid "That is not a valid restore code or Internet address."
+msgstr "To není platný kód pro obnovení ani internetová adresa."
+
+msgid "The Basic Q4OS Desktop with common utilities, system tools and libraries."
+msgstr "Základní prostředí Q4OS s běžnými nástroji, systémovými utilitami a knihovnami."
+
+msgid "The description cannot be empty."
+msgstr "Popis nesmí být prázdný."
 
 msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced <b>KDE Plasma</b> desktop environment."
 msgstr "V tuto chvíli je nainstalován a jako výchozí přednastaven lehký a efektivní desktop <b>Trinity</b>. Instalátor Q4OS však zjistil, že váš počítač je dostatečně výkonný pro pokročilejší desktopové prostředí <b>KDE Plasma</b>."
 
+msgid "The list of installed software packages, the software repositories and the profile settings are added to your list of profiles. Install it later to restore this state, here or on another computer after exporting it."
+msgstr "Seznam nainstalovaných softwarových balíčků, softwarové repozitáře a nastavení profilu se přidají do vašeho seznamu profilů. Později jej nainstalujte a tento stav obnovíte, zde nebo po exportu i na jiném počítači."
+
+msgid "The online profile could not be downloaded."
+msgstr "Online profil se nepodařilo stáhnout."
+
+msgid "The online profiles at q4os.org reported a problem:"
+msgstr "Online profily na q4os.org nahlásily problém:"
+
+msgid "The package system could not work it out completely, the installation may differ."
+msgstr "Balíčkovací systém to nedokázal zcela vyhodnotit, instalace se může lišit."
+
+msgid "The profile has been saved in your q4os.org account:"
+msgstr "Profil byl uložen do vašeho účtu q4os.org:"
+
+msgid "The profile is sent to q4os.org as it is: its software packages, repositories, settings and commands."
+msgstr "Profil se odešle na q4os.org tak, jak je: jeho softwarové balíčky, repozitáře, nastavení a příkazy."
+
+msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
+msgstr "Nástroj pro účet q4os.org není nainstalován. Je potřeba nainstalovat balíček q4os-account-trinity nebo q4os-account5."
+
+msgid "The restore point could not be made, the state before installing cannot be restored."
+msgstr "Bod obnovení se nepodařilo vytvořit, stav před instalací nebude možné obnovit."
+
+msgid "The state before installing:"
+msgstr "Stav před instalací:"
+
+msgid "This computer is signed in to q4os.org as:"
+msgstr "Tento počítač je přihlášen k q4os.org jako:"
+
+msgid "This is not available while the system is being installed. You can use it later in the Desktop Profiler."
+msgstr "Během instalace systému to není k dispozici. Můžete to použít později v Desktop Profileru."
+
+msgid "This profile does more than install packages. Applying it will:"
+msgstr "Tento profil nejen instaluje balíčky. Jeho použití:"
+
 msgid "This profile has been already imported."
 msgstr "Tento profil již byl importován."
+
+msgid "To restore it on any computer, sign in there: it appears in the list of profiles."
+msgstr "Chcete-li jej obnovit na libovolném počítači, přihlaste se tam: objeví se v seznamu profilů."
 
 msgid "Trinity"
 msgstr "Trinity"
@@ -352,8 +601,32 @@ msgstr "Trinity"
 msgid "Trinity >"
 msgstr "Trinity >"
 
-msgid "Uncheck to preserve currently installed packages."
-msgstr "Odškrtněte, chcete-li zachovat aktuálně nainstalované balíčky."
+msgid "Ultimately minimal desktop, you will be free to set anything up by yourself."
+msgstr "Zcela minimální prostředí, vše si můžete nastavit sami."
+
+msgid "Uncheck to preserve all currently installed packages."
+msgstr "Zrušte zaškrtnutí pro zachování všech nainstalovaných balíčků."
+
+msgid "Unverified source"
+msgstr "Neověřený zdroj"
+
+msgid "Upload"
+msgstr "Nahrát"
+
+msgid "Upload online"
+msgstr "Nahrát online"
+
+msgid "Upload the selected profile to your q4os.org account and make it online"
+msgstr "Nahrát vybraný profil do vašeho účtu q4os.org a zpřístupnit jej online"
+
+msgid "Upload the selected profile to your q4os.org account?"
+msgstr "Nahrát vybraný profil do vašeho účtu q4os.org?"
+
+msgid "Use it only if you trust where it came from."
+msgstr "Použijte jej, pouze pokud důvěřujete jeho původu."
+
+msgid "Without signing in, the restore code works too - for anyone who has it:"
+msgstr "I bez přihlášení funguje kód pro obnovení - pro každého, kdo jej má:"
 
 msgid "Writing log info ..."
 msgstr "Zapisuji informace do protokolu ..."
@@ -364,11 +637,11 @@ msgstr "Zapisuji stav profilu ..."
 msgid "Yes, I really want to install additional DE"
 msgstr "Ano, opravdu chci nainstalovat další DE"
 
-msgid "Yes, still apply"
-msgstr "Ano, přesto použít"
-
 msgid "You are about to cancel desktop profiler without installing a profile. Are you sure ?"
 msgstr "Chystáte se ukončit Desktop Profiler bez instalace profilu. Jste si jisti?"
+
+msgid "You are about to import a profile downloaded from the Internet:"
+msgstr "Chystáte se importovat profil stažený z internetu:"
 
 msgid "You are calling for an alternative desktop installation, but it's not compatible with the profile selected. Please select another profile or desktop."
 msgstr "Požadujete instalaci alternativního desktopu, ta ale není s vybraným profilem kompatibilní. Vyberte prosím jiný profil nebo desktop."
@@ -376,35 +649,104 @@ msgstr "Požadujete instalaci alternativního desktopu, ta ale není s vybraným
 msgid "You can now edit the file to your preferences."
 msgstr "Soubor nyní můžete upravit podle svých představ."
 
+msgid "You need a web browser to open the account page. Please install one and try again."
+msgstr "K otevření stránky účtu potřebujete webový prohlížeč. Nainstalujte jej prosím a zkuste to znovu."
+
+msgid "add these software repositories:"
+msgstr "přidá tyto softwarové repozitáře:"
+
+msgid "adds %1 new software repositories"
+msgstr "přidá nové softwarové repozitáře (%1)"
+
+msgid "adds 1 new software repository"
+msgstr "přidá 1 nový softwarový repozitář"
+
+msgid "and %1 dependencies"
+msgstr "a závislosti (%1)"
+
+msgid "and 1 dependency"
+msgstr "a 1 závislost"
+
+msgid "change these settings:"
+msgstr "změní tato nastavení:"
+
+msgid "changes %1 settings"
+msgstr "změní nastavení (%1)"
+
+msgid "changes 1 setting"
+msgstr "změní 1 nastavení"
+
+msgid "installs %1 flatpak applications"
+msgstr "nainstaluje aplikace Flatpak (%1)"
+
+msgid "installs %1 new packages"
+msgstr "nainstaluje nové balíčky (%1)"
+
+msgid "installs %1 new packages with their dependencies"
+msgstr "nainstaluje nové balíčky (%1) s jejich závislostmi"
+
+msgid "installs %1 packages from the software repositories it adds, with what they need"
+msgstr "nainstaluje balíčky (%1) z repozitářů, které přidá, s tím, co potřebují"
+
+msgid "installs 1 flatpak application"
+msgstr "nainstaluje 1 aplikaci Flatpak"
+
+msgid "installs 1 new package"
+msgstr "nainstaluje 1 nový balíček"
+
+msgid "installs 1 new package with its dependencies"
+msgstr "nainstaluje 1 nový balíček s jeho závislostmi"
+
+msgid "installs 1 package from the software repositories it adds, with what it needs"
+msgstr "nainstaluje 1 balíček z repozitářů, které přidá, s tím, co potřebuje"
+
+msgid "removes %1 flatpak applications"
+msgstr "odebere aplikace Flatpak (%1)"
+
+msgid "removes %1 packages left over from the previous profile"
+msgstr "odebere balíčky zbylé z předchozího profilu (%1)"
+
+msgid "removes 1 flatpak application"
+msgstr "odebere 1 aplikaci Flatpak"
+
+msgid "removes 1 package left over from the previous profile"
+msgstr "odebere 1 balíček zbylý z předchozího profilu"
+
+msgid "removes the packages installed outside the profiler too"
+msgstr "odebere i balíčky nainstalované mimo profiler"
+
+msgid "run this command after the installation:"
+msgstr "spustí tento příkaz po instalaci:"
+
+msgid "run this command before the installation:"
+msgstr "spustí tento příkaz před instalací:"
+
+msgid "runs %1 application installers"
+msgstr "spustí instalátory aplikací (%1)"
+
+msgid "runs %1 commands"
+msgstr "spustí příkazy (%1)"
+
+msgid "runs 1 application installer"
+msgstr "spustí 1 instalátor aplikace"
+
+msgid "runs 1 command"
+msgstr "spustí 1 příkaz"
+
+msgid "signed in"
+msgstr "přihlášen"
+
+msgid "skips %1 packages not available for this system"
+msgstr "vynechá balíčky nedostupné pro tento systém (%1)"
+
+msgid "skips 1 package not available for this system"
+msgstr "vynechá 1 balíček nedostupný pro tento systém"
+
 msgid "some installed applications and packages may be removed as they are not part of the new profile."
 msgstr "některé nainstalované aplikace a balíčky mohou být odstraněny, protože nejsou součástí nového profilu."
 
-msgid "Do you really want to remove the selected profile ?"
-msgstr "Opravdu chcete vybraný profil odstranit?"
+msgid "upgrades the system (%1 packages)"
+msgstr "aktualizuje systém (balíčky: %1)"
 
-msgid "No Internet connection, the profile cannot be installed."
-msgstr "Chybí připojení k internetu, profil nelze nainstalovat."
-
-msgid "Please connect to the Internet and try again."
-msgstr "Připojte se prosím k internetu a zkuste to znovu."
-
-msgid "Full featured Desktop with Web Browser, Office Suite and recommended applications set."
-msgstr "Plnohodnotné prostředí s webovým prohlížečem, kancelářským balíkem a sadou doporučených aplikací."
-
-msgid "Recommended for regular users. Full featured Desktop with Web Browser, Office Suite and recommended applications set. Installation could take a while."
-msgstr "Doporučeno pro běžné uživatele. Plnohodnotné prostředí s webovým prohlížečem, kancelářským balíkem a sadou doporučených aplikací. Instalace může chvíli trvat."
-
-msgid "The Basic Q4OS Desktop with common utilities, system tools and libraries."
-msgstr "Základní prostředí Q4OS s běžnými nástroji, systémovými utilitami a knihovnami."
-
-msgid "Starting configuration for users who want to install desktop applications of their choice. Lightweight slim desktop with common utilities, system tools and libraries."
-msgstr "Výchozí konfigurace pro uživatele, kteří si chtějí nainstalovat aplikace podle vlastního výběru. Lehké a úsporné prostředí s běžnými nástroji, systémovými utilitami a knihovnami."
-
-msgid "Ultimately minimal desktop, you will be free to set anything up by yourself."
-msgstr "Zcela minimální prostředí, vše si můžete nastavit sami."
-
-msgid "For experts only. Ultimately minimal desktop, you will be free to set anything up by yourself."
-msgstr "Pouze pro odborníky. Zcela minimální prostředí, vše si můžete nastavit sami."
-
-msgid "Special profile for live media."
-msgstr "Zvláštní profil pro živá média."
+msgid "upgrades the system (1 package)"
+msgstr "aktualizuje systém (1 balíček)"

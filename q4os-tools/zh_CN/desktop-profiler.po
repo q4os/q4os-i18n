@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Q4OS Desktop Profiler\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-21 10:49+0100\n"
-"PO-Revision-Date: 2026-09-24 23:28+0200\n"
+"POT-Creation-Date: 2026-12-09 11:52+0000\n"
+"PO-Revision-Date: 2026-12-09 13:01+0100\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Q4OS zh_CN <devteam@q4os.org>\n"
 "Language: zh_CN\n"
@@ -22,11 +22,14 @@ msgstr "  安装 >"
 msgid "* select please *"
 msgstr "* 请选择 *"
 
-msgid "--- General ---"
-msgstr "--- 常规 ---"
+msgid "--- Local ---"
+msgstr "--- 本地 ---"
 
 msgid "--- Miscellaneous ---"
 msgstr "--- 其他 ---"
+
+msgid "--- Online ---"
+msgstr "--- 在线 ---"
 
 msgid "--- Selected profile ---"
 msgstr "--- 所选配置 ---"
@@ -97,20 +100,35 @@ msgstr "<p>警告：在此阶段取消安装可能导致软件包系统损坏。
 msgid ">"
 msgstr ">"
 
-msgid "A profile has been already applied for this system."
-msgstr "本系统已经应用过一个配置。"
+msgid "A snapshot of this computer has been added to the list of profiles:"
+msgstr "此计算机的快照已添加到配置列表："
+
+msgid "Add profile from a local file"
+msgstr "从本地文件添加配置"
+
+msgid "Add profile via restore code or web address"
+msgstr "通过恢复代码或网址添加配置"
+
+msgid "Additional desktops to install:"
+msgstr "要额外安装的桌面环境："
 
 msgid "Additional repositories:"
 msgstr "附加软件源："
 
+msgid "All the details, the dependencies included: right click > Profile info."
+msgstr "全部详细信息（包括依赖项）：右键单击 > 配置信息。"
+
+msgid "Also remove packages installed outside the profiler"
+msgstr "同时删除在配置器之外安装的软件包"
+
 msgid "Another instance of Desktop Profiler is running, leaving ..."
 msgstr "已有另一个桌面配置器实例在运行，正在退出 ..."
 
-msgid "Apply profile"
-msgstr "应用配置"
-
 msgid "Applying a profile within the live systems isn't supported."
 msgstr "不支持在 Live 系统中应用配置。"
+
+msgid "Applying profile settings ..."
+msgstr "正在应用配置文件的设置 ..."
 
 msgid "Apt configured, no additional action needed."
 msgstr "Apt 已配置，无需其他操作。"
@@ -118,8 +136,11 @@ msgstr "Apt 已配置，无需其他操作。"
 msgid "Apt plugin completed, Ok"
 msgstr "Apt 插件已完成，确定"
 
-msgid "Are you really sure to overwrite the previous profile ?"
-msgstr "您确定要覆盖之前的配置吗？"
+msgid "Authentication is required to import a desktop profile from the Internet."
+msgstr "从互联网导入桌面配置文件需要进行身份验证。"
+
+msgid "Authentication is required to use a desktop profile from a third-party source."
+msgstr "使用第三方来源的桌面配置文件需要进行身份验证。"
 
 msgid "Cancel"
 msgstr "取消"
@@ -130,8 +151,11 @@ msgstr "取消安装"
 msgid "Cancel menu"
 msgstr "关闭菜单"
 
-msgid "Choose a new filename to export current status to"
-msgstr "请选择用于导出当前状态的新文件名"
+msgid "Check to remove every package the selected profile doesn't contain, including software you have installed yourself."
+msgstr "勾选后将删除所选配置文件未包含的所有软件包，包括您自行安装的软件。"
+
+msgid "Checking ..."
+msgstr "正在检查 ..."
 
 msgid "Choose a new filename to save the profile to"
 msgstr "请选择用于保存配置的新文件名"
@@ -148,14 +172,29 @@ msgstr "选择桌面环境"
 msgid "Click to select profile"
 msgstr "点击以选择配置"
 
+msgid "Close"
+msgstr "关闭"
+
+msgid "Command to run after the installation:"
+msgstr "安装后运行的命令："
+
+msgid "Command to run before the installation:"
+msgstr "安装前运行的命令："
+
 msgid "Configuration file:"
 msgstr "配置文件："
 
-msgid "Current desktop status has been saved to profile:"
-msgstr "当前桌面状态已保存到配置："
+msgid "DEB packages:"
+msgstr "DEB 软件包："
 
-msgid "DEB packages to install:"
-msgstr "要安装的 DEB 软件包："
+msgid "Delete"
+msgstr "删除"
+
+msgid "Delete the selected profile"
+msgstr "删除所选配置"
+
+msgid "Description:"
+msgstr "说明："
 
 msgid "Desktop Profiler"
 msgstr "桌面配置器"
@@ -175,8 +214,32 @@ msgstr "桌面环境："
 msgid "Desktop profiler - select default desktop environment"
 msgstr "桌面配置器 - 选择默认桌面环境"
 
+msgid "Detailed description:"
+msgstr "详细说明："
+
+msgid "Details"
+msgstr "详细信息"
+
+msgid "Do you really want to delete the selected profile ?"
+msgstr "确定要删除所选配置吗？"
+
+msgid "Do you really want to delete the selected profile from your q4os.org account ? Its restore code stops working too."
+msgstr "确定要从您的 q4os.org 帐户中删除所选配置吗？其恢复代码也将失效。"
+
 msgid "Do you want to continue ?"
 msgstr "是否继续？"
+
+msgid "Do you want to import it ?"
+msgstr "是否导入 ?"
+
+msgid "Download here"
+msgstr "下载到此处"
+
+msgid "Edit"
+msgstr "编辑"
+
+msgid "Edit profile"
+msgstr "编辑配置"
 
 msgid "Error: profile not found, file: "
 msgstr "错误：未找到配置，文件："
@@ -184,8 +247,8 @@ msgstr "错误：未找到配置，文件："
 msgid "Exit code: "
 msgstr "退出代码："
 
-msgid "Export profile"
-msgstr "导出配置"
+msgid "Export"
+msgstr "导出"
 
 msgid "Failed to read packages list, file: "
 msgstr "读取软件包列表失败，文件："
@@ -193,14 +256,29 @@ msgstr "读取软件包列表失败，文件："
 msgid "Failed to read repositories list, file: "
 msgstr "读取软件源列表失败，文件："
 
-msgid "Flatpak applications to install:"
-msgstr "要安装的 Flatpak 应用程序："
+msgid "Finish >"
+msgstr "完成 >"
+
+msgid "Flatpak applications:"
+msgstr "Flatpak 应用程序："
 
 msgid "Flatpak plugin completed, Ok"
 msgstr "Flatpak 插件已完成，确定"
 
-msgid "Get snapshot profile"
-msgstr "获取系统快照配置"
+msgid "For experts only. Ultimately minimal desktop, you will be free to set anything up by yourself."
+msgstr "仅供专家使用。极简桌面，您可以自行设置一切。"
+
+msgid "Full featured Desktop with Web Browser, Office Suite and recommended applications set."
+msgstr "功能齐全的桌面，包含网页浏览器、办公套件和一组推荐的应用程序。"
+
+msgid "Get a local copy of this online profile"
+msgstr "获取此在线配置的本地副本"
+
+msgid "Get a snapshot of this computer?"
+msgstr "获取此计算机的快照？"
+
+msgid "Get snapshot"
+msgstr "获取快照"
 
 msgid "Help"
 msgstr "帮助"
@@ -208,14 +286,20 @@ msgstr "帮助"
 msgid "If you are not sure, just press <b>[ KDE Plasma ]</b> button to select the recommended option."
 msgstr "如果不确定，只需点击 <b>[ KDE Plasma ]</b> 按钮选择推荐选项。"
 
-msgid "If you continue, the selected new profile replaces the previous one and system will be configured accordingly."
-msgstr "如果继续，所选的新配置将替换之前的配置，系统也将据此进行设置。"
+msgid "Import"
+msgstr "导入"
 
 msgid "Import a profile"
 msgstr "导入配置"
 
-msgid "Import local profile"
-msgstr "导入本地配置"
+msgid "Import from file"
+msgstr "从文件导入"
+
+msgid "Import it only if you trust where it came from."
+msgstr "仅在您信任其来源时才导入。"
+
+msgid "Import shared"
+msgstr "导入共享配置"
 
 msgid "Import shared profile"
 msgstr "导入共享配置"
@@ -223,8 +307,35 @@ msgstr "导入共享配置"
 msgid "Initializing environment ..."
 msgstr "正在初始化环境 ..."
 
+msgid "Install"
+msgstr "安装"
+
+msgid "Install profile"
+msgstr "安装配置"
+
 msgid "Installation process has requested to logoff this session. Do you want re-login just now ?"
 msgstr "安装过程要求注销当前会话。是否现在重新登录？"
+
+msgid "Installing it on this computer:"
+msgstr "在此计算机上安装它："
+
+msgid "Installing this profile on this computer:"
+msgstr "正在此计算机上安装此配置："
+
+msgid "It installs packages only - it contains no commands, no settings and no additional repositories."
+msgstr "它只安装软件包 - 不包含任何命令、设置或额外的软件源。"
+
+msgid "It is kept in your q4os.org account:"
+msgstr "它保存在您的 q4os.org 帐户中："
+
+msgid "It replaces the previous profile."
+msgstr "它将替换之前的配置。"
+
+msgid "It replaces the previous profile:"
+msgstr "它将替换之前的配置："
+
+msgid "It:"
+msgstr "此配置将："
 
 msgid "KDE Plasma"
 msgstr "KDE Plasma"
@@ -241,8 +352,26 @@ msgstr "正在启动 Apt 插件 ..."
 msgid "Launching Flatpak plugin ..."
 msgstr "正在启动 Flatpak 插件 ..."
 
+msgid "List all dependencies"
+msgstr "列出所有依赖项"
+
+msgid "List the online profiles saved in your q4os.org account"
+msgstr "列出您的 q4os.org 帐户中保存的在线配置"
+
+msgid "Manage online profiles"
+msgstr "管理在线配置"
+
+msgid "Modify the selected profile"
+msgstr "修改所选配置"
+
+msgid "Next"
+msgstr "下一步"
+
 msgid "Next >"
 msgstr "下一步 >"
+
+msgid "No Internet connection, the profile cannot be installed."
+msgstr "没有 Internet 连接,无法安装配置文件。"
 
 msgid "No configuration found."
 msgstr "未找到任何配置。"
@@ -253,20 +382,44 @@ msgstr "未选择配置。请选择一个配置。"
 msgid "None selected"
 msgstr "未选择"
 
+msgid "Not authenticated, the profile has not been imported."
+msgstr "未通过身份验证，配置文件未导入。"
+
+msgid "Not authenticated, the profile has not been used."
+msgstr "未通过身份验证，配置文件未被使用。"
+
 msgid "Not implemented yet."
 msgstr "尚未实现。"
 
 msgid "Note "
 msgstr "注意 "
 
+msgid "Nothing to install or remove: this computer already has what the profile asks for."
+msgstr "无需安装或删除任何内容：此计算机已具备该配置所需的一切。"
+
 msgid "Ok"
 msgstr "确定"
+
+msgid "Online"
+msgstr "在线"
+
+msgid "Online profiles cannot be edited here."
+msgstr "无法在此编辑在线配置。"
+
+msgid "Only profiles you made yourself can be edited."
+msgstr "只能编辑您自己创建的配置。"
+
+msgid "Open your q4os.org account page in the web browser"
+msgstr "在网页浏览器中打开您的 q4os.org 帐户页面"
 
 msgid "Options"
 msgstr "选项"
 
-msgid "Please enter shared profile code, or Internet address:"
-msgstr "请输入共享配置代码或网址："
+msgid "Please connect to the Internet and try again."
+msgstr "请连接 Internet 后重试。"
+
+msgid "Please enter restore code, or Internet address:"
+msgstr "请输入恢复代码或网址："
 
 msgid "Please re-login active session as soon as possible."
 msgstr "请尽快重新登录当前会话。"
@@ -286,8 +439,8 @@ msgstr "请选择默认桌面环境。"
 msgid "Please select default desktop environment. The lightweight and efficient Trinity desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced KDE Plasma desktop environment."
 msgstr "请选择默认桌面环境。目前已安装并预设为默认的是轻量高效的 Trinity 桌面。不过，Q4OS 安装程序检测到您的计算机性能足以运行更先进的 KDE Plasma 桌面环境。"
 
-msgid "Previous profile:"
-msgstr "之前的配置："
+msgid "Profile applied, but some flatpak applications were not installed or removed. You need to check the Internet connection and install the profile again."
+msgstr "配置已应用，但部分 Flatpak 应用程序未能安装或删除。您需要检查 Internet 连接并重新安装该配置。"
 
 msgid "Profile applied, installation successful."
 msgstr "配置已应用，安装成功。"
@@ -298,11 +451,14 @@ msgstr "配置说明"
 msgid "Profile export"
 msgstr "配置导出"
 
+msgid "Profile has been deleted."
+msgstr "配置已删除。"
+
+msgid "Profile has been downloaded."
+msgstr "配置已下载。"
+
 msgid "Profile has been imported."
 msgstr "配置已导入。"
-
-msgid "Profile has been removed."
-msgstr "配置已删除。"
 
 msgid "Profile info"
 msgstr "配置信息"
@@ -310,20 +466,38 @@ msgstr "配置信息"
 msgid "Profile name:"
 msgstr "配置名称："
 
-msgid "QSI applications to install:"
-msgstr "要安装的 QSI 应用程序："
+msgid "Profile script failed, continuing anyway: "
+msgstr "配置文件脚本失败，仍继续执行："
+
+msgid "Profile scripts never run as root, skipped: "
+msgstr "配置文件脚本从不以 root 身份运行，已跳过："
+
+msgid "Profile settings completed."
+msgstr "配置文件设置已完成。"
+
+msgid "QSI applications:"
+msgstr "QSI 应用程序："
+
+msgid "Recommended for regular users. Full featured Desktop with Web Browser, Office Suite and recommended applications set. Installation could take a while."
+msgstr "推荐普通用户使用。功能齐全的桌面，包含网页浏览器、办公套件和一组推荐的应用程序。安装可能需要一段时间。"
 
 msgid "Remote profile not found."
 msgstr "未找到远程配置。"
 
-msgid "Remove profile"
-msgstr "删除配置"
-
-msgid "Remove superfluous packages"
-msgstr "删除多余的软件包"
+msgid "Remove packages left over from the previous profile"
+msgstr "删除上一个配置文件遗留的软件包"
 
 msgid "Root permissions needed, exiting ..."
 msgstr "需要 root 权限，正在退出 ..."
+
+msgid "Running profile script: "
+msgstr "正在运行配置文件脚本："
+
+msgid "Save the selected profile to a local file"
+msgstr "将所选配置保存到本地文件"
+
+msgid "Save the software of this computer as a new local profile"
+msgstr "将此计算机的软件保存为新的本地配置"
 
 msgid "Select a profile from the list please."
 msgstr "请从列表中选择一个配置。"
@@ -331,20 +505,95 @@ msgstr "请从列表中选择一个配置。"
 msgid "Selected profile has been saved to file:"
 msgstr "所选配置已保存到文件："
 
+msgid "Settings to apply:"
+msgstr "要应用的设置："
+
+msgid "Show what the selected profile contains"
+msgstr "显示所选配置包含的内容"
+
+msgid "Sign in"
+msgstr "登录"
+
+msgid "Sign out"
+msgstr "注销"
+
+msgid "Signing out removes the account's profiles from this computer, they stay saved online."
+msgstr "注销会从此计算机上移除该帐户的配置，它们仍在线保存。"
+
 msgid "Software profile:"
 msgstr "软件配置："
+
+msgid "Source:"
+msgstr "来源："
+
+msgid "Special profile for live media."
+msgstr "用于 Live 介质的特殊配置文件。"
+
+msgid "Starting configuration for users who want to install desktop applications of their choice. Lightweight slim desktop with common utilities, system tools and libraries."
+msgstr "为希望自行安装所选桌面应用程序的用户提供的初始配置。轻量精简的桌面，包含常用实用程序、系统工具和库。"
 
 msgid "Starting profile installation ... "
 msgstr "正在开始安装配置 ... "
 
-msgid "System profiles cannot be removed."
-msgstr "系统配置无法删除。"
+msgid "Stop listing the profiles saved in your q4os.org account"
+msgstr "不再列出您的 q4os.org 帐户中保存的配置"
+
+msgid "System profiles cannot be deleted."
+msgstr "无法删除系统配置。"
+
+msgid "That is not a valid restore code or Internet address."
+msgstr "这不是有效的恢复代码或网址。"
+
+msgid "The Basic Q4OS Desktop with common utilities, system tools and libraries."
+msgstr "基础的 Q4OS 桌面，包含常用实用程序、系统工具和库。"
+
+msgid "The description cannot be empty."
+msgstr "说明不能为空。"
 
 msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced <b>KDE Plasma</b> desktop environment."
 msgstr "目前已安装并预设为默认的是轻量高效的 <b>Trinity</b> 桌面。不过，Q4OS 安装程序检测到您的计算机性能足以运行更先进的 <b>KDE Plasma</b> 桌面环境。"
 
+msgid "The list of installed software packages, the software repositories and the profile settings are added to your list of profiles. Install it later to restore this state, here or on another computer after exporting it."
+msgstr "已安装软件包列表、软件源和配置设置将添加到您的配置列表中。以后安装它即可恢复此状态，可在本机，或导出后在其他计算机上。"
+
+msgid "The online profile could not be downloaded."
+msgstr "无法下载在线配置文件。"
+
+msgid "The online profiles at q4os.org reported a problem:"
+msgstr "q4os.org 的在线配置文件报告了一个问题："
+
+msgid "The package system could not work it out completely, the installation may differ."
+msgstr "软件包系统无法完全计算，实际安装可能有所不同。"
+
+msgid "The profile has been saved in your q4os.org account:"
+msgstr "配置已保存到您的 q4os.org 帐户："
+
+msgid "The profile is sent to q4os.org as it is: its software packages, repositories, settings and commands."
+msgstr "配置将按原样发送到 q4os.org：包括其软件包、软件源、设置和命令。"
+
+msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
+msgstr "未安装 q4os.org 帐户工具。您需要安装 q4os-account-trinity 或 q4os-account5 软件包。"
+
+msgid "The restore point could not be made, the state before installing cannot be restored."
+msgstr "无法创建还原点，将无法恢复安装前的状态。"
+
+msgid "The state before installing:"
+msgstr "安装前的状态："
+
+msgid "This computer is signed in to q4os.org as:"
+msgstr "此计算机已登录 q4os.org，身份为："
+
+msgid "This is not available while the system is being installed. You can use it later in the Desktop Profiler."
+msgstr "系统安装期间无法使用此功能。您可以稍后在桌面配置器中使用。"
+
+msgid "This profile does more than install packages. Applying it will:"
+msgstr "此配置文件不仅仅安装软件包。应用后将会："
+
 msgid "This profile has been already imported."
 msgstr "此配置已经导入过。"
+
+msgid "To restore it on any computer, sign in there: it appears in the list of profiles."
+msgstr "要在任何计算机上恢复它，请在该计算机上登录：它会出现在配置列表中。"
 
 msgid "Trinity"
 msgstr "Trinity"
@@ -352,8 +601,32 @@ msgstr "Trinity"
 msgid "Trinity >"
 msgstr "Trinity >"
 
-msgid "Uncheck to preserve currently installed packages."
-msgstr "取消勾选以保留当前已安装的软件包。"
+msgid "Ultimately minimal desktop, you will be free to set anything up by yourself."
+msgstr "极简桌面，您可以自行设置一切。"
+
+msgid "Uncheck to preserve all currently installed packages."
+msgstr "取消勾选以保留所有已安装的软件包。"
+
+msgid "Unverified source"
+msgstr "未验证的来源"
+
+msgid "Upload"
+msgstr "上传"
+
+msgid "Upload online"
+msgstr "上传到在线"
+
+msgid "Upload the selected profile to your q4os.org account and make it online"
+msgstr "将所选配置上传到您的 q4os.org 帐户并使其在线"
+
+msgid "Upload the selected profile to your q4os.org account?"
+msgstr "将所选配置上传到您的 q4os.org 帐户？"
+
+msgid "Use it only if you trust where it came from."
+msgstr "仅在您信任其来源时才使用。"
+
+msgid "Without signing in, the restore code works too - for anyone who has it:"
+msgstr "不登录时恢复代码也有效——任何拥有它的人都可使用："
 
 msgid "Writing log info ..."
 msgstr "正在写入日志信息 ..."
@@ -364,11 +637,11 @@ msgstr "正在写入配置状态 ..."
 msgid "Yes, I really want to install additional DE"
 msgstr "是的，我确实要安装额外的桌面环境"
 
-msgid "Yes, still apply"
-msgstr "是，仍然应用"
-
 msgid "You are about to cancel desktop profiler without installing a profile. Are you sure ?"
 msgstr "您即将在未安装任何配置的情况下退出桌面配置器。确定吗？"
+
+msgid "You are about to import a profile downloaded from the Internet:"
+msgstr "您即将导入从互联网下载的配置文件："
 
 msgid "You are calling for an alternative desktop installation, but it's not compatible with the profile selected. Please select another profile or desktop."
 msgstr "您请求安装备选桌面，但它与所选配置不兼容。请选择其他配置或桌面。"
@@ -376,35 +649,104 @@ msgstr "您请求安装备选桌面，但它与所选配置不兼容。请选择
 msgid "You can now edit the file to your preferences."
 msgstr "现在您可以按自己的喜好编辑该文件。"
 
+msgid "You need a web browser to open the account page. Please install one and try again."
+msgstr "您需要网页浏览器才能打开帐户页面。请安装一个后重试。"
+
+msgid "add these software repositories:"
+msgstr "添加以下软件源："
+
+msgid "adds %1 new software repositories"
+msgstr "添加 %1 个新软件源"
+
+msgid "adds 1 new software repository"
+msgstr "添加 1 个新软件源"
+
+msgid "and %1 dependencies"
+msgstr "及 %1 个依赖项"
+
+msgid "and 1 dependency"
+msgstr "及 1 个依赖项"
+
+msgid "change these settings:"
+msgstr "更改以下设置："
+
+msgid "changes %1 settings"
+msgstr "更改 %1 项设置"
+
+msgid "changes 1 setting"
+msgstr "更改 1 项设置"
+
+msgid "installs %1 flatpak applications"
+msgstr "安装 %1 个 Flatpak 应用程序"
+
+msgid "installs %1 new packages"
+msgstr "安装 %1 个新软件包"
+
+msgid "installs %1 new packages with their dependencies"
+msgstr "安装 %1 个新软件包及其依赖项"
+
+msgid "installs %1 packages from the software repositories it adds, with what they need"
+msgstr "从其添加的软件源安装 %1 个软件包及其所需内容"
+
+msgid "installs 1 flatpak application"
+msgstr "安装 1 个 Flatpak 应用程序"
+
+msgid "installs 1 new package"
+msgstr "安装 1 个新软件包"
+
+msgid "installs 1 new package with its dependencies"
+msgstr "安装 1 个新软件包及其依赖项"
+
+msgid "installs 1 package from the software repositories it adds, with what it needs"
+msgstr "从其添加的软件源安装 1 个软件包及其所需内容"
+
+msgid "removes %1 flatpak applications"
+msgstr "删除 %1 个 Flatpak 应用程序"
+
+msgid "removes %1 packages left over from the previous profile"
+msgstr "删除上一个配置遗留的 %1 个软件包"
+
+msgid "removes 1 flatpak application"
+msgstr "删除 1 个 Flatpak 应用程序"
+
+msgid "removes 1 package left over from the previous profile"
+msgstr "删除上一个配置遗留的 1 个软件包"
+
+msgid "removes the packages installed outside the profiler too"
+msgstr "同时删除在配置器之外安装的软件包"
+
+msgid "run this command after the installation:"
+msgstr "在安装后运行此命令："
+
+msgid "run this command before the installation:"
+msgstr "在安装前运行此命令："
+
+msgid "runs %1 application installers"
+msgstr "运行 %1 个应用程序安装程序"
+
+msgid "runs %1 commands"
+msgstr "运行 %1 条命令"
+
+msgid "runs 1 application installer"
+msgstr "运行 1 个应用程序安装程序"
+
+msgid "runs 1 command"
+msgstr "运行 1 条命令"
+
+msgid "signed in"
+msgstr "已登录"
+
+msgid "skips %1 packages not available for this system"
+msgstr "跳过 %1 个此系统不可用的软件包"
+
+msgid "skips 1 package not available for this system"
+msgstr "跳过 1 个此系统不可用的软件包"
+
 msgid "some installed applications and packages may be removed as they are not part of the new profile."
 msgstr "某些已安装的应用程序和软件包可能会被删除，因为它们不属于新配置。"
 
-msgid "Do you really want to remove the selected profile ?"
-msgstr "确定要删除所选的配置文件吗?"
+msgid "upgrades the system (%1 packages)"
+msgstr "升级系统（%1 个软件包）"
 
-msgid "No Internet connection, the profile cannot be installed."
-msgstr "没有 Internet 连接,无法安装配置文件。"
-
-msgid "Please connect to the Internet and try again."
-msgstr "请连接 Internet 后重试。"
-
-msgid "Full featured Desktop with Web Browser, Office Suite and recommended applications set."
-msgstr "功能齐全的桌面，包含网页浏览器、办公套件和一组推荐的应用程序。"
-
-msgid "Recommended for regular users. Full featured Desktop with Web Browser, Office Suite and recommended applications set. Installation could take a while."
-msgstr "推荐普通用户使用。功能齐全的桌面，包含网页浏览器、办公套件和一组推荐的应用程序。安装可能需要一段时间。"
-
-msgid "The Basic Q4OS Desktop with common utilities, system tools and libraries."
-msgstr "基础的 Q4OS 桌面，包含常用实用程序、系统工具和库。"
-
-msgid "Starting configuration for users who want to install desktop applications of their choice. Lightweight slim desktop with common utilities, system tools and libraries."
-msgstr "为希望自行安装所选桌面应用程序的用户提供的初始配置。轻量精简的桌面，包含常用实用程序、系统工具和库。"
-
-msgid "Ultimately minimal desktop, you will be free to set anything up by yourself."
-msgstr "极简桌面，您可以自行设置一切。"
-
-msgid "For experts only. Ultimately minimal desktop, you will be free to set anything up by yourself."
-msgstr "仅供专家使用。极简桌面，您可以自行设置一切。"
-
-msgid "Special profile for live media."
-msgstr "用于 Live 介质的特殊配置文件。"
+msgid "upgrades the system (1 package)"
+msgstr "升级系统（1 个软件包）"

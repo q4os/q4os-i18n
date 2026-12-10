@@ -249,3 +249,15 @@ msgstr "etiquetaDeTexto1"
 
 msgid "<p>No web browser is installed yet.</p><p>Please install one first, for example with Install Applications.</p>"
 msgstr "<p>Todavía no hay ningún navegador web instalado.</p><p>Instalá uno primero, por ejemplo con «Instalar aplicaciones».</p>"
+
+msgid "Sign in"
+msgstr "Iniciar sesión"
+
+msgid "Sign out"
+msgstr "Cerrar sesión"
+
+msgid "signed in"
+msgstr "sesión iniciada"
+
+msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
+msgstr "La herramienta de la cuenta de q4os.org no está instalada. Tenés que instalar el paquete q4os-account-trinity o q4os-account5."
