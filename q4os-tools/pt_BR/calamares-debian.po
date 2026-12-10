@@ -89,3 +89,127 @@ msgstr "O gerenciador de atualizações do Q4OS monitora o sistema e exibe um í
 msgctxt "show|"
 msgid "Software updates and security updates are provided, not only for the operating system but also for the software you install."
 msgstr "São fornecidas atualizações de software e de segurança tanto para o sistema operacional quanto para os aplicativos instalados."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Load a profile"
+msgstr "Carregar um perfil"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Where is the profile to load?"
+msgstr "De onde carregar o perfil?"
+
+msgctxt "ProfileSourceDialog|"
+msgid "A profile file, on this computer or a USB stick"
+msgstr "Um arquivo de perfil, neste computador ou em um pendrive"
+
+msgctxt "ProfileSourceDialog|"
+msgid "A restore code"
+msgstr "Um código de restauração"
+
+msgctxt "ProfileSourceDialog|"
+msgid "The profiles saved in my q4os.org account"
+msgstr "Os perfis salvos na minha conta do q4os.org"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Forum name:"
+msgstr "Nome no fórum:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Password:"
+msgstr "Senha:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Continue"
+msgstr "Continuar"
+
+msgctxt "ProfileSourceDialog|"
+msgid "it did not work"
+msgstr "erro desconhecido"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Failed:"
+msgstr "Falhou:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Downloading your profiles ..."
+msgstr "Baixando seus perfis ..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "You are signed in, but there are no profiles saved in your account."
+msgstr "Você está conectado, mas não há perfis salvos na sua conta."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Enter your forum name and password."
+msgstr "Digite seu nome no fórum e sua senha."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Signing in ..."
+msgstr "Entrando ..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Downloading the profile ..."
+msgstr "Baixando o perfil ..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "That is not a restore code. It looks like Q4-XXXX-XXXX-XXXX."
+msgstr "Isso não é um código de restauração. Ele tem o formato Q4-XXXX-XXXX-XXXX."
+
+msgctxt "PackageChooserPage|"
+msgid "Load custom profile ..."
+msgstr "Carregar perfil personalizado ..."
+
+msgctxt "PackageChooserPage|"
+msgid "Online"
+msgstr "Online"
+
+msgctxt "PackageChooserPage|"
+msgid "Select a profile"
+msgstr "Selecionar um perfil"
+
+msgctxt "PackageChooserPage|"
+msgid "Desktop profile files (*.qdprrc)"
+msgstr "Arquivos de perfil da área de trabalho (*.qdprrc)"
+
+msgctxt "PackageChooserPage|"
+msgid "Warning loading profile"
+msgstr "Aviso ao carregar o perfil"
+
+msgctxt "PackageChooserPage|"
+msgid "This profile has been already loaded."
+msgstr "Este perfil já foi carregado."
+
+msgctxt "PackageChooserPage|"
+msgid "Error loading profile"
+msgstr "Erro ao carregar o perfil"
+
+msgctxt "PackageChooserPage|"
+msgid "Profile file formatting not recognized, it cannot be loaded."
+msgstr "Formato do arquivo de perfil não reconhecido, não é possível carregá-lo."
+
+msgctxt "ProfileLoader|"
+msgid "profile:"
+msgstr "perfil:"
+
+msgctxt "ProfileLoader|"
+msgid "Note:"
+msgstr "Observação:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Wrong forum name or password."
+msgstr "Nome no fórum ou senha incorretos."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Please log in once on the q4os.org forum with your web browser, then sign in here again."
+msgstr "Entre uma vez no fórum do q4os.org com seu navegador web e depois entre aqui novamente."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Too many attempts, please try again in an hour."
+msgstr "Tentativas demais, tente novamente em uma hora."
+
+msgctxt "ProfileSourceDialog|"
+msgid "q4os.org could not be reached. Check the internet connection."
+msgstr "Não foi possível acessar o q4os.org. Verifique a conexão com a Internet."

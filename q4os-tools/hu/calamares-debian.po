@@ -89,3 +89,127 @@ msgstr "A Q4OS frissítéskezelő figyeli a rendszert, és frissítési ikont je
 msgctxt "show|"
 msgid "Software updates and security updates are provided, not only for the operating system but also for the software you install."
 msgstr "A szoftverfrissítések és biztonsági frissítések nemcsak az operációs rendszerhez, hanem a telepített szoftverekhez is rendelkezésre állnak."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Load a profile"
+msgstr "Profil betöltése"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Where is the profile to load?"
+msgstr "Honnan töltse be a profilt?"
+
+msgctxt "ProfileSourceDialog|"
+msgid "A profile file, on this computer or a USB stick"
+msgstr "Profilfájl, ezen a számítógépen vagy USB-meghajtón"
+
+msgctxt "ProfileSourceDialog|"
+msgid "A restore code"
+msgstr "Visszaállítási kód"
+
+msgctxt "ProfileSourceDialog|"
+msgid "The profiles saved in my q4os.org account"
+msgstr "A q4os.org-fiókomban mentett profilok"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Forum name:"
+msgstr "Fórumnév:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Password:"
+msgstr "Jelszó:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Continue"
+msgstr "Tovább"
+
+msgctxt "ProfileSourceDialog|"
+msgid "it did not work"
+msgstr "ismeretlen hiba"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Failed:"
+msgstr "Sikertelen:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Downloading your profiles ..."
+msgstr "Profiljai letöltése ..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "You are signed in, but there are no profiles saved in your account."
+msgstr "Be van jelentkezve, de a fiókjában nincsenek mentett profilok."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Enter your forum name and password."
+msgstr "Adja meg a fórumnevét és a jelszavát."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Signing in ..."
+msgstr "Bejelentkezés ..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Downloading the profile ..."
+msgstr "A profil letöltése ..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "That is not a restore code. It looks like Q4-XXXX-XXXX-XXXX."
+msgstr "Ez nem visszaállítási kód. Így néz ki: Q4-XXXX-XXXX-XXXX."
+
+msgctxt "PackageChooserPage|"
+msgid "Load custom profile ..."
+msgstr "Egyéni profil betöltése ..."
+
+msgctxt "PackageChooserPage|"
+msgid "Online"
+msgstr "Online"
+
+msgctxt "PackageChooserPage|"
+msgid "Select a profile"
+msgstr "Profil kiválasztása"
+
+msgctxt "PackageChooserPage|"
+msgid "Desktop profile files (*.qdprrc)"
+msgstr "Asztali profilfájlok (*.qdprrc)"
+
+msgctxt "PackageChooserPage|"
+msgid "Warning loading profile"
+msgstr "Figyelmeztetés a profil betöltésekor"
+
+msgctxt "PackageChooserPage|"
+msgid "This profile has been already loaded."
+msgstr "Ez a profil már be van töltve."
+
+msgctxt "PackageChooserPage|"
+msgid "Error loading profile"
+msgstr "Hiba a profil betöltésekor"
+
+msgctxt "PackageChooserPage|"
+msgid "Profile file formatting not recognized, it cannot be loaded."
+msgstr "A profilfájl formátuma nem ismerhető fel, nem tölthető be."
+
+msgctxt "ProfileLoader|"
+msgid "profile:"
+msgstr "profil:"
+
+msgctxt "ProfileLoader|"
+msgid "Note:"
+msgstr "Megjegyzés:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Cancel"
+msgstr "Mégse"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Wrong forum name or password."
+msgstr "Hibás fórumnév vagy jelszó."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Please log in once on the q4os.org forum with your web browser, then sign in here again."
+msgstr "Jelentkezzen be egyszer a q4os.org fórumra a webböngészőjével, majd jelentkezzen be itt újra."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Too many attempts, please try again in an hour."
+msgstr "Túl sok próbálkozás, próbálja újra egy óra múlva."
+
+msgctxt "ProfileSourceDialog|"
+msgid "q4os.org could not be reached. Check the internet connection."
+msgstr "A q4os.org nem érhető el. Ellenőrizze az internetkapcsolatot."

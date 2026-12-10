@@ -89,3 +89,127 @@ msgstr "De Q4OS-updatebeheerder houdt uw systeem in de gaten en toont een update
 msgctxt "show|"
 msgid "Software updates and security updates are provided, not only for the operating system but also for the software you install."
 msgstr "U krijgt alle benodigde software- en beveiligingsupdates, zowel voor het systeem als voor de geïnstalleerde software."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Load a profile"
+msgstr "Een profiel laden"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Where is the profile to load?"
+msgstr "Waarvandaan moet het profiel worden geladen?"
+
+msgctxt "ProfileSourceDialog|"
+msgid "A profile file, on this computer or a USB stick"
+msgstr "Een profielbestand, op deze computer of een USB-stick"
+
+msgctxt "ProfileSourceDialog|"
+msgid "A restore code"
+msgstr "Een herstelcode"
+
+msgctxt "ProfileSourceDialog|"
+msgid "The profiles saved in my q4os.org account"
+msgstr "De profielen in mijn q4os.org-account"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Forum name:"
+msgstr "Forumnaam:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Password:"
+msgstr "Wachtwoord:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Continue"
+msgstr "Doorgaan"
+
+msgctxt "ProfileSourceDialog|"
+msgid "it did not work"
+msgstr "onbekende fout"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Failed:"
+msgstr "Mislukt:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Downloading your profiles ..."
+msgstr "Uw profielen worden gedownload ..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "You are signed in, but there are no profiles saved in your account."
+msgstr "U bent aangemeld, maar er zijn geen profielen in uw account opgeslagen."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Enter your forum name and password."
+msgstr "Voer uw forumnaam en wachtwoord in."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Signing in ..."
+msgstr "Aanmelden ..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Downloading the profile ..."
+msgstr "Het profiel wordt gedownload ..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "That is not a restore code. It looks like Q4-XXXX-XXXX-XXXX."
+msgstr "Dat is geen herstelcode. Een herstelcode ziet eruit als Q4-XXXX-XXXX-XXXX."
+
+msgctxt "PackageChooserPage|"
+msgid "Load custom profile ..."
+msgstr "Eigen profiel laden ..."
+
+msgctxt "PackageChooserPage|"
+msgid "Online"
+msgstr "Online"
+
+msgctxt "PackageChooserPage|"
+msgid "Select a profile"
+msgstr "Selecteer een profiel"
+
+msgctxt "PackageChooserPage|"
+msgid "Desktop profile files (*.qdprrc)"
+msgstr "Bureaubladprofielbestanden (*.qdprrc)"
+
+msgctxt "PackageChooserPage|"
+msgid "Warning loading profile"
+msgstr "Waarschuwing bij het laden van het profiel"
+
+msgctxt "PackageChooserPage|"
+msgid "This profile has been already loaded."
+msgstr "Dit profiel is al geladen."
+
+msgctxt "PackageChooserPage|"
+msgid "Error loading profile"
+msgstr "Fout bij het laden van het profiel"
+
+msgctxt "PackageChooserPage|"
+msgid "Profile file formatting not recognized, it cannot be loaded."
+msgstr "De indeling van het profielbestand wordt niet herkend, het kan niet worden geladen."
+
+msgctxt "ProfileLoader|"
+msgid "profile:"
+msgstr "profiel:"
+
+msgctxt "ProfileLoader|"
+msgid "Note:"
+msgstr "Opmerking:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Wrong forum name or password."
+msgstr "Verkeerde forumnaam of verkeerd wachtwoord."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Please log in once on the q4os.org forum with your web browser, then sign in here again."
+msgstr "Meld u één keer aan op het q4os.org-forum met uw webbrowser en meld u daarna hier opnieuw aan."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Too many attempts, please try again in an hour."
+msgstr "Te veel pogingen, probeer het over een uur opnieuw."
+
+msgctxt "ProfileSourceDialog|"
+msgid "q4os.org could not be reached. Check the internet connection."
+msgstr "q4os.org is niet bereikbaar. Controleer de internetverbinding."

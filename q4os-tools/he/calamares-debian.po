@@ -85,3 +85,127 @@ msgstr "מנהל העדכונים של Q4OS עוקב אחר המערכת ומצ�
 msgctxt "show|"
 msgid "Software updates and security updates are provided, not only for the operating system but also for the software you install."
 msgstr "עדכוני תוכנה ועדכוני אבטחה מסופקים לא רק למערכת ההפעלה אלא גם לתוכנות שתתקינו."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Load a profile"
+msgstr "טעינת פרופיל"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Where is the profile to load?"
+msgstr "מהיכן לטעון את הפרופיל?"
+
+msgctxt "ProfileSourceDialog|"
+msgid "A profile file, on this computer or a USB stick"
+msgstr "קובץ פרופיל, במחשב זה או בדיסק USB"
+
+msgctxt "ProfileSourceDialog|"
+msgid "A restore code"
+msgstr "קוד שחזור"
+
+msgctxt "ProfileSourceDialog|"
+msgid "The profiles saved in my q4os.org account"
+msgstr "הפרופילים השמורים בחשבון q4os.org שלי"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Forum name:"
+msgstr "שם בפורום:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Password:"
+msgstr "סיסמה:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Continue"
+msgstr "המשך"
+
+msgctxt "ProfileSourceDialog|"
+msgid "it did not work"
+msgstr "שגיאה לא ידועה"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Failed:"
+msgstr "נכשל:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Downloading your profiles ..."
+msgstr "הפרופילים שלך בהורדה ..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "You are signed in, but there are no profiles saved in your account."
+msgstr "התחברת, אך אין פרופילים שמורים בחשבון שלך."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Enter your forum name and password."
+msgstr "נא להזין את שם המשתמש בפורום ואת הסיסמה."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Signing in ..."
+msgstr "ההתחברות מתבצעת ..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Downloading the profile ..."
+msgstr "הפרופיל בהורדה ..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "That is not a restore code. It looks like Q4-XXXX-XXXX-XXXX."
+msgstr "זה אינו קוד שחזור. הוא נראה כך: Q4-XXXX-XXXX-XXXX."
+
+msgctxt "PackageChooserPage|"
+msgid "Load custom profile ..."
+msgstr "טעינת פרופיל מותאם אישית ..."
+
+msgctxt "PackageChooserPage|"
+msgid "Online"
+msgstr "מקוון"
+
+msgctxt "PackageChooserPage|"
+msgid "Select a profile"
+msgstr "בחירת פרופיל"
+
+msgctxt "PackageChooserPage|"
+msgid "Desktop profile files (*.qdprrc)"
+msgstr "קובצי פרופיל של שולחן העבודה (*.qdprrc)"
+
+msgctxt "PackageChooserPage|"
+msgid "Warning loading profile"
+msgstr "אזהרה בטעינת הפרופיל"
+
+msgctxt "PackageChooserPage|"
+msgid "This profile has been already loaded."
+msgstr "פרופיל זה כבר נטען."
+
+msgctxt "PackageChooserPage|"
+msgid "Error loading profile"
+msgstr "שגיאה בטעינת הפרופיל"
+
+msgctxt "PackageChooserPage|"
+msgid "Profile file formatting not recognized, it cannot be loaded."
+msgstr "תבנית קובץ הפרופיל לא זוהתה, לא ניתן לטעון אותו."
+
+msgctxt "ProfileLoader|"
+msgid "profile:"
+msgstr "פרופיל:"
+
+msgctxt "ProfileLoader|"
+msgid "Note:"
+msgstr "הערה:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Cancel"
+msgstr "ביטול"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Wrong forum name or password."
+msgstr "שם בפורום או סיסמה שגויים."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Please log in once on the q4os.org forum with your web browser, then sign in here again."
+msgstr "נא להתחבר פעם אחת לפורום q4os.org בדפדפן האינטרנט, ואז להתחבר כאן שוב."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Too many attempts, please try again in an hour."
+msgstr "יותר מדי ניסיונות, נא לנסות שוב בעוד שעה."
+
+msgctxt "ProfileSourceDialog|"
+msgid "q4os.org could not be reached. Check the internet connection."
+msgstr "לא ניתן להתחבר ל-q4os.org. יש לבדוק את החיבור לאינטרנט."

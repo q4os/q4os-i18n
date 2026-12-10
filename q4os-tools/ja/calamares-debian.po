@@ -85,3 +85,127 @@ msgstr "Q4OSのアップデートマネージャーがシステムを監視し�
 msgctxt "show|"
 msgid "Software updates and security updates are provided, not only for the operating system but also for the software you install."
 msgstr "ソフトウェアアップデートとセキュリティアップデートは、オペレーティングシステムだけでなく、インストールしたソフトウェアにも提供されます。"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Load a profile"
+msgstr "プロファイルの読み込み"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Where is the profile to load?"
+msgstr "プロファイルをどこから読み込みますか？"
+
+msgctxt "ProfileSourceDialog|"
+msgid "A profile file, on this computer or a USB stick"
+msgstr "プロファイルファイル (このコンピューターまたは USB メモリー)"
+
+msgctxt "ProfileSourceDialog|"
+msgid "A restore code"
+msgstr "復元コード"
+
+msgctxt "ProfileSourceDialog|"
+msgid "The profiles saved in my q4os.org account"
+msgstr "q4os.org アカウントに保存したプロファイル"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Forum name:"
+msgstr "フォーラムの名前:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Password:"
+msgstr "パスワード:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Continue"
+msgstr "続行"
+
+msgctxt "ProfileSourceDialog|"
+msgid "it did not work"
+msgstr "不明なエラー"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Failed:"
+msgstr "失敗:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Downloading your profiles ..."
+msgstr "保存したプロファイルをダウンロードしています ..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "You are signed in, but there are no profiles saved in your account."
+msgstr "サインインしましたが、アカウントに保存されたプロファイルはありません。"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Enter your forum name and password."
+msgstr "フォーラムの名前とパスワードを入力してください。"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Signing in ..."
+msgstr "サインインしています ..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Downloading the profile ..."
+msgstr "プロファイルをダウンロードしています ..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "That is not a restore code. It looks like Q4-XXXX-XXXX-XXXX."
+msgstr "復元コードではありません。復元コードは Q4-XXXX-XXXX-XXXX の形式です。"
+
+msgctxt "PackageChooserPage|"
+msgid "Load custom profile ..."
+msgstr "カスタムプロファイルを読み込む ..."
+
+msgctxt "PackageChooserPage|"
+msgid "Online"
+msgstr "オンライン"
+
+msgctxt "PackageChooserPage|"
+msgid "Select a profile"
+msgstr "プロファイルの選択"
+
+msgctxt "PackageChooserPage|"
+msgid "Desktop profile files (*.qdprrc)"
+msgstr "デスクトッププロファイルファイル (*.qdprrc)"
+
+msgctxt "PackageChooserPage|"
+msgid "Warning loading profile"
+msgstr "プロファイル読み込みの警告"
+
+msgctxt "PackageChooserPage|"
+msgid "This profile has been already loaded."
+msgstr "このプロファイルは既に読み込まれています。"
+
+msgctxt "PackageChooserPage|"
+msgid "Error loading profile"
+msgstr "プロファイル読み込みのエラー"
+
+msgctxt "PackageChooserPage|"
+msgid "Profile file formatting not recognized, it cannot be loaded."
+msgstr "プロファイルファイルの形式を認識できないため、読み込めません。"
+
+msgctxt "ProfileLoader|"
+msgid "profile:"
+msgstr "プロファイル:"
+
+msgctxt "ProfileLoader|"
+msgid "Note:"
+msgstr "注意:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Wrong forum name or password."
+msgstr "フォーラムの名前またはパスワードが間違っています。"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Please log in once on the q4os.org forum with your web browser, then sign in here again."
+msgstr "ウェブブラウザーで q4os.org フォーラムに一度ログインしてから、ここでもう一度サインインしてください。"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Too many attempts, please try again in an hour."
+msgstr "試行回数が多すぎます。1 時間後にもう一度お試しください。"
+
+msgctxt "ProfileSourceDialog|"
+msgid "q4os.org could not be reached. Check the internet connection."
+msgstr "q4os.org に接続できません。インターネット接続を確認してください。"

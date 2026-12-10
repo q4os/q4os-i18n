@@ -86,3 +86,127 @@ msgstr "Správce aktualizací Q4OS sleduje váš systém a zobrazí ikonu aktual
 msgctxt "show|"
 msgid "Software updates and security updates are provided, not only for the operating system but also for the software you install."
 msgstr "Aktualizace softwaru a aktualizace zabezpečení jsou poskytovány nejen pro operační systém, ale i pro software, který instalujete."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Load a profile"
+msgstr "Načíst profil"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Where is the profile to load?"
+msgstr "Odkud chcete profil načíst?"
+
+msgctxt "ProfileSourceDialog|"
+msgid "A profile file, on this computer or a USB stick"
+msgstr "Soubor s profilem, v tomto počítači nebo na USB disku"
+
+msgctxt "ProfileSourceDialog|"
+msgid "A restore code"
+msgstr "Kód pro obnovení"
+
+msgctxt "ProfileSourceDialog|"
+msgid "The profiles saved in my q4os.org account"
+msgstr "Profily uložené v mém účtu q4os.org"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Forum name:"
+msgstr "Jméno na fóru:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Password:"
+msgstr "Heslo:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Continue"
+msgstr "Pokračovat"
+
+msgctxt "ProfileSourceDialog|"
+msgid "it did not work"
+msgstr "neznámá chyba"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Failed:"
+msgstr "Nezdařilo se:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Downloading your profiles ..."
+msgstr "Stahování vašich profilů ..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "You are signed in, but there are no profiles saved in your account."
+msgstr "Jste přihlášeni, ale ve vašem účtu nejsou uloženy žádné profily."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Enter your forum name and password."
+msgstr "Zadejte své jméno na fóru a heslo."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Signing in ..."
+msgstr "Přihlašování ..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Downloading the profile ..."
+msgstr "Stahování profilu ..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "That is not a restore code. It looks like Q4-XXXX-XXXX-XXXX."
+msgstr "Toto není kód pro obnovení. Vypadá takto: Q4-XXXX-XXXX-XXXX."
+
+msgctxt "PackageChooserPage|"
+msgid "Load custom profile ..."
+msgstr "Načíst vlastní profil ..."
+
+msgctxt "PackageChooserPage|"
+msgid "Online"
+msgstr "Online"
+
+msgctxt "PackageChooserPage|"
+msgid "Select a profile"
+msgstr "Vyberte profil"
+
+msgctxt "PackageChooserPage|"
+msgid "Desktop profile files (*.qdprrc)"
+msgstr "Soubory profilů pracovní plochy (*.qdprrc)"
+
+msgctxt "PackageChooserPage|"
+msgid "Warning loading profile"
+msgstr "Varování při načítání profilu"
+
+msgctxt "PackageChooserPage|"
+msgid "This profile has been already loaded."
+msgstr "Tento profil už je načtený."
+
+msgctxt "PackageChooserPage|"
+msgid "Error loading profile"
+msgstr "Chyba při načítání profilu"
+
+msgctxt "PackageChooserPage|"
+msgid "Profile file formatting not recognized, it cannot be loaded."
+msgstr "Formát souboru profilu nebyl rozpoznán, profil nelze načíst."
+
+msgctxt "ProfileLoader|"
+msgid "profile:"
+msgstr "profil:"
+
+msgctxt "ProfileLoader|"
+msgid "Note:"
+msgstr "Poznámka:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Cancel"
+msgstr "Zrušit"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Wrong forum name or password."
+msgstr "Nesprávné jméno na fóru nebo heslo."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Please log in once on the q4os.org forum with your web browser, then sign in here again."
+msgstr "Přihlaste se prosím jednou na fórum q4os.org ve webovém prohlížeči a poté se zde přihlaste znovu."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Too many attempts, please try again in an hour."
+msgstr "Příliš mnoho pokusů, zkuste to prosím znovu za hodinu."
+
+msgctxt "ProfileSourceDialog|"
+msgid "q4os.org could not be reached. Check the internet connection."
+msgstr "Server q4os.org není dostupný. Zkontrolujte připojení k internetu."

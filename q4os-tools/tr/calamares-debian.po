@@ -85,3 +85,127 @@ msgstr "Q4OS güncelleme yöneticisi sisteminizi izler ve güncellemeler kullan�
 msgctxt "show|"
 msgid "Software updates and security updates are provided, not only for the operating system but also for the software you install."
 msgstr "Yazılım güncellemeleri ve güvenlik güncellemeleri yalnızca işletim sistemi için değil, kurduğunuz yazılımlar için de sağlanır."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Load a profile"
+msgstr "Profil yükle"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Where is the profile to load?"
+msgstr "Profil nereden yüklensin?"
+
+msgctxt "ProfileSourceDialog|"
+msgid "A profile file, on this computer or a USB stick"
+msgstr "Bir profil dosyası, bu bilgisayarda veya bir USB bellekte"
+
+msgctxt "ProfileSourceDialog|"
+msgid "A restore code"
+msgstr "Bir geri yükleme kodu"
+
+msgctxt "ProfileSourceDialog|"
+msgid "The profiles saved in my q4os.org account"
+msgstr "q4os.org hesabımda kayıtlı profiller"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Forum name:"
+msgstr "Forum adı:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Password:"
+msgstr "Parola:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Continue"
+msgstr "Devam"
+
+msgctxt "ProfileSourceDialog|"
+msgid "it did not work"
+msgstr "bilinmeyen hata"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Failed:"
+msgstr "Başarısız:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Downloading your profiles ..."
+msgstr "Profilleriniz indiriliyor ..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "You are signed in, but there are no profiles saved in your account."
+msgstr "Oturum açtınız, ancak hesabınızda kayıtlı profil yok."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Enter your forum name and password."
+msgstr "Forum adınızı ve parolanızı girin."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Signing in ..."
+msgstr "Oturum açılıyor ..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Downloading the profile ..."
+msgstr "Profil indiriliyor ..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "That is not a restore code. It looks like Q4-XXXX-XXXX-XXXX."
+msgstr "Bu bir geri yükleme kodu değil. Kod şöyle görünür: Q4-XXXX-XXXX-XXXX."
+
+msgctxt "PackageChooserPage|"
+msgid "Load custom profile ..."
+msgstr "Özel profil yükle ..."
+
+msgctxt "PackageChooserPage|"
+msgid "Online"
+msgstr "Çevrimiçi"
+
+msgctxt "PackageChooserPage|"
+msgid "Select a profile"
+msgstr "Bir profil seçin"
+
+msgctxt "PackageChooserPage|"
+msgid "Desktop profile files (*.qdprrc)"
+msgstr "Masaüstü profil dosyaları (*.qdprrc)"
+
+msgctxt "PackageChooserPage|"
+msgid "Warning loading profile"
+msgstr "Profil yüklenirken uyarı"
+
+msgctxt "PackageChooserPage|"
+msgid "This profile has been already loaded."
+msgstr "Bu profil zaten yüklendi."
+
+msgctxt "PackageChooserPage|"
+msgid "Error loading profile"
+msgstr "Profil yüklenirken hata"
+
+msgctxt "PackageChooserPage|"
+msgid "Profile file formatting not recognized, it cannot be loaded."
+msgstr "Profil dosyasının biçimi tanınmadı, yüklenemiyor."
+
+msgctxt "ProfileLoader|"
+msgid "profile:"
+msgstr "profil:"
+
+msgctxt "ProfileLoader|"
+msgid "Note:"
+msgstr "Not:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Cancel"
+msgstr "İptal"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Wrong forum name or password."
+msgstr "Forum adı veya parola yanlış."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Please log in once on the q4os.org forum with your web browser, then sign in here again."
+msgstr "Lütfen web tarayıcınızla q4os.org forumunda bir kez oturum açın, ardından burada yeniden oturum açın."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Too many attempts, please try again in an hour."
+msgstr "Çok fazla deneme, lütfen bir saat sonra yeniden deneyin."
+
+msgctxt "ProfileSourceDialog|"
+msgid "q4os.org could not be reached. Check the internet connection."
+msgstr "q4os.org'a ulaşılamıyor. İnternet bağlantısını denetleyin."

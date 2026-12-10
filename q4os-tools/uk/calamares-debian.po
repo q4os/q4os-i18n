@@ -85,3 +85,127 @@ msgstr "Менеджер оновлень Q4OS стежить за вашою с
 msgctxt "show|"
 msgid "Software updates and security updates are provided, not only for the operating system but also for the software you install."
 msgstr "Оновлення програм та оновлення безпеки надаються не лише для операційної системи, а й для програм, які ви встановлюєте."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Load a profile"
+msgstr "Завантаження профілю"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Where is the profile to load?"
+msgstr "Звідки завантажити профіль?"
+
+msgctxt "ProfileSourceDialog|"
+msgid "A profile file, on this computer or a USB stick"
+msgstr "Файл профілю на цьому комп'ютері або USB-флешці"
+
+msgctxt "ProfileSourceDialog|"
+msgid "A restore code"
+msgstr "Код відновлення"
+
+msgctxt "ProfileSourceDialog|"
+msgid "The profiles saved in my q4os.org account"
+msgstr "Профілі, збережені в моєму обліковому записі q4os.org"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Forum name:"
+msgstr "Ім'я на форумі:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Password:"
+msgstr "Пароль:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Continue"
+msgstr "Продовжити"
+
+msgctxt "ProfileSourceDialog|"
+msgid "it did not work"
+msgstr "невідома помилка"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Failed:"
+msgstr "Помилка:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Downloading your profiles ..."
+msgstr "Завантаження ваших профілів ..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "You are signed in, but there are no profiles saved in your account."
+msgstr "Ви ввійшли, але у вашому обліковому записі немає збережених профілів."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Enter your forum name and password."
+msgstr "Введіть своє ім'я на форумі та пароль."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Signing in ..."
+msgstr "Вхід ..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Downloading the profile ..."
+msgstr "Завантаження профілю ..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "That is not a restore code. It looks like Q4-XXXX-XXXX-XXXX."
+msgstr "Це не код відновлення. Він має вигляд Q4-XXXX-XXXX-XXXX."
+
+msgctxt "PackageChooserPage|"
+msgid "Load custom profile ..."
+msgstr "Завантажити власний профіль ..."
+
+msgctxt "PackageChooserPage|"
+msgid "Online"
+msgstr "Онлайн"
+
+msgctxt "PackageChooserPage|"
+msgid "Select a profile"
+msgstr "Виберіть профіль"
+
+msgctxt "PackageChooserPage|"
+msgid "Desktop profile files (*.qdprrc)"
+msgstr "Файли профілів робочого столу (*.qdprrc)"
+
+msgctxt "PackageChooserPage|"
+msgid "Warning loading profile"
+msgstr "Попередження під час завантаження профілю"
+
+msgctxt "PackageChooserPage|"
+msgid "This profile has been already loaded."
+msgstr "Цей профіль уже завантажено."
+
+msgctxt "PackageChooserPage|"
+msgid "Error loading profile"
+msgstr "Помилка завантаження профілю"
+
+msgctxt "PackageChooserPage|"
+msgid "Profile file formatting not recognized, it cannot be loaded."
+msgstr "Формат файлу профілю не розпізнано, його неможливо завантажити."
+
+msgctxt "ProfileLoader|"
+msgid "profile:"
+msgstr "профіль:"
+
+msgctxt "ProfileLoader|"
+msgid "Note:"
+msgstr "Примітка:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Cancel"
+msgstr "Скасувати"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Wrong forum name or password."
+msgstr "Неправильне ім'я на форумі або пароль."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Please log in once on the q4os.org forum with your web browser, then sign in here again."
+msgstr "Будь ласка, один раз увійдіть на форум q4os.org у веб-браузері, а потім увійдіть тут знову."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Too many attempts, please try again in an hour."
+msgstr "Забагато спроб, спробуйте ще раз за годину."
+
+msgctxt "ProfileSourceDialog|"
+msgid "q4os.org could not be reached. Check the internet connection."
+msgstr "Не вдається з'єднатися з q4os.org. Перевірте з'єднання з Інтернетом."
