@@ -1,0 +1,84 @@
+# Q4OS winsetup - the strings Q4OS added to the Windows installer (patches 01-20).
+# Copyright (C) 2026 Q4OS Team
+# This file is distributed under the same license as the q4os-winsetup package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Q4OS Winsetup\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 18:00+0100\n"
+"PO-Revision-Date: 2026-12-12 18:00+0100\n"
+"Last-Translator: Q4OS Team <devteam@q4os.org>\n"
+"Language-Team: Q4OS zh_CN <devteam@q4os.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Files on your computer are corrupted. A disk check has been scheduled and will be performed at the next boot. Please reboot your computer now."
+msgstr "计算机上的文件已损坏。已计划在下次启动时检查磁盘。请立即重新启动计算机。"
+
+msgid "Configuring source files"
+msgstr "正在配置源文件"
+
+msgid "Creating the directories"
+msgstr "正在创建目录"
+
+msgid "Extracting"
+msgstr "正在解压"
+
+msgid "Expanding"
+msgstr "正在扩展"
+
+msgid "Creating virtual memory"
+msgstr "正在创建虚拟内存"
+
+msgid "Installing the bootloader"
+msgstr "正在安装引导程序"
+
+msgid "Copying installation log"
+msgstr "正在复制安装日志"
+
+msgid "Remove uninstaller"
+msgstr "删除卸载程序"
+
+msgid "Delete scheduler entry"
+msgstr "删除计划任务"
+
+msgid "No drives are available for the Linux64 installation. Please make at least one drive available for installation and then run this setup again."
+msgstr "没有可用于安装 Linux64 的驱动器。请至少腾出一个可用的驱动器，然后重新运行本安装程序。"
+
+msgid "Exiting now."
+msgstr "正在退出。"
+
+msgid "Donate"
+msgstr "捐助"
+
+msgid "Open settings"
+msgstr "打开设置"
+
+#, python-format
+msgid "Drive [%s] is encrypted (BitLocker / Device encryption), so Linux64 cannot be installed on it. Turn the encryption off, or choose another drive."
+msgstr "驱动器 [%s] 已加密 (BitLocker / 设备加密)，因此无法在其上安装 Linux64。请关闭加密，或选择其他驱动器。"
+
+#, python-format
+msgid "Drive %s is encrypted (BitLocker / Device encryption). You need to turn off its encryption to install Linux64."
+msgstr "驱动器 %s 已加密 (BitLocker / 设备加密)。要安装 Linux64，需要关闭其加密。"
+
+#, python-format
+msgid "Drive %s is still encrypted."
+msgstr "驱动器 %s 仍处于加密状态。"
+
+#, python-format
+msgid "Drive %(drive)s is still %(percentage)s%% encrypted."
+msgstr "驱动器 %(drive)s 仍有 %(percentage)s%% 处于加密状态。"
+
+msgid "You can install Linux64 after turning off the encryption."
+msgstr "关闭加密后即可安装 Linux64。"
+
+msgid "Open the encryption settings?"
+msgstr "打开加密设置?"
+
+#, python-format
+msgid "Drive %s is encrypted"
+msgstr "驱动器 %s 已加密"

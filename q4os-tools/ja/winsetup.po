@@ -1,0 +1,84 @@
+# Q4OS winsetup - the strings Q4OS added to the Windows installer (patches 01-20).
+# Copyright (C) 2026 Q4OS Team
+# This file is distributed under the same license as the q4os-winsetup package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Q4OS Winsetup\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 18:00+0100\n"
+"PO-Revision-Date: 2026-12-12 18:00+0100\n"
+"Last-Translator: Q4OS Team <devteam@q4os.org>\n"
+"Language-Team: Q4OS ja <devteam@q4os.org>\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Files on your computer are corrupted. A disk check has been scheduled and will be performed at the next boot. Please reboot your computer now."
+msgstr "コンピューターのファイルが破損しています。次回の起動時にディスクチェックが実行されます。今すぐコンピューターを再起動してください。"
+
+msgid "Configuring source files"
+msgstr "ソースファイルを設定しています"
+
+msgid "Creating the directories"
+msgstr "ディレクトリを作成しています"
+
+msgid "Extracting"
+msgstr "展開しています"
+
+msgid "Expanding"
+msgstr "拡張しています"
+
+msgid "Creating virtual memory"
+msgstr "仮想メモリを作成しています"
+
+msgid "Installing the bootloader"
+msgstr "ブートローダーをインストールしています"
+
+msgid "Copying installation log"
+msgstr "インストールログをコピーしています"
+
+msgid "Remove uninstaller"
+msgstr "アンインストーラーを削除"
+
+msgid "Delete scheduler entry"
+msgstr "スケジュールされたタスクを削除"
+
+msgid "No drives are available for the Linux64 installation. Please make at least one drive available for installation and then run this setup again."
+msgstr "Linux64 のインストールに使用できるドライブがありません。少なくとも 1 つのドライブを使用できるようにしてから、このセットアップをもう一度実行してください。"
+
+msgid "Exiting now."
+msgstr "終了します。"
+
+msgid "Donate"
+msgstr "寄付"
+
+msgid "Open settings"
+msgstr "設定を開く"
+
+#, python-format
+msgid "Drive [%s] is encrypted (BitLocker / Device encryption), so Linux64 cannot be installed on it. Turn the encryption off, or choose another drive."
+msgstr "ドライブ [%s] は暗号化されているため (BitLocker / デバイスの暗号化)、Linux64 をインストールできません。暗号化をオフにするか、別のドライブを選んでください。"
+
+#, python-format
+msgid "Drive %s is encrypted (BitLocker / Device encryption). You need to turn off its encryption to install Linux64."
+msgstr "ドライブ %s は暗号化されています (BitLocker / デバイスの暗号化)。Linux64 をインストールするには、暗号化をオフにする必要があります。"
+
+#, python-format
+msgid "Drive %s is still encrypted."
+msgstr "ドライブ %s はまだ暗号化されています。"
+
+#, python-format
+msgid "Drive %(drive)s is still %(percentage)s%% encrypted."
+msgstr "ドライブ %(drive)s はまだ %(percentage)s%% 暗号化されています。"
+
+msgid "You can install Linux64 after turning off the encryption."
+msgstr "暗号化をオフにすると Linux64 をインストールできます。"
+
+msgid "Open the encryption settings?"
+msgstr "暗号化の設定を開きますか?"
+
+#, python-format
+msgid "Drive %s is encrypted"
+msgstr "ドライブ %s は暗号化されています"

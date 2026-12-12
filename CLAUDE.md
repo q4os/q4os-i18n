@@ -46,8 +46,8 @@ file wherever they differ, and "Cloud sessions" below does not apply. The repo-s
 Translations for volunteers: `q4os-tools/<lang>/<catalog>.po`, templates in the `.pot` files.
 
 - Most catalogs are **owned by their package** (updater, setup, sw-profiler, swcentre, welcome, cpuq,
-  wificonnect, screenscaler, lookswitcher, q4os-base, calamares) and only mirrored here; the copies must stay
-  byte-identical. Any `.po` change here must be copied into the owning package by the owner - list the changed
+  wificonnect, screenscaler, lookswitcher, q4os-base, calamares, winsetup) and only mirrored here; the copies
+  must stay byte-identical. Any `.po` change here must be copied into the owning package by the owner - list the changed
   catalogs and languages in the PR.
 - Never change a `msgid` or a `.pot` here - strings change in the owning package first.
 - Keep the existing formatting (`msgmerge --no-wrap` style). Don't run `msgmerge` across all ~170 languages;

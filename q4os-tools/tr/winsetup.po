@@ -1,0 +1,84 @@
+# Q4OS winsetup - the strings Q4OS added to the Windows installer (patches 01-20).
+# Copyright (C) 2026 Q4OS Team
+# This file is distributed under the same license as the q4os-winsetup package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Q4OS Winsetup\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 18:00+0100\n"
+"PO-Revision-Date: 2026-12-12 18:00+0100\n"
+"Last-Translator: Q4OS Team <devteam@q4os.org>\n"
+"Language-Team: Q4OS tr <devteam@q4os.org>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Files on your computer are corrupted. A disk check has been scheduled and will be performed at the next boot. Please reboot your computer now."
+msgstr "Bilgisayarınızdaki dosyalar bozuk. Bir sonraki açılışta disk denetimi yapılacak. Lütfen bilgisayarı şimdi yeniden başlatın."
+
+msgid "Configuring source files"
+msgstr "Kaynak dosyalar yapılandırılıyor"
+
+msgid "Creating the directories"
+msgstr "Dizinler oluşturuluyor"
+
+msgid "Extracting"
+msgstr "Açılıyor"
+
+msgid "Expanding"
+msgstr "Genişletiliyor"
+
+msgid "Creating virtual memory"
+msgstr "Sanal bellek oluşturuluyor"
+
+msgid "Installing the bootloader"
+msgstr "Önyükleyici yükleniyor"
+
+msgid "Copying installation log"
+msgstr "Kurulum günlüğü kopyalanıyor"
+
+msgid "Remove uninstaller"
+msgstr "Kaldırma programını sil"
+
+msgid "Delete scheduler entry"
+msgstr "Zamanlanmış görevi sil"
+
+msgid "No drives are available for the Linux64 installation. Please make at least one drive available for installation and then run this setup again."
+msgstr "Linux64 kurulumu için kullanılabilir sürücü yok. En az bir sürücüyü kullanılabilir hale getirip bu kurulumu yeniden çalıştırın."
+
+msgid "Exiting now."
+msgstr "Çıkılıyor."
+
+msgid "Donate"
+msgstr "Bağış yap"
+
+msgid "Open settings"
+msgstr "Ayarları aç"
+
+#, python-format
+msgid "Drive [%s] is encrypted (BitLocker / Device encryption), so Linux64 cannot be installed on it. Turn the encryption off, or choose another drive."
+msgstr "[%s] sürücüsü şifreli (BitLocker / Cihaz şifreleme), bu yüzden Linux64 buraya yüklenemez. Şifrelemeyi kapatın veya başka bir sürücü seçin."
+
+#, python-format
+msgid "Drive %s is encrypted (BitLocker / Device encryption). You need to turn off its encryption to install Linux64."
+msgstr "%s sürücüsü şifreli (BitLocker / Cihaz şifreleme). Linux64'ü yüklemek için şifrelemesini kapatmanız gerekir."
+
+#, python-format
+msgid "Drive %s is still encrypted."
+msgstr "%s sürücüsü hâlâ şifreli."
+
+#, python-format
+msgid "Drive %(drive)s is still %(percentage)s%% encrypted."
+msgstr "%(drive)s sürücüsü hâlâ %%%(percentage)s şifreli."
+
+msgid "You can install Linux64 after turning off the encryption."
+msgstr "Şifrelemeyi kapattıktan sonra Linux64'ü yükleyebilirsiniz."
+
+msgid "Open the encryption settings?"
+msgstr "Şifreleme ayarları açılsın mı?"
+
+#, python-format
+msgid "Drive %s is encrypted"
+msgstr "%s sürücüsü şifreli"

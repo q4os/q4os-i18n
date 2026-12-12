@@ -86,6 +86,9 @@ find . -name wificonnect.mo -execdir rm '{}' \;
 #remove q4os-account files - the catalog is q4os-account-common's (a151, 2026-12-10), it was
 #never shipped from here; its .po sources are mirrored in q4os-tools/ for the volunteers only.
 find . -name q4os-account.mo -execdir rm '{}' \;
+#remove winsetup files - the catalog is q4os-winsetup's (b02_build_winsetup/po_q4os, a182, 2026-12-12),
+#compiled into the Windows installer; its .po sources are mirrored in q4os-tools/ for the volunteers only.
+find . -name winsetup.mo -execdir rm '{}' \;
 
 #remove untranslated files - 1
 cd $BUILDDIR1/

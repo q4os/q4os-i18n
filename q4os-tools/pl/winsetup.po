@@ -1,0 +1,84 @@
+# Q4OS winsetup - the strings Q4OS added to the Windows installer (patches 01-20).
+# Copyright (C) 2026 Q4OS Team
+# This file is distributed under the same license as the q4os-winsetup package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Q4OS Winsetup\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 18:00+0100\n"
+"PO-Revision-Date: 2026-12-12 18:00+0100\n"
+"Last-Translator: Q4OS Team <devteam@q4os.org>\n"
+"Language-Team: Q4OS pl <devteam@q4os.org>\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Files on your computer are corrupted. A disk check has been scheduled and will be performed at the next boot. Please reboot your computer now."
+msgstr "Pliki na komputerze są uszkodzone. Przy następnym uruchomieniu zostanie wykonane sprawdzanie dysku. Uruchom teraz ponownie komputer."
+
+msgid "Configuring source files"
+msgstr "Konfigurowanie plików źródłowych"
+
+msgid "Creating the directories"
+msgstr "Tworzenie katalogów"
+
+msgid "Extracting"
+msgstr "Rozpakowywanie"
+
+msgid "Expanding"
+msgstr "Powiększanie"
+
+msgid "Creating virtual memory"
+msgstr "Tworzenie pamięci wirtualnej"
+
+msgid "Installing the bootloader"
+msgstr "Instalowanie programu rozruchowego"
+
+msgid "Copying installation log"
+msgstr "Kopiowanie dziennika instalacji"
+
+msgid "Remove uninstaller"
+msgstr "Usuń program dezinstalacyjny"
+
+msgid "Delete scheduler entry"
+msgstr "Usuń zaplanowane zadanie"
+
+msgid "No drives are available for the Linux64 installation. Please make at least one drive available for installation and then run this setup again."
+msgstr "Brak wolumenu dostępnego do instalacji Linux64. Udostępnij co najmniej jeden wolumen i uruchom ten instalator ponownie."
+
+msgid "Exiting now."
+msgstr "Zamykanie programu."
+
+msgid "Donate"
+msgstr "Sponsoruj"
+
+msgid "Open settings"
+msgstr "Otwórz ustawienia"
+
+#, python-format
+msgid "Drive [%s] is encrypted (BitLocker / Device encryption), so Linux64 cannot be installed on it. Turn the encryption off, or choose another drive."
+msgstr "Wolumen [%s] jest zaszyfrowany (BitLocker / Szyfrowanie urządzenia). Wyłącz szyfrowanie lub wybierz inny wolumen."
+
+#, python-format
+msgid "Drive %s is encrypted (BitLocker / Device encryption). You need to turn off its encryption to install Linux64."
+msgstr "Wolumen %s jest zaszyfrowany (BitLocker / Szyfrowanie urządzenia). Wyłącz je, aby zainstalować Linux64."
+
+#, python-format
+msgid "Drive %s is still encrypted."
+msgstr "Wolumen %s jest nadal zaszyfrowany."
+
+#, python-format
+msgid "Drive %(drive)s is still %(percentage)s%% encrypted."
+msgstr "Wolumen %(drive)s jest nadal zaszyfrowany w %(percentage)s%%."
+
+msgid "You can install Linux64 after turning off the encryption."
+msgstr "Linux64 można zainstalować po wyłączeniu szyfrowania."
+
+msgid "Open the encryption settings?"
+msgstr "Otworzyć ustawienia szyfrowania?"
+
+#, python-format
+msgid "Drive %s is encrypted"
+msgstr "Wolumen %s jest zaszyfrowany"

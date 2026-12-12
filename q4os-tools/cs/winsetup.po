@@ -1,0 +1,84 @@
+# Q4OS winsetup - the strings Q4OS added to the Windows installer (patches 01-20).
+# Copyright (C) 2026 Q4OS Team
+# This file is distributed under the same license as the q4os-winsetup package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Q4OS Winsetup\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 18:00+0100\n"
+"PO-Revision-Date: 2026-12-12 18:00+0100\n"
+"Last-Translator: Q4OS Team <devteam@q4os.org>\n"
+"Language-Team: Q4OS cs <devteam@q4os.org>\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Files on your computer are corrupted. A disk check has been scheduled and will be performed at the next boot. Please reboot your computer now."
+msgstr "Soubory v počítači jsou poškozené. Při příštím spuštění proběhne kontrola disku. Restartujte prosím počítač."
+
+msgid "Configuring source files"
+msgstr "Nastavování zdrojových souborů"
+
+msgid "Creating the directories"
+msgstr "Vytváření adresářů"
+
+msgid "Extracting"
+msgstr "Rozbalování"
+
+msgid "Expanding"
+msgstr "Rozšiřování"
+
+msgid "Creating virtual memory"
+msgstr "Vytváření virtuální paměti"
+
+msgid "Installing the bootloader"
+msgstr "Instalace zavaděče"
+
+msgid "Copying installation log"
+msgstr "Kopírování instalačního protokolu"
+
+msgid "Remove uninstaller"
+msgstr "Odebrání odinstalačního programu"
+
+msgid "Delete scheduler entry"
+msgstr "Odebrání naplánované úlohy"
+
+msgid "No drives are available for the Linux64 installation. Please make at least one drive available for installation and then run this setup again."
+msgstr "Pro instalaci Linux64 není k dispozici žádná jednotka. Zpřístupněte alespoň jednu jednotku a spusťte instalátor znovu."
+
+msgid "Exiting now."
+msgstr "Instalátor se ukončí."
+
+msgid "Donate"
+msgstr "Přispět"
+
+msgid "Open settings"
+msgstr "Otevřít nastavení"
+
+#, python-format
+msgid "Drive [%s] is encrypted (BitLocker / Device encryption), so Linux64 cannot be installed on it. Turn the encryption off, or choose another drive."
+msgstr "Jednotka [%s] je šifrovaná (BitLocker / Šifrování zařízení). Pro Linux64 vypněte šifrování, nebo zvolte jinou jednotku."
+
+#, python-format
+msgid "Drive %s is encrypted (BitLocker / Device encryption). You need to turn off its encryption to install Linux64."
+msgstr "Jednotka %s je šifrovaná (BitLocker / Šifrování zařízení). Pro instalaci Linux64 musíte vypnout její šifrování."
+
+#, python-format
+msgid "Drive %s is still encrypted."
+msgstr "Jednotka %s je stále šifrovaná."
+
+#, python-format
+msgid "Drive %(drive)s is still %(percentage)s%% encrypted."
+msgstr "Jednotka %(drive)s je stále z %(percentage)s%% šifrovaná."
+
+msgid "You can install Linux64 after turning off the encryption."
+msgstr "Linux64 můžete nainstalovat po vypnutí šifrování."
+
+msgid "Open the encryption settings?"
+msgstr "Otevřít nastavení šifrování?"
+
+#, python-format
+msgid "Drive %s is encrypted"
+msgstr "Jednotka %s je šifrovaná"

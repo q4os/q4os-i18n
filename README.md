@@ -17,4 +17,5 @@ This repository holds the translation sources only. Each catalog is compiled and
 | um_config, update-manager | q4os-updater |
 | welcome-screen | q4os-welcome |
 | wificonnect | q4os-wificonnect |
+| winsetup | q4os-winsetup (the Windows installer) |
 | q4os-shortcuts | written into the menu and desktop entries of the packages that own them |
