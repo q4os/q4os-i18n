@@ -43,3 +43,46 @@ msgstr "Bladwijzers"
 
 msgid "Files"
 msgstr "Bestanden"
+
+#. Bourbon 10 menu layout (a176)
+#, fuzzy
+msgid "Recently added"
+msgstr "Recent toegevoegd"
+
+#, fuzzy
+msgid "Most used"
+msgstr "Meest gebruikt"
+
+#, fuzzy
+msgid "Pin to Start"
+msgstr "Aan Start vastmaken"
+
+#, fuzzy
+msgid "Unpin from Start"
+msgstr "Van Start losmaken"
+
+#, fuzzy
+msgid "Type here to search"
+msgstr "Typ hier om te zoeken"
+
+#, fuzzy
+msgid "Power"
+msgstr "Aan/uit"
+
+#, fuzzy
+msgid "Restart"
+msgstr "Opnieuw opstarten"
+
+#, fuzzy
+msgid "Change account settings"
+msgstr "Accountinstellingen wijzigen"
+
+#, fuzzy
+msgid "Drag applications here, or right-click one and choose \"Pin to Start\"."
+msgstr "Sleep toepassingen hierheen, of klik er met de rechtermuisknop op één en kies \"Aan Start vastmaken\"."
+
+#. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
+#. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
+#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+msgid "Log out"
+msgstr "Afmelden"

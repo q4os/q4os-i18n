@@ -44,6 +44,43 @@ msgstr "Marcadores"
 msgid "Files"
 msgstr "Ficheiros"
 
+#. Bourbon 10 menu layout (a176)
+#, fuzzy
+msgid "Recently added"
+msgstr "Adicionadas recentemente"
+
+#, fuzzy
+msgid "Most used"
+msgstr "Mais utilizadas"
+
+#, fuzzy
+msgid "Pin to Start"
+msgstr "Afixar em Iniciar"
+
+#, fuzzy
+msgid "Unpin from Start"
+msgstr "Desafixar de Iniciar"
+
+#, fuzzy
+msgid "Type here to search"
+msgstr "Escreva aqui para pesquisar"
+
+#, fuzzy
+msgid "Power"
+msgstr "Energia"
+
+#, fuzzy
+msgid "Restart"
+msgstr "Reiniciar"
+
+#, fuzzy
+msgid "Change account settings"
+msgstr "Alterar definições da conta"
+
+#, fuzzy
+msgid "Drag applications here, or right-click one and choose \"Pin to Start\"."
+msgstr "Arraste aplicações para aqui, ou clique numa com o botão direito e escolha \"Afixar em Iniciar\"."
+
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
 #. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
 msgid "User&nbsp;<b>%1</b>&nbsp;on&nbsp;<b>%2</b>"

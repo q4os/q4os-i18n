@@ -44,6 +44,43 @@ msgstr "סימניות"
 msgid "Files"
 msgstr "קבצים"
 
+#. Bourbon 10 menu layout (a176)
+#, fuzzy
+msgid "Recently added"
+msgstr "נוספו לאחרונה"
+
+#, fuzzy
+msgid "Most used"
+msgstr "בשימוש הרב ביותר"
+
+#, fuzzy
+msgid "Pin to Start"
+msgstr "הצמד להתחל"
+
+#, fuzzy
+msgid "Unpin from Start"
+msgstr "בטל הצמדה מהתחל"
+
+#, fuzzy
+msgid "Type here to search"
+msgstr "הקלד כאן כדי לחפש"
+
+#, fuzzy
+msgid "Power"
+msgstr "הפעלה"
+
+#, fuzzy
+msgid "Restart"
+msgstr "הפעל מחדש"
+
+#, fuzzy
+msgid "Change account settings"
+msgstr "שנה הגדרות חשבון"
+
+#, fuzzy
+msgid "Drag applications here, or right-click one and choose \"Pin to Start\"."
+msgstr "גרור יישומים לכאן, או לחץ באמצעות הלחצן הימני על אחד מהם ובחר \"הצמד להתחל\"."
+
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
 #. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
 msgid "User&nbsp;<b>%1</b>&nbsp;on&nbsp;<b>%2</b>"

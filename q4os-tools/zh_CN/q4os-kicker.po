@@ -43,3 +43,40 @@ msgstr "书签"
 
 msgid "Files"
 msgstr "文件"
+
+#. Bourbon 10 menu layout (a176)
+#, fuzzy
+msgid "Recently added"
+msgstr "最近添加"
+
+#, fuzzy
+msgid "Most used"
+msgstr "最常用"
+
+#, fuzzy
+msgid "Pin to Start"
+msgstr "固定到开始菜单"
+
+#, fuzzy
+msgid "Unpin from Start"
+msgstr "从开始菜单取消固定"
+
+#, fuzzy
+msgid "Type here to search"
+msgstr "在这里输入以搜索"
+
+#, fuzzy
+msgid "Power"
+msgstr "电源"
+
+#, fuzzy
+msgid "Restart"
+msgstr "重启"
+
+#, fuzzy
+msgid "Change account settings"
+msgstr "更改帐户设置"
+
+#, fuzzy
+msgid "Drag applications here, or right-click one and choose \"Pin to Start\"."
+msgstr "将应用程序拖到这里，或右键单击某个应用程序并选择“固定到开始菜单”。"

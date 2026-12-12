@@ -44,6 +44,34 @@ msgstr ""
 msgid "Files"
 msgstr ""
 
+#. Bourbon 10 menu layout (a176)
+msgid "Recently added"
+msgstr ""
+
+msgid "Most used"
+msgstr ""
+
+msgid "Pin to Start"
+msgstr ""
+
+msgid "Unpin from Start"
+msgstr ""
+
+msgid "Type here to search"
+msgstr ""
+
+msgid "Power"
+msgstr ""
+
+msgid "Restart"
+msgstr ""
+
+msgid "Change account settings"
+msgstr ""
+
+msgid "Drag applications here, or right-click one and choose \"Pin to Start\"."
+msgstr ""
+
 #. TEMPORARY: Trinity kicker msgid - translate only if Trinity has no translation for your language.
 #. Dropped per language once Trinity translates it (check_trinity_overlap.sh).
 msgid "User&nbsp;<b>%1</b>&nbsp;on&nbsp;<b>%2</b>"

@@ -44,6 +44,43 @@ msgstr "Yer İmleri"
 msgid "Files"
 msgstr "Dosyalar"
 
+#. Bourbon 10 menu layout (a176)
+#, fuzzy
+msgid "Recently added"
+msgstr "Son eklenenler"
+
+#, fuzzy
+msgid "Most used"
+msgstr "En çok kullanılanlar"
+
+#, fuzzy
+msgid "Pin to Start"
+msgstr "Başlat menüsüne sabitle"
+
+#, fuzzy
+msgid "Unpin from Start"
+msgstr "Başlat menüsünden kaldır"
+
+#, fuzzy
+msgid "Type here to search"
+msgstr "Aramak için buraya yazın"
+
+#, fuzzy
+msgid "Power"
+msgstr "Güç"
+
+#, fuzzy
+msgid "Restart"
+msgstr "Yeniden başlat"
+
+#, fuzzy
+msgid "Change account settings"
+msgstr "Hesap ayarlarını değiştir"
+
+#, fuzzy
+msgid "Drag applications here, or right-click one and choose \"Pin to Start\"."
+msgstr "Uygulamaları buraya sürükleyin veya birine sağ tıklayıp \"Başlat menüsüne sabitle\" seçeneğini seçin."
+
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
 #. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
 msgid "User&nbsp;<b>%1</b>&nbsp;on&nbsp;<b>%2</b>"

@@ -43,3 +43,40 @@ msgstr "Segnalibri"
 
 msgid "Files"
 msgstr "File"
+
+#. Bourbon 10 menu layout (a176)
+#, fuzzy
+msgid "Recently added"
+msgstr "Aggiunte di recente"
+
+#, fuzzy
+msgid "Most used"
+msgstr "Più usate"
+
+#, fuzzy
+msgid "Pin to Start"
+msgstr "Aggiungi a Start"
+
+#, fuzzy
+msgid "Unpin from Start"
+msgstr "Rimuovi da Start"
+
+#, fuzzy
+msgid "Type here to search"
+msgstr "Scrivi qui per cercare"
+
+#, fuzzy
+msgid "Power"
+msgstr "Arresta"
+
+#, fuzzy
+msgid "Restart"
+msgstr "Riavvia"
+
+#, fuzzy
+msgid "Change account settings"
+msgstr "Modifica impostazioni account"
+
+#, fuzzy
+msgid "Drag applications here, or right-click one and choose \"Pin to Start\"."
+msgstr "Trascina qui le applicazioni, oppure fai clic destro su una e scegli \"Aggiungi a Start\"."

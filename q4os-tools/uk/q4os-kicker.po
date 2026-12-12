@@ -43,3 +43,40 @@ msgstr "Закладки"
 
 msgid "Files"
 msgstr "Файли"
+
+#. Bourbon 10 menu layout (a176)
+#, fuzzy
+msgid "Recently added"
+msgstr "Нещодавно додані"
+
+#, fuzzy
+msgid "Most used"
+msgstr "Найчастіше використовувані"
+
+#, fuzzy
+msgid "Pin to Start"
+msgstr "Закріпити в меню «Пуск»"
+
+#, fuzzy
+msgid "Unpin from Start"
+msgstr "Відкріпити від меню «Пуск»"
+
+#, fuzzy
+msgid "Type here to search"
+msgstr "Введіть тут текст для пошуку"
+
+#, fuzzy
+msgid "Power"
+msgstr "Живлення"
+
+#, fuzzy
+msgid "Restart"
+msgstr "Перезавантажити"
+
+#, fuzzy
+msgid "Change account settings"
+msgstr "Змінити параметри облікового запису"
+
+#, fuzzy
+msgid "Drag applications here, or right-click one and choose \"Pin to Start\"."
+msgstr "Перетягніть сюди програми або клацніть програму правою кнопкою миші й виберіть «Закріпити в меню „Пуск“»."
