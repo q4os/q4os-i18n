@@ -1,94 +1,213 @@
+# Swedish translation for calamares-debian.
+# Claes Norin <info@infraverket.eu>, 2026.
+#
 msgid ""
 msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-02-13 14:30+0100\n"
+"PO-Revision-Date: 2026-12-22 14:00+0100\n"
+"Last-Translator: Claes Norin <info@infraverket.eu>\n"
+"Language-Team: Swedish\n"
+"Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Qt-Contexts: true\n"
 
 msgctxt "show|"
 msgid "Welcome to Q4OS"
-msgstr ""
+msgstr "Välkommen till Q4OS"
 
 msgctxt "show|"
 msgid "This is Q4OS"
-msgstr ""
+msgstr "Det här är Q4OS"
 
 msgctxt "show|"
 msgid "We hope you'll enjoy your operating system."
-msgstr ""
+msgstr "Vi hoppas att du ska trivas med ditt operativsystem."
 
 msgctxt "show|"
 msgid "Thank you for choosing us."
-msgstr ""
+msgstr "Tack för att du valde oss."
 
 msgctxt "show|"
 msgid "A great desktop OS"
-msgstr ""
+msgstr "Ett utmärkt skrivbordsoperativsystem"
 
 msgctxt "show|"
 msgid "Q4OS is Free and Open Source."
-msgstr ""
+msgstr "Q4OS är fri programvara med öppen källkod."
 
 msgctxt "show|"
-msgid ""
-"Tens of thousands free software applications are available from package "
-"manager."
-msgstr ""
+msgid "Tens of thousands free software applications are available from package manager."
+msgstr "Tiotusentals fria program finns tillgängliga via pakethanteraren."
 
 msgctxt "show|"
 msgid "Out of the box"
-msgstr ""
+msgstr "Klart att använda direkt"
 
 msgctxt "show|"
-msgid ""
-"Google Chrome, Firefox, Thunderbird and LibreOffice are easily installable, "
-"so you can get started with the desktop and the Internet."
-msgstr ""
+msgid "Google Chrome, Firefox, Thunderbird and LibreOffice are easily installable, so you can get started with the desktop and the Internet."
+msgstr "Google Chrome, Firefox, Thunderbird och LibreOffice är lätta att installera så att du snabbt kommer igång med skrivbordet och internet."
 
 msgctxt "show|"
-msgid ""
-"Other popular applications <!--such as Skype, Dropbox, TeamViewer, Opera and "
-"more -->can be installed with a click of the mouse."
-msgstr ""
+msgid "Other popular applications <!--such as Skype, Dropbox, TeamViewer, Opera and more -->can be installed with a click of the mouse."
+msgstr "Andra populära program <!--som till exempel Skype, Dropbox, TeamViewer, Opera med flera -->kan installeras med ett musklick."
 
 msgctxt "show|"
-msgid ""
-"Q4OS is compatible with most popular file formats: zip, doc, xls, pdf, rar, "
-"mp3, wmv, mpg, mp4, mkv, avi, mov ...etc"
-msgstr ""
+msgid "Q4OS is compatible with most popular file formats: zip, doc, xls, pdf, rar, mp3, wmv, mpg, mp4, mkv, avi, mov ...etc"
+msgstr "Q4OS är kompatibelt med de vanligaste filformaten: zip, doc, xls, pdf, rar, mp3, wmv, mpg, mp4, mkv, avi, mov med flera"
 
 msgctxt "show|"
 msgid "An alternative to mainstream operating systems"
-msgstr ""
+msgstr "Ett alternativ till traditionella operativsystem"
 
 msgctxt "show|"
 msgid "Q4OS is easy to use, powerful and configurable."
-msgstr ""
+msgstr "Q4OS är lättanvänt, kraftfullt och anpassningsbart."
 
 msgctxt "show|"
-msgid ""
-"It's safe and stable, you don't need an antivirus, an anti-spyware, a "
-"defragmentation tool or a registry cleaner."
-msgstr ""
+msgid "It's safe and stable, you don't need an antivirus, an anti-spyware, a defragmentation tool or a registry cleaner."
+msgstr "Det är säkert och stabilt. Du behöver inget antivirusprogram, inget skydd mot spionprogram, inget defragmenteringsverktyg och ingen registerrensare."
 
 msgctxt "show|"
-msgid ""
-"Q4OS can detect other operating systems and install itself beside them. You "
-"can choose which operating system to launch when you start the computer."
-msgstr ""
+msgid "Q4OS can detect other operating systems and install itself beside them. You can choose which operating system to launch when you start the computer."
+msgstr "Q4OS kan upptäcka andra operativsystem och installera sig bredvid dem. Du kan välja vilket operativsystem som ska startas när du slår på datorn."
 
 msgctxt "show|"
 msgid "Safe updates"
-msgstr ""
+msgstr "Säkra uppdateringar"
 
 msgctxt "show|"
-msgid ""
-"The Q4OS update manager watches your system and shows an upgrade icon as "
-"soon as updates become available."
-msgstr ""
+msgid "The Q4OS update manager watches your system and shows an upgrade icon as soon as updates become available."
+msgstr "Uppdateringshanteraren i Q4OS övervakar ditt system och visar en uppdateringsikon så snart uppdateringar finns tillgängliga."
 
 msgctxt "show|"
-msgid ""
-"Software updates and security updates are provided, not only for the "
-"operating system but also for the software you install."
-msgstr ""
+msgid "Software updates and security updates are provided, not only for the operating system but also for the software you install."
+msgstr "Program- och säkerhetsuppdateringar tillhandahålls inte bara för operativsystemet, utan även för programmen du installerar."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Load a profile"
+msgstr "Läs in en profil"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Where is the profile to load?"
+msgstr "Var finns profilen som ska läsas in?"
+
+msgctxt "ProfileSourceDialog|"
+msgid "A profile file, on this computer or a USB stick"
+msgstr "En profilfil på den här datorn eller ett USB-minne"
+
+msgctxt "ProfileSourceDialog|"
+msgid "A restore code"
+msgstr "En återställningskod"
+
+msgctxt "ProfileSourceDialog|"
+msgid "The profiles saved in my q4os.org account"
+msgstr "Profilerna som är sparade på mitt q4os.org-konto"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Forum name:"
+msgstr "Forumnamn:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Password:"
+msgstr "Lösenord:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Continue"
+msgstr "Fortsätt"
+
+msgctxt "ProfileSourceDialog|"
+msgid "it did not work"
+msgstr "det fungerade inte"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Failed:"
+msgstr "Misslyckades:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Downloading your profiles ..."
+msgstr "Laddar ner dina profiler..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "You are signed in, but there are no profiles saved in your account."
+msgstr "Du är inloggad, men det finns inga profiler sparade på ditt konto."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Enter your forum name and password."
+msgstr "Ange ditt forumnamn och lösenord."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Signing in ..."
+msgstr "Loggar in..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Downloading the profile ..."
+msgstr "Laddar ner profilen..."
+
+msgctxt "ProfileSourceDialog|"
+msgid "That is not a restore code. It looks like Q4-XXXX-XXXX-XXXX."
+msgstr "Det där är inte en återställningskod. Den ser ut som Q4-XXXX-XXXX-XXXX."
+
+msgctxt "PackageChooserPage|"
+msgid "Load custom profile ..."
+msgstr "Läs in egen profil..."
+
+msgctxt "PackageChooserPage|"
+msgid "Online"
+msgstr "Online"
+
+msgctxt "PackageChooserPage|"
+msgid "Select a profile"
+msgstr "Välj en profil"
+
+msgctxt "PackageChooserPage|"
+msgid "Desktop profile files (*.qdprrc)"
+msgstr "Skrivbordsprofilfiler (*.qdprrc)"
+
+msgctxt "PackageChooserPage|"
+msgid "Warning loading profile"
+msgstr "Varning vid inläsning av profil"
+
+msgctxt "PackageChooserPage|"
+msgid "This profile has been already loaded."
+msgstr "Den här profilen har redan lästs in."
+
+msgctxt "PackageChooserPage|"
+msgid "Error loading profile"
+msgstr "Fel vid inläsning av profil"
+
+msgctxt "PackageChooserPage|"
+msgid "Profile file formatting not recognized, it cannot be loaded."
+msgstr "Profilfilens format känns inte igen och kan inte läsas in."
+
+msgctxt "ProfileLoader|"
+msgid "profile:"
+msgstr "profil:"
+
+msgctxt "ProfileLoader|"
+msgid "Note:"
+msgstr "Obs:"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Cancel"
+msgstr "Avbryt"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Wrong forum name or password."
+msgstr "Fel forumnamn eller lösenord."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Please log in once on the q4os.org forum with your web browser, then sign in here again."
+msgstr "Logga in en gång på forumet på q4os.org i din webbläsare och logga sedan in här igen."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Too many attempts, please try again in an hour."
+msgstr "För många försök. Försök igen om en timme."
+
+msgctxt "ProfileSourceDialog|"
+msgid "q4os.org could not be reached. Check the internet connection."
+msgstr "Det gick inte att nå q4os.org. Kontrollera internetanslutningen."

@@ -1,118 +1,117 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# Swedish translation for Q4OS Update Manager.
 # This file is distributed under the same license as the Q4OS Update Manager package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Claes Norin <info@infraverket.eu>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Q4OS Update Manager\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-03 17:05+0200\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-12-22 14:00+0100\n"
+"Last-Translator: Claes Norin <info@infraverket.eu>\n"
+"Language-Team: Swedish\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "less than a minute"
-msgstr ""
+msgstr "mindre än en minut"
 
 #, c-format
 msgid "%n minute(s)"
-msgstr ""
+msgstr "%n minut(er)"
 
 #, c-format
 msgid "%n hour(s)"
-msgstr ""
+msgstr "%n timme/timmar"
 
 msgid "Next upgrade attempt scheduled in %1."
-msgstr ""
+msgstr "Nästa uppgraderingsförsök är schemalagt om %1."
 
 msgid "Next check scheduled in %1."
-msgstr ""
+msgstr "Nästa kontroll är schemalagd om %1."
 
 msgid "Update Manager - configuration"
-msgstr ""
+msgstr "Uppdateringshanterare – konfiguration"
 
 msgid "<b>Note:</b> Plasma's Discover update notifier is installed and already shows update notifications on this system, so the Q4OS Updater tray icon stays hidden here to avoid showing two icons for the same thing."
-msgstr ""
+msgstr "<b>Obs!</b> Uppdateringsaviseringen Discover i Plasma är installerad och visar redan uppdateringsaviseringar på det här systemet, så ikonen för Q4OS-uppdateraren i meddelandefältet hålls dold här för att undvika två ikoner för samma sak."
 
 msgid "Updater mode: Standard"
-msgstr ""
+msgstr "Uppdateringsläge: Standard"
 
 msgid "Standard interactive mode"
-msgstr ""
+msgstr "Interaktivt standardläge"
 
 msgid "Full unattended-upgrades"
-msgstr ""
+msgstr "Helt automatiska uppdateringar (unattended-upgrades)"
 
 msgid "Standard mode options"
-msgstr ""
+msgstr "Alternativ för standardläge"
 
 msgid "Hide updater tray icon when no updates are available"
-msgstr ""
+msgstr "Dölj uppdateringsikonen i meddelandefältet när inga uppdateringar finns tillgängliga"
 
 msgid "Add all repositories to Allowed-origins"
-msgstr ""
+msgstr "Lägg till alla programförråd i Allowed-origins"
 
 msgid "Hide upgradable packages lists and confirmation dialogs"
-msgstr ""
+msgstr "Dölj listor över uppgraderingsbara paket och bekräftelsedialoger"
 
 msgid "Start updater window minimized"
-msgstr ""
+msgstr "Starta uppdateringsfönstret minimerat"
 
 msgid "Auto close updater window on finish"
-msgstr ""
+msgstr "Stäng uppdateringsfönstret automatiskt när det är klart"
 
 msgid "Make use of Synaptic package manager, if available"
-msgstr ""
+msgstr "Använd pakethanteraren Synaptic om den finns tillgänglig"
 
 msgid "Update Flatpak applications"
-msgstr ""
+msgstr "Uppdatera Flatpak-program"
 
 msgid "Apply"
-msgstr ""
+msgstr "Verkställ"
 
 msgid "Close"
-msgstr ""
+msgstr "Stäng"
 
 msgid "Flatpak is not installed"
-msgstr ""
+msgstr "Flatpak är inte installerat"
 
 msgid "Flatpak access isn't set up on this system"
-msgstr ""
+msgstr "Åtkomst till Flatpak är inte konfigurerad på det här systemet"
 
 msgid "Requires access to qunattended-ctl, which isn't set up on this system"
-msgstr ""
+msgstr "Kräver åtkomst till qunattended-ctl, som inte är konfigurerat på det här systemet"
 
 msgid "Enables Debian's unattended-upgrades for system updates."
-msgstr ""
+msgstr "Aktiverar unattended-upgrades från Debian för systemuppdateringar."
 
 msgid "Checked: unattended-upgrades installs from every currently configured repository, matching the interactive updater, and stays current if a repository is added later. Unchecked: restrict to unattended-upgrades' own already-configured allowed origins (e.g. security updates only)."
-msgstr ""
+msgstr "Markerad: unattended-upgrades installerar från alla konfigurerade programförråd, precis som den interaktiva uppdateraren, och håller sig uppdaterad om ett programförråd läggs till senare. Omarkerad: begränsa till de redan konfigurerade tillåtna källorna i unattended-upgrades (t.ex. enbart säkerhetsuppdateringar)."
 
 msgid "Updater mode: Unattended"
-msgstr ""
+msgstr "Uppdateringsläge: Automatiskt"
 
 msgid "Unattended upgrades options"
-msgstr ""
+msgstr "Alternativ för automatiska uppgraderingar"
 
 msgid "Package required"
-msgstr ""
+msgstr "Paket krävs"
 
 msgid "Fully unattended updates require the 'unattended-upgrades' package, which isn't installed. Install it (e.g. via Synaptic or 'sudo apt install unattended-upgrades'), then enable this option again."
-msgstr ""
+msgstr "Helt automatiska uppdateringar kräver paketet 'unattended-upgrades', som inte är installerat. Installera det (t.ex. via Synaptic eller 'sudo apt install unattended-upgrades') och aktivera sedan det här alternativet igen."
 
 #, c-format
 msgid "%n minute"
-msgstr ""
+msgstr "%n minut"
 
 #, c-format
 msgid "%n hour"
-msgstr ""
+msgstr "%n timme"
 
 msgid "The settings could not be saved. Please check them and apply again."
-msgstr ""
+msgstr "Inställningarna kunde inte sparas. Kontrollera dem och verkställ igen."

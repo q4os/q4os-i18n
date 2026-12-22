@@ -1,0 +1,86 @@
+# Q4OS winsetup - the strings Q4OS added to the Windows installer (patches 01-20).
+# Copyright (C) 2026 Q4OS Team
+# This file is distributed under the same license as the q4os-winsetup package.
+#
+# Swedish translation: Claes Norin <info@infraverket.eu>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Q4OS Winsetup\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 18:00+0100\n"
+"PO-Revision-Date: 2026-12-22 14:00+0100\n"
+"Last-Translator: Claes Norin <info@infraverket.eu>\n"
+"Language-Team: Swedish\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Files on your computer are corrupted. A disk check has been scheduled and will be performed at the next boot. Please reboot your computer now."
+msgstr "Filer på din dator är skadade. En diskkontroll har schemalagts och utförs vid nästa start. Starta om datorn nu."
+
+msgid "Configuring source files"
+msgstr "Konfigurerar källfiler"
+
+msgid "Creating the directories"
+msgstr "Skapar kataloger"
+
+msgid "Extracting"
+msgstr "Packar upp"
+
+msgid "Expanding"
+msgstr "Utökar"
+
+msgid "Creating virtual memory"
+msgstr "Skapar virtuellt minne"
+
+msgid "Installing the bootloader"
+msgstr "Installerar starthanteraren"
+
+msgid "Copying installation log"
+msgstr "Kopierar installationsloggen"
+
+msgid "Remove uninstaller"
+msgstr "Ta bort avinstallationsprogrammet"
+
+msgid "Delete scheduler entry"
+msgstr "Ta bort schemalagd uppgift"
+
+msgid "No drives are available for the Linux64 installation. Please make at least one drive available for installation and then run this setup again."
+msgstr "Inga enheter är tillgängliga för installationen av Linux64. Gör minst en enhet tillgänglig för installation och kör sedan det här installationsprogrammet igen."
+
+msgid "Exiting now."
+msgstr "Avslutar nu."
+
+msgid "Donate"
+msgstr "Donera"
+
+msgid "Open settings"
+msgstr "Öppna inställningar"
+
+#, python-format
+msgid "Drive [%s] is encrypted (BitLocker / Device encryption), so Linux64 cannot be installed on it. Turn the encryption off, or choose another drive."
+msgstr "Enheten [%s] är krypterad (BitLocker / Enhetskryptering), så Linux64 kan inte installeras på den. Stäng av krypteringen eller välj en annan enhet."
+
+#, python-format
+msgid "Drive %s is encrypted (BitLocker / Device encryption). You need to turn off its encryption to install Linux64."
+msgstr "Enheten %s är krypterad (BitLocker / Enhetskryptering). Du måste stänga av krypteringen för att installera Linux64."
+
+#, python-format
+msgid "Drive %s is still encrypted."
+msgstr "Enheten %s är fortfarande krypterad."
+
+#, python-format
+msgid "Drive %(drive)s is still %(percentage)s%% encrypted."
+msgstr "Enheten %(drive)s är fortfarande krypterad till %(percentage)s %%."
+
+msgid "You can install Linux64 after turning off the encryption."
+msgstr "Du kan installera Linux64 när du har stängt av krypteringen."
+
+msgid "Open the encryption settings?"
+msgstr "Vill du öppna krypteringsinställningarna?"
+
+#, python-format
+msgid "Drive %s is encrypted"
+msgstr "Enheten %s är krypterad"

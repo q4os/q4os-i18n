@@ -1,72 +1,71 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the Screen scaler for Trinity desktop package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Swedish translation for Screen scaler for Q4OS desktop.
+# This file is distributed under the same license as the Screen scaler for Q4OS desktop package.
+# Claes Norin <info@infraverket.eu>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Screen scaler for Trinity desktop\n"
+"Project-Id-Version: Screen scaler for Q4OS desktop\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-08 12:59+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-12-22 14:00+0100\n"
+"Last-Translator: Claes Norin <info@infraverket.eu>\n"
+"Language-Team: Swedish\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "1.00"
-msgstr ""
+msgstr "1.00"
 
 msgid "Apply"
-msgstr ""
+msgstr "Verkställ"
 
 msgid "Cancel"
-msgstr ""
+msgstr "Avbryt"
 
 msgid "Defaults"
-msgstr ""
+msgstr "Standardvärden"
 
 msgid "Form (ui_form1)"
-msgstr ""
+msgstr "Form (ui_form1)"
 
 msgid "Form1"
-msgstr ""
+msgstr "Form1"
 
 msgid "If you align the scale, fonts and elements on primary screen will match the real size."
-msgstr ""
+msgstr "Om du justerar skalan kommer teckensnitt och element på huvudskärmen att motsvara verklig storlek."
 
 msgid "Reset screen scaling configuration to system defaults"
-msgstr ""
+msgstr "Återställ inställningarna för skärmskalning till systemets standardvärden"
 
 msgid "Reset screen scaling configuration to system defaults now?"
-msgstr ""
+msgstr "Vill du återställa inställningarna för skärmskalning till systemets standardvärden nu?"
 
 msgid "Ruler [cm]:"
-msgstr ""
+msgstr "Linjal [cm]:"
 
 msgid "Sample:"
-msgstr ""
+msgstr "Exempel:"
 
 msgid "Save changes, you will need to login again"
-msgstr ""
+msgstr "Spara ändringarna. Du behöver logga in igen."
 
 msgid "Scaling factor"
-msgstr ""
+msgstr "Skalningsfaktor"
 
 msgid "Scaling factor  /  DPI value to apply  /  Primary screen guessed"
-msgstr ""
+msgstr "Skalningsfaktor  /  DPI-värde som tillämpas  /  Uppskattad huvudskärm"
 
 msgid "Screen scaling configuration has been saved. You need to login again for changes to take effect."
-msgstr ""
+msgstr "Inställningarna för skärmskalning har sparats. Du måste logga in igen för att ändringarna ska träda i kraft."
 
 msgid "Screen scaling setup"
-msgstr ""
+msgstr "Inställning för skärmskalning"
 
 msgid "Show advanced options"
-msgstr ""
+msgstr "Visa avancerade alternativ"
 
 msgid "This tool sets screen scaling up for Trinity desktop only, exiting ..."
-msgstr ""
+msgstr "Det här verktyget ställer bara in skärmskalning för Trinity-skrivbordet. Avslutar..."

@@ -1,411 +1,752 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# Swedish translation for Q4OS Desktop Profiler.
 # This file is distributed under the same license as the Q4OS Desktop Profiler package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Claes Norin <info@infraverket.eu>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Q4OS Desktop Profiler\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-24 21:32+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"POT-Creation-Date: 2026-12-09 11:52+0000\n"
+"PO-Revision-Date: 2026-12-22 14:00+0100\n"
+"Last-Translator: Claes Norin <info@infraverket.eu>\n"
+"Language-Team: Swedish\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "  Install >"
-msgstr ""
+msgstr "  Installera >"
 
 msgid "* select please *"
-msgstr ""
+msgstr "* välj en profil *"
 
-msgid "--- General ---"
-msgstr ""
+msgid "--- Local ---"
+msgstr "--- Lokala ---"
 
 msgid "--- Miscellaneous ---"
-msgstr ""
+msgstr "--- Övrigt ---"
+
+msgid "--- Online ---"
+msgstr "--- Online ---"
 
 msgid "--- Selected profile ---"
-msgstr ""
+msgstr "--- Vald profil ---"
 
 msgid "0"
-msgstr ""
+msgstr "0"
 
 msgid "1"
-msgstr ""
+msgstr "1"
 
 msgid "10"
-msgstr ""
+msgstr "10"
 
 msgid "2"
-msgstr ""
+msgstr "2"
 
 msgid "3"
-msgstr ""
+msgstr "3"
 
 msgid "4"
-msgstr ""
+msgstr "4"
 
 msgid "5"
-msgstr ""
+msgstr "5"
 
 msgid "6"
-msgstr ""
+msgstr "6"
 
 msgid "7"
-msgstr ""
+msgstr "7"
 
 msgid "8"
-msgstr ""
+msgstr "8"
 
 msgid "9"
-msgstr ""
+msgstr "9"
 
 msgid "<"
-msgstr ""
+msgstr "<"
 
 msgid "<p align=justify>This dialog lets you choose an additional desktop environment (DE) to install alongside the default Q4OS desktop.</p><p align=justify>Please do not use this option, unless you are absolutely sure what you are doing.</p>"
-msgstr ""
+msgstr "<p align=justify>I den här dialogrutan kan du välja ytterligare en skrivbordsmiljö (DE) att installera bredvid standardskrivbordet i Q4OS.</p><p align=justify>Använd inte det här alternativet om du inte är helt säker på vad du gör.</p>"
 
 msgid "<p>Couldn't open file.</p>"
-msgstr ""
+msgstr "<p>Kunde inte öppna filen.</p>"
 
 msgid "<p>Do you want to cancel pending operation ?</p>"
-msgstr ""
+msgstr "<p>Vill du avbryta den pågående åtgärden?</p>"
 
 msgid "<p>Install and set <span style=\"font-weight:600\">KDE Plasma</span> environment as default and leave the Trinity desktop as an option.</p>"
-msgstr ""
+msgstr "<p>Installera och ange skrivbordsmiljön <span style=\"font-weight:600\">KDE Plasma</span> som standard och behåll Trinity-skrivbordet som ett alternativ.</p>"
 
 msgid "<p>Insufficient hardware detected !</p><p>Your CPU lacks SSE2 support, SSE2 is necessary for required software.</p>"
-msgstr ""
+msgstr "<p>Otillräcklig hårdvara upptäcktes!</p><p>Din processor saknar stöd för SSE2, vilket krävs för nödvändig programvara.</p>"
 
 msgid "<p>Insufficient hardware detected !</p><p>Your computer is low in hardware resources for profile you have selected, it's not recommended to install the profile.</p>"
-msgstr ""
+msgstr "<p>Otillräcklig hårdvara upptäcktes!</p><p>Din dator har begränsade hårdvaruresurser för profilen du har valt. Det rekommenderas inte att installera profilen.</p>"
 
 msgid "<p>Keep the <span style=\"font-weight:600\">Trinity</span> desktop as default, no Plasma will be installed. You can start Plasma installation later using the Desktop profiler tool.</p>"
-msgstr ""
+msgstr "<p>Behåll <span style=\"font-weight:600\">Trinity</span>-skrivbordet som standard utan att installera Plasma. Du kan starta installationen av Plasma senare med verktyget Skrivbordsprofilering.</p>"
 
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, most likely, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p>"
-msgstr ""
+msgstr "<p>Paketsystemet är upptaget och kan inte installera just nu. Installationen kan inte fortsätta.</p><p>Låsningen beror sannolikt på pågående systemuppdateringar i bakgrunden. Vänta i så fall en stund tills paketsystemet har slutfört dessa åtgärder. Kontrollera att du inte installerar ett annat program och försök igen om några minuter.</p>"
 
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
-msgstr ""
+msgstr "<p>Varning: Att avbryta installationen under den här fasen kan skada paketsystemet.</p><p>Vill du verkligen avbryta installationsprocessen nu?</p>"
 
 msgid ">"
-msgstr ""
+msgstr ">"
 
-msgid "A profile has been already applied for this system."
-msgstr ""
+msgid "A snapshot of this computer has been added to the list of profiles:"
+msgstr "En ögonblicksbild av den här datorn har lagts till i listan över profiler:"
+
+msgid "Add profile from a local file"
+msgstr "Lägg till profil från en lokal fil"
+
+msgid "Add profile via restore code or web address"
+msgstr "Lägg till profil via återställningskod eller webbadress"
+
+msgid "Additional desktops to install:"
+msgstr "Ytterligare skrivbordsmiljöer att installera:"
 
 msgid "Additional repositories:"
-msgstr ""
+msgstr "Ytterligare programförråd:"
+
+msgid "All the details, the dependencies included: right click > Profile info."
+msgstr "Alla detaljer, inklusive beroenden: högerklicka > Profilinformation."
+
+msgid "Also remove packages installed outside the profiler"
+msgstr "Ta även bort paket som installerats utanför profileringen"
 
 msgid "Another instance of Desktop Profiler is running, leaving ..."
-msgstr ""
-
-msgid "Apply profile"
-msgstr ""
+msgstr "En annan instans av Skrivbordsprofilering körs redan. Avslutar..."
 
 msgid "Applying a profile within the live systems isn't supported."
-msgstr ""
+msgstr "Att tillämpa en profil i ett livemedium stöds inte."
+
+msgid "Applying profile settings ..."
+msgstr "Tillämpar profilinställningar..."
 
 msgid "Apt configured, no additional action needed."
-msgstr ""
+msgstr "APT är konfigurerat, ingen ytterligare åtgärd behövs."
 
 msgid "Apt plugin completed, Ok"
-msgstr ""
+msgstr "APT-tillägget slutfördes, OK"
 
-msgid "Are you really sure to overwrite the previous profile ?"
-msgstr ""
+msgid "Authentication is required to import a desktop profile from the Internet."
+msgstr "Autentisering krävs för att importera en skrivbordsprofil från internet."
+
+msgid "Authentication is required to use a desktop profile from a third-party source."
+msgstr "Autentisering krävs för att använda en skrivbordsprofil från en tredjepartskälla."
 
 msgid "Cancel"
-msgstr ""
+msgstr "Avbryt"
 
 msgid "Cancel installation"
-msgstr ""
+msgstr "Avbryt installationen"
 
 msgid "Cancel menu"
-msgstr ""
+msgstr "Stäng menyn"
 
-msgid "Choose a new filename to export current status to"
-msgstr ""
+msgid "Check to remove every package the selected profile doesn't contain, including software you have installed yourself."
+msgstr "Markera för att ta bort alla paket som inte ingår i den valda profilen, inklusive program som du själv har installerat."
+
+msgid "Checking ..."
+msgstr "Kontrollerar..."
 
 msgid "Choose a new filename to save the profile to"
-msgstr ""
+msgstr "Välj ett nytt filnamn att spara profilen till"
 
 msgid "Choose an additional desktop environment to install."
-msgstr ""
+msgstr "Välj ytterligare en skrivbordsmiljö att installera."
 
 msgid "Choose an additional desktop environment to install. Please do not use this option, unless you are absolutely sure what you are doing."
-msgstr ""
+msgstr "Välj ytterligare en skrivbordsmiljö att installera. Använd inte det här alternativet om du inte är helt säker på vad du gör."
 
 msgid "Choose desktop environment"
-msgstr ""
+msgstr "Välj skrivbordsmiljö"
 
 msgid "Click to select profile"
-msgstr ""
+msgstr "Klicka för att välja profil"
+
+msgid "Close"
+msgstr "Stäng"
+
+msgid "Command to run after the installation:"
+msgstr "Kommando som ska köras efter installationen:"
+
+msgid "Command to run before the installation:"
+msgstr "Kommando som ska köras före installationen:"
 
 msgid "Configuration file:"
-msgstr ""
+msgstr "Konfigurationsfil:"
 
-msgid "Current desktop status has been saved to profile:"
-msgstr ""
+msgid "DEB packages:"
+msgstr "DEB-paket:"
 
-msgid "DEB packages to install:"
-msgstr ""
+msgid "Delete"
+msgstr "Ta bort"
+
+msgid "Delete the selected profile"
+msgstr "Ta bort den valda profilen"
+
+msgid "Description:"
+msgstr "Beskrivning:"
 
 msgid "Desktop Profiler"
-msgstr ""
+msgstr "Skrivbordsprofilering"
 
 msgid "Desktop Profiler - install progress"
-msgstr ""
+msgstr "Skrivbordsprofilering – installationsförlopp"
 
 msgid "Desktop Profiler lets you to choose and apply the most appropriate desktop profile for this computer."
-msgstr ""
+msgstr "Med Skrivbordsprofilering kan du välja och tillämpa den mest lämpliga skrivbordsprofilen för den här datorn."
 
 msgid "Desktop environment:"
-msgstr ""
+msgstr "Skrivbordsmiljö:"
 
 msgid "Desktop environments:"
-msgstr ""
+msgstr "Skrivbordsmiljöer:"
 
 msgid "Desktop profiler - select default desktop environment"
-msgstr ""
+msgstr "Skrivbordsprofilering – välj standardskrivbordsmiljö"
+
+msgid "Detailed description:"
+msgstr "Detaljerad beskrivning:"
+
+msgid "Details"
+msgstr "Detaljer"
+
+msgid "Do you really want to delete the selected profile ?"
+msgstr "Vill du verkligen ta bort den valda profilen?"
+
+msgid "Do you really want to delete the selected profile from your q4os.org account ? Its restore code stops working too."
+msgstr "Vill du verkligen ta bort den valda profilen från ditt q4os.org-konto? Tillhörande återställningskod slutar då också att fungera."
 
 msgid "Do you want to continue ?"
-msgstr ""
+msgstr "Vill du fortsätta?"
+
+msgid "Do you want to import it ?"
+msgstr "Vill du importera den?"
+
+msgid "Download here"
+msgstr "Ladda ner hit"
+
+msgid "Edit"
+msgstr "Redigera"
+
+msgid "Edit profile"
+msgstr "Redigera profil"
 
 msgid "Error: profile not found, file: "
-msgstr ""
+msgstr "Fel: profilen hittades inte, fil: "
 
 msgid "Exit code: "
-msgstr ""
+msgstr "Slutkod: "
 
-msgid "Export profile"
-msgstr ""
+msgid "Export"
+msgstr "Exportera"
 
 msgid "Failed to read packages list, file: "
-msgstr ""
+msgstr "Det gick inte att läsa paketlistan, fil: "
 
 msgid "Failed to read repositories list, file: "
-msgstr ""
+msgstr "Det gick inte att läsa listan över programförråd, fil: "
 
-msgid "Flatpak applications to install:"
-msgstr ""
+msgid "Finish >"
+msgstr "Slutför >"
+
+msgid "Flatpak applications:"
+msgstr "Flatpak-program:"
 
 msgid "Flatpak plugin completed, Ok"
-msgstr ""
-
-msgid "Get snapshot profile"
-msgstr ""
-
-msgid "Help"
-msgstr ""
-
-msgid "If you are not sure, just press <b>[ KDE Plasma ]</b> button to select the recommended option."
-msgstr ""
-
-msgid "If you continue, the selected new profile replaces the previous one and system will be configured accordingly."
-msgstr ""
-
-msgid "Import a profile"
-msgstr ""
-
-msgid "Import local profile"
-msgstr ""
-
-msgid "Import shared profile"
-msgstr ""
-
-msgid "Initializing environment ..."
-msgstr ""
-
-msgid "Installation process has requested to logoff this session. Do you want re-login just now ?"
-msgstr ""
-
-msgid "KDE Plasma"
-msgstr ""
-
-msgid "KDE Plasma >"
-msgstr ""
-
-msgid "Launch installation"
-msgstr ""
-
-msgid "Launching Apt plugin ..."
-msgstr ""
-
-msgid "Launching Flatpak plugin ..."
-msgstr ""
-
-msgid "Next >"
-msgstr ""
-
-msgid "No configuration found."
-msgstr ""
-
-msgid "No profile selected. Select a profile please."
-msgstr ""
-
-msgid "None selected"
-msgstr ""
-
-msgid "Not implemented yet."
-msgstr ""
-
-msgid "Note "
-msgstr ""
-
-msgid "Ok"
-msgstr ""
-
-msgid "Options"
-msgstr ""
-
-msgid "Please enter shared profile code, or Internet address:"
-msgstr ""
-
-msgid "Please re-login active session as soon as possible."
-msgstr ""
-
-msgid "Please reboot as soon as possible."
-msgstr ""
-
-msgid "Please reboot your computer as soon as possible. Do you want reboot just now ?"
-msgstr ""
-
-msgid "Please restart X server as soon as possible."
-msgstr ""
-
-msgid "Please select default desktop environment."
-msgstr ""
-
-msgid "Please select default desktop environment. The lightweight and efficient Trinity desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced KDE Plasma desktop environment."
-msgstr ""
-
-msgid "Previous profile:"
-msgstr ""
-
-msgid "Profile applied, installation successful."
-msgstr ""
-
-msgid "Profile description"
-msgstr ""
-
-msgid "Profile export"
-msgstr ""
-
-msgid "Profile has been imported."
-msgstr ""
-
-msgid "Profile has been removed."
-msgstr ""
-
-msgid "Profile info"
-msgstr ""
-
-msgid "Profile name:"
-msgstr ""
-
-msgid "QSI applications to install:"
-msgstr ""
-
-msgid "Remote profile not found."
-msgstr ""
-
-msgid "Remove profile"
-msgstr ""
-
-msgid "Remove superfluous packages"
-msgstr ""
-
-msgid "Root permissions needed, exiting ..."
-msgstr ""
-
-msgid "Select a profile from the list please."
-msgstr ""
-
-msgid "Selected profile has been saved to file:"
-msgstr ""
-
-msgid "Software profile:"
-msgstr ""
-
-msgid "Starting profile installation ... "
-msgstr ""
-
-msgid "System profiles cannot be removed."
-msgstr ""
-
-msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced <b>KDE Plasma</b> desktop environment."
-msgstr ""
-
-msgid "This profile has been already imported."
-msgstr ""
-
-msgid "Trinity"
-msgstr ""
-
-msgid "Trinity >"
-msgstr ""
-
-msgid "Uncheck to preserve currently installed packages."
-msgstr ""
-
-msgid "Writing log info ..."
-msgstr ""
-
-msgid "Writing profile status ..."
-msgstr ""
-
-msgid "Yes, I really want to install additional DE"
-msgstr ""
-
-msgid "Yes, still apply"
-msgstr ""
-
-msgid "You are about to cancel desktop profiler without installing a profile. Are you sure ?"
-msgstr ""
-
-msgid "You are calling for an alternative desktop installation, but it's not compatible with the profile selected. Please select another profile or desktop."
-msgstr ""
-
-msgid "You can now edit the file to your preferences."
-msgstr ""
-
-msgid "some installed applications and packages may be removed as they are not part of the new profile."
-msgstr ""
-
-msgid "Do you really want to remove the selected profile ?"
-msgstr ""
-
-msgid "No Internet connection, the profile cannot be installed."
-msgstr ""
-
-msgid "Please connect to the Internet and try again."
-msgstr ""
-
-msgid "Full featured Desktop with Web Browser, Office Suite and recommended applications set."
-msgstr ""
-
-msgid "Recommended for regular users. Full featured Desktop with Web Browser, Office Suite and recommended applications set. Installation could take a while."
-msgstr ""
-
-msgid "The Basic Q4OS Desktop with common utilities, system tools and libraries."
-msgstr ""
-
-msgid "Starting configuration for users who want to install desktop applications of their choice. Lightweight slim desktop with common utilities, system tools and libraries."
-msgstr ""
-
-msgid "Ultimately minimal desktop, you will be free to set anything up by yourself."
-msgstr ""
+msgstr "Flatpak-tillägget slutfördes, OK"
 
 msgid "For experts only. Ultimately minimal desktop, you will be free to set anything up by yourself."
-msgstr ""
+msgstr "Endast för experter. Ett ytterst minimalt skrivbord där du själv konfigurerar allt efter eget behov."
+
+msgid "Full featured Desktop with Web Browser, Office Suite and recommended applications set."
+msgstr "Komplett skrivbord med webbläsare, kontorspaket och en uppsättning rekommenderade program."
+
+msgid "Get a local copy of this online profile"
+msgstr "Hämta en lokal kopia av den här onlineprofilen"
+
+msgid "Get a snapshot of this computer?"
+msgstr "Vill du skapa en ögonblicksbild av den här datorn?"
+
+msgid "Get snapshot"
+msgstr "Skapa ögonblicksbild"
+
+msgid "Help"
+msgstr "Hjälp"
+
+msgid "If you are not sure, just press <b>[ KDE Plasma ]</b> button to select the recommended option."
+msgstr "Om du är osäker trycker du bara på knappen <b>[ KDE Plasma ]</b> för att välja det rekommenderade alternativet."
+
+msgid "Import"
+msgstr "Importera"
+
+msgid "Import a profile"
+msgstr "Importera en profil"
+
+msgid "Import from file"
+msgstr "Importera från fil"
+
+msgid "Import it only if you trust where it came from."
+msgstr "Importera den bara om du litar på dess källa."
+
+msgid "Import shared"
+msgstr "Importera delad"
+
+msgid "Import shared profile"
+msgstr "Importera delad profil"
+
+msgid "Initializing environment ..."
+msgstr "Initierar miljön..."
+
+msgid "Install"
+msgstr "Installera"
+
+msgid "Install profile"
+msgstr "Installera profil"
+
+msgid "Installation process has requested to logoff this session. Do you want re-login just now ?"
+msgstr "Installationsprocessen kräver att du loggar ut ur den här sessionen. Vill du logga in på nytt nu?"
+
+msgid "Installing it on this computer:"
+msgstr "Installation på den här datorn:"
+
+msgid "Installing this profile on this computer:"
+msgstr "Installation av den här profilen på den här datorn:"
+
+msgid "It installs packages only - it contains no commands, no settings and no additional repositories."
+msgstr "Den installerar endast paket – den innehåller inga kommandon, inga inställningar och inga ytterligare programförråd."
+
+msgid "It is kept in your q4os.org account:"
+msgstr "Den lagras på ditt q4os.org-konto:"
+
+msgid "It replaces the previous profile."
+msgstr "Den ersätter den föregående profilen."
+
+msgid "It replaces the previous profile:"
+msgstr "Den ersätter den föregående profilen:"
+
+msgid "It:"
+msgstr "Profilen:"
+
+msgid "KDE Plasma"
+msgstr "KDE Plasma"
+
+msgid "KDE Plasma >"
+msgstr "KDE Plasma >"
+
+msgid "Launch installation"
+msgstr "Starta installation"
+
+msgid "Launching Apt plugin ..."
+msgstr "Startar APT-tillägget..."
+
+msgid "Launching Flatpak plugin ..."
+msgstr "Startar Flatpak-tillägget..."
+
+msgid "List all dependencies"
+msgstr "Visa alla beroenden"
+
+msgid "List the online profiles saved in your q4os.org account"
+msgstr "Visa onlineprofilerna som sparats på ditt q4os.org-konto"
+
+msgid "Manage online profiles"
+msgstr "Hantera onlineprofiler"
+
+msgid "Modify the selected profile"
+msgstr "Ändra den valda profilen"
+
+msgid "Next"
+msgstr "Nästa"
+
+msgid "Next >"
+msgstr "Nästa >"
+
+msgid "No Internet connection, the profile cannot be installed."
+msgstr "Ingen internetanslutning. Profilen kan inte installeras."
+
+msgid "No configuration found."
+msgstr "Ingen konfiguration hittades."
+
+msgid "No profile selected. Select a profile please."
+msgstr "Ingen profil är vald. Välj en profil."
+
+msgid "None selected"
+msgstr "Ingen vald"
+
+msgid "Not authenticated, the profile has not been imported."
+msgstr "Inte autentiserad. Profilen har inte importerats."
+
+msgid "Not authenticated, the profile has not been used."
+msgstr "Inte autentiserad. Profilen har inte använts."
+
+msgid "Not implemented yet."
+msgstr "Inte implementerat ännu."
+
+msgid "Note "
+msgstr "Anmärkning "
+
+msgid "Nothing to install or remove: this computer already has what the profile asks for."
+msgstr "Inget att installera eller ta bort: den här datorn har redan allt som profilen kräver."
+
+msgid "Ok"
+msgstr "OK"
+
+msgid "Online"
+msgstr "Online"
+
+msgid "Online profiles cannot be edited here."
+msgstr "Onlineprofiler kan inte redigeras här."
+
+msgid "Only profiles you made yourself can be edited."
+msgstr "Endast profiler som du själv har skapat kan redigeras."
+
+msgid "Open your q4os.org account page in the web browser"
+msgstr "Öppna din kontosida på q4os.org i webbläsaren"
+
+msgid "Options"
+msgstr "Alternativ"
+
+msgid "Please connect to the Internet and try again."
+msgstr "Anslut till internet och försök igen."
+
+msgid "Please enter restore code, or Internet address:"
+msgstr "Ange återställningskod eller webbadress:"
+
+msgid "Please re-login active session as soon as possible."
+msgstr "Logga in på nytt i den aktiva sessionen så snart som möjligt."
+
+msgid "Please reboot as soon as possible."
+msgstr "Starta om datorn så snart som möjligt."
+
+msgid "Please reboot your computer as soon as possible. Do you want reboot just now ?"
+msgstr "Starta om datorn så snart som möjligt. Vill du starta om nu?"
+
+msgid "Please restart X server as soon as possible."
+msgstr "Starta om X-servern så snart som möjligt."
+
+msgid "Please select default desktop environment."
+msgstr "Välj standardskrivbordsmiljö."
+
+msgid "Please select default desktop environment. The lightweight and efficient Trinity desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced KDE Plasma desktop environment."
+msgstr "Välj standardskrivbordsmiljö. Det lättviktiga och effektiva Trinity-skrivbordet är installerat och förkonfigurerat som standard just nu. Installationsprogrammet för Q4OS har dock upptäckt att din dator är tillräckligt kraftfull för att köra den mer avancerade skrivbordsmiljön KDE Plasma."
+
+msgid "Profile applied, but some flatpak applications were not installed or removed. You need to check the Internet connection and install the profile again."
+msgstr "Profilen har tillämpats, men vissa Flatpak-program kunde inte installeras eller tas bort. Kontrollera internetanslutningen och installera profilen igen."
+
+msgid "Profile applied, installation successful."
+msgstr "Profilen har tillämpats och installationen lyckades."
+
+msgid "Profile description"
+msgstr "Profilbeskrivning"
+
+msgid "Profile export"
+msgstr "Exportera profil"
+
+msgid "Profile has been deleted."
+msgstr "Profilen har tagits bort."
+
+msgid "Profile has been downloaded."
+msgstr "Profilen har laddats ner."
+
+msgid "Profile has been imported."
+msgstr "Profilen har importerats."
+
+msgid "Profile info"
+msgstr "Profilinformation"
+
+msgid "Profile name:"
+msgstr "Profilnamn:"
+
+msgid "Profile script failed, continuing anyway: "
+msgstr "Profilskriptet misslyckades, fortsätter ändå: "
+
+msgid "Profile scripts never run as root, skipped: "
+msgstr "Profilskript körs aldrig som root, hoppar över: "
+
+msgid "Profile settings completed."
+msgstr "Profilinställningarna har slutförts."
+
+msgid "QSI applications:"
+msgstr "QSI-program:"
+
+msgid "Recommended for regular users. Full featured Desktop with Web Browser, Office Suite and recommended applications set. Installation could take a while."
+msgstr "Rekommenderas för vanliga användare. Komplett skrivbord med webbläsare, kontorspaket och en uppsättning rekommenderade program. Installationen kan ta en stund."
+
+msgid "Remote profile not found."
+msgstr "Fjärrprofilen hittades inte."
+
+msgid "Remove packages left over from the previous profile"
+msgstr "Ta bort paket som finns kvar från föregående profil"
+
+msgid "Root permissions needed, exiting ..."
+msgstr "Rootbehörighet krävs, avslutar..."
+
+msgid "Running profile script: "
+msgstr "Kör profilskript: "
+
+msgid "Save the selected profile to a local file"
+msgstr "Spara den valda profilen till en lokal fil"
+
+msgid "Save the software of this computer as a new local profile"
+msgstr "Spara den här datorns programvara som en ny lokal profil"
+
+msgid "Select a profile from the list please."
+msgstr "Välj en profil från listan."
+
+msgid "Selected profile has been saved to file:"
+msgstr "Den valda profilen har sparats till filen:"
+
+msgid "Settings to apply:"
+msgstr "Inställningar att tillämpa:"
+
+msgid "Show what the selected profile contains"
+msgstr "Visa vad den valda profilen innehåller"
+
+msgid "Sign in"
+msgstr "Logga in"
+
+msgid "Sign out"
+msgstr "Logga ut"
+
+msgid "Signing out removes the account's profiles from this computer, they stay saved online."
+msgstr "Utloggning tar bort kontots profiler från den här datorn, men de ligger kvar sparade online."
+
+msgid "Software profile:"
+msgstr "Programprofil:"
+
+msgid "Source:"
+msgstr "Källa:"
 
 msgid "Special profile for live media."
-msgstr ""
+msgstr "Specialprofil för livemedier."
+
+msgid "Starting configuration for users who want to install desktop applications of their choice. Lightweight slim desktop with common utilities, system tools and libraries."
+msgstr "Grundkonfiguration för användare som själva vill välja vilka skrivbordsprogram som ska installeras. En lätt och slimmad skrivbordsmiljö med vanliga hjälpprogram, systemverktyg och bibliotek."
+
+msgid "Starting profile installation ... "
+msgstr "Startar profilinstallationen... "
+
+msgid "Stop listing the profiles saved in your q4os.org account"
+msgstr "Sluta visa profilerna som är sparade på ditt q4os.org-konto"
+
+msgid "System profiles cannot be deleted."
+msgstr "Systemprofiler kan inte tas bort."
+
+msgid "That is not a valid restore code or Internet address."
+msgstr "Det där är inte en giltig återställningskod eller webbadress."
+
+msgid "The Basic Q4OS Desktop with common utilities, system tools and libraries."
+msgstr "Grundskrivbordet i Q4OS med vanliga hjälpprogram, systemverktyg och bibliotek."
+
+msgid "The description cannot be empty."
+msgstr "Beskrivningen får inte vara tom."
+
+msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced <b>KDE Plasma</b> desktop environment."
+msgstr "Det lättviktiga och effektiva <b>Trinity</b>-skrivbordet är installerat och förkonfigurerat som standard just nu. Installationsprogrammet för Q4OS har dock upptäckt att din dator är tillräckligt kraftfull för att köra den mer avancerade skrivbordsmiljön <b>KDE Plasma</b>."
+
+msgid "The list of installed software packages, the software repositories and the profile settings are added to your list of profiles. Install it later to restore this state, here or on another computer after exporting it."
+msgstr "Listan över installerade programpaket, programförråd och profilinställningar läggs till i din profillista. Installera profilen senare för att återställa det här tillståndet, här eller på en annan dator efter export."
+
+msgid "The online profile could not be downloaded."
+msgstr "Onlineprofilen kunde inte laddas ner."
+
+msgid "The online profiles at q4os.org reported a problem:"
+msgstr "Onlineprofilerna på q4os.org rapporterade ett problem:"
+
+msgid "The package system could not work it out completely, the installation may differ."
+msgstr "Paketsystemet kunde inte lösa allt helt och hållet, så installationen kan avvika."
+
+msgid "The profile has been saved in your q4os.org account:"
+msgstr "Profilen har sparats på ditt q4os.org-konto:"
+
+msgid "The profile is sent to q4os.org as it is: its software packages, repositories, settings and commands."
+msgstr "Profilen skickas till q4os.org som den är: dess programpaket, programförråd, inställningar och kommandon."
+
+msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
+msgstr "Verktyget för q4os.org-konto är inte installerat. Du måste installera paketet q4os-account-trinity eller q4os-account5."
+
+msgid "The restore point could not be made, the state before installing cannot be restored."
+msgstr "Återställningspunkten kunde inte skapas. Tillståndet före installationen kan inte återställas."
+
+msgid "The state before installing:"
+msgstr "Tillståndet före installationen:"
+
+msgid "This computer is signed in to q4os.org as:"
+msgstr "Den här datorn är inloggad på q4os.org som:"
+
+msgid "This is not available while the system is being installed. You can use it later in the Desktop Profiler."
+msgstr "Det här är inte tillgängligt medan systemet installeras. Du kan använda det senare i Skrivbordsprofilering."
+
+msgid "This profile does more than install packages. Applying it will:"
+msgstr "Den här profilen gör mer än att installera paket. Om du tillämpar den kommer den att:"
+
+msgid "This profile has been already imported."
+msgstr "Den här profilen har redan importerats."
+
+msgid "To restore it on any computer, sign in there: it appears in the list of profiles."
+msgstr "För att återställa den på valfri dator loggar du in där, så visas den i listan över profiler."
+
+msgid "Trinity"
+msgstr "Trinity"
+
+msgid "Trinity >"
+msgstr "Trinity >"
+
+msgid "Ultimately minimal desktop, you will be free to set anything up by yourself."
+msgstr "Ytterst minimalt skrivbord där du själv konfigurerar allt efter eget behov."
+
+msgid "Uncheck to preserve all currently installed packages."
+msgstr "Avmarkera för att behålla alla paket som är installerade just nu."
+
+msgid "Unverified source"
+msgstr "Overifierad källa"
+
+msgid "Upload"
+msgstr "Ladda upp"
+
+msgid "Upload online"
+msgstr "Ladda upp online"
+
+msgid "Upload the selected profile to your q4os.org account and make it online"
+msgstr "Ladda upp den valda profilen till ditt q4os.org-konto och gör den tillgänglig online"
+
+msgid "Upload the selected profile to your q4os.org account?"
+msgstr "Vill du ladda upp den valda profilen till ditt q4os.org-konto?"
+
+msgid "Use it only if you trust where it came from."
+msgstr "Använd den bara om du litar på dess källa."
+
+msgid "Without signing in, the restore code works too - for anyone who has it:"
+msgstr "Utan inloggning fungerar även återställningskoden – för alla som har den:"
+
+msgid "Writing log info ..."
+msgstr "Skriver logginformation..."
+
+msgid "Writing profile status ..."
+msgstr "Skriver profilstatus..."
+
+msgid "Yes, I really want to install additional DE"
+msgstr "Ja, jag vill verkligen installera ytterligare en skrivbordsmiljö"
+
+msgid "You are about to cancel desktop profiler without installing a profile. Are you sure ?"
+msgstr "Du håller på att avbryta Skrivbordsprofilering utan att installera en profil. Är du säker?"
+
+msgid "You are about to import a profile downloaded from the Internet:"
+msgstr "Du håller på att importera en profil som laddats ner från internet:"
+
+msgid "You are calling for an alternative desktop installation, but it's not compatible with the profile selected. Please select another profile or desktop."
+msgstr "Du har valt en alternativ skrivbordsmiljö, men den är inte kompatibel med den valda profilen. Välj en annan profil eller skrivbordsmiljö."
+
+msgid "You can now edit the file to your preferences."
+msgstr "Nu kan du redigera filen efter dina önskemål."
+
+msgid "You need a web browser to open the account page. Please install one and try again."
+msgstr "Du behöver en webbläsare för att öppna kontosidan. Installera en och försök igen."
+
+msgid "add these software repositories:"
+msgstr "lägga till dessa programförråd:"
+
+msgid "adds %1 new software repositories"
+msgstr "lägger till %1 nya programförråd"
+
+msgid "adds 1 new software repository"
+msgstr "lägger till 1 nytt programförråd"
+
+msgid "and %1 dependencies"
+msgstr "och %1 beroenden"
+
+msgid "and 1 dependency"
+msgstr "och 1 beroende"
+
+msgid "change these settings:"
+msgstr "ändra dessa inställningar:"
+
+msgid "changes %1 settings"
+msgstr "ändrar %1 inställningar"
+
+msgid "changes 1 setting"
+msgstr "ändrar 1 inställning"
+
+msgid "installs %1 flatpak applications"
+msgstr "installerar %1 Flatpak-program"
+
+msgid "installs %1 new packages"
+msgstr "installerar %1 nya paket"
+
+msgid "installs %1 new packages with their dependencies"
+msgstr "installerar %1 nya paket med tillhörande beroenden"
+
+msgid "installs %1 packages from the software repositories it adds, with what they need"
+msgstr "installerar %1 paket från programförråden den lägger till, med tillhörande beroenden"
+
+msgid "installs 1 flatpak application"
+msgstr "installerar 1 Flatpak-program"
+
+msgid "installs 1 new package"
+msgstr "installerar 1 nytt paket"
+
+msgid "installs 1 new package with its dependencies"
+msgstr "installerar 1 nytt paket med tillhörande beroenden"
+
+msgid "installs 1 package from the software repositories it adds, with what it needs"
+msgstr "installerar 1 paket från programförråden den lägger till, med tillhörande beroenden"
+
+msgid "removes %1 flatpak applications"
+msgstr "tar bort %1 Flatpak-program"
+
+msgid "removes %1 packages left over from the previous profile"
+msgstr "tar bort %1 paket som finns kvar från föregående profil"
+
+msgid "removes 1 flatpak application"
+msgstr "tar bort 1 Flatpak-program"
+
+msgid "removes 1 package left over from the previous profile"
+msgstr "tar bort 1 paket som finns kvar från föregående profil"
+
+msgid "removes the packages installed outside the profiler too"
+msgstr "tar även bort paket som installerats utanför profileringen"
+
+msgid "run this command after the installation:"
+msgstr "köra det här kommandot efter installationen:"
+
+msgid "run this command before the installation:"
+msgstr "köra det här kommandot före installationen:"
+
+msgid "runs %1 application installers"
+msgstr "kör %1 programinstallerare"
+
+msgid "runs %1 commands"
+msgstr "kör %1 kommandon"
+
+msgid "runs 1 application installer"
+msgstr "kör 1 programinstallerare"
+
+msgid "runs 1 command"
+msgstr "kör 1 kommando"
+
+msgid "signed in"
+msgstr "inloggad"
+
+msgid "skips %1 packages not available for this system"
+msgstr "hoppar över %1 paket som inte är tillgängliga för det här systemet"
+
+msgid "skips 1 package not available for this system"
+msgstr "hoppar över 1 paket som inte är tillgängligt för det här systemet"
+
+msgid "some installed applications and packages may be removed as they are not part of the new profile."
+msgstr "vissa installerade program och paket kan tas bort eftersom de inte ingår i den nya profilen."
+
+msgid "upgrades the system (%1 packages)"
+msgstr "uppgraderar systemet (%1 paket)"
+
+msgid "upgrades the system (1 package)"
+msgstr "uppgraderar systemet (1 paket)"
