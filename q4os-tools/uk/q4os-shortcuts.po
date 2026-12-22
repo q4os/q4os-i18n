@@ -18,127 +18,127 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "Accessories"
-msgstr ""
+msgstr "Стандартні"
 
 msgid "Configure the Q4OS Update Manager"
-msgstr ""
+msgstr "Налаштувати Менеджер оновлень Q4OS"
 
 msgid "Contains personal documents"
-msgstr ""
+msgstr "Містить особисті документи"
 
 msgid "Control Panel"
-msgstr ""
+msgstr "Панель керування"
 
 msgid "Control panel"
-msgstr ""
+msgstr "Панель керування"
 
 msgid "Displays a tray icon when software updates are available"
-msgstr ""
+msgstr "Показує піктограму в системному лотку, коли доступні оновлення програм"
 
 msgid "Documents"
-msgstr ""
+msgstr "Документи"
 
 msgid "Files and folders"
-msgstr ""
+msgstr "Файли та теки"
 
 msgid "Find"
-msgstr ""
+msgstr "Знайти"
 
 msgid "Games"
-msgstr ""
+msgstr "Ігри"
 
 msgid "Help"
-msgstr ""
+msgstr "Довідка"
 
 msgid "Install Applications"
-msgstr ""
+msgstr "Встановити програми"
 
 msgid "Internet"
-msgstr ""
+msgstr "Інтернет"
 
 msgid "Konqueror"
-msgstr ""
+msgstr "Konqueror"
 
 msgid "Konsole"
-msgstr ""
+msgstr "Konsole"
 
 msgid "Language Pack installation"
-msgstr ""
+msgstr "Встановлення мовного пакунка"
 
 msgid "Look Switcher"
-msgstr ""
+msgstr "Перемикач вигляду"
 
 msgid "Network Shares"
-msgstr ""
+msgstr "Спільні мережеві ресурси"
 
 msgid "Network connections"
-msgstr ""
+msgstr "Мережеві з'єднання"
 
 msgid "Open Terminal"
-msgstr ""
+msgstr "Відкрити термінал"
 
 msgid "Pictures"
-msgstr ""
+msgstr "Зображення"
 
 msgid "Print system"
-msgstr ""
+msgstr "Система друку"
 
 msgid "Programs"
-msgstr ""
+msgstr "Програми"
 
 msgid "Q4OS Software Centre"
-msgstr ""
+msgstr "Центр програм Q4OS"
 
 msgid "Q4OS Update Notifier"
 msgstr "Сповіщувач оновлень Q4OS"
 
 msgid "Q4OS Welcome Screen"
-msgstr ""
+msgstr "Вітальний екран Q4OS"
 
 msgid "Q4OS documentation on-line"
-msgstr ""
+msgstr "Документація Q4OS в інтернеті"
 
 msgid "Screen scaling"
-msgstr ""
+msgstr "Масштабування екрана"
 
 msgid "Settings"
-msgstr ""
+msgstr "Налаштування"
 
 msgid "Start menu"
-msgstr ""
+msgstr "Меню «Пуск»"
 
 msgid "StartUp"
-msgstr ""
+msgstr "Автозапуск"
 
 msgid "System"
-msgstr ""
+msgstr "Система"
 
 msgid "TDevelop - Q4OS Development Pack"
-msgstr ""
+msgstr "TDevelop - пакет для розробки Q4OS"
 
 msgid "TDevelop Q4OS"
-msgstr ""
+msgstr "TDevelop Q4OS"
 
 msgid "Terminal Program"
-msgstr ""
+msgstr "Термінал"
 
 msgid "Trash"
-msgstr ""
+msgstr "Смітник"
 
 msgid "Uninstall"
-msgstr ""
+msgstr "Вилучити"
 
 msgid "Uninstall Chromium"
-msgstr ""
+msgstr "Вилучити Chromium"
 
 msgid "Update Manager"
 msgstr "Менеджер оновлень"
 
 msgid "Update Manager Settings"
-msgstr ""
+msgstr "Налаштування Менеджера оновлень"
 
 msgid "Users and groups"
-msgstr ""
+msgstr "Користувачі та групи"
 
 msgid "Web Browser"
-msgstr ""
+msgstr "Веббраузер"

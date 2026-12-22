@@ -261,3 +261,12 @@ msgstr "oturum açık"
 
 msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
 msgstr "q4os.org hesap aracı kurulu değil. q4os-account-trinity veya q4os-account5 paketini kurmanız gerekiyor."
+
+msgid "Live system"
+msgstr "Canlı sistem"
+
+msgid "This is the live system. Changes made here are lost when you restart the computer, and the installed system will not have them."
+msgstr "Bu canlı sistemdir. Burada yapılan değişiklikler bilgisayar yeniden başlatıldığında kaybolur ve kurulu sistemde yer almaz."
+
+msgid "Continue"
+msgstr "Devam"

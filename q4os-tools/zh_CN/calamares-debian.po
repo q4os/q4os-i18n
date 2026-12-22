@@ -209,3 +209,27 @@ msgstr "尝试次数过多，请一小时后重试。"
 msgctxt "ProfileSourceDialog|"
 msgid "q4os.org could not be reached. Check the internet connection."
 msgstr "无法连接 q4os.org。请检查 Internet 连接。"
+
+msgctxt "show|"
+msgid "Support Q4OS"
+msgstr "支持 Q4OS"
+
+msgctxt "show|"
+msgid "Q4OS is free and funded by donations."
+msgstr "Q4OS 是免费的，由捐赠资助。"
+
+msgctxt "show|"
+msgid "If you enjoy it, you can support its development at www.q4os.org. Thank you."
+msgstr "如果您喜欢它，可以在 www.q4os.org 支持它的开发。谢谢。"
+
+msgctxt "ProfileSourceDialog|"
+msgid "Signed in: %1"
+msgstr "已登录：%1"
+
+msgctxt "FinishedPage|"
+msgid "The desktop profile was not applied."
+msgstr "桌面配置未应用。"
+
+msgctxt "FinishedPage|"
+msgid "You need to apply it in Desktop Profiler after the restart."
+msgstr "您需要在重启后在 Desktop Profiler 中应用它。"

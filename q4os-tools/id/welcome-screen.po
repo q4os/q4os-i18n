@@ -261,3 +261,12 @@ msgstr "sudah masuk"
 
 msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
 msgstr "Alat akun q4os.org belum terpasang. Anda perlu memasang paket q4os-account-trinity atau q4os-account5."
+
+msgid "Live system"
+msgstr "Sistem live"
+
+msgid "This is the live system. Changes made here are lost when you restart the computer, and the installed system will not have them."
+msgstr "Ini adalah sistem live. Perubahan yang dibuat di sini akan hilang saat komputer dinyalakan ulang, dan sistem yang terpasang tidak akan memilikinya."
+
+msgid "Continue"
+msgstr "Lanjutkan"

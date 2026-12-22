@@ -45,38 +45,29 @@ msgid "Files"
 msgstr "Dateien"
 
 #. Bourbon 10 menu layout (a176)
-#, fuzzy
 msgid "Recently added"
 msgstr "Zuletzt hinzugefügt"
 
-#, fuzzy
 msgid "Most used"
 msgstr "Meistverwendet"
 
-#, fuzzy
 msgid "Pin to Start"
 msgstr "An Start anheften"
 
-#, fuzzy
 msgid "Unpin from Start"
 msgstr "Von Start lösen"
 
-#, fuzzy
 msgid "Type here to search"
 msgstr "Zur Suche hier eingeben"
 
-#, fuzzy
 msgid "Power"
 msgstr "Ein/Aus"
 
-#, fuzzy
 msgid "Restart"
 msgstr "Neu starten"
 
-#, fuzzy
 msgid "Change account settings"
 msgstr "Kontoeinstellungen ändern"
 
-#, fuzzy
 msgid "Drag applications here, or right-click one and choose \"Pin to Start\"."
 msgstr "Ziehen Sie Anwendungen hierher oder klicken Sie mit der rechten Maustaste auf eine und wählen Sie „An Start anheften“."

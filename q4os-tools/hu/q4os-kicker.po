@@ -45,39 +45,30 @@ msgid "Files"
 msgstr "Fájlok"
 
 #. Bourbon 10 menu layout (a176)
-#, fuzzy
 msgid "Recently added"
 msgstr "Nemrég hozzáadott"
 
-#, fuzzy
 msgid "Most used"
 msgstr "Leggyakrabban használt"
 
-#, fuzzy
 msgid "Pin to Start"
 msgstr "Rögzítés a Start menüben"
 
-#, fuzzy
 msgid "Unpin from Start"
 msgstr "Rögzítés feloldása a Start menüben"
 
-#, fuzzy
 msgid "Type here to search"
 msgstr "Ide írva kereshet"
 
-#, fuzzy
 msgid "Power"
 msgstr "Főkapcsoló"
 
-#, fuzzy
 msgid "Restart"
 msgstr "Újraindítás"
 
-#, fuzzy
 msgid "Change account settings"
 msgstr "Fiókbeállítások módosítása"
 
-#, fuzzy
 msgid "Drag applications here, or right-click one and choose \"Pin to Start\"."
 msgstr "Húzzon ide alkalmazásokat, vagy kattintson egyre a jobb gombbal, és válassza a „Rögzítés a Start menüben” lehetőséget."
 

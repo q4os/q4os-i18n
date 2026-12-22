@@ -268,3 +268,12 @@ msgstr "サインイン済み"
 
 msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
 msgstr "q4os.org アカウントツールがインストールされていません。q4os-account-trinity または q4os-account5 パッケージをインストールする必要があります。"
+
+msgid "Live system"
+msgstr "ライブシステム"
+
+msgid "This is the live system. Changes made here are lost when you restart the computer, and the installed system will not have them."
+msgstr "これはライブシステムです。ここで行った変更はコンピューターを再起動すると失われ、インストールされたシステムにも反映されません。"
+
+msgid "Continue"
+msgstr "続行"

@@ -22,10 +22,10 @@ msgid "Accessories"
 msgstr "Kellékek"
 
 msgid "Configure the Q4OS Update Manager"
-msgstr ""
+msgstr "A Q4OS Frissítéskezelő beállítása"
 
 msgid "Contains personal documents"
-msgstr ""
+msgstr "Személyes dokumentumokat tartalmaz"
 
 msgid "Control Panel"
 msgstr "Vezérlőpult"
@@ -34,7 +34,7 @@ msgid "Control panel"
 msgstr "Vezérlőpult"
 
 msgid "Displays a tray icon when software updates are available"
-msgstr ""
+msgstr "Ikont jelenít meg a rendszertálcán, ha szoftverfrissítések érhetők el"
 
 msgid "Documents"
 msgstr "Dokumentumok"
@@ -135,9 +135,8 @@ msgstr "A Chromium Eltávolítása"
 msgid "Update Manager"
 msgstr "Frissítéskezelő"
 
-#, fuzzy
 msgid "Update Manager Settings"
-msgstr "Frissítéskezelő"
+msgstr "Frissítéskezelő beállításai"
 
 msgid "Users and groups"
 msgstr "Felhasználók és csoportok"

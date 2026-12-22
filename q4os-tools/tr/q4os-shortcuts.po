@@ -18,127 +18,127 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "Accessories"
-msgstr ""
+msgstr "Donatılar"
 
 msgid "Configure the Q4OS Update Manager"
-msgstr ""
+msgstr "Q4OS Güncelleme Yöneticisini yapılandır"
 
 msgid "Contains personal documents"
-msgstr ""
+msgstr "Kişisel belgeleri içerir"
 
 msgid "Control Panel"
-msgstr ""
+msgstr "Denetim Masası"
 
 msgid "Control panel"
-msgstr ""
+msgstr "Denetim masası"
 
 msgid "Displays a tray icon when software updates are available"
-msgstr ""
+msgstr "Yazılım güncellemeleri olduğunda sistem tepsisinde bir simge gösterir"
 
 msgid "Documents"
-msgstr ""
+msgstr "Belgeler"
 
 msgid "Files and folders"
-msgstr ""
+msgstr "Dosyalar ve klasörler"
 
 msgid "Find"
-msgstr ""
+msgstr "Bul"
 
 msgid "Games"
-msgstr ""
+msgstr "Oyunlar"
 
 msgid "Help"
-msgstr ""
+msgstr "Yardım"
 
 msgid "Install Applications"
-msgstr ""
+msgstr "Uygulama Kur"
 
 msgid "Internet"
-msgstr ""
+msgstr "İnternet"
 
 msgid "Konqueror"
-msgstr ""
+msgstr "Konqueror"
 
 msgid "Konsole"
-msgstr ""
+msgstr "Konsole"
 
 msgid "Language Pack installation"
-msgstr ""
+msgstr "Dil paketi kurulumu"
 
 msgid "Look Switcher"
-msgstr ""
+msgstr "Görünüm Değiştirici"
 
 msgid "Network Shares"
-msgstr ""
+msgstr "Ağ Paylaşımları"
 
 msgid "Network connections"
-msgstr ""
+msgstr "Ağ bağlantıları"
 
 msgid "Open Terminal"
-msgstr ""
+msgstr "Terminal Aç"
 
 msgid "Pictures"
-msgstr ""
+msgstr "Resimler"
 
 msgid "Print system"
-msgstr ""
+msgstr "Yazdırma sistemi"
 
 msgid "Programs"
-msgstr ""
+msgstr "Programlar"
 
 msgid "Q4OS Software Centre"
-msgstr ""
+msgstr "Q4OS Yazılım Merkezi"
 
 msgid "Q4OS Update Notifier"
 msgstr "Q4OS Güncelleme Bildirici"
 
 msgid "Q4OS Welcome Screen"
-msgstr ""
+msgstr "Q4OS Karşılama Ekranı"
 
 msgid "Q4OS documentation on-line"
-msgstr ""
+msgstr "Çevrimiçi Q4OS belgeleri"
 
 msgid "Screen scaling"
-msgstr ""
+msgstr "Ekran ölçekleme"
 
 msgid "Settings"
-msgstr ""
+msgstr "Ayarlar"
 
 msgid "Start menu"
-msgstr ""
+msgstr "Başlat menüsü"
 
 msgid "StartUp"
-msgstr ""
+msgstr "Başlangıç"
 
 msgid "System"
-msgstr ""
+msgstr "Sistem"
 
 msgid "TDevelop - Q4OS Development Pack"
-msgstr ""
+msgstr "TDevelop - Q4OS Geliştirme Paketi"
 
 msgid "TDevelop Q4OS"
-msgstr ""
+msgstr "TDevelop Q4OS"
 
 msgid "Terminal Program"
-msgstr ""
+msgstr "Terminal Programı"
 
 msgid "Trash"
-msgstr ""
+msgstr "Çöp Kutusu"
 
 msgid "Uninstall"
-msgstr ""
+msgstr "Kaldır"
 
 msgid "Uninstall Chromium"
-msgstr ""
+msgstr "Chromium'u Kaldır"
 
 msgid "Update Manager"
 msgstr "Güncelleme Yöneticisi"
 
 msgid "Update Manager Settings"
-msgstr ""
+msgstr "Güncelleme Yöneticisi Ayarları"
 
 msgid "Users and groups"
-msgstr ""
+msgstr "Kullanıcılar ve gruplar"
 
 msgid "Web Browser"
-msgstr ""
+msgstr "Web Tarayıcısı"

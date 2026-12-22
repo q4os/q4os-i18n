@@ -273,3 +273,12 @@ msgstr "sessão iniciada"
 
 msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
 msgstr "A ferramenta da conta q4os.org não está instalada. Tem de instalar o pacote q4os-account-trinity ou q4os-account5."
+
+msgid "Live system"
+msgstr "Sistema live"
+
+msgid "This is the live system. Changes made here are lost when you restart the computer, and the installed system will not have them."
+msgstr "Este é o sistema live. As alterações feitas aqui perdem-se ao reiniciar o computador e o sistema instalado não as terá."
+
+msgid "Continue"
+msgstr "Continuar"

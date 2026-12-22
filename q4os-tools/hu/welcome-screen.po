@@ -262,3 +262,12 @@ msgstr "bejelentkezve"
 
 msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
 msgstr "A q4os.org-fiók eszköz nincs telepítve. Telepítenie kell a q4os-account-trinity vagy a q4os-account5 csomagot."
+
+msgid "Live system"
+msgstr "Élő rendszer"
+
+msgid "This is the live system. Changes made here are lost when you restart the computer, and the installed system will not have them."
+msgstr "Ez az élő rendszer. Az itt végzett módosítások a számítógép újraindításakor elvesznek, és a telepített rendszerbe sem kerülnek át."
+
+msgid "Continue"
+msgstr "Folytatás"

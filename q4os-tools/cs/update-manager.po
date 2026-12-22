@@ -3,154 +3,153 @@
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Q4OS Update Manager\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-05 10:24+0200\n"
-"PO-Revision-Date: 2017-01-08 17:38+0100\n"
-"Last-Translator: \n"
-"Language-Team: \n"
-"Language: \n"
+"PO-Revision-Date: 2026-12-22 18:30+0100\n"
+"Last-Translator: Q4OS Team <devteam@q4os.org>\n"
+"Language-Team: Q4OS cs <devteam@q4os.org>\n"
+"Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 #, c-format
 msgid "%n important update available"
-msgstr ""
+msgstr "Dostupné důležité aktualizace: %n"
 
 #, c-format
 msgid "%n other update available"
-msgstr ""
+msgstr "Další dostupné aktualizace: %n"
 
 #, c-format
 msgid "%n update available"
-msgstr ""
+msgstr "Dostupné aktualizace: %n"
 
 msgid "No updates available."
-msgstr ""
+msgstr "Žádné aktualizace nejsou k dispozici."
 
 msgid "&Configure"
-msgstr ""
+msgstr "&Nastavit"
 
 msgid "&Check for updates"
-msgstr ""
+msgstr "&Vyhledat aktualizace"
 
 msgid "Software Updates"
-msgstr ""
+msgstr "Aktualizace softwaru"
 
 msgid "Reboot required"
-msgstr ""
+msgstr "Je nutný restart"
 
 msgid "System has installed important updates. Please reboot your computer as soon as possible to complete the upgrade."
-msgstr ""
+msgstr "Systém nainstaloval důležité aktualizace. Co nejdříve prosím restartujte počítač, aby se aktualizace dokončila."
 
 msgid "A reboot is required to complete the update. Reboot now? Any unsaved work will be lost."
-msgstr ""
+msgstr "K dokončení aktualizace je nutný restart. Restartovat nyní? Neuložená práce bude ztracena."
 
 msgid "&Reboot now"
-msgstr ""
+msgstr "&Restartovat nyní"
 
 msgid "No updates available"
-msgstr ""
+msgstr "Žádné aktualizace nejsou k dispozici"
 
 msgid "&Update now"
-msgstr ""
+msgstr "&Aktualizovat nyní"
 
 msgid "Update Manager"
-msgstr ""
+msgstr "Správce aktualizací"
 
 msgid "Another instance of Update Manager is running, leaving ..."
-msgstr ""
+msgstr "Správce aktualizací už běží v jiné instanci, končím ..."
 
 msgid "Checking apt pinning"
-msgstr ""
+msgstr "Kontrola připnutí balíčků APT"
 
 msgid "Ok"
-msgstr ""
+msgstr "OK"
 
 msgid "need to be fixed"
-msgstr ""
+msgstr "je třeba opravit"
 
 msgid "Checking Internet connection"
-msgstr ""
+msgstr "Kontrola připojení k internetu"
 
 msgid "Not available!"
-msgstr ""
+msgstr "Není k dispozici!"
 
 msgid "Update SW database"
-msgstr ""
+msgstr "Aktualizace databáze softwaru"
 
 msgid "Done"
-msgstr ""
+msgstr "Hotovo"
 
 msgid "Failed"
-msgstr ""
+msgstr "Selhalo"
 
 msgid "Listing updates"
-msgstr ""
+msgstr "Výpis aktualizací"
 
 msgid "Checking apt database"
-msgstr ""
+msgstr "Kontrola databáze APT"
 
 msgid "Fixing apt database"
-msgstr ""
+msgstr "Oprava databáze APT"
 
 msgid "Downloading packages"
-msgstr ""
+msgstr "Stahování balíčků"
 
 msgid "Performing upgrade"
-msgstr ""
+msgstr "Probíhá aktualizace"
 
 msgid "Failed!"
-msgstr ""
+msgstr "Selhalo!"
 
 msgid "Removing unnecessary packages"
-msgstr ""
+msgstr "Odebírání nepotřebných balíčků"
 
 msgid "Updating Flatpak applications"
-msgstr ""
+msgstr "Aktualizace aplikací Flatpak"
 
 msgid "System update completed successfully."
-msgstr ""
+msgstr "Aktualizace systému byla úspěšně dokončena."
 
 msgid "Finished :)"
-msgstr ""
+msgstr "Hotovo :)"
 
 msgid "Running Synaptic"
-msgstr ""
+msgstr "Spouští se Synaptic"
 
 msgid "Synaptic package manager is not installed"
-msgstr ""
+msgstr "Správce balíčků Synaptic není nainstalován"
 
 msgid "using default updater instead"
-msgstr ""
+msgstr "místo něj se použije výchozí aktualizátor"
 
 msgid "Show details"
-msgstr ""
+msgstr "Zobrazit podrobnosti"
 
 msgid "Hide details"
-msgstr ""
+msgstr "Skrýt podrobnosti"
 
 msgid "Cancel"
-msgstr ""
+msgstr "Zrušit"
 
 msgid "You are not allowed to perform system upgrades. You need to be member of administrative group \"sudo\" first, please contact system administrator."
-msgstr ""
+msgstr "Nemáte oprávnění aktualizovat systém. Je potřeba být členem skupiny správců \"sudo\", obraťte se prosím na správce systému."
 
 msgid "Checking permissions"
-msgstr ""
+msgstr "Kontrola oprávnění"
 
 msgid "Checking SW database to be free"
-msgstr ""
+msgstr "Kontrola, zda je databáze softwaru volná"
 
 msgid "Locking SW database"
-msgstr ""
+msgstr "Uzamykání databáze softwaru"
 
 msgid "System updater has been started.."
-msgstr ""
+msgstr "Aktualizátor systému byl spuštěn.."
 
 msgid ""
 "Package system is busy, not ready to install now. Setup cannot continue.\n"
@@ -159,116 +158,129 @@ msgid ""
 "\n"
 "Please make sure you are not installing another application and repeat setup a few minutes later."
 msgstr ""
+"Balíčkový systém je zaneprázdněn, nyní nelze instalovat. Instalace nemůže pokračovat.\n"
+"\n"
+"Zámek je velmi pravděpodobně způsoben aktualizací systému probíhající na pozadí. V takovém případě je třeba chvíli počkat, než balíčkový systém tyto operace dokončí.\n"
+"\n"
+"Ujistěte se prosím, že neinstalujete jinou aplikaci, a instalaci za několik minut zopakujte."
 
 msgid "Close"
-msgstr ""
+msgstr "Zavřít"
 
 msgid ""
 "Update manager has been exited with error code: %1.\n"
 "\n"
 "Please, try to run Update Manager a few minutes later again."
 msgstr ""
+"Správce aktualizací skončil s chybovým kódem: %1.\n"
+"\n"
+"Zkuste prosím spustit Správce aktualizací znovu za několik minut."
 
 msgid "Available updates"
-msgstr ""
+msgstr "Dostupné aktualizace"
 
 msgid "Additional updates have been detected"
-msgstr ""
+msgstr "Byly nalezeny další aktualizace"
 
 msgid "Synaptic package manager is not installed so using default updater for now ..."
-msgstr ""
+msgstr "Správce balíčků Synaptic není nainstalován, prozatím se použije výchozí aktualizátor ..."
 
 msgid "Couldn't run Synaptic. Using default updater for now ..."
-msgstr ""
+msgstr "Synaptic se nepodařilo spustit. Prozatím se použije výchozí aktualizátor ..."
 
 msgid "Closing.."
-msgstr ""
+msgstr "Zavírání.."
 
 msgid "Success. The most recent update has been implemented. Reboot is required to complete the upgrade."
-msgstr ""
+msgstr "Hotovo. Nejnovější aktualizace byla nainstalována. K jejímu dokončení je nutný restart."
 
 msgid "Success. The most recent update has been implemented. Your system is up to date and healthy."
-msgstr ""
+msgstr "Hotovo. Nejnovější aktualizace byla nainstalována. Váš systém je aktuální a v pořádku."
 
 msgid "Finish"
-msgstr ""
+msgstr "Dokončit"
 
 msgid "Waiting"
-msgstr ""
+msgstr "Čekání"
 
 msgid "Do you want to continue?"
-msgstr ""
+msgstr "Chcete pokračovat?"
 
 msgid "Don't show this dialog again"
-msgstr ""
+msgstr "Tento dialog již nezobrazovat"
 
 msgid ""
 "If checked, next updates will be performed without user confirmation.\n"
 "You can also configure update manager later."
 msgstr ""
+"Je-li zaškrtnuto, další aktualizace proběhnou bez potvrzení uživatelem.\n"
+"Správce aktualizací můžete nastavit i později."
 
 msgid "No"
-msgstr ""
+msgstr "Ne"
 
 msgid "Yes"
-msgstr ""
+msgstr "Ano"
 
 msgid "Canceled!"
-msgstr ""
+msgstr "Zrušeno!"
 
 msgid ""
 "System has received security fixes and important updates.\n"
 "\n"
 "Please Reboot your computer as soon as possible to complete the upgrade."
 msgstr ""
+"Systém obdržel bezpečnostní opravy a důležité aktualizace.\n"
+"\n"
+"Co nejdříve prosím restartujte počítač, aby se aktualizace dokončila."
 
 msgid "<p>Another instance of Update Manager is running, leaving ...<p>"
-msgstr ""
+msgstr "<p>Správce aktualizací už běží v jiné instanci, končím ...<p>"
 
 msgid "<p>You are not allowed to perform system upgrades. You need to be member of administrative group \"sudo\" first, please contact system administrator.</p>"
-msgstr ""
+msgstr "<p>Nemáte oprávnění aktualizovat systém. Je potřeba být členem skupiny správců \"sudo\", obraťte se prosím na správce systému.</p>"
 
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, very probably, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations.</p><p>Please make sure you are not installing another application and repeat setup a few minutes later.</p>"
-msgstr ""
+msgstr "<p>Balíčkový systém je zaneprázdněn, nyní nelze instalovat. Instalace nemůže pokračovat.</p><p>Zámek je velmi pravděpodobně způsoben aktualizací systému probíhající na pozadí. V takovém případě je třeba chvíli počkat, než balíčkový systém tyto operace dokončí.</p><p>Ujistěte se prosím, že neinstalujete jinou aplikaci, a instalaci za několik minut zopakujte.</p>"
 
 msgid "Canceled !"
-msgstr ""
+msgstr "Zrušeno !"
 
 msgid "! Reboot required"
-msgstr ""
+msgstr "! Je nutný restart"
 
 msgid "<p>System has received security fixes and important updates.</p><p>Please <b>Reboot</b> your computer as soon as possible to complete the upgrade.</p>"
-msgstr ""
+msgstr "<p>Systém obdržel bezpečnostní opravy a důležité aktualizace.</p><p>Co nejdříve prosím <b>restartujte</b> počítač, aby se aktualizace dokončila.</p>"
 
 msgid "Please, try to run Update Manager a few minutes later again."
-msgstr ""
+msgstr "Zkuste prosím spustit Správce aktualizací znovu za několik minut."
 
 msgid "Update manager has been exited with <b>error code: "
-msgstr ""
+msgstr "Správce aktualizací skončil s <b>chybovým kódem: "
 
 msgid "<b>Reboot is required<b> to complete the upgrade."
-msgstr ""
+msgstr "K dokončení aktualizace <b>je nutný restart</b>."
 
 msgid "Success. The most recent update has been implemented."
-msgstr ""
+msgstr "Hotovo. Nejnovější aktualizace byla nainstalována."
 
 msgid "Your system is up to date and healthy."
-msgstr ""
+msgstr "Váš systém je aktuální a v pořádku."
 
 msgid "Finish >"
-msgstr ""
+msgstr "Dokončit >"
 
 msgid "Do you want to continue ?"
-msgstr ""
+msgstr "Chcete pokračovat ?"
 
 msgid "Installing.."
-msgstr ""
+msgstr "Instalace.."
 
 msgid "Q4OS Update Notifier"
-msgstr ""
+msgstr "Oznamovač aktualizací Q4OS"
 
 msgid "Q4OS Update Notifier for Trinity does not run under a Plasma desktop session. Please install the \"q4os-updater-plasma\" package to get update notifications here."
-msgstr ""
+msgstr "Oznamovač aktualizací Q4OS pro Trinity neběží v relaci desktopu Plasma. Chcete-li zde dostávat oznámení o aktualizacích, nainstalujte prosím balíček \"q4os-updater-plasma\"."
 
 msgid "Checking for updates"
-msgstr ""
+msgstr "Vyhledávání aktualizací"

@@ -3,70 +3,69 @@
 # This file is distributed under the same license as the Screen scaler for Trinity desktop package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Screen scaler for Trinity desktop\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-08 12:59+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-12-22 18:30+0100\n"
+"Last-Translator: Q4OS Team <devteam@q4os.org>\n"
+"Language-Team: Q4OS he <devteam@q4os.org>\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "1.00"
-msgstr ""
+msgstr "1.00"
 
 msgid "Apply"
-msgstr ""
+msgstr "החל"
 
 msgid "Cancel"
-msgstr ""
+msgstr "ביטול"
 
 msgid "Defaults"
-msgstr ""
+msgstr "ברירות מחדל"
 
 msgid "Form (ui_form1)"
-msgstr ""
+msgstr "Form (ui_form1)"
 
 msgid "Form1"
-msgstr ""
+msgstr "Form1"
 
 msgid "If you align the scale, fonts and elements on primary screen will match the real size."
-msgstr ""
+msgstr "אם תתאים את קנה המידה, הגופנים והרכיבים במסך הראשי יתאימו לגודל האמיתי."
 
 msgid "Reset screen scaling configuration to system defaults"
-msgstr ""
+msgstr "איפוס הגדרות קנה המידה של המסך לברירות המחדל של המערכת"
 
 msgid "Reset screen scaling configuration to system defaults now?"
-msgstr ""
+msgstr "לאפס כעת את הגדרות קנה המידה של המסך לברירות המחדל של המערכת?"
 
 msgid "Ruler [cm]:"
-msgstr ""
+msgstr "סרגל [ס\"מ]:"
 
 msgid "Sample:"
-msgstr ""
+msgstr "דוגמה:"
 
 msgid "Save changes, you will need to login again"
-msgstr ""
+msgstr "שמירת השינויים, יהיה צורך להיכנס שוב למערכת"
 
 msgid "Scaling factor"
-msgstr ""
+msgstr "מקדם קנה מידה"
 
 msgid "Scaling factor  /  DPI value to apply  /  Primary screen guessed"
-msgstr ""
+msgstr "מקדם קנה מידה  /  ערך DPI להחלה  /  המסך הראשי המשוער"
 
 msgid "Screen scaling configuration has been saved. You need to login again for changes to take effect."
-msgstr ""
+msgstr "הגדרות קנה המידה של המסך נשמרו. יש להיכנס שוב למערכת כדי שהשינויים ייכנסו לתוקף."
 
 msgid "Screen scaling setup"
-msgstr ""
+msgstr "הגדרת קנה המידה של המסך"
 
 msgid "Show advanced options"
-msgstr ""
+msgstr "הצגת אפשרויות מתקדמות"
 
 msgid "This tool sets screen scaling up for Trinity desktop only, exiting ..."
-msgstr ""
+msgstr "כלי זה מגדיר את קנה המידה של המסך עבור שולחן העבודה Trinity בלבד, יוצא ..."

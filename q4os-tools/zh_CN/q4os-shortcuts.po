@@ -18,127 +18,127 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "Accessories"
-msgstr ""
+msgstr "附件"
 
 msgid "Configure the Q4OS Update Manager"
-msgstr ""
+msgstr "配置 Q4OS 更新管理器"
 
 msgid "Contains personal documents"
-msgstr ""
+msgstr "包含个人文档"
 
 msgid "Control Panel"
-msgstr ""
+msgstr "控制面板"
 
 msgid "Control panel"
-msgstr ""
+msgstr "控制面板"
 
 msgid "Displays a tray icon when software updates are available"
-msgstr ""
+msgstr "有软件更新时在系统托盘中显示图标"
 
 msgid "Documents"
-msgstr ""
+msgstr "文档"
 
 msgid "Files and folders"
-msgstr ""
+msgstr "文件和文件夹"
 
 msgid "Find"
-msgstr ""
+msgstr "查找"
 
 msgid "Games"
-msgstr ""
+msgstr "游戏"
 
 msgid "Help"
-msgstr ""
+msgstr "帮助"
 
 msgid "Install Applications"
-msgstr ""
+msgstr "安装应用程序"
 
 msgid "Internet"
-msgstr ""
+msgstr "互联网"
 
 msgid "Konqueror"
-msgstr ""
+msgstr "Konqueror"
 
 msgid "Konsole"
-msgstr ""
+msgstr "Konsole"
 
 msgid "Language Pack installation"
-msgstr ""
+msgstr "安装语言包"
 
 msgid "Look Switcher"
-msgstr ""
+msgstr "外观切换器"
 
 msgid "Network Shares"
-msgstr ""
+msgstr "网络共享"
 
 msgid "Network connections"
-msgstr ""
+msgstr "网络连接"
 
 msgid "Open Terminal"
-msgstr ""
+msgstr "打开终端"
 
 msgid "Pictures"
-msgstr ""
+msgstr "图片"
 
 msgid "Print system"
-msgstr ""
+msgstr "打印系统"
 
 msgid "Programs"
-msgstr ""
+msgstr "程序"
 
 msgid "Q4OS Software Centre"
-msgstr ""
+msgstr "Q4OS 软件中心"
 
 msgid "Q4OS Update Notifier"
 msgstr "Q4OS 更新通知程序"
 
 msgid "Q4OS Welcome Screen"
-msgstr ""
+msgstr "Q4OS 欢迎屏幕"
 
 msgid "Q4OS documentation on-line"
-msgstr ""
+msgstr "Q4OS 在线文档"
 
 msgid "Screen scaling"
-msgstr ""
+msgstr "屏幕缩放"
 
 msgid "Settings"
-msgstr ""
+msgstr "设置"
 
 msgid "Start menu"
-msgstr ""
+msgstr "开始菜单"
 
 msgid "StartUp"
-msgstr ""
+msgstr "启动"
 
 msgid "System"
-msgstr ""
+msgstr "系统"
 
 msgid "TDevelop - Q4OS Development Pack"
-msgstr ""
+msgstr "TDevelop - Q4OS 开发包"
 
 msgid "TDevelop Q4OS"
-msgstr ""
+msgstr "TDevelop Q4OS"
 
 msgid "Terminal Program"
-msgstr ""
+msgstr "终端程序"
 
 msgid "Trash"
-msgstr ""
+msgstr "回收站"
 
 msgid "Uninstall"
-msgstr ""
+msgstr "卸载"
 
 msgid "Uninstall Chromium"
-msgstr ""
+msgstr "卸载 Chromium"
 
 msgid "Update Manager"
 msgstr "更新管理器"
 
 msgid "Update Manager Settings"
-msgstr ""
+msgstr "更新管理器设置"
 
 msgid "Users and groups"
-msgstr ""
+msgstr "用户和组"
 
 msgid "Web Browser"
-msgstr ""
+msgstr "网页浏览器"

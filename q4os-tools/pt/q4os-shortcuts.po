@@ -136,9 +136,8 @@ msgstr "Desinstalar o Chromium"
 msgid "Update Manager"
 msgstr "Gestor de Atualizações"
 
-#, fuzzy
 msgid "Update Manager Settings"
-msgstr "Atualizar o Gestor de Atualizações"
+msgstr "Definições do Gestor de Atualizações"
 
 msgid "Users and groups"
 msgstr "Utilizadores e grupos"

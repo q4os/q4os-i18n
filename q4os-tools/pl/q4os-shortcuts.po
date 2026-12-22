@@ -21,12 +21,11 @@ msgstr ""
 msgid "Accessories"
 msgstr "Akcesoria"
 
-#, fuzzy
 msgid "Configure the Q4OS Update Manager"
 msgstr "Konfiguracja Menedżera Aktualizacji Q4OS"
 
 msgid "Contains personal documents"
-msgstr ""
+msgstr "Zawiera dokumenty osobiste"
 
 msgid "Control Panel"
 msgstr "Panel Zarządzania"
@@ -34,7 +33,6 @@ msgstr "Panel Zarządzania"
 msgid "Control panel"
 msgstr "Panel Zarządzania"
 
-#, fuzzy
 msgid "Displays a tray icon when software updates are available"
 msgstr "Wyświetla ikonę w zasobniku systemowym, gdy dostępne są aktualizacje oprogramowania"
 
@@ -60,15 +58,14 @@ msgid "Internet"
 msgstr "Internet"
 
 msgid "Konqueror"
-msgstr ""
+msgstr "Konqueror"
 
 msgid "Konsole"
-msgstr ""
+msgstr "Konsole"
 
 msgid "Language Pack installation"
 msgstr "Instalacja Pakietów Językowych"
 
-#, fuzzy
 msgid "Look Switcher"
 msgstr "Konfigurator Wyglądu"
 
@@ -112,7 +109,7 @@ msgid "Start menu"
 msgstr "Menu Startu"
 
 msgid "StartUp"
-msgstr ""
+msgstr "Autostart"
 
 msgid "System"
 msgstr "System"
@@ -121,7 +118,7 @@ msgid "TDevelop - Q4OS Development Pack"
 msgstr "TDevelop - Pakiet Deweloperska Q4OS"
 
 msgid "TDevelop Q4OS"
-msgstr ""
+msgstr "TDevelop Q4OS"
 
 msgid "Terminal Program"
 msgstr "Program Terminala"
@@ -138,7 +135,6 @@ msgstr "Odinstaluj Chromium"
 msgid "Update Manager"
 msgstr "Menedżer Aktualizacji"
 
-#, fuzzy
 msgid "Update Manager Settings"
 msgstr "Ustawienia Menedżera Aktualizacji"
 

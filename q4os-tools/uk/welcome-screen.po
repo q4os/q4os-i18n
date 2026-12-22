@@ -261,3 +261,12 @@ msgstr "вхід виконано"
 
 msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
 msgstr "Інструмент облікового запису q4os.org не встановлено. Потрібно встановити пакунок q4os-account-trinity або q4os-account5."
+
+msgid "Live system"
+msgstr "Live-система"
+
+msgid "This is the live system. Changes made here are lost when you restart the computer, and the installed system will not have them."
+msgstr "Це live-система. Зміни, зроблені тут, буде втрачено після перезавантаження комп'ютера, і їх не буде у встановленій системі."
+
+msgid "Continue"
+msgstr "Продовжити"

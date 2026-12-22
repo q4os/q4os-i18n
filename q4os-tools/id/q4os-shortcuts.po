@@ -18,127 +18,127 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "Accessories"
-msgstr ""
+msgstr "Aksesori"
 
 msgid "Configure the Q4OS Update Manager"
-msgstr ""
+msgstr "Konfigurasikan Manajer Pembaruan Q4OS"
 
 msgid "Contains personal documents"
-msgstr ""
+msgstr "Berisi dokumen pribadi"
 
 msgid "Control Panel"
-msgstr ""
+msgstr "Panel Kontrol"
 
 msgid "Control panel"
-msgstr ""
+msgstr "Panel kontrol"
 
 msgid "Displays a tray icon when software updates are available"
-msgstr ""
+msgstr "Menampilkan ikon di baki sistem saat pembaruan perangkat lunak tersedia"
 
 msgid "Documents"
-msgstr ""
+msgstr "Dokumen"
 
 msgid "Files and folders"
-msgstr ""
+msgstr "Berkas dan folder"
 
 msgid "Find"
-msgstr ""
+msgstr "Cari"
 
 msgid "Games"
-msgstr ""
+msgstr "Permainan"
 
 msgid "Help"
-msgstr ""
+msgstr "Bantuan"
 
 msgid "Install Applications"
-msgstr ""
+msgstr "Pasang Aplikasi"
 
 msgid "Internet"
-msgstr ""
+msgstr "Internet"
 
 msgid "Konqueror"
-msgstr ""
+msgstr "Konqueror"
 
 msgid "Konsole"
-msgstr ""
+msgstr "Konsole"
 
 msgid "Language Pack installation"
-msgstr ""
+msgstr "Pemasangan paket bahasa"
 
 msgid "Look Switcher"
-msgstr ""
+msgstr "Pengalih Tampilan"
 
 msgid "Network Shares"
-msgstr ""
+msgstr "Berbagi Jaringan"
 
 msgid "Network connections"
-msgstr ""
+msgstr "Koneksi jaringan"
 
 msgid "Open Terminal"
-msgstr ""
+msgstr "Buka Terminal"
 
 msgid "Pictures"
-msgstr ""
+msgstr "Gambar"
 
 msgid "Print system"
-msgstr ""
+msgstr "Sistem cetak"
 
 msgid "Programs"
-msgstr ""
+msgstr "Program"
 
 msgid "Q4OS Software Centre"
-msgstr ""
+msgstr "Pusat Perangkat Lunak Q4OS"
 
 msgid "Q4OS Update Notifier"
 msgstr "Pemberitahu Pembaruan Q4OS"
 
 msgid "Q4OS Welcome Screen"
-msgstr ""
+msgstr "Layar Selamat Datang Q4OS"
 
 msgid "Q4OS documentation on-line"
-msgstr ""
+msgstr "Dokumentasi Q4OS daring"
 
 msgid "Screen scaling"
-msgstr ""
+msgstr "Penskalaan layar"
 
 msgid "Settings"
-msgstr ""
+msgstr "Pengaturan"
 
 msgid "Start menu"
-msgstr ""
+msgstr "Menu Start"
 
 msgid "StartUp"
-msgstr ""
+msgstr "Mulai Otomatis"
 
 msgid "System"
-msgstr ""
+msgstr "Sistem"
 
 msgid "TDevelop - Q4OS Development Pack"
-msgstr ""
+msgstr "TDevelop - Paket Pengembangan Q4OS"
 
 msgid "TDevelop Q4OS"
-msgstr ""
+msgstr "TDevelop Q4OS"
 
 msgid "Terminal Program"
-msgstr ""
+msgstr "Program Terminal"
 
 msgid "Trash"
-msgstr ""
+msgstr "Tempat Sampah"
 
 msgid "Uninstall"
-msgstr ""
+msgstr "Copot"
 
 msgid "Uninstall Chromium"
-msgstr ""
+msgstr "Copot Chromium"
 
 msgid "Update Manager"
 msgstr "Manajer Pembaruan"
 
 msgid "Update Manager Settings"
-msgstr ""
+msgstr "Pengaturan Manajer Pembaruan"
 
 msgid "Users and groups"
-msgstr ""
+msgstr "Pengguna dan grup"
 
 msgid "Web Browser"
-msgstr ""
+msgstr "Peramban Web"

@@ -3,142 +3,141 @@
 # This file is distributed under the same license as the q4os-shortcuts package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: q4os-shortcuts\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-05 18:39+0200\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-12-22 18:30+0100\n"
+"Last-Translator: Q4OS Team <devteam@q4os.org>\n"
+"Language-Team: Q4OS he <devteam@q4os.org>\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "Accessories"
-msgstr ""
+msgstr "עזרים"
 
 msgid "Configure the Q4OS Update Manager"
-msgstr ""
+msgstr "הגדרת מנהל העדכונים של Q4OS"
 
 msgid "Contains personal documents"
-msgstr ""
+msgstr "מכיל מסמכים אישיים"
 
 msgid "Control Panel"
-msgstr ""
+msgstr "לוח הבקרה"
 
 msgid "Control panel"
-msgstr ""
+msgstr "לוח הבקרה"
 
 msgid "Displays a tray icon when software updates are available"
-msgstr ""
+msgstr "מציג סמל במגש המערכת כשיש עדכוני תוכנה זמינים"
 
 msgid "Documents"
-msgstr ""
+msgstr "מסמכים"
 
 msgid "Files and folders"
-msgstr ""
+msgstr "קבצים ותיקיות"
 
 msgid "Find"
-msgstr ""
+msgstr "חיפוש"
 
 msgid "Games"
-msgstr ""
+msgstr "משחקים"
 
 msgid "Help"
-msgstr ""
+msgstr "עזרה"
 
 msgid "Install Applications"
-msgstr ""
+msgstr "התקנת יישומים"
 
 msgid "Internet"
-msgstr ""
+msgstr "אינטרנט"
 
 msgid "Konqueror"
-msgstr ""
+msgstr "Konqueror"
 
 msgid "Konsole"
-msgstr ""
+msgstr "Konsole"
 
 msgid "Language Pack installation"
-msgstr ""
+msgstr "התקנת חבילת שפה"
 
 msgid "Look Switcher"
-msgstr ""
+msgstr "מחליף המראה"
 
 msgid "Network Shares"
-msgstr ""
+msgstr "שיתופי רשת"
 
 msgid "Network connections"
-msgstr ""
+msgstr "חיבורי רשת"
 
 msgid "Open Terminal"
-msgstr ""
+msgstr "פתיחת מסוף"
 
 msgid "Pictures"
-msgstr ""
+msgstr "תמונות"
 
 msgid "Print system"
-msgstr ""
+msgstr "מערכת ההדפסה"
 
 msgid "Programs"
-msgstr ""
+msgstr "תוכניות"
 
 msgid "Q4OS Software Centre"
-msgstr ""
+msgstr "מרכז התוכנות של Q4OS"
 
 msgid "Q4OS Update Notifier"
-msgstr ""
+msgstr "מודיע העדכונים של Q4OS"
 
 msgid "Q4OS Welcome Screen"
-msgstr ""
+msgstr "מסך הפתיחה של Q4OS"
 
 msgid "Q4OS documentation on-line"
-msgstr ""
+msgstr "תיעוד מקוון של Q4OS"
 
 msgid "Screen scaling"
-msgstr ""
+msgstr "שינוי קנה מידה של המסך"
 
 msgid "Settings"
-msgstr ""
+msgstr "הגדרות"
 
 msgid "Start menu"
-msgstr ""
+msgstr "תפריט ההתחלה"
 
 msgid "StartUp"
-msgstr ""
+msgstr "הפעלה אוטומטית"
 
 msgid "System"
-msgstr ""
+msgstr "מערכת"
 
 msgid "TDevelop - Q4OS Development Pack"
-msgstr ""
+msgstr "TDevelop - חבילת הפיתוח של Q4OS"
 
 msgid "TDevelop Q4OS"
-msgstr ""
+msgstr "TDevelop Q4OS"
 
 msgid "Terminal Program"
-msgstr ""
+msgstr "תוכנית מסוף"
 
 msgid "Trash"
-msgstr ""
+msgstr "אשפה"
 
 msgid "Uninstall"
-msgstr ""
+msgstr "הסרת התקנה"
 
 msgid "Uninstall Chromium"
-msgstr ""
+msgstr "הסרת ההתקנה של Chromium"
 
 msgid "Update Manager"
-msgstr ""
+msgstr "מנהל העדכונים"
 
 msgid "Update Manager Settings"
-msgstr ""
+msgstr "הגדרות מנהל העדכונים"
 
 msgid "Users and groups"
-msgstr ""
+msgstr "משתמשים וקבוצות"
 
 msgid "Web Browser"
-msgstr ""
+msgstr "דפדפן אינטרנט"

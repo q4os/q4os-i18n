@@ -271,3 +271,12 @@ msgstr "aangemeld"
 
 msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
 msgstr "Het hulpprogramma voor het q4os.org-account is niet geïnstalleerd. U moet het pakket q4os-account-trinity of q4os-account5 installeren."
+
+msgid "Live system"
+msgstr "Livesysteem"
+
+msgid "This is the live system. Changes made here are lost when you restart the computer, and the installed system will not have them."
+msgstr "Dit is het livesysteem. Wijzigingen die u hier maakt, gaan verloren wanneer u de computer opnieuw opstart, en het geïnstalleerde systeem krijgt ze niet."
+
+msgid "Continue"
+msgstr "Doorgaan"

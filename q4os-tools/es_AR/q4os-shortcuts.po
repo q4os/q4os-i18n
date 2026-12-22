@@ -21,10 +21,10 @@ msgid "Accessories"
 msgstr "Accesorios"
 
 msgid "Configure the Q4OS Update Manager"
-msgstr ""
+msgstr "Configurar el Gestor de actualizaciones de Q4OS"
 
 msgid "Contains personal documents"
-msgstr ""
+msgstr "Contiene documentos personales"
 
 msgid "Control Panel"
 msgstr "Panel de control"
@@ -33,7 +33,7 @@ msgid "Control panel"
 msgstr "Panel de control"
 
 msgid "Displays a tray icon when software updates are available"
-msgstr ""
+msgstr "Muestra un ícono en la bandeja del sistema cuando hay actualizaciones de software disponibles"
 
 msgid "Documents"
 msgstr "Documentos"
@@ -134,9 +134,8 @@ msgstr "Desinstalar Chromium"
 msgid "Update Manager"
 msgstr "Gestor de actualizaciones"
 
-#, fuzzy
 msgid "Update Manager Settings"
-msgstr "Gestor de actualizaciones"
+msgstr "Configuración del Gestor de actualizaciones"
 
 msgid "Users and groups"
 msgstr "Usuarios y grupos"

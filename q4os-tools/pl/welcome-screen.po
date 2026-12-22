@@ -278,3 +278,12 @@ msgstr "zalogowano"
 
 msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
 msgstr "Narzędzie konta q4os.org nie jest zainstalowane. Należy zainstalować pakiet q4os-account-trinity lub q4os-account5."
+
+msgid "Live system"
+msgstr "System live"
+
+msgid "This is the live system. Changes made here are lost when you restart the computer, and the installed system will not have them."
+msgstr "To jest system live. Zmiany wprowadzone tutaj zostaną utracone po ponownym uruchomieniu komputera i nie trafią do zainstalowanego systemu."
+
+msgid "Continue"
+msgstr "Kontynuuj"

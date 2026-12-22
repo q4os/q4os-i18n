@@ -280,7 +280,7 @@ msgid "Q4OS Update Notifier"
 msgstr "Pemberitahu Pembaruan Q4OS"
 
 msgid "Q4OS Update Notifier for Trinity does not run under a Plasma desktop session. Please install the \"q4os-updater-plasma\" package to get update notifications here."
-msgstr ""
+msgstr "Pemberitahu Pembaruan Q4OS untuk Trinity tidak berjalan di sesi desktop Plasma. Silakan pasang paket \"q4os-updater-plasma\" untuk menerima pemberitahuan pembaruan di sini."
 
 #~ msgid "Please install \"q4os-updater-plasma\" package in order to get better experience."
 #~ msgstr "Silakan pasang paket \"q4os-updater-plasma\" untuk mendapatkan pengalaman yang lebih baik."

@@ -210,3 +210,27 @@ msgstr "Příliš mnoho pokusů, zkuste to prosím znovu za hodinu."
 msgctxt "ProfileSourceDialog|"
 msgid "q4os.org could not be reached. Check the internet connection."
 msgstr "Server q4os.org není dostupný. Zkontrolujte připojení k internetu."
+
+msgctxt "show|"
+msgid "Support Q4OS"
+msgstr "Podpořte Q4OS"
+
+msgctxt "show|"
+msgid "Q4OS is free and funded by donations."
+msgstr "Q4OS je zdarma a je financován z darů."
+
+msgctxt "show|"
+msgid "If you enjoy it, you can support its development at www.q4os.org. Thank you."
+msgstr "Pokud se vám líbí, můžete jeho vývoj podpořit na www.q4os.org. Děkujeme."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Signed in: %1"
+msgstr "Přihlášen: %1"
+
+msgctxt "FinishedPage|"
+msgid "The desktop profile was not applied."
+msgstr "Profil desktopu nebyl použit."
+
+msgctxt "FinishedPage|"
+msgid "You need to apply it in Desktop Profiler after the restart."
+msgstr "Po restartu jej musíte použít v nástroji Desktop Profiler."

@@ -209,3 +209,27 @@ msgstr "Çok fazla deneme, lütfen bir saat sonra yeniden deneyin."
 msgctxt "ProfileSourceDialog|"
 msgid "q4os.org could not be reached. Check the internet connection."
 msgstr "q4os.org'a ulaşılamıyor. İnternet bağlantısını denetleyin."
+
+msgctxt "show|"
+msgid "Support Q4OS"
+msgstr "Q4OS'u destekleyin"
+
+msgctxt "show|"
+msgid "Q4OS is free and funded by donations."
+msgstr "Q4OS ücretsizdir ve bağışlarla finanse edilir."
+
+msgctxt "show|"
+msgid "If you enjoy it, you can support its development at www.q4os.org. Thank you."
+msgstr "Beğendiyseniz, geliştirilmesini www.q4os.org adresinde destekleyebilirsiniz. Teşekkür ederiz."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Signed in: %1"
+msgstr "Oturum açıldı: %1"
+
+msgctxt "FinishedPage|"
+msgid "The desktop profile was not applied."
+msgstr "Masaüstü profili uygulanmadı."
+
+msgctxt "FinishedPage|"
+msgid "You need to apply it in Desktop Profiler after the restart."
+msgstr "Yeniden başlattıktan sonra onu Desktop Profiler içinde uygulamanız gerekir."

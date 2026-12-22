@@ -21,10 +21,10 @@ msgid "Accessories"
 msgstr "Accessories"
 
 msgid "Configure the Q4OS Update Manager"
-msgstr ""
+msgstr "Q4OS Updatebeheer instellen"
 
 msgid "Contains personal documents"
-msgstr ""
+msgstr "Bevat persoonlijke documenten"
 
 msgid "Control Panel"
 msgstr "Configuratiescherm"
@@ -33,7 +33,7 @@ msgid "Control panel"
 msgstr "Configuratiescherm"
 
 msgid "Displays a tray icon when software updates are available"
-msgstr ""
+msgstr "Toont een pictogram in het systeemvak als er software-updates beschikbaar zijn"
 
 msgid "Documents"
 msgstr "Documenten"
@@ -134,9 +134,8 @@ msgstr "Chromium deïnstalleren"
 msgid "Update Manager"
 msgstr "Updatebeheer"
 
-#, fuzzy
 msgid "Update Manager Settings"
-msgstr "Updatebeheer"
+msgstr "Instellingen voor Updatebeheer"
 
 msgid "Users and groups"
 msgstr "Gebruikers en groepen"

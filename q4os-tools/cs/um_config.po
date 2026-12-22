@@ -3,116 +3,115 @@
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Q4OS Update Manager\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-03 17:05+0200\n"
-"PO-Revision-Date: 2017-01-08 17:38+0100\n"
-"Last-Translator: \n"
-"Language-Team: \n"
-"Language: \n"
+"PO-Revision-Date: 2026-12-22 18:30+0100\n"
+"Last-Translator: Q4OS Team <devteam@q4os.org>\n"
+"Language-Team: Q4OS cs <devteam@q4os.org>\n"
+"Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "less than a minute"
-msgstr ""
+msgstr "méně než minutu"
 
 #, c-format
 msgid "%n minute(s)"
-msgstr ""
+msgstr "%n min"
 
 #, c-format
 msgid "%n hour(s)"
-msgstr ""
+msgstr "%n h"
 
 msgid "Next upgrade attempt scheduled in %1."
-msgstr ""
+msgstr "Další pokus o aktualizaci je naplánován za %1."
 
 msgid "Next check scheduled in %1."
-msgstr ""
+msgstr "Další kontrola je naplánována za %1."
 
 msgid "Update Manager - configuration"
-msgstr ""
+msgstr "Správce aktualizací - nastavení"
 
 msgid "<b>Note:</b> Plasma's Discover update notifier is installed and already shows update notifications on this system, so the Q4OS Updater tray icon stays hidden here to avoid showing two icons for the same thing."
-msgstr ""
+msgstr "<b>Poznámka:</b> V systému je nainstalován oznamovač aktualizací Discover z Plasmy, který zde už oznámení o aktualizacích zobrazuje. Ikona Aktualizátoru Q4OS v systémové liště proto zůstává skrytá, aby se nezobrazovaly dvě ikony pro totéž."
 
 msgid "Updater mode: Standard"
-msgstr ""
+msgstr "Režim aktualizátoru: standardní"
 
 msgid "Standard interactive mode"
-msgstr ""
+msgstr "Standardní interaktivní režim"
 
 msgid "Full unattended-upgrades"
-msgstr ""
+msgstr "Plně automatické aktualizace (unattended-upgrades)"
 
 msgid "Standard mode options"
-msgstr ""
+msgstr "Volby standardního režimu"
 
 msgid "Hide updater tray icon when no updates are available"
-msgstr ""
+msgstr "Skrýt ikonu aktualizátoru v systémové liště, když nejsou k dispozici žádné aktualizace"
 
 msgid "Add all repositories to Allowed-origins"
-msgstr ""
+msgstr "Přidat všechny repozitáře do Allowed-origins"
 
 msgid "Hide upgradable packages lists and confirmation dialogs"
-msgstr ""
+msgstr "Skrýt seznamy aktualizovatelných balíčků a potvrzovací dialogy"
 
 msgid "Start updater window minimized"
-msgstr ""
+msgstr "Spouštět okno aktualizátoru minimalizované"
 
 msgid "Auto close updater window on finish"
-msgstr ""
+msgstr "Po dokončení okno aktualizátoru automaticky zavřít"
 
 msgid "Make use of Synaptic package manager, if available"
-msgstr ""
+msgstr "Používat správce balíčků Synaptic, je-li k dispozici"
 
 msgid "Update Flatpak applications"
-msgstr ""
+msgstr "Aktualizovat aplikace Flatpak"
 
 msgid "Apply"
-msgstr ""
+msgstr "Použít"
 
 msgid "Close"
-msgstr ""
+msgstr "Zavřít"
 
 msgid "Flatpak is not installed"
-msgstr ""
+msgstr "Flatpak není nainstalován"
 
 msgid "Flatpak access isn't set up on this system"
-msgstr ""
+msgstr "Přístup k Flatpaku není v tomto systému nastaven"
 
 msgid "Requires access to qunattended-ctl, which isn't set up on this system"
-msgstr ""
+msgstr "Vyžaduje přístup k nástroji qunattended-ctl, který není v tomto systému nastaven"
 
 msgid "Enables Debian's unattended-upgrades for system updates."
-msgstr ""
+msgstr "Zapne pro aktualizace systému nástroj unattended-upgrades z Debianu."
 
 msgid "Checked: unattended-upgrades installs from every currently configured repository, matching the interactive updater, and stays current if a repository is added later. Unchecked: restrict to unattended-upgrades' own already-configured allowed origins (e.g. security updates only)."
-msgstr ""
+msgstr "Zaškrtnuto: unattended-upgrades instaluje ze všech aktuálně nastavených repozitářů, stejně jako interaktivní aktualizátor, a zohlední i repozitáře přidané později. Nezaškrtnuto: omezí se na povolené zdroje, které má unattended-upgrades sám nastavené (např. jen bezpečnostní aktualizace)."
 
 msgid "Updater mode: Unattended"
-msgstr ""
+msgstr "Režim aktualizátoru: automatický"
 
 msgid "Unattended upgrades options"
-msgstr ""
+msgstr "Volby automatických aktualizací"
 
 msgid "Package required"
-msgstr ""
+msgstr "Je potřeba balíček"
 
 msgid "Fully unattended updates require the 'unattended-upgrades' package, which isn't installed. Install it (e.g. via Synaptic or 'sudo apt install unattended-upgrades'), then enable this option again."
-msgstr ""
+msgstr "Plně automatické aktualizace vyžadují balíček 'unattended-upgrades', který není nainstalován. Nainstalujte jej (např. pomocí Synapticu nebo příkazem 'sudo apt install unattended-upgrades') a pak tuto volbu znovu zapněte."
 
 #, c-format
 msgid "%n minute"
-msgstr ""
+msgstr "%n min"
 
 #, c-format
 msgid "%n hour"
-msgstr ""
+msgstr "%n h"
 
 msgid "The settings could not be saved. Please check them and apply again."
-msgstr ""
+msgstr "Nastavení se nepodařilo uložit. Zkontrolujte je prosím a použijte znovu."

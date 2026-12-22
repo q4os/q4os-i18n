@@ -18,127 +18,127 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "Accessories"
-msgstr ""
+msgstr "アクセサリ"
 
 msgid "Configure the Q4OS Update Manager"
-msgstr ""
+msgstr "Q4OS アップデートマネージャーの設定"
 
 msgid "Contains personal documents"
-msgstr ""
+msgstr "個人用のドキュメントが入っています"
 
 msgid "Control Panel"
-msgstr ""
+msgstr "コントロールパネル"
 
 msgid "Control panel"
-msgstr ""
+msgstr "コントロールパネル"
 
 msgid "Displays a tray icon when software updates are available"
-msgstr ""
+msgstr "ソフトウェアの更新があるときにシステムトレイにアイコンを表示します"
 
 msgid "Documents"
-msgstr ""
+msgstr "ドキュメント"
 
 msgid "Files and folders"
-msgstr ""
+msgstr "ファイルとフォルダ"
 
 msgid "Find"
-msgstr ""
+msgstr "検索"
 
 msgid "Games"
-msgstr ""
+msgstr "ゲーム"
 
 msgid "Help"
-msgstr ""
+msgstr "ヘルプ"
 
 msgid "Install Applications"
-msgstr ""
+msgstr "アプリケーションをインストール"
 
 msgid "Internet"
-msgstr ""
+msgstr "インターネット"
 
 msgid "Konqueror"
-msgstr ""
+msgstr "Konqueror"
 
 msgid "Konsole"
-msgstr ""
+msgstr "Konsole"
 
 msgid "Language Pack installation"
-msgstr ""
+msgstr "言語パックのインストール"
 
 msgid "Look Switcher"
-msgstr ""
+msgstr "外観の切り替え"
 
 msgid "Network Shares"
-msgstr ""
+msgstr "ネットワーク共有"
 
 msgid "Network connections"
-msgstr ""
+msgstr "ネットワーク接続"
 
 msgid "Open Terminal"
-msgstr ""
+msgstr "端末を開く"
 
 msgid "Pictures"
-msgstr ""
+msgstr "画像"
 
 msgid "Print system"
-msgstr ""
+msgstr "印刷システム"
 
 msgid "Programs"
-msgstr ""
+msgstr "プログラム"
 
 msgid "Q4OS Software Centre"
-msgstr ""
+msgstr "Q4OS ソフトウェアセンター"
 
 msgid "Q4OS Update Notifier"
 msgstr "Q4OS アップデート通知"
 
 msgid "Q4OS Welcome Screen"
-msgstr ""
+msgstr "Q4OS ようこそ画面"
 
 msgid "Q4OS documentation on-line"
-msgstr ""
+msgstr "Q4OS オンラインドキュメント"
 
 msgid "Screen scaling"
-msgstr ""
+msgstr "画面のスケーリング"
 
 msgid "Settings"
-msgstr ""
+msgstr "設定"
 
 msgid "Start menu"
-msgstr ""
+msgstr "スタートメニュー"
 
 msgid "StartUp"
-msgstr ""
+msgstr "スタートアップ"
 
 msgid "System"
-msgstr ""
+msgstr "システム"
 
 msgid "TDevelop - Q4OS Development Pack"
-msgstr ""
+msgstr "TDevelop - Q4OS 開発パック"
 
 msgid "TDevelop Q4OS"
-msgstr ""
+msgstr "TDevelop Q4OS"
 
 msgid "Terminal Program"
-msgstr ""
+msgstr "端末プログラム"
 
 msgid "Trash"
-msgstr ""
+msgstr "ごみ箱"
 
 msgid "Uninstall"
-msgstr ""
+msgstr "アンインストール"
 
 msgid "Uninstall Chromium"
-msgstr ""
+msgstr "Chromium をアンインストール"
 
 msgid "Update Manager"
 msgstr "アップデートマネージャー"
 
 msgid "Update Manager Settings"
-msgstr ""
+msgstr "アップデートマネージャーの設定"
 
 msgid "Users and groups"
-msgstr ""
+msgstr "ユーザーとグループ"
 
 msgid "Web Browser"
-msgstr ""
+msgstr "ウェブブラウザ"

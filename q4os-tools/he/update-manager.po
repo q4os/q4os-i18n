@@ -3,154 +3,153 @@
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Q4OS Update Manager\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-05 10:24+0200\n"
-"PO-Revision-Date: 2017-01-08 17:38+0100\n"
-"Last-Translator: \n"
-"Language-Team: \n"
-"Language: \n"
+"PO-Revision-Date: 2026-12-22 18:30+0100\n"
+"Last-Translator: Q4OS Team <devteam@q4os.org>\n"
+"Language-Team: Q4OS he <devteam@q4os.org>\n"
+"Language: he\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 #, c-format
 msgid "%n important update available"
-msgstr ""
+msgstr "עדכונים חשובים זמינים: %n"
 
 #, c-format
 msgid "%n other update available"
-msgstr ""
+msgstr "עדכונים אחרים זמינים: %n"
 
 #, c-format
 msgid "%n update available"
-msgstr ""
+msgstr "עדכונים זמינים: %n"
 
 msgid "No updates available."
-msgstr ""
+msgstr "אין עדכונים זמינים."
 
 msgid "&Configure"
-msgstr ""
+msgstr "&הגדרות"
 
 msgid "&Check for updates"
-msgstr ""
+msgstr "&חיפוש עדכונים"
 
 msgid "Software Updates"
-msgstr ""
+msgstr "עדכוני תוכנה"
 
 msgid "Reboot required"
-msgstr ""
+msgstr "נדרשת הפעלה מחדש"
 
 msgid "System has installed important updates. Please reboot your computer as soon as possible to complete the upgrade."
-msgstr ""
+msgstr "המערכת התקינה עדכונים חשובים. נא להפעיל מחדש את המחשב בהקדם האפשרי כדי להשלים את השדרוג."
 
 msgid "A reboot is required to complete the update. Reboot now? Any unsaved work will be lost."
-msgstr ""
+msgstr "נדרשת הפעלה מחדש כדי להשלים את העדכון. להפעיל מחדש כעת? עבודה שלא נשמרה תאבד."
 
 msgid "&Reboot now"
-msgstr ""
+msgstr "ה&פעלה מחדש כעת"
 
 msgid "No updates available"
-msgstr ""
+msgstr "אין עדכונים זמינים"
 
 msgid "&Update now"
-msgstr ""
+msgstr "&עדכון כעת"
 
 msgid "Update Manager"
-msgstr ""
+msgstr "מנהל העדכונים"
 
 msgid "Another instance of Update Manager is running, leaving ..."
-msgstr ""
+msgstr "עותק נוסף של מנהל העדכונים כבר פועל, יוצא ..."
 
 msgid "Checking apt pinning"
-msgstr ""
+msgstr "בודק את הצמדת החבילות של APT"
 
 msgid "Ok"
-msgstr ""
+msgstr "OK"
 
 msgid "need to be fixed"
-msgstr ""
+msgstr "דורש תיקון"
 
 msgid "Checking Internet connection"
-msgstr ""
+msgstr "בודק את החיבור לאינטרנט"
 
 msgid "Not available!"
-msgstr ""
+msgstr "לא זמין!"
 
 msgid "Update SW database"
-msgstr ""
+msgstr "מעדכן את מסד נתוני התוכנה"
 
 msgid "Done"
-msgstr ""
+msgstr "הושלם"
 
 msgid "Failed"
-msgstr ""
+msgstr "נכשל"
 
 msgid "Listing updates"
-msgstr ""
+msgstr "מציג את רשימת העדכונים"
 
 msgid "Checking apt database"
-msgstr ""
+msgstr "בודק את מסד הנתונים של APT"
 
 msgid "Fixing apt database"
-msgstr ""
+msgstr "מתקן את מסד הנתונים של APT"
 
 msgid "Downloading packages"
-msgstr ""
+msgstr "מוריד חבילות"
 
 msgid "Performing upgrade"
-msgstr ""
+msgstr "מבצע שדרוג"
 
 msgid "Failed!"
-msgstr ""
+msgstr "נכשל!"
 
 msgid "Removing unnecessary packages"
-msgstr ""
+msgstr "מסיר חבילות מיותרות"
 
 msgid "Updating Flatpak applications"
-msgstr ""
+msgstr "מעדכן יישומי Flatpak"
 
 msgid "System update completed successfully."
-msgstr ""
+msgstr "עדכון המערכת הושלם בהצלחה."
 
 msgid "Finished :)"
-msgstr ""
+msgstr "הסתיים :)"
 
 msgid "Running Synaptic"
-msgstr ""
+msgstr "מפעיל את Synaptic"
 
 msgid "Synaptic package manager is not installed"
-msgstr ""
+msgstr "מנהל החבילות Synaptic אינו מותקן"
 
 msgid "using default updater instead"
-msgstr ""
+msgstr "ייעשה שימוש בכלי העדכון המוגדר כברירת מחדל"
 
 msgid "Show details"
-msgstr ""
+msgstr "הצגת פרטים"
 
 msgid "Hide details"
-msgstr ""
+msgstr "הסתרת פרטים"
 
 msgid "Cancel"
-msgstr ""
+msgstr "ביטול"
 
 msgid "You are not allowed to perform system upgrades. You need to be member of administrative group \"sudo\" first, please contact system administrator."
-msgstr ""
+msgstr "אין לך הרשאה לשדרג את המערכת. יש צורך בחברות בקבוצת הניהול \"sudo\", נא לפנות למנהל המערכת."
 
 msgid "Checking permissions"
-msgstr ""
+msgstr "בודק הרשאות"
 
 msgid "Checking SW database to be free"
-msgstr ""
+msgstr "בודק שמסד נתוני התוכנה פנוי"
 
 msgid "Locking SW database"
-msgstr ""
+msgstr "נועל את מסד נתוני התוכנה"
 
 msgid "System updater has been started.."
-msgstr ""
+msgstr "עדכון המערכת התחיל.."
 
 msgid ""
 "Package system is busy, not ready to install now. Setup cannot continue.\n"
@@ -159,116 +158,129 @@ msgid ""
 "\n"
 "Please make sure you are not installing another application and repeat setup a few minutes later."
 msgstr ""
+"מערכת החבילות עסוקה ואינה מוכנה להתקנה כעת. ההתקנה אינה יכולה להמשיך.\n"
+"\n"
+"הנעילה נגרמת ככל הנראה מעדכוני מערכת הפועלים ברקע. במקרה כזה יש להמתין מעט עד שמערכת החבילות תסיים את הפעולות.\n"
+"\n"
+"נא לוודא שלא מותקן כעת יישום אחר ולחזור על ההתקנה בעוד כמה דקות."
 
 msgid "Close"
-msgstr ""
+msgstr "סגור"
 
 msgid ""
 "Update manager has been exited with error code: %1.\n"
 "\n"
 "Please, try to run Update Manager a few minutes later again."
 msgstr ""
+"מנהל העדכונים הסתיים עם קוד שגיאה: %1.\n"
+"\n"
+"נא לנסות להפעיל שוב את מנהל העדכונים בעוד כמה דקות."
 
 msgid "Available updates"
-msgstr ""
+msgstr "עדכונים זמינים"
 
 msgid "Additional updates have been detected"
-msgstr ""
+msgstr "נמצאו עדכונים נוספים"
 
 msgid "Synaptic package manager is not installed so using default updater for now ..."
-msgstr ""
+msgstr "מנהל החבילות Synaptic אינו מותקן, ולכן ייעשה בינתיים שימוש בכלי העדכון המוגדר כברירת מחדל ..."
 
 msgid "Couldn't run Synaptic. Using default updater for now ..."
-msgstr ""
+msgstr "לא ניתן היה להפעיל את Synaptic. ייעשה בינתיים שימוש בכלי העדכון המוגדר כברירת מחדל ..."
 
 msgid "Closing.."
-msgstr ""
+msgstr "סוגר.."
 
 msgid "Success. The most recent update has been implemented. Reboot is required to complete the upgrade."
-msgstr ""
+msgstr "הצלחה. העדכון האחרון הותקן. נדרשת הפעלה מחדש כדי להשלים את השדרוג."
 
 msgid "Success. The most recent update has been implemented. Your system is up to date and healthy."
-msgstr ""
+msgstr "הצלחה. העדכון האחרון הותקן. המערכת שלך מעודכנת ותקינה."
 
 msgid "Finish"
-msgstr ""
+msgstr "סיום"
 
 msgid "Waiting"
-msgstr ""
+msgstr "ממתין"
 
 msgid "Do you want to continue?"
-msgstr ""
+msgstr "האם להמשיך?"
 
 msgid "Don't show this dialog again"
-msgstr ""
+msgstr "לא להציג שוב תיבת דו־שיח זו"
 
 msgid ""
 "If checked, next updates will be performed without user confirmation.\n"
 "You can also configure update manager later."
 msgstr ""
+"אם האפשרות מסומנת, העדכונים הבאים יבוצעו ללא אישור המשתמש.\n"
+"ניתן גם להגדיר את מנהל העדכונים מאוחר יותר."
 
 msgid "No"
-msgstr ""
+msgstr "לא"
 
 msgid "Yes"
-msgstr ""
+msgstr "כן"
 
 msgid "Canceled!"
-msgstr ""
+msgstr "בוטל!"
 
 msgid ""
 "System has received security fixes and important updates.\n"
 "\n"
 "Please Reboot your computer as soon as possible to complete the upgrade."
 msgstr ""
+"המערכת קיבלה תיקוני אבטחה ועדכונים חשובים.\n"
+"\n"
+"נא להפעיל מחדש את המחשב בהקדם האפשרי כדי להשלים את השדרוג."
 
 msgid "<p>Another instance of Update Manager is running, leaving ...<p>"
-msgstr ""
+msgstr "<p>עותק נוסף של מנהל העדכונים כבר פועל, יוצא ...<p>"
 
 msgid "<p>You are not allowed to perform system upgrades. You need to be member of administrative group \"sudo\" first, please contact system administrator.</p>"
-msgstr ""
+msgstr "<p>אין לך הרשאה לשדרג את המערכת. יש צורך בחברות בקבוצת הניהול \"sudo\", נא לפנות למנהל המערכת.</p>"
 
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, very probably, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations.</p><p>Please make sure you are not installing another application and repeat setup a few minutes later.</p>"
-msgstr ""
+msgstr "<p>מערכת החבילות עסוקה ואינה מוכנה להתקנה כעת. ההתקנה אינה יכולה להמשיך.</p><p>הנעילה נגרמת ככל הנראה מעדכוני מערכת הפועלים ברקע. במקרה כזה יש להמתין מעט עד שמערכת החבילות תסיים את הפעולות.</p><p>נא לוודא שלא מותקן כעת יישום אחר ולחזור על ההתקנה בעוד כמה דקות.</p>"
 
 msgid "Canceled !"
-msgstr ""
+msgstr "בוטל !"
 
 msgid "! Reboot required"
-msgstr ""
+msgstr "! נדרשת הפעלה מחדש"
 
 msgid "<p>System has received security fixes and important updates.</p><p>Please <b>Reboot</b> your computer as soon as possible to complete the upgrade.</p>"
-msgstr ""
+msgstr "<p>המערכת קיבלה תיקוני אבטחה ועדכונים חשובים.</p><p>נא <b>להפעיל מחדש</b> את המחשב בהקדם האפשרי כדי להשלים את השדרוג.</p>"
 
 msgid "Please, try to run Update Manager a few minutes later again."
-msgstr ""
+msgstr "נא לנסות להפעיל שוב את מנהל העדכונים בעוד כמה דקות."
 
 msgid "Update manager has been exited with <b>error code: "
-msgstr ""
+msgstr "מנהל העדכונים הסתיים עם <b>קוד שגיאה: "
 
 msgid "<b>Reboot is required<b> to complete the upgrade."
-msgstr ""
+msgstr "<b>נדרשת הפעלה מחדש</b> כדי להשלים את השדרוג."
 
 msgid "Success. The most recent update has been implemented."
-msgstr ""
+msgstr "הצלחה. העדכון האחרון הותקן."
 
 msgid "Your system is up to date and healthy."
-msgstr ""
+msgstr "המערכת שלך מעודכנת ותקינה."
 
 msgid "Finish >"
-msgstr ""
+msgstr "סיום >"
 
 msgid "Do you want to continue ?"
-msgstr ""
+msgstr "האם להמשיך ?"
 
 msgid "Installing.."
-msgstr ""
+msgstr "מתקין.."
 
 msgid "Q4OS Update Notifier"
-msgstr ""
+msgstr "מודיע העדכונים של Q4OS"
 
 msgid "Q4OS Update Notifier for Trinity does not run under a Plasma desktop session. Please install the \"q4os-updater-plasma\" package to get update notifications here."
-msgstr ""
+msgstr "מודיע העדכונים של Q4OS עבור Trinity אינו פועל בהפעלה של Plasma. נא להתקין את החבילה \"q4os-updater-plasma\" כדי לקבל כאן הודעות על עדכונים."
 
 msgid "Checking for updates"
-msgstr ""
+msgstr "מחפש עדכונים"

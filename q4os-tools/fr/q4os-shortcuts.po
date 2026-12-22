@@ -18,127 +18,127 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "Accessories"
-msgstr ""
+msgstr "Accessoires"
 
 msgid "Configure the Q4OS Update Manager"
-msgstr ""
+msgstr "Configurer le gestionnaire de mises à jour Q4OS"
 
 msgid "Contains personal documents"
-msgstr ""
+msgstr "Contient les documents personnels"
 
 msgid "Control Panel"
-msgstr ""
+msgstr "Panneau de configuration"
 
 msgid "Control panel"
-msgstr ""
+msgstr "Panneau de configuration"
 
 msgid "Displays a tray icon when software updates are available"
-msgstr ""
+msgstr "Affiche une icône dans la zone de notification lorsque des mises à jour logicielles sont disponibles"
 
 msgid "Documents"
-msgstr ""
+msgstr "Documents"
 
 msgid "Files and folders"
-msgstr ""
+msgstr "Fichiers et dossiers"
 
 msgid "Find"
-msgstr ""
+msgstr "Rechercher"
 
 msgid "Games"
-msgstr ""
+msgstr "Jeux"
 
 msgid "Help"
-msgstr ""
+msgstr "Aide"
 
 msgid "Install Applications"
-msgstr ""
+msgstr "Installer des applications"
 
 msgid "Internet"
-msgstr ""
+msgstr "Internet"
 
 msgid "Konqueror"
-msgstr ""
+msgstr "Konqueror"
 
 msgid "Konsole"
-msgstr ""
+msgstr "Konsole"
 
 msgid "Language Pack installation"
-msgstr ""
+msgstr "Installation du pack de langue"
 
 msgid "Look Switcher"
-msgstr ""
+msgstr "Sélecteur d'apparence"
 
 msgid "Network Shares"
-msgstr ""
+msgstr "Partages réseau"
 
 msgid "Network connections"
-msgstr ""
+msgstr "Connexions réseau"
 
 msgid "Open Terminal"
-msgstr ""
+msgstr "Ouvrir un terminal"
 
 msgid "Pictures"
-msgstr ""
+msgstr "Images"
 
 msgid "Print system"
-msgstr ""
+msgstr "Système d'impression"
 
 msgid "Programs"
-msgstr ""
+msgstr "Programmes"
 
 msgid "Q4OS Software Centre"
-msgstr ""
+msgstr "Centre de logiciels Q4OS"
 
 msgid "Q4OS Update Notifier"
 msgstr "Notificateur de mises à jour Q4OS"
 
 msgid "Q4OS Welcome Screen"
-msgstr ""
+msgstr "Écran d'accueil Q4OS"
 
 msgid "Q4OS documentation on-line"
-msgstr ""
+msgstr "Documentation Q4OS en ligne"
 
 msgid "Screen scaling"
-msgstr ""
+msgstr "Mise à l'échelle de l'écran"
 
 msgid "Settings"
-msgstr ""
+msgstr "Paramètres"
 
 msgid "Start menu"
-msgstr ""
+msgstr "Menu Démarrer"
 
 msgid "StartUp"
-msgstr ""
+msgstr "Démarrage"
 
 msgid "System"
-msgstr ""
+msgstr "Système"
 
 msgid "TDevelop - Q4OS Development Pack"
-msgstr ""
+msgstr "TDevelop - Pack de développement Q4OS"
 
 msgid "TDevelop Q4OS"
-msgstr ""
+msgstr "TDevelop Q4OS"
 
 msgid "Terminal Program"
-msgstr ""
+msgstr "Terminal"
 
 msgid "Trash"
-msgstr ""
+msgstr "Corbeille"
 
 msgid "Uninstall"
-msgstr ""
+msgstr "Désinstaller"
 
 msgid "Uninstall Chromium"
-msgstr ""
+msgstr "Désinstaller Chromium"
 
 msgid "Update Manager"
 msgstr "Gestionnaire de mises à jour"
 
 msgid "Update Manager Settings"
-msgstr ""
+msgstr "Paramètres du gestionnaire de mises à jour"
 
 msgid "Users and groups"
-msgstr ""
+msgstr "Utilisateurs et groupes"
 
 msgid "Web Browser"
-msgstr ""
+msgstr "Navigateur web"

@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "1.00"
-msgstr ""
+msgstr "1.00"
 
 msgid "Apply"
 msgstr "应用"

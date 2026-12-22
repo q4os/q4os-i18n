@@ -213,3 +213,27 @@ msgstr "Te veel pogingen, probeer het over een uur opnieuw."
 msgctxt "ProfileSourceDialog|"
 msgid "q4os.org could not be reached. Check the internet connection."
 msgstr "q4os.org is niet bereikbaar. Controleer de internetverbinding."
+
+msgctxt "show|"
+msgid "Support Q4OS"
+msgstr "Steun Q4OS"
+
+msgctxt "show|"
+msgid "Q4OS is free and funded by donations."
+msgstr "Q4OS is gratis en wordt gefinancierd door donaties."
+
+msgctxt "show|"
+msgid "If you enjoy it, you can support its development at www.q4os.org. Thank you."
+msgstr "Als het u bevalt, kunt u de ontwikkeling steunen op www.q4os.org. Dank u wel."
+
+msgctxt "ProfileSourceDialog|"
+msgid "Signed in: %1"
+msgstr "Aangemeld: %1"
+
+msgctxt "FinishedPage|"
+msgid "The desktop profile was not applied."
+msgstr "Het bureaubladprofiel is niet toegepast."
+
+msgctxt "FinishedPage|"
+msgid "You need to apply it in Desktop Profiler after the restart."
+msgstr "U moet het na de herstart toepassen in Desktop Profiler."

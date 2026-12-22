@@ -45,38 +45,29 @@ msgid "Files"
 msgstr "Soubory"
 
 #. Bourbon 10 menu layout (a176)
-#, fuzzy
 msgid "Recently added"
 msgstr "Naposledy přidané"
 
-#, fuzzy
 msgid "Most used"
 msgstr "Nejpoužívanější"
 
-#, fuzzy
 msgid "Pin to Start"
 msgstr "Připnout na Start"
 
-#, fuzzy
 msgid "Unpin from Start"
 msgstr "Odepnout ze Startu"
 
-#, fuzzy
 msgid "Type here to search"
 msgstr "Hledejte zadáním sem"
 
-#, fuzzy
 msgid "Power"
 msgstr "Napájení"
 
-#, fuzzy
 msgid "Restart"
 msgstr "Restartovat"
 
-#, fuzzy
 msgid "Change account settings"
 msgstr "Změnit nastavení účtu"
 
-#, fuzzy
 msgid "Drag applications here, or right-click one and choose \"Pin to Start\"."
 msgstr "Přetáhněte sem aplikace nebo na některou klikněte pravým tlačítkem a zvolte „Připnout na Start“."

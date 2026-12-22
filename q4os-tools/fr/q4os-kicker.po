@@ -45,39 +45,30 @@ msgid "Files"
 msgstr "Fichiers"
 
 #. Bourbon 10 menu layout (a176)
-#, fuzzy
 msgid "Recently added"
 msgstr "Ajoutées récemment"
 
-#, fuzzy
 msgid "Most used"
 msgstr "Les plus utilisées"
 
-#, fuzzy
 msgid "Pin to Start"
 msgstr "Épingler au menu Démarrer"
 
-#, fuzzy
 msgid "Unpin from Start"
 msgstr "Détacher du menu Démarrer"
 
-#, fuzzy
 msgid "Type here to search"
 msgstr "Taper ici pour rechercher"
 
-#, fuzzy
 msgid "Power"
 msgstr "Marche/Arrêt"
 
-#, fuzzy
 msgid "Restart"
 msgstr "Redémarrer"
 
-#, fuzzy
 msgid "Change account settings"
 msgstr "Modifier les paramètres du compte"
 
-#, fuzzy
 msgid "Drag applications here, or right-click one and choose \"Pin to Start\"."
 msgstr "Faites glisser des applications ici, ou cliquez sur l’une d’elles avec le bouton droit et choisissez « Épingler au menu Démarrer »."
 

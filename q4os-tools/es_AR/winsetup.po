@@ -1,0 +1,84 @@
+# Q4OS winsetup - the strings Q4OS added to the Windows installer (patches 01-20).
+# Copyright (C) 2026 Q4OS Team
+# This file is distributed under the same license as the q4os-winsetup package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Q4OS Winsetup\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 18:00+0100\n"
+"PO-Revision-Date: 2026-12-22 18:30+0100\n"
+"Last-Translator: Q4OS Team <devteam@q4os.org>\n"
+"Language-Team: Q4OS es_AR <devteam@q4os.org>\n"
+"Language: es_AR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Files on your computer are corrupted. A disk check has been scheduled and will be performed at the next boot. Please reboot your computer now."
+msgstr "Hay archivos dañados en tu computadora. Se programó una comprobación del disco para el próximo inicio. Reiniciá la computadora ahora."
+
+msgid "Configuring source files"
+msgstr "Configurando los archivos de origen"
+
+msgid "Creating the directories"
+msgstr "Creando los directorios"
+
+msgid "Extracting"
+msgstr "Extrayendo"
+
+msgid "Expanding"
+msgstr "Ampliando"
+
+msgid "Creating virtual memory"
+msgstr "Creando la memoria virtual"
+
+msgid "Installing the bootloader"
+msgstr "Instalando el gestor de arranque"
+
+msgid "Copying installation log"
+msgstr "Copiando el registro de instalación"
+
+msgid "Remove uninstaller"
+msgstr "Eliminar el desinstalador"
+
+msgid "Delete scheduler entry"
+msgstr "Eliminar la tarea programada"
+
+msgid "No drives are available for the Linux64 installation. Please make at least one drive available for installation and then run this setup again."
+msgstr "No hay ninguna unidad disponible para instalar Linux64. Dejá disponible al menos una unidad y volvé a ejecutar este instalador."
+
+msgid "Exiting now."
+msgstr "El instalador se va a cerrar."
+
+msgid "Donate"
+msgstr "Donar"
+
+msgid "Open settings"
+msgstr "Abrir configuración"
+
+#, python-format
+msgid "Drive [%s] is encrypted (BitLocker / Device encryption), so Linux64 cannot be installed on it. Turn the encryption off, or choose another drive."
+msgstr "La unidad [%s] está cifrada (BitLocker / Cifrado de dispositivo), por lo que no se puede instalar Linux64 en ella. Desactivá el cifrado o elegí otra unidad."
+
+#, python-format
+msgid "Drive %s is encrypted (BitLocker / Device encryption). You need to turn off its encryption to install Linux64."
+msgstr "La unidad %s está cifrada (BitLocker / Cifrado de dispositivo). Tenés que desactivar el cifrado para instalar Linux64."
+
+#, python-format
+msgid "Drive %s is still encrypted."
+msgstr "La unidad %s todavía está cifrada."
+
+#, python-format
+msgid "Drive %(drive)s is still %(percentage)s%% encrypted."
+msgstr "La unidad %(drive)s todavía está cifrada al %(percentage)s%%."
+
+msgid "You can install Linux64 after turning off the encryption."
+msgstr "Vas a poder instalar Linux64 después de desactivar el cifrado."
+
+msgid "Open the encryption settings?"
+msgstr "¿Abrir la configuración de cifrado?"
+
+#, python-format
+msgid "Drive %s is encrypted"
+msgstr "La unidad %s está cifrada"

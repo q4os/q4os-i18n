@@ -135,16 +135,14 @@ msgstr "Chromium deinstallieren"
 msgid "Update Manager"
 msgstr "Aktualisierungs-Verwaltung"
 
-#, fuzzy
 msgid "Update Manager Settings"
-msgstr "Aktualisierungs-Verwaltung Einstellungen"
+msgstr "Einstellungen der Aktualisierungs-Verwaltung"
 
 msgid "Users and groups"
 msgstr "Benutzer und Gruppen"
 
-#, fuzzy
 msgid "Web Browser"
-msgstr "Webbrauser"
+msgstr "Webbrowser"
 
 #~ msgid "A KDE panel applet for a WINE menu"
 #~ msgstr "Ein KDE-Panel-Applet für ein WINE-Menü"

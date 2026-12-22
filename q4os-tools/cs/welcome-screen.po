@@ -276,3 +276,12 @@ msgstr "přihlášeno"
 
 msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
 msgstr "Nástroj pro účet q4os.org není nainstalován. Je potřeba nainstalovat balíček q4os-account-trinity nebo q4os-account5."
+
+msgid "Live system"
+msgstr "Živý systém"
+
+msgid "This is the live system. Changes made here are lost when you restart the computer, and the installed system will not have them."
+msgstr "Toto je živý systém. Změny provedené zde se při restartu počítače ztratí a nainstalovaný systém je mít nebude."
+
+msgid "Continue"
+msgstr "Pokračovat"
