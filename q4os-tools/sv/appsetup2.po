@@ -460,7 +460,7 @@ msgid "good"
 msgstr "godkänd"
 
 msgid "installed ... Cancel !"
-msgstr "installerat... Avbryt!"
+msgstr "installerat... Avbryter!"
 
 msgid "installed, newer version to upgrade"
 msgstr "installerat, nyare version för uppgradering"
