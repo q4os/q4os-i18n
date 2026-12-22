@@ -1,234 +1,233 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# Swedish translation for Q4OS CPU-Q.
 # This file is distributed under the same license as the Q4OS CPU-Q package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Claes Norin <info@infraverket.eu>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Q4OS CPU-Q\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-20 08:16+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-12-22 14:00+0100\n"
+"Last-Translator: Claes Norin <info@infraverket.eu>\n"
+"Language-Team: Swedish\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "-"
-msgstr ""
+msgstr "-"
 
 msgid "Almost done ..."
-msgstr ""
+msgstr "Nästan klart..."
 
 msgid "BIOS"
-msgstr ""
+msgstr "BIOS"
 
 msgid "Bogomips"
-msgstr ""
+msgstr "Bogomips"
 
 msgid "Broadcom WiFi"
-msgstr ""
+msgstr "Broadcom Wi-Fi"
 
 msgid "Broadcom WiFi drivers"
-msgstr ""
+msgstr "Drivrutiner för Broadcom Wi-Fi"
 
 msgid "Bus"
-msgstr ""
+msgstr "Buss"
 
 msgid "Bus Speed"
-msgstr ""
+msgstr "Busshastighet"
 
 msgid "CPU"
-msgstr ""
+msgstr "CPU"
 
 msgid "Cache"
-msgstr ""
+msgstr "Cache"
 
 msgid "Clocks"
-msgstr ""
+msgstr "Klockfrekvenser"
 
 msgid "Close"
-msgstr ""
+msgstr "Stäng"
 
 msgid "Code Name"
-msgstr ""
+msgstr "Kodnamn"
 
 msgid "Core Speed"
-msgstr ""
+msgstr "Kärnhastighet"
 
 msgid "Cores"
-msgstr ""
+msgstr "Kärnor"
 
 msgid "Desktop"
-msgstr ""
+msgstr "Skrivbord"
 
 msgid "Details"
-msgstr ""
+msgstr "Detaljer"
 
 msgid "Device"
-msgstr ""
+msgstr "Enhet"
 
 msgid "Distro"
-msgstr ""
+msgstr "Distribution"
 
 msgid "Driver"
-msgstr ""
+msgstr "Drivrutin"
 
 msgid "Drivers"
-msgstr ""
+msgstr "Drivrutiner"
 
 msgid "FW Date"
-msgstr ""
+msgstr "FW-datum"
 
 msgid "Family"
-msgstr ""
+msgstr "Familj"
 
 msgid "Form (ui_form0)"
-msgstr ""
+msgstr "Form (ui_form0)"
 
 msgid "Form (ui_form1)"
-msgstr ""
+msgstr "Form (ui_form1)"
 
 msgid "Gathering data ..."
-msgstr ""
+msgstr "Samlar in data..."
 
 msgid "Graphics"
-msgstr ""
+msgstr "Grafik"
 
 msgid "HW Summary"
-msgstr ""
+msgstr "Hårdvaruöversikt"
 
 msgid "Hardware Info"
-msgstr ""
+msgstr "Hårdvaruinformation"
 
 msgid "Hardware info - Details"
-msgstr ""
+msgstr "Hårdvaruinformation – detaljer"
 
 msgid "Host"
-msgstr ""
+msgstr "Värddator"
 
 msgid "Install"
-msgstr ""
+msgstr "Installera"
 
 msgid "Installable"
-msgstr ""
+msgstr "Installerbar"
 
 msgid "Installed"
-msgstr ""
+msgstr "Installerad"
 
 msgid "Installed, not active"
-msgstr ""
+msgstr "Installerad, inte aktiv"
 
 msgid "Installed, restart required"
-msgstr ""
+msgstr "Installerad, omstart krävs"
 
 msgid "Instructions"
-msgstr ""
+msgstr "Instruktioner"
 
 msgid "Kernel"
-msgstr ""
+msgstr "Kärna"
 
 msgid "L1 Data"
-msgstr ""
+msgstr "L1-data"
 
 msgid "L1 Inst."
-msgstr ""
+msgstr "L1-instr."
 
 msgid "L2 Cache"
-msgstr ""
+msgstr "L2-cache"
 
 msgid "Level 2"
-msgstr ""
+msgstr "Nivå 2"
 
 msgid "Level 3"
-msgstr ""
+msgstr "Nivå 3"
 
 msgid "Mainboard"
-msgstr ""
+msgstr "Moderkort"
 
 msgid "Max Speed"
-msgstr ""
+msgstr "Maxhastighet"
 
 msgid "Microcode"
-msgstr ""
+msgstr "Mikrokod"
 
 msgid "Model"
-msgstr ""
+msgstr "Modell"
 
 msgid "Multiplier"
-msgstr ""
+msgstr "Multiplikator"
 
 msgid "NVIDIA Graphics"
-msgstr ""
+msgstr "NVIDIA-grafik"
 
 msgid "NVIDIA drivers"
-msgstr ""
+msgstr "NVIDIA-drivrutiner"
 
 msgid "Name"
-msgstr ""
+msgstr "Namn"
 
 msgid "No device detected"
-msgstr ""
+msgstr "Ingen enhet hittades"
 
 msgid "Not installable"
-msgstr ""
+msgstr "Inte installerbar"
 
 msgid "Package"
-msgstr ""
+msgstr "Kapsling"
 
 msgid "Processor"
-msgstr ""
+msgstr "Processor"
 
 msgid "Processor #1"
-msgstr ""
+msgstr "Processor nr 1"
 
 msgid "RAM Total"
-msgstr ""
+msgstr "Totalt RAM"
 
 msgid "Rated FSB"
-msgstr ""
+msgstr "Nominell FSB"
 
 msgid "Secure Boot is enabled, the driver will only work once Secure Boot is turned off."
-msgstr ""
+msgstr "Secure Boot är aktiverat. Drivrutinen fungerar först när Secure Boot stängs av."
 
 msgid "SecureBoot"
-msgstr ""
+msgstr "Secure Boot"
 
 msgid "Selection"
-msgstr ""
+msgstr "Urval"
 
 msgid "Specification"
-msgstr ""
+msgstr "Specifikation"
 
 msgid "Status"
-msgstr ""
+msgstr "Status"
 
 msgid "Stepping"
-msgstr ""
+msgstr "Stepping"
 
 msgid "Storage Total"
-msgstr ""
+msgstr "Total lagring"
 
 msgid "System"
-msgstr ""
+msgstr "System"
 
 msgid "The driver status could not be determined."
-msgstr ""
+msgstr "Drivrutinens status kunde inte fastställas."
 
 msgid "Threads"
-msgstr ""
+msgstr "Trådar"
 
 msgid "Topology"
-msgstr ""
+msgstr "Topologi"
 
 msgid "Type"
-msgstr ""
+msgstr "Typ"
 
 msgid "Unknown"
-msgstr ""
+msgstr "Okänd"
 
 msgid "Uninstall"
-msgstr ""
+msgstr "Avinstallera"

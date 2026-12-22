@@ -1,222 +1,221 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# Swedish translation for Q4OS Software Centre.
 # This file is distributed under the same license as the Q4OS Software Centre package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Claes Norin <info@infraverket.eu>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Q4OS Software Centre\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-25 08:51+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-12-22 14:00+0100\n"
+"Last-Translator: Claes Norin <info@infraverket.eu>\n"
+"Language-Team: Swedish\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "#Filter: "
-msgstr ""
+msgstr "#Filter: "
 
 msgid "#Records: "
-msgstr ""
+msgstr "#Poster: "
 
 msgid "---  Menu  ---"
-msgstr ""
+msgstr "---  Meny  ---"
 
 msgid "<"
-msgstr ""
+msgstr "<"
 
 msgid "<p>%1 is already installed, do you want to uninstall ?</p>"
-msgstr ""
+msgstr "<p>%1 är redan installerat. Vill du avinstallera det?</p>"
 
 msgid "<p>NVIDIA installation has been detected !</p><p>Actions are disabled during NVIDIA setup, please wait until end of the NVIDIA installation.</p>"
-msgstr ""
+msgstr "<p>En NVIDIA-installation har upptäckts.</p><p>Åtgärder är inaktiverade under installationen av NVIDIA. Vänta tills installationen av NVIDIA har slutförts.</p>"
 
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, most likely, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p>"
-msgstr ""
+msgstr "<p>Paketsystemet är upptaget och kan inte installera just nu. Installationen kan inte fortsätta.</p><p>Låsningen beror sannolikt på pågående systemuppdateringar i bakgrunden. Vänta i så fall en stund tills paketsystemet har slutfört dessa åtgärder. Kontrollera att du inte installerar ett annat program och försök igen om några minuter.</p>"
 
 msgid "<p>Select an application to install from the list of featured applications.</p>"
-msgstr ""
+msgstr "<p>Välj ett program att installera från listan med utvalda program.</p>"
 
 msgid "<p>Virtualbox installation has been detected !</p><p>Actions are disabled during Virtualbox setup, please wait until end of the Virtualbox installation.</p>"
-msgstr ""
+msgstr "<p>En VirtualBox-installation har upptäckts.</p><p>Åtgärder är inaktiverade under installationen av VirtualBox. Vänta tills installationen av VirtualBox har slutförts.</p>"
 
 msgid "<p>You have applied no desktop profile yet. It's highly recommended to apply a desktop profile before installing applications.</p><p>Please run <b>Desktop Profiler</b> tool to choose and apply a profile.</p>"
-msgstr ""
+msgstr "<p>Du har inte tillämpat någon skrivbordsprofil ännu. Det rekommenderas starkt att tillämpa en skrivbordsprofil innan du installerar program.</p><p>Kör verktyget <b>Skrivbordsprofilering</b> för att välja och tillämpa en profil.</p>"
 
 msgid ">"
-msgstr ""
+msgstr ">"
 
 msgid "APT database hasn't been updated yet."
-msgstr ""
+msgstr "APT-databasen har inte uppdaterats ännu."
 
 msgid "Application"
-msgstr ""
+msgstr "Program"
 
 msgid "Building Apt database ..."
-msgstr ""
+msgstr "Bygger APT-databasen..."
 
 msgid "Building Flatpak database ..."
-msgstr ""
+msgstr "Bygger Flatpak-databasen..."
 
 msgid "Building application list ..."
-msgstr ""
+msgstr "Bygger programlistan..."
 
 msgid "Building flatpaks list ..."
-msgstr ""
+msgstr "Bygger listan över Flatpak-program..."
 
 msgid "Cancel"
-msgstr ""
+msgstr "Avbryt"
 
 msgid "Description"
-msgstr ""
+msgstr "Beskrivning"
 
 msgid "Desktop profiler"
-msgstr ""
+msgstr "Skrivbordsprofilering"
 
 msgid "Discover manager"
-msgstr ""
+msgstr "Programhanteraren Discover"
 
 msgid "Discover software manager isn't installed, do you want to install it now ?"
-msgstr ""
+msgstr "Programhanteraren Discover är inte installerad. Vill du installera den nu?"
 
 msgid "Featured applications"
-msgstr ""
+msgstr "Utvalda program"
 
 msgid "Featured applications: #"
-msgstr ""
+msgstr "Utvalda program: #"
 
 msgid "Flathub apps"
-msgstr ""
+msgstr "Flathub-program"
 
 msgid "Found: %1 of %2"
-msgstr ""
+msgstr "Hittade: %1 av %2"
 
 msgid "In order to get more applications in the featured list, refresh APT database and start the Software center again."
-msgstr ""
+msgstr "Uppdatera APT-databasen och starta Programcentralen igen för att se fler program i listan med utvalda program."
 
 msgid "Info"
-msgstr ""
+msgstr "Information"
 
 msgid "Initializing ..."
-msgstr ""
+msgstr "Initierar..."
 
 msgid "Install"
-msgstr ""
+msgstr "Installera"
 
 msgid "Install Discover ?"
-msgstr ""
+msgstr "Installera Discover?"
 
 msgid "Install Synaptic ?"
-msgstr ""
+msgstr "Installera Synaptic?"
 
 msgid "Install application"
-msgstr ""
+msgstr "Installera program"
 
 msgid "Install or uninstall selected application from the featured applications list below"
-msgstr ""
+msgstr "Installera eller avinstallera det valda programmet från listan med utvalda program nedan"
 
 msgid "Installed:"
-msgstr ""
+msgstr "Installerat:"
 
 msgid "Loading data ..."
-msgstr ""
+msgstr "Läser in data..."
 
 msgid "More options"
-msgstr ""
+msgstr "Fler alternativ"
 
 msgid "Not installed:"
-msgstr ""
+msgstr "Inte installerat:"
 
 msgid "Open Flathub repository in the preferred web browser"
-msgstr ""
+msgstr "Öppna programförrådet Flathub i din föredragna webbläsare"
 
 msgid "Origin"
-msgstr ""
+msgstr "Källa"
 
 msgid "Package installer"
-msgstr ""
+msgstr "Paketinstallerare"
 
 msgid "Q4OS Software Centre"
-msgstr ""
+msgstr "Q4OS Programcentral"
 
 msgid "Rating"
-msgstr ""
+msgstr "Betyg"
 
 msgid "Run 'Desktop Profiler' tool"
-msgstr ""
+msgstr "Kör verktyget 'Skrivbordsprofilering'"
 
 msgid "Run 'Discover' advanced software manager"
-msgstr ""
+msgstr "Kör den avancerade programhanteraren 'Discover'"
 
 msgid "Run 'Synaptic' advanced software manager"
-msgstr ""
+msgstr "Kör den avancerade programhanteraren 'Synaptic'"
 
 msgid "Run comfortable package installer and Flatpak installer"
-msgstr ""
+msgstr "Kör den smidiga paket- och Flatpak-installeraren"
 
 msgid "Search:"
-msgstr ""
+msgstr "Sök:"
 
 msgid "Settings"
-msgstr ""
+msgstr "Inställningar"
 
 msgid "Sorting ..."
-msgstr ""
+msgstr "Sorterar..."
 
 msgid "Status"
-msgstr ""
+msgstr "Status"
 
 msgid "Status:"
-msgstr ""
+msgstr "Status:"
 
 msgid "Synaptic manager"
-msgstr ""
+msgstr "Pakethanteraren Synaptic"
 
 msgid "Synaptic package manager isn't installed, do you want to install it now ?"
-msgstr ""
+msgstr "Pakethanteraren Synaptic är inte installerad. Vill du installera den nu?"
 
 msgid "Uninstall"
-msgstr ""
+msgstr "Avinstallera"
 
 msgid "Uninstall now"
-msgstr ""
+msgstr "Avinstallera nu"
 
 msgid "action1"
-msgstr ""
+msgstr "action1"
 
 msgid "action2"
-msgstr ""
+msgstr "action2"
 
 msgid "config_file"
-msgstr ""
+msgstr "config_file"
 
 msgid "dependencies"
-msgstr ""
+msgstr "dependencies"
 
 msgid "download"
-msgstr ""
+msgstr "download"
 
 msgid "no selection"
-msgstr ""
+msgstr "inget valt"
 
 msgid "origin"
-msgstr ""
+msgstr "origin"
 
 msgid "package"
-msgstr ""
+msgstr "package"
 
 msgid "rating_num"
-msgstr ""
+msgstr "rating_num"
 
 msgid "recordnum"
-msgstr ""
+msgstr "recordnum"
 
 msgid "repositories"
-msgstr ""
+msgstr "repositories"
 
 msgid "textLabel"
-msgstr ""
+msgstr "textLabel"

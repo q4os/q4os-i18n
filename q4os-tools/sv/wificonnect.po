@@ -1,105 +1,104 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# Swedish translation for Q4OS WiFi connect.
 # This file is distributed under the same license as the Q4OS WiFi connect package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Claes Norin <info@infraverket.eu>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Q4OS WiFi connect\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-04 17:35+0200\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-12-22 14:00+0100\n"
+"Last-Translator: Claes Norin <info@infraverket.eu>\n"
+"Language-Team: Swedish\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "WiFi setup"
-msgstr ""
+msgstr "Inställning av Wi-Fi"
 
 msgid "Select the wireless network to connect to:"
-msgstr ""
+msgstr "Välj det trådlösa nätverk du vill ansluta till:"
 
 msgid "Network"
-msgstr ""
+msgstr "Nätverk"
 
 msgid "Signal"
-msgstr ""
+msgstr "Signal"
 
 msgid "Security"
-msgstr ""
+msgstr "Säkerhet"
 
 msgid "Password:"
-msgstr ""
+msgstr "Lösenord:"
 
 msgid "Show password"
-msgstr ""
+msgstr "Visa lösenord"
 
 msgid "Search again"
-msgstr ""
+msgstr "Sök igen"
 
 msgid "Other network settings ..."
-msgstr ""
+msgstr "Fler nätverksinställningar..."
 
 msgid "Connect"
-msgstr ""
+msgstr "Anslut"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Koppla från"
 
 msgid "Close"
-msgstr ""
+msgstr "Stäng"
 
 msgid "Connected"
-msgstr ""
+msgstr "Ansluten"
 
 msgid "saved"
-msgstr ""
+msgstr "sparat"
 
 msgid "open"
-msgstr ""
+msgstr "öppet"
 
 msgid "Searching for wireless networks ..."
-msgstr ""
+msgstr "Söker efter trådlösa nätverk..."
 
 msgid "Disconnecting from the wireless network ..."
-msgstr ""
+msgstr "Kopplar från det trådlösa nätverket..."
 
 msgid "This network needs an enterprise login. The network settings will be opened to set it up."
-msgstr ""
+msgstr "Det här nätverket kräver företagsinloggning. Nätverksinställningarna öppnas så att du kan konfigurera den."
 
 msgid "This network needs an enterprise login, which cannot be set up here. Use the network manager of your desktop."
-msgstr ""
+msgstr "Det här nätverket kräver företagsinloggning, vilket inte kan konfigureras här. Använd nätverkshanteraren i din skrivbordsmiljö."
 
 msgid "Enter the password of the wireless network."
-msgstr ""
+msgstr "Ange lösenordet för det trådlösa nätverket."
 
 msgid "The password must have at least 8 characters."
-msgstr ""
+msgstr "Lösenordet måste innehålla minst 8 tecken."
 
 msgid "Trying to setup wireless network ..."
-msgstr ""
+msgstr "Försöker konfigurera det trådlösa nätverket..."
 
 msgid "Network settings tool not found."
-msgstr ""
+msgstr "Verktyget för nätverksinställningar hittades inte."
 
 msgid "The network tool 'nmcli' could not be started, wireless networks cannot be listed."
-msgstr ""
+msgstr "Nätverksverktyget 'nmcli' kunde inte startas. Trådlösa nätverk kan inte visas."
 
 msgid "Searching for wireless networks failed."
-msgstr ""
+msgstr "Sökningen efter trådlösa nätverk misslyckades."
 
 msgid "No wireless networks found."
-msgstr ""
+msgstr "Inga trådlösa nätverk hittades."
 
 msgid "Connected to the wireless network:"
-msgstr ""
+msgstr "Ansluten till det trådlösa nätverket:"
 
 msgid "Connection not successful, check the Wifi password please."
-msgstr ""
+msgstr "Anslutningen misslyckades. Kontrollera lösenordet för Wi-Fi."
 
 msgid "Disconnecting failed."
-msgstr ""
+msgstr "Frånkopplingen misslyckades."

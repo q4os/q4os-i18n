@@ -1,144 +1,143 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# Swedish translation for q4os-shortcuts.
 # This file is distributed under the same license as the q4os-shortcuts package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Claes Norin <info@infraverket.eu>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: q4os-shortcuts\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-05 18:39+0200\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-12-22 14:00+0100\n"
+"Last-Translator: Claes Norin <info@infraverket.eu>\n"
+"Language-Team: Swedish\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Accessories"
-msgstr ""
+msgstr "Tillbehör"
 
 msgid "Configure the Q4OS Update Manager"
-msgstr ""
+msgstr "Konfigurera Q4OS Uppdateringshanterare"
 
 msgid "Contains personal documents"
-msgstr ""
+msgstr "Innehåller personliga dokument"
 
 msgid "Control Panel"
-msgstr ""
+msgstr "Kontrollpanel"
 
 msgid "Control panel"
-msgstr ""
+msgstr "Kontrollpanel"
 
 msgid "Displays a tray icon when software updates are available"
-msgstr ""
+msgstr "Visar en ikon i meddelandefältet när programuppdateringar finns tillgängliga"
 
 msgid "Documents"
-msgstr ""
+msgstr "Dokument"
 
 msgid "Files and folders"
-msgstr ""
+msgstr "Filer och mappar"
 
 msgid "Find"
-msgstr ""
+msgstr "Sök"
 
 msgid "Games"
-msgstr ""
+msgstr "Spel"
 
 msgid "Help"
-msgstr ""
+msgstr "Hjälp"
 
 msgid "Install Applications"
-msgstr ""
+msgstr "Installera program"
 
 msgid "Internet"
-msgstr ""
+msgstr "Internet"
 
 msgid "Konqueror"
-msgstr ""
+msgstr "Konqueror"
 
 msgid "Konsole"
-msgstr ""
+msgstr "Konsole"
 
 msgid "Language Pack installation"
-msgstr ""
+msgstr "Installation av språkpaket"
 
 msgid "Look Switcher"
-msgstr ""
+msgstr "Utseendeväljare"
 
 msgid "Network Shares"
-msgstr ""
+msgstr "Nätverksutdelningar"
 
 msgid "Network connections"
-msgstr ""
+msgstr "Nätverksanslutningar"
 
 msgid "Open Terminal"
-msgstr ""
+msgstr "Öppna terminal"
 
 msgid "Pictures"
-msgstr ""
+msgstr "Bilder"
 
 msgid "Print system"
-msgstr ""
+msgstr "Utskriftssystem"
 
 msgid "Programs"
-msgstr ""
+msgstr "Program"
 
 msgid "Q4OS Software Centre"
-msgstr ""
+msgstr "Q4OS Programcentral"
 
 msgid "Q4OS Update Notifier"
-msgstr ""
+msgstr "Q4OS Uppdateringsavisering"
 
 msgid "Q4OS Welcome Screen"
-msgstr ""
+msgstr "Q4OS Välkomstskärm"
 
 msgid "Q4OS documentation on-line"
-msgstr ""
+msgstr "Q4OS-dokumentation online"
 
 msgid "Screen scaling"
-msgstr ""
+msgstr "Skärmskalning"
 
 msgid "Settings"
-msgstr ""
+msgstr "Inställningar"
 
 msgid "Start menu"
-msgstr ""
+msgstr "Startmeny"
 
 msgid "StartUp"
-msgstr ""
+msgstr "Autostart"
 
 msgid "System"
-msgstr ""
+msgstr "System"
 
 msgid "TDevelop - Q4OS Development Pack"
-msgstr ""
+msgstr "TDevelop – utvecklingspaket för Q4OS"
 
 msgid "TDevelop Q4OS"
-msgstr ""
+msgstr "TDevelop Q4OS"
 
 msgid "Terminal Program"
-msgstr ""
+msgstr "Terminalprogram"
 
 msgid "Trash"
-msgstr ""
+msgstr "Papperskorg"
 
 msgid "Uninstall"
-msgstr ""
+msgstr "Avinstallera"
 
 msgid "Uninstall Chromium"
-msgstr ""
+msgstr "Avinstallera Chromium"
 
 msgid "Update Manager"
-msgstr ""
+msgstr "Uppdateringshanterare"
 
 msgid "Update Manager Settings"
-msgstr ""
+msgstr "Inställningar för Uppdateringshanterare"
 
 msgid "Users and groups"
-msgstr ""
+msgstr "Användare och grupper"
 
 msgid "Web Browser"
-msgstr ""
+msgstr "Webbläsare"

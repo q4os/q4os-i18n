@@ -1,0 +1,83 @@
+# Swedish translation for Q4OS Account.
+# This file is distributed under the same license as the Q4OS Account package.
+# Claes Norin <info@infraverket.eu>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Q4OS Account\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-09 11:52+0000\n"
+"PO-Revision-Date: 2026-12-22 14:00+0100\n"
+"Last-Translator: Claes Norin <info@infraverket.eu>\n"
+"Language-Team: Swedish\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Account page"
+msgstr "Kontosida"
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+msgid "Close"
+msgstr "Stäng"
+
+msgid "Close once signed in"
+msgstr "Stäng efter inloggning"
+
+msgid "Close once signed out"
+msgstr "Stäng efter utloggning"
+
+msgid "Contacting q4os.org ..."
+msgstr "Kontaktar q4os.org..."
+
+msgid "Enter your forum name and password."
+msgstr "Ange ditt forumnamn och lösenord."
+
+msgid "Forgot your password?"
+msgstr "Glömt lösenordet?"
+
+msgid "Forum name:"
+msgstr "Forumnamn:"
+
+msgid "No account yet?"
+msgstr "Har du inget konto ännu?"
+
+msgid "Password:"
+msgstr "Lösenord:"
+
+msgid "Please log in once on the q4os.org forum with your web browser, then sign in here again."
+msgstr "Logga in en gång på forumet på q4os.org i din webbläsare och logga sedan in här igen."
+
+msgid "Register on the forum"
+msgstr "Registrera dig på forumet"
+
+msgid "Sign in"
+msgstr "Logga in"
+
+msgid "Sign in with your q4os.org forum account to keep your desktop profiles online and restore them on any computer."
+msgstr "Logga in med ditt forumkonto på q4os.org för att spara dina skrivbordsprofiler online och återställa dem på valfri dator."
+
+msgid "Sign out"
+msgstr "Logga ut"
+
+msgid "This computer is signed in to q4os.org as:"
+msgstr "Den här datorn är inloggad på q4os.org som:"
+
+msgid "Too many attempts, please try again in an hour."
+msgstr "För många försök. Försök igen om en timme."
+
+msgid "Wrong forum name or password."
+msgstr "Fel forumnamn eller lösenord."
+
+msgid "You need a web browser to open this page. Please install one and try again."
+msgstr "Du behöver en webbläsare för att öppna den här sidan. Installera en och försök igen."
+
+msgid "q4os.org account"
+msgstr "q4os.org-konto"
+
+msgid "q4os.org could not be reached. Check the internet connection."
+msgstr "Det gick inte att nå q4os.org. Kontrollera internetanslutningen."

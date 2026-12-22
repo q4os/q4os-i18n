@@ -1,302 +1,301 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# Swedish translation for q4os-base.
 # This file is distributed under the same license as the q4os-base package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Claes Norin <info@infraverket.eu>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: q4os-base\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-05 17:31+0200\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"PO-Revision-Date: 2026-12-22 14:00+0100\n"
+"Last-Translator: Claes Norin <info@infraverket.eu>\n"
+"Language-Team: Swedish\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #, sh-format
 msgid "<b>Press Yes</b> button to run auto-install wizard, which will guide you through installation process of the latest stable version with automatic updates. Otherwise click No and use Konqueror as a default option. It is possible to get ${APF1} installer from Q4OS Software Centre anytime."
-msgstr ""
+msgstr "<b>Tryck på Ja</b> för att köra den automatiska installationsguiden, som vägleder dig genom installationen av den senaste stabila versionen med automatiska uppdateringar. Klicka annars på Nej och använd Konqueror som standardalternativ. Du kan hämta installationsprogrammet för ${APF1} i Q4OS Programcentral när som helst."
 
 #, sh-format
 msgid "<b>Q4OS optimized</b> ${APD} is preferred to original Oracle's CD, to achieve the best performance. This setup will download and auto-install all the needed just now."
-msgstr ""
+msgstr "${APD} (<b>optimerat för Q4OS</b>) rekommenderas framför original-CD:n från Oracle för bästa prestanda. Det här installationsprogrammet laddar ner och installerar automatiskt allt som behövs nu."
 
 #, sh-format
 msgid "<b>Warning</b>"
-msgstr ""
+msgstr "<b>Varning</b>"
 
 #, sh-format
 msgid "Asus Eee PC laptop detected, extra configuration will be performed."
-msgstr ""
+msgstr "En bärbar dator av typen Asus Eee PC upptäcktes. Ytterligare konfiguration kommer att utföras."
 
 #, sh-format
 msgid "Broadcom WiFi driver"
-msgstr ""
+msgstr "Drivrutin för Broadcom Wi-Fi"
 
 #, sh-format
 msgid "Check Internet connection, please."
-msgstr ""
+msgstr "Kontrollera internetanslutningen."
 
 #, sh-format
 msgid "Click \"Ok\" button to show the MenuEditor window."
-msgstr ""
+msgstr "Klicka på \"OK\" för att visa fönstret för Menyredigeraren."
 
 #, sh-format
 msgid "Click OK to get login screen now."
-msgstr ""
+msgstr "Klicka på OK för att gå till inloggningsskärmen nu."
 
 #, sh-format
 msgid "Click OK to run WiFi connection tool to create a network connection."
-msgstr ""
+msgstr "Klicka på OK för att köra verktyget för Wi-Fi-anslutning och skapa en nätverksanslutning."
 
 #, sh-format
 msgid "Click Ok to reboot your computer now."
-msgstr ""
+msgstr "Klicka på OK för att starta om datorn nu."
 
 #, sh-format
 msgid "Configuring desktop theme ..."
-msgstr ""
+msgstr "Konfigurerar skrivbordstema..."
 
 #, sh-format
 msgid "Configuring the profile ..."
-msgstr ""
+msgstr "Konfigurerar profilen..."
 
 #, sh-format
 msgid "Configuring the system ..."
-msgstr ""
+msgstr "Konfigurerar systemet..."
 
 #, sh-format
 msgid "Congratulations, setup has finished."
-msgstr ""
+msgstr "Klart! Installationen har slutförts."
 
 #, sh-format
 msgid "Current system language: <b>English</b>"
-msgstr ""
+msgstr "Nuvarande systemspråk: <b>engelska</b>"
 
 #, sh-format
 msgid "Default language: <b>${LANC}</b>"
-msgstr ""
+msgstr "Standardspråk: <b>${LANC}</b>"
 
 #, sh-format
 msgid "Display setup"
-msgstr ""
+msgstr "Skärminställning"
 
 #, sh-format
 msgid "Do you want to continue ?"
-msgstr ""
+msgstr "Vill du fortsätta?"
 
 #, sh-format
 msgid "Do you want to install <b>${APF1}</b> just now ?"
-msgstr ""
+msgstr "Vill du installera <b>${APF1}</b> nu?"
 
 #, sh-format
 msgid "Do you want to keep English as default system language ?"
-msgstr ""
+msgstr "Vill du behålla engelska som standardspråk för systemet?"
 
 #, sh-format
 msgid "Do you want to open it now ?"
-msgstr ""
+msgstr "Vill du öppna det nu?"
 
 #, sh-format
 msgid "Download failed !"
-msgstr ""
+msgstr "Nedladdningen misslyckades!"
 
 #, sh-format
 msgid "Downloading language pack, please wait ..."
-msgstr ""
+msgstr "Laddar ner språkpaket, vänta..."
 
 #, sh-format
 msgid "Drivers"
-msgstr ""
+msgstr "Drivrutiner"
 
 #, sh-format
 msgid "For more detailed info read Q4OS documentation at https://www.q4os.org"
-msgstr ""
+msgstr "Mer detaljerad information finns i dokumentationen för Q4OS på https://www.q4os.org"
 
 #, sh-format
 msgid "Generating system wide locales, please wait ..."
-msgstr ""
+msgstr "Genererar systemövergripande språkinställningar, vänta..."
 
 #, sh-format
 msgid "IBM Thinkpad R51 laptop detected, extra configuration will be performed."
-msgstr ""
+msgstr "En bärbar dator av typen IBM ThinkPad R51 upptäcktes. Ytterligare konfiguration kommer att utföras."
 
 #, sh-format
 msgid "If you want to get the best experience and latest Internet technologies, we recommend you to install <b>${APF1}</b> within Q4OS system."
-msgstr ""
+msgstr "För bästa upplevelse och den senaste webbtekniken rekommenderar vi att du installerar <b>${APF1}</b> i Q4OS."
 
 #, sh-format
 msgid "Install wizard"
-msgstr ""
+msgstr "Installationsguide"
 
 #, sh-format
 msgid "Installation has not completed, package system is busy. Try it few minutes later please."
-msgstr ""
+msgstr "Installationen slutfördes inte eftersom paketsystemet är upptaget. Försök igen om några minuter."
 
 #, sh-format
 msgid "Installation has not completed, package system is busy. You can easily install language pack later, using a desktop icon."
-msgstr ""
+msgstr "Installationen slutfördes inte eftersom paketsystemet är upptaget. Du kan enkelt installera språkpaketet senare via ikonen på skrivbordet."
 
 #, sh-format
 msgid "Installer needs to download packages from Q4OS Internet resources, but no info could be retrieved. You will be asked for ${APD} installation at the next login, or you can install anytime from Software centre."
-msgstr ""
+msgstr "Installationsprogrammet behöver ladda ner paket från webbresurserna för Q4OS, men ingen information kunde hämtas. Du kommer att tillfrågas om att installera ${APD} vid nästa inloggning, eller så kan du installera när som helst från Programcentralen."
 
 #, sh-format
 msgid "Installer needs to download packages from Q4OS Internet resources, but no info could be retrieved. You will be prompted for ${APF1} installation at next Konqueror run, or you can install anytime from Q4OS Software Centre."
-msgstr ""
+msgstr "Installationsprogrammet behöver ladda ner paket från webbresurserna för Q4OS, men ingen information kunde hämtas. Du kommer att tillfrågas om att installera ${APF1} nästa gång Konqueror startas, eller så kan du installera när som helst från Q4OS Programcentral."
 
 #, sh-format
 msgid "Language"
-msgstr ""
+msgstr "Språk"
 
 #, sh-format
 msgid "Language <b>${LANC}</b> has been added to system."
-msgstr ""
+msgstr "Språket <b>${LANC}</b> har lagts till i systemet."
 
 #, sh-format
 msgid "Language pack"
-msgstr ""
+msgstr "Språkpaket"
 
 #, sh-format
 msgid "Live media detected. Printers management may be limited within the live media environment. It will be fully available after Q4OS installation."
-msgstr ""
+msgstr "Livemedium upptäcktes. Skrivarhanteringen kan vara begränsad i livemediemiljön. Den blir fullt tillgänglig efter installationen av Q4OS."
 
 #, sh-format
 msgid "NVIDIA graphics driver"
-msgstr ""
+msgstr "Grafikdrivrutin för NVIDIA"
 
 #, sh-format
 msgid "Newly created items will appear in the start menu <b>after closing</b> the MenuEditor window."
-msgstr ""
+msgstr "Nyskapade objekt visas i startmenyn <b>efter att du har stängt</b> fönstret för Menyredigeraren."
 
 #, sh-format
 msgid "No desktop profile has been applied yet. It's highly recommended to run <b>Desktop Profiler</b> tool and apply one of available profiles as soon as possible."
-msgstr ""
+msgstr "Ingen skrivbordsprofil har tillämpats ännu. Det rekommenderas starkt att köra verktyget <b>Skrivbordsprofilering</b> och tillämpa en av de tillgängliga profilerna så snart som möjligt."
 
 #, sh-format
 msgid "Package system is busy now, setup cannot continue. You will be asked for ${APD} installation at the next login, or you can install anytime from Software centre."
-msgstr ""
+msgstr "Paketsystemet är upptaget just nu, så installationen kan inte fortsätta. Du kommer att tillfrågas om att installera ${APD} vid nästa inloggning, eller så kan du installera när som helst från Programcentralen."
 
 #, sh-format
 msgid "Package system is busy now, setup cannot continue. You will be asked for ${APF1} installation later again, or you can install anytime from Q4OS Software Centre."
-msgstr ""
+msgstr "Paketsystemet är upptaget just nu, så installationen kan inte fortsätta. Du kommer att tillfrågas om att installera ${APF1} senare igen, eller så kan du installera när som helst från Q4OS Programcentral."
 
 #, sh-format
 msgid "Package system is busy now, some other setup is running ! You will be asked for ${APF1} installation later again, or you can install anytime from Q4OS Software Centre."
-msgstr ""
+msgstr "Paketsystemet är upptaget just nu eftersom en annan installation pågår. Du kommer att tillfrågas om att installera ${APF1} senare igen, eller så kan du installera när som helst från Q4OS Programcentral."
 
 #, sh-format
 msgid "Please login again to take changes effect."
-msgstr ""
+msgstr "Logga in igen för att ändringarna ska träda i kraft."
 
 #, sh-format
 msgid "Printing subsystem is now deactivated, you need to install <b>CUPS layer and printer driver</b> first. If you want to activate printing subsystem and full set of drivers, install following packages:"
-msgstr ""
+msgstr "Utskriftssystemet är nu inaktiverat. Du måste installera <b>CUPS-lagret och skrivardrivrutin</b> först. Om du vill aktivera utskriftssystemet och en komplett uppsättning drivrutiner installerar du följande paket:"
 
 #, sh-format
 msgid "Q4OS autodetected <b>drivers</b> available <b>!</b>"
-msgstr ""
+msgstr "Q4OS upptäckte automatiskt tillgängliga <b>drivrutiner</b><b>!</b>"
 
 #, sh-format
 msgid "Select your language:"
-msgstr ""
+msgstr "Välj språk:"
 
 #, sh-format
 msgid "Setup cannot continue ..."
-msgstr ""
+msgstr "Installationen kan inte fortsätta..."
 
 #, sh-format
 msgid "Setup cannot continue."
-msgstr ""
+msgstr "Installationen kan inte fortsätta."
 
 #, sh-format
 msgid "Sound card not detected, system sound was disabled."
-msgstr ""
+msgstr "Inget ljudkort hittades, så systemljudet inaktiverades."
 
 #, sh-format
 msgid "Start menu structure consists of two logical parts mixed, the <b>system global and user part</b>. You can edit, delete and add custom menu entries for the user part only, global menu entries are not visible in the MenuEditor."
-msgstr ""
+msgstr "Startmenyns struktur består av två sammanslagna logiska delar: <b>den systemövergripande delen och användardelen</b>. Du kan bara redigera, ta bort och lägga till egna menyposter i användardelen; globala menyposter visas inte i Menyredigeraren."
 
 #, sh-format
 msgid "System is ready to download and install ${LANC} language pack, you need an active Internet link."
-msgstr ""
+msgstr "Systemet är redo att ladda ner och installera språkpaketet för ${LANC}. En aktiv internetanslutning krävs."
 
 #, sh-format
 msgid "Thank you for using Konqueror web browser. Konqueror is a minimalist and very fast browser for users who need lightweight Internet access."
-msgstr ""
+msgstr "Tack för att du använder webbläsaren Konqueror. Konqueror är en minimalistisk och mycket snabb webbläsare för dig som vill ha en lättviktig webbupplevelse."
 
 #, sh-format
 msgid "Trinity session not detected. Please run this tool within Trinity desktop."
-msgstr ""
+msgstr "Ingen Trinity-session upptäcktes. Kör det här verktyget i Trinity-skrivbordet."
 
 #, sh-format
 msgid "Unable to download ${APD}, check Internet connection, please."
-msgstr ""
+msgstr "Det gick inte att ladda ner ${APD}. Kontrollera internetanslutningen."
 
 #, sh-format
 msgid "Unable to download, check Internet connection please. You can easily install language pack later, using a desktop icon."
-msgstr ""
+msgstr "Det gick inte att ladda ner. Kontrollera internetanslutningen. Du kan enkelt installera språkpaketet senare via ikonen på skrivbordet."
 
 #, sh-format
 msgid "Unable to update, check Internet connection please."
-msgstr ""
+msgstr "Det gick inte att uppdatera. Kontrollera internetanslutningen."
 
 #, sh-format
 msgid "Wireless network card detected, WiFi support enabled."
-msgstr ""
+msgstr "Trådlöst nätverkskort upptäcktes. Stöd för Wi-Fi har aktiverats."
 
 #, sh-format
 msgid "Would you like to be <b>notified at the next login</b> ? If you say \"No\", this dialog never appears again. You can install ${APD} anytime from <b>Software centre</b>."
-msgstr ""
+msgstr "Vill du bli <b>aviserad vid nästa inloggning</b>? Om du väljer \"Nej\" visas den här dialogrutan aldrig igen. Du kan installera ${APD} när som helst från <b>Programcentralen</b>."
 
 #, sh-format
 msgid "Would you like to be <b>notified at the next login</b> ? If you say \"No\", this dialog never appears again. You can review the drivers anytime in the <b>Hardware info</b> tool."
-msgstr ""
+msgstr "Vill du bli <b>aviserad vid nästa inloggning</b>? Om du väljer \"Nej\" visas den här dialogrutan aldrig igen. Du kan granska drivrutinerna när som helst i verktyget <b>Hårdvaruinformation</b>."
 
 #, sh-format
 msgid "Would you like to be notified later ?"
-msgstr ""
+msgstr "Vill du bli aviserad senare?"
 
 #, sh-format
 msgid "Would you like to install the language right now ?"
-msgstr ""
+msgstr "Vill du installera språket nu?"
 
 #, sh-format
 msgid "Wow, Q4OS autodetected, that it is running inside <b>${APF}</b> host <b>!</b>"
-msgstr ""
+msgstr "Q4OS upptäckte automatiskt att det körs på en <b>${APF}</b>-värd<b>!</b>"
 
 #, sh-format
 msgid "Yes, this is the right way to test Q4OS operating system. It is <b>highly recommended</b> to install <b>${APD}</b> within this virtual machine. It will be possible to display in fullscreen mode, use ${APF} networking, mouse drivers and other functionality."
-msgstr ""
+msgstr "Ja, det här är ett utmärkt sätt att testa operativsystemet Q4OS. Det <b>rekommenderas starkt</b> att installera <b>${APD}</b> i den här virtuella maskinen. Då får du stöd för helskärmsläge, nätverk för ${APF}, musdrivrutiner och andra funktioner."
 
 #, sh-format
 msgid "You are going to edit Start Menu."
-msgstr ""
+msgstr "Du håller på att redigera startmenyn."
 
 #, sh-format
 msgid "You can review and install them in the <b>Hardware info</b> tool, on its <b>Drivers</b> tab."
-msgstr ""
+msgstr "Du kan granska och installera dem i verktyget <b>Hårdvaruinformation</b> under fliken <b>Drivrutiner</b>."
 
 #, sh-format
 msgid "You may want to enlarge text and widgets size to improve readability. Click OK to run a configuration tool for screen setup and scaling."
-msgstr ""
+msgstr "Du kan förstora text och gränssnittselement för bättre läsbarhet. Klicka på OK för att köra verktyget för skärminställning och skalning."
 
 #, sh-format
 msgid "You will be able to create new custom submenus/folders structure and fill it with desired menu entries. You can create new shortcuts using right mouse click, or drag&drop icons from start menu or desktop into the MenuEditor window."
-msgstr ""
+msgstr "Du kan skapa en egen struktur med undermenyer och mappar och fylla den med önskade menyposter. Du skapar nya genvägar genom att högerklicka eller dra och släppa ikoner från startmenyn eller skrivbordet in i fönstret för Menyredigeraren."
 
 #, sh-format
 msgid "download"
-msgstr ""
+msgstr "ladda ner"
 
 #, sh-format
 msgid "downloading ..."
-msgstr ""
+msgstr "laddar ner..."
 
 #, sh-format
 msgid "message"
-msgstr ""
+msgstr "meddelande"
