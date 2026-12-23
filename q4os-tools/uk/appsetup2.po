@@ -60,9 +60,6 @@ msgstr "<p>Початкові дані неповні !</p><p> Скасуван�
 msgid "<p>Internet connection is inactive or very slow. Installer needs to download application packages from Q4OS Internet sources. Setup cannot continue ...</p>"
 msgstr "<p>З'єднання з Інтернетом неактивне або дуже повільне. Програмі встановлення потрібно завантажити пакунки з інтернет-джерел Q4OS. Встановлення неможливо продовжити ...</p>"
 
-msgid "<p>No system access permissions, you are not in \"sudo\" group !</p><p> Canceling installation ...</p>"
-msgstr "<p>Немає прав доступу до системи, ви не входите до групи \"sudo\" !</p><p> Скасування встановлення ...</p>"
-
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, very probably, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p><p>Cleaning and canceling now ...</p>"
 msgstr "<p>Система пакунків зайнята, зараз встановлення неможливе. Встановлення неможливо продовжити.</p><p>Блокування, найімовірніше, спричинене оновленням системи у фоновому режимі. У такому разі потрібно трохи зачекати, доки система пакунків завершить ці операції. Переконайтеся, що ви не встановлюєте іншу програму, і повторіть встановлення за кілька хвилин.</p><p>Очищення та скасування ...</p>"
 
@@ -75,11 +72,17 @@ msgstr "<p>Не вдалося завантажити пакунки, перев
 msgid "<p>Simulation not successful, sorry, I cannot install now.</p><p>Cleaning and canceling ...</p>"
 msgstr "<p>Пробне встановлення не вдалося, на жаль, зараз встановлення неможливе.</p><p>Очищення та скасування ...</p>"
 
+msgid "<p>The application needs packages that are not available for this system:</p><p><b>%1</b></p><p>You need to get a version of the application made for this system.</p><p>Cleaning and canceling ...</p>"
+msgstr "<p>Програмі потрібні пакунки, недоступні для цієї системи:</p><p><b>%1</b></p><p>Потрібна версія програми, створена для цієї системи.</p><p>Очищення та скасування ...</p>"
+
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
 msgstr "<p>Увага: скасування встановлення на цьому етапі може призвести до збою системи пакунків.</p><p>Ви справді хочете перервати встановлення зараз ?</p>"
 
 msgid "<p>You may not run setup under root !</p><p> Canceling installation ...</p>"
 msgstr "<p>Встановлення не можна запускати від імені root !</p><p> Скасування встановлення ...</p>"
+
+msgid "<p>You need an administrator account to install applications.</p><p> Canceling installation ...</p>"
+msgstr "<p>Для встановлення програм потрібен обліковий запис адміністратора.</p><p> Скасування встановлення ...</p>"
 
 msgid "Adding security keys ..."
 msgstr "Додавання ключів безпеки ..."

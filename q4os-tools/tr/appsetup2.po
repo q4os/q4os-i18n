@@ -60,9 +60,6 @@ msgstr "<p>Başlangıç verileri eksik !</p><p> Kurulum iptal ediliyor ...</p>"
 msgid "<p>Internet connection is inactive or very slow. Installer needs to download application packages from Q4OS Internet sources. Setup cannot continue ...</p>"
 msgstr "<p>İnternet bağlantısı etkin değil veya çok yavaş. Kurucunun uygulama paketlerini Q4OS İnternet kaynaklarından indirmesi gerekiyor. Kurulum devam edemiyor ...</p>"
 
-msgid "<p>No system access permissions, you are not in \"sudo\" group !</p><p> Canceling installation ...</p>"
-msgstr "<p>Sisteme erişim izni yok, \"sudo\" grubunda değilsiniz !</p><p> Kurulum iptal ediliyor ...</p>"
-
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, very probably, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p><p>Cleaning and canceling now ...</p>"
 msgstr "<p>Paket sistemi meşgul, şu anda kurulum yapılamıyor. Kurulum devam edemiyor.</p><p>Kilit büyük olasılıkla arka planda süren sistem güncellemelerinden kaynaklanıyor. Bu durumda paket sisteminin bu işlemleri bitirmesi için biraz beklemeniz gerekir. Lütfen başka bir uygulama kurmadığınızdan emin olun ve kurulumu birkaç dakika sonra yineleyin.</p><p>Temizleniyor ve iptal ediliyor ...</p>"
 
@@ -75,11 +72,17 @@ msgstr "<p>Paketler indirilemedi, lütfen İnternet bağlantınızı denetleyin.
 msgid "<p>Simulation not successful, sorry, I cannot install now.</p><p>Cleaning and canceling ...</p>"
 msgstr "<p>Deneme kurulumu başarısız, üzgünüm, şu anda kurulum yapılamıyor.</p><p>Temizleniyor ve iptal ediliyor ...</p>"
 
+msgid "<p>The application needs packages that are not available for this system:</p><p><b>%1</b></p><p>You need to get a version of the application made for this system.</p><p>Cleaning and canceling ...</p>"
+msgstr "<p>Uygulama, bu sistem için bulunmayan paketlere ihtiyaç duyuyor:</p><p><b>%1</b></p><p>Uygulamanın bu sistem için hazırlanmış bir sürümüne ihtiyacınız var.</p><p>Temizleniyor ve iptal ediliyor ...</p>"
+
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
 msgstr "<p>Uyarı: Kurulumu bu aşamada iptal etmek paket sisteminin bozulmasına yol açabilir.</p><p>Kurulumu şimdi kesmek istediğinizden gerçekten emin misiniz ?</p>"
 
 msgid "<p>You may not run setup under root !</p><p> Canceling installation ...</p>"
 msgstr "<p>Kurulumu root olarak çalıştıramazsınız !</p><p> Kurulum iptal ediliyor ...</p>"
+
+msgid "<p>You need an administrator account to install applications.</p><p> Canceling installation ...</p>"
+msgstr "<p>Uygulama kurmak için bir yönetici hesabına ihtiyacınız var.</p><p> Kurulum iptal ediliyor ...</p>"
 
 msgid "Adding security keys ..."
 msgstr "Güvenlik anahtarları ekleniyor ..."

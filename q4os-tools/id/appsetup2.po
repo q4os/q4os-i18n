@@ -60,9 +60,6 @@ msgstr "<p>Data awal tidak lengkap !</p><p> Membatalkan pemasangan ...</p>"
 msgid "<p>Internet connection is inactive or very slow. Installer needs to download application packages from Q4OS Internet sources. Setup cannot continue ...</p>"
 msgstr "<p>Koneksi Internet tidak aktif atau sangat lambat. Pemasang perlu mengunduh paket aplikasi dari sumber Internet Q4OS. Pemasangan tidak dapat dilanjutkan ...</p>"
 
-msgid "<p>No system access permissions, you are not in \"sudo\" group !</p><p> Canceling installation ...</p>"
-msgstr "<p>Tidak ada izin akses sistem, Anda bukan anggota grup \"sudo\" !</p><p> Membatalkan pemasangan ...</p>"
-
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, very probably, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p><p>Cleaning and canceling now ...</p>"
 msgstr "<p>Sistem paket sedang sibuk, belum siap memasang sekarang. Pemasangan tidak dapat dilanjutkan.</p><p>Kunci ini kemungkinan besar disebabkan oleh pembaruan sistem yang berjalan di latar belakang. Jika demikian, Anda perlu menunggu sebentar sampai sistem paket menyelesaikan operasi tersebut. Pastikan Anda tidak sedang memasang aplikasi lain dan ulangi pemasangan beberapa menit lagi.</p><p>Membersihkan dan membatalkan ...</p>"
 
@@ -75,11 +72,17 @@ msgstr "<p>Paket tidak dapat diunduh, periksa koneksi Internet Anda. Maaf, pemas
 msgid "<p>Simulation not successful, sorry, I cannot install now.</p><p>Cleaning and canceling ...</p>"
 msgstr "<p>Simulasi tidak berhasil, maaf, pemasangan tidak dapat dilakukan sekarang.</p><p>Membersihkan dan membatalkan ...</p>"
 
+msgid "<p>The application needs packages that are not available for this system:</p><p><b>%1</b></p><p>You need to get a version of the application made for this system.</p><p>Cleaning and canceling ...</p>"
+msgstr "<p>Aplikasi ini memerlukan paket yang tidak tersedia untuk sistem ini:</p><p><b>%1</b></p><p>Anda memerlukan versi aplikasi yang dibuat untuk sistem ini.</p><p>Membersihkan dan membatalkan ...</p>"
+
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
 msgstr "<p>Peringatan: Membatalkan pemasangan pada tahap ini dapat merusak sistem paket.</p><p>Apakah Anda benar-benar yakin ingin menghentikan proses pemasangan sekarang ?</p>"
 
 msgid "<p>You may not run setup under root !</p><p> Canceling installation ...</p>"
 msgstr "<p>Anda tidak boleh menjalankan pemasangan sebagai root !</p><p> Membatalkan pemasangan ...</p>"
+
+msgid "<p>You need an administrator account to install applications.</p><p> Canceling installation ...</p>"
+msgstr "<p>Anda memerlukan akun administrator untuk memasang aplikasi.</p><p> Membatalkan pemasangan ...</p>"
 
 msgid "Adding security keys ..."
 msgstr "Menambahkan kunci keamanan ..."

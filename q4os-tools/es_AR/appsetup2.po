@@ -67,9 +67,6 @@ msgstr "<p>¡Datos iniciales incompletos!</p><p>Cancelando la instalación ...</
 msgid "<p>Internet connection is inactive or very slow. Installer needs to download application packages from Q4OS Internet sources. Setup cannot continue ...</p>"
 msgstr "<p>La conexión a Internet está inactiva o es muy lenta. El instalador necesita descargar paquetes de aplicaciones de fuentes de Internet Q4OS. La instalación no puede continuar ...</p>"
 
-msgid "<p>No system access permissions, you are not in \"sudo\" group !</p><p> Canceling installation ...</p>"
-msgstr "<p>¡Sin permisos de acceso al sistema, no pertenecés al grupo \"sudo\"!</p><p> Cancelando la instalación ...</p>"
-
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, very probably, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p><p>Cleaning and canceling now ...</p>"
 msgstr "<p>El sistema de paquetes está ocupado, no está listo para instalar ahora. La instalación no puede continuar.</p><p>El bloqueo es causado, muy probablemente, por actualizaciones en curso del sistema en segundo plano. Si éste es el caso, tendrás que esperar un momento hasta que el sistema de paquetes finalice estas operaciones. Por favor, asegurate de que no estás instalando otro programa y repetí la instalación unos minutos más tarde.</p><p>Limpiando y cancelando ahora ...</p>"
 
@@ -82,11 +79,17 @@ msgstr "<p>No se han podido descargar los paquetes, por favor comprobá tu conex
 msgid "<p>Simulation not successful, sorry, I cannot install now.</p><p>Cleaning and canceling ...</p>"
 msgstr "<p>Simulación fallida, lo sentimos, no puedo instalar ahora.</p><p>Limpiando y cancelando ...</p>"
 
+msgid "<p>The application needs packages that are not available for this system:</p><p><b>%1</b></p><p>You need to get a version of the application made for this system.</p><p>Cleaning and canceling ...</p>"
+msgstr "<p>La aplicación necesita paquetes que no están disponibles para este sistema:</p><p><b>%1</b></p><p>Necesitás una versión de la aplicación hecha para este sistema.</p><p>Limpiando y cancelando ...</p>"
+
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
 msgstr "<p>Atención: Si cancelás la instalación durante esta fase, podría producirse un fallo en el sistema de paquetes.</p><p>¿Estás realmente seguro de que querés interrumpir el proceso de instalación ahora?</p>"
 
 msgid "<p>You may not run setup under root !</p><p> Canceling installation ...</p>"
 msgstr "<p>¡No podés ejecutar la instalación como root!</p><p> Cancelando la instalación ...</p>"
+
+msgid "<p>You need an administrator account to install applications.</p><p> Canceling installation ...</p>"
+msgstr "<p>Necesitás una cuenta de administrador para instalar aplicaciones.</p><p> Cancelando la instalación ...</p>"
 
 msgid "Adding security keys ..."
 msgstr "Añadir claves de seguridad ..."

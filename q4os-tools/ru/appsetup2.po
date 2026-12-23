@@ -67,9 +67,6 @@ msgstr "<p>Изначальные данные неполные!</p><p> Уста
 msgid "<p>Internet connection is inactive or very slow. Installer needs to download application packages from Q4OS Internet sources. Setup cannot continue ...</p>"
 msgstr "<p>Соединение с Интернетом неактивно или медленное. Установщику необходимо загрузить пакеты приложений из сетевых источников Q4OS. Установку невозможно продолжить…</p>"
 
-msgid "<p>No system access permissions, you are not in \"sudo\" group !</p><p> Canceling installation ...</p>"
-msgstr "<p>Нет прав доступа к системе, вы не входите в группу \"sudo\"!</p><p> Отмена установки ...</p>"
-
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, very probably, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p><p>Cleaning and canceling now ...</p>"
 msgstr "<p>Система пакетов занята и не готова к установке. Установку нельзя продолжить.</p><p>Блокировка, скорее всего, вызвана текущими фоновыми обновлениями системы. В этом случае вам придётся подождать некоторое время, пока система пакетов завершит эти операции. Убедитесь, что вы не устанавливаете другое приложение и повторите установку через несколько минут.</p><p>Производится очистка и отмена…</p>"
 
@@ -82,11 +79,17 @@ msgstr "<p>Пакеты не удалось загрузить, пожалуйс
 msgid "<p>Simulation not successful, sorry, I cannot install now.</p><p>Cleaning and canceling ...</p>"
 msgstr "<p>Симуляция не удалась, извините, сейчас установка невозможна.</p><p>Производится очистка и отмена…</p>"
 
+msgid "<p>The application needs packages that are not available for this system:</p><p><b>%1</b></p><p>You need to get a version of the application made for this system.</p><p>Cleaning and canceling ...</p>"
+msgstr "<p>Приложению нужны пакеты, недоступные для этой системы:</p><p><b>%1</b></p><p>Нужна версия приложения, созданная для этой системы.</p><p>Производится очистка и отмена…</p>"
+
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
 msgstr "<p>Предупреждение: Отмена установки на этом этапе может привести к сбою системы пакетов.</p><p>Вы уверены, что хотите прервать процесс установки сейчас?</p>"
 
 msgid "<p>You may not run setup under root !</p><p> Canceling installation ...</p>"
 msgstr "<p>Нельзя запускать установку от имени root!</p><p> Отмена установки ...</p>"
+
+msgid "<p>You need an administrator account to install applications.</p><p> Canceling installation ...</p>"
+msgstr "<p>Для установки приложений нужна учётная запись администратора.</p><p> Отмена установки ...</p>"
 
 msgid "Adding security keys ..."
 msgstr "Добавляются ключи защиты…"

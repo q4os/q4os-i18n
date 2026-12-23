@@ -60,9 +60,6 @@ msgstr "<p>初期データが不完全です !</p><p> インストールを中�
 msgid "<p>Internet connection is inactive or very slow. Installer needs to download application packages from Q4OS Internet sources. Setup cannot continue ...</p>"
 msgstr "<p>インターネット接続が無効か、非常に低速です。インストーラーは Q4OS のインターネットソースからアプリケーションパッケージをダウンロードする必要があります。セットアップを続行できません ...</p>"
 
-msgid "<p>No system access permissions, you are not in \"sudo\" group !</p><p> Canceling installation ...</p>"
-msgstr "<p>システムへのアクセス権限がありません。\"sudo\" グループに所属していません !</p><p> インストールを中止します ...</p>"
-
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, very probably, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p><p>Cleaning and canceling now ...</p>"
 msgstr "<p>パッケージシステムが使用中のため、今はインストールできません。セットアップを続行できません。</p><p>このロックは、バックグラウンドで実行中のシステム更新が原因である可能性が高いです。その場合は、パッケージシステムの処理が終わるまでしばらくお待ちください。他のアプリケーションをインストールしていないことを確認し、数分後にセットアップをやり直してください。</p><p>後片付けをして中止します ...</p>"
 
@@ -75,11 +72,17 @@ msgstr "<p>パッケージをダウンロードできませんでした。イン
 msgid "<p>Simulation not successful, sorry, I cannot install now.</p><p>Cleaning and canceling ...</p>"
 msgstr "<p>シミュレーションに失敗しました。申し訳ありませんが、今はインストールできません。</p><p>後片付けをして中止します ...</p>"
 
+msgid "<p>The application needs packages that are not available for this system:</p><p><b>%1</b></p><p>You need to get a version of the application made for this system.</p><p>Cleaning and canceling ...</p>"
+msgstr "<p>このアプリケーションには、このシステムで利用できないパッケージが必要です:</p><p><b>%1</b></p><p>このシステム用に作られたバージョンのアプリケーションが必要です。</p><p>後片付けをして中止します ...</p>"
+
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
 msgstr "<p>警告: この段階でインストールを中止すると、パッケージシステムが壊れる可能性があります。</p><p>本当に今インストール処理を中断しますか ?</p>"
 
 msgid "<p>You may not run setup under root !</p><p> Canceling installation ...</p>"
 msgstr "<p>root でセットアップを実行することはできません !</p><p> インストールを中止します ...</p>"
+
+msgid "<p>You need an administrator account to install applications.</p><p> Canceling installation ...</p>"
+msgstr "<p>アプリケーションをインストールするには管理者アカウントが必要です。</p><p> インストールを中止します ...</p>"
 
 msgid "Adding security keys ..."
 msgstr "セキュリティキーを追加しています ..."

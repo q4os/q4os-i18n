@@ -66,9 +66,6 @@ msgstr "<p>Niekompletne dane początkowe !</p><p> Anulowanie instalacji ...</p>"
 msgid "<p>Internet connection is inactive or very slow. Installer needs to download application packages from Q4OS Internet sources. Setup cannot continue ...</p>"
 msgstr "<p>Połączenie internetowe jest nieaktywne lub bardzo powolne. Instalator musi pobrać pakiety aplikacji ze źródeł internetowych Q4OS. Instalator nie może kontynuować ...</p>"
 
-msgid "<p>No system access permissions, you are not in \"sudo\" group !</p><p> Canceling installation ...</p>"
-msgstr "<p>Brak uprawnień dostępu do systemu, nie należysz do grupy \"sudo\" !</p><p> Anulowanie instalacji ...</p>"
-
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, very probably, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p><p>Cleaning and canceling now ...</p>"
 msgstr "<p>System pakietów jest zajęty, niegotowy do przeprowadzenia instalacji. Instalator nie może kontynuować.</p><p>Blokada jest spowodowana najprawdopodobniej przez aktualizacje systemu działające w tle. Jeśli tak jest, musisz chwilę poczekać aby system skończył obecne działania. Proszę upewnij się, że nie instalujesz w tle innej aplikacji i spróbuj ponownie za parę minut.</p><p>Czyszczenie i anulowanie ...</p>"
 
@@ -81,11 +78,17 @@ msgstr "<p>Pakiety nie mogą być obecnie pobrane, sprawdź połączenie interne
 msgid "<p>Simulation not successful, sorry, I cannot install now.</p><p>Cleaning and canceling ...</p>"
 msgstr "<p>Symulacja nie powiodła się, przepraszamy, nie można obecnie zainstalować.</p><p>Czyszczenie i anulowanie...</p>"
 
+msgid "<p>The application needs packages that are not available for this system:</p><p><b>%1</b></p><p>You need to get a version of the application made for this system.</p><p>Cleaning and canceling ...</p>"
+msgstr "<p>Aplikacja wymaga pakietów, które nie są dostępne dla tego systemu:</p><p><b>%1</b></p><p>Potrzebna jest wersja aplikacji przeznaczona dla tego systemu.</p><p>Czyszczenie i anulowanie...</p>"
+
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
 msgstr "<p>Ostrzeżenie: Anulowanie instalacji w tym stanie może doprowadzić do uszkodzenia systemu.</p><p>Jesteś pewien, że chcesz przerwać proces instalacji ?</p>"
 
 msgid "<p>You may not run setup under root !</p><p> Canceling installation ...</p>"
 msgstr "<p>Instalatora nie można uruchamiać jako root !</p><p> Anulowanie instalacji ...</p>"
+
+msgid "<p>You need an administrator account to install applications.</p><p> Canceling installation ...</p>"
+msgstr "<p>Do instalowania aplikacji potrzebne jest konto administratora.</p><p> Anulowanie instalacji ...</p>"
 
 msgid "Adding security keys ..."
 msgstr "Dodawanie kluczy bezpieczeństwa ..."

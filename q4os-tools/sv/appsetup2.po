@@ -66,9 +66,6 @@ msgstr "<p>Inledande data är ofullständiga!</p><p>Avbryter installationen...</
 msgid "<p>Internet connection is inactive or very slow. Installer needs to download application packages from Q4OS Internet sources. Setup cannot continue ...</p>"
 msgstr "<p>Internetanslutningen är inaktiv eller mycket långsam. Installationsprogrammet behöver ladda ner programpaket från webbresurserna för Q4OS. Installationen kan inte fortsätta...</p>"
 
-msgid "<p>No system access permissions, you are not in \"sudo\" group !</p><p> Canceling installation ...</p>"
-msgstr "<p>Systembehörighet saknas eftersom du inte ingår i gruppen \"sudo\".</p><p>Avbryter installationen...</p>"
-
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, very probably, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p><p>Cleaning and canceling now ...</p>"
 msgstr "<p>Paketsystemet är upptaget och kan inte installera just nu. Installationen kan inte fortsätta.</p><p>Låsningen beror sannolikt på pågående systemuppdateringar i bakgrunden. Vänta i så fall en stund tills paketsystemet har slutfört dessa åtgärder. Kontrollera att du inte installerar ett annat program och försök igen om några minuter.</p><p>Rensar och avbryter nu...</p>"
 
@@ -81,11 +78,17 @@ msgstr "<p>Det gick inte att ladda ner paketen. Kontrollera din internetanslutni
 msgid "<p>Simulation not successful, sorry, I cannot install now.</p><p>Cleaning and canceling ...</p>"
 msgstr "<p>Simuleringen misslyckades. Installationen kan inte genomföras just nu.</p><p>Rensar och avbryter...</p>"
 
+msgid "<p>The application needs packages that are not available for this system:</p><p><b>%1</b></p><p>You need to get a version of the application made for this system.</p><p>Cleaning and canceling ...</p>"
+msgstr "<p>Programmet behöver paket som inte finns för det här systemet:</p><p><b>%1</b></p><p>Du behöver en version av programmet som är gjord för det här systemet.</p><p>Rensar och avbryter...</p>"
+
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
 msgstr "<p>Varning: Att avbryta installationen under den här fasen kan skada paketsystemet.</p><p>Vill du verkligen avbryta installationsprocessen nu?</p>"
 
 msgid "<p>You may not run setup under root !</p><p> Canceling installation ...</p>"
 msgstr "<p>Du får inte köra installationsprogrammet som root.</p><p>Avbryter installationen...</p>"
+
+msgid "<p>You need an administrator account to install applications.</p><p> Canceling installation ...</p>"
+msgstr "<p>Du behöver ett administratörskonto för att installera program.</p><p>Avbryter installationen...</p>"
 
 msgid "Adding security keys ..."
 msgstr "Lägger till säkerhetsnycklar..."

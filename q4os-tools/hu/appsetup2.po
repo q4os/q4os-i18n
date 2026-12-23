@@ -68,9 +68,6 @@ msgstr "<p>A kezdeti adatok hiányosak!</p><p> Telepítés megszakítása...</p>
 msgid "<p>Internet connection is inactive or very slow. Installer needs to download application packages from Q4OS Internet sources. Setup cannot continue ...</p>"
 msgstr "<p>Az internetkapcsolat nem aktív vagy nagyon lassú. A telepítőnek le kell töltenie az alkalmazáscsomagokat a Q4OS internetes forrásaiból. A telepítés nem folytatható ...</p>"
 
-msgid "<p>No system access permissions, you are not in \"sudo\" group !</p><p> Canceling installation ...</p>"
-msgstr "<p>Nincs rendszerhozzáférési jogosultság, nem vagy tagja a \"sudo\" csoportnak !</p><p> Telepítés megszakítása ...</p>"
-
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, very probably, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p><p>Cleaning and canceling now ...</p>"
 msgstr "<p>A csomagkezelő rendszer elfoglalt, most nem áll készen a telepítésre. A telepítés nem folytatható.</p><p>A zárolást nagy valószínűséggel a háttérben futó rendszerfrissítések okozzák. Ha ez a helyzet, várnod kell egy pillanatot, amíg a csomagkezelő rendszer befejezi ezeket a műveleteket. Kérlek, győződj meg arról, hogy nem telepítesz-e másik alkalmazást, és néhány perc múlva ismételd meg a telepítést.</p><p>Tisztítás és törlés most ...</p>"
 
@@ -83,11 +80,17 @@ msgstr "<p>A csomagokat nem sikerült letölteni, kérlek ellenőrizd az interne
 msgid "<p>Simulation not successful, sorry, I cannot install now.</p><p>Cleaning and canceling ...</p>"
 msgstr "<p>Szimuláció nem sikeres, sajnálom, most nem tudom telepíteni.</p><p>Tisztítás és törlés ...</p>"
 
+msgid "<p>The application needs packages that are not available for this system:</p><p><b>%1</b></p><p>You need to get a version of the application made for this system.</p><p>Cleaning and canceling ...</p>"
+msgstr "<p>Az alkalmazásnak olyan csomagokra van szüksége, amelyek ehhez a rendszerhez nem érhetők el:</p><p><b>%1</b></p><p>Az alkalmazás ehhez a rendszerhez készült változatára van szükség.</p><p>Tisztítás és törlés ...</p>"
+
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
 msgstr "<p>Figyelmeztetés: A telepítés megszakítása ebben a fázisban a csomagrendszer meghibásodásához vezethet.</p><p>Biztos vagy benne, hogy most megszakítod a telepítési folyamatot?</p>"
 
 msgid "<p>You may not run setup under root !</p><p> Canceling installation ...</p>"
 msgstr "<p>A telepítő nem futtatható root felhasználóként !</p><p> Telepítés megszakítása ...</p>"
+
+msgid "<p>You need an administrator account to install applications.</p><p> Canceling installation ...</p>"
+msgstr "<p>Alkalmazások telepítéséhez rendszergazdai fiókra van szükség.</p><p> Telepítés megszakítása ...</p>"
 
 msgid "Adding security keys ..."
 msgstr "Biztonsági kulcsok hozzáadása ..."

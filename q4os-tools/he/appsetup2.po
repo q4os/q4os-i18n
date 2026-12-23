@@ -59,9 +59,6 @@ msgstr "<p>נתוני הפתיחה חסרים !</p><p> ההתקנה מבוטלת
 msgid "<p>Internet connection is inactive or very slow. Installer needs to download application packages from Q4OS Internet sources. Setup cannot continue ...</p>"
 msgstr "<p>החיבור לאינטרנט אינו פעיל או איטי מאוד. תוכנית ההתקנה צריכה להוריד את חבילות היישום ממקורות האינטרנט של Q4OS. ההתקנה אינה יכולה להמשיך ...</p>"
 
-msgid "<p>No system access permissions, you are not in \"sudo\" group !</p><p> Canceling installation ...</p>"
-msgstr "<p>אין הרשאות גישה למערכת, אינך בקבוצת \"sudo\" !</p><p> ההתקנה מבוטלת ...</p>"
-
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, very probably, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p><p>Cleaning and canceling now ...</p>"
 msgstr "<p>מערכת החבילות עסוקה ואינה מוכנה להתקנה כעת. ההתקנה אינה יכולה להמשיך.</p><p>הנעילה נגרמת ככל הנראה מעדכוני מערכת הפועלים ברקע. במקרה כזה יש להמתין מעט עד שמערכת החבילות תסיים את הפעולות. נא לוודא שלא מותקן כעת יישום אחר ולחזור על ההתקנה בעוד כמה דקות.</p><p>מנקה ומבטל כעת ...</p>"
 
@@ -74,11 +71,17 @@ msgstr "<p>לא ניתן היה להוריד את החבילות, נא לבדו�
 msgid "<p>Simulation not successful, sorry, I cannot install now.</p><p>Cleaning and canceling ...</p>"
 msgstr "<p>הדמיית ההתקנה לא הצליחה, מצטערים, לא ניתן להתקין כעת.</p><p>מנקה ומבטל ...</p>"
 
+msgid "<p>The application needs packages that are not available for this system:</p><p><b>%1</b></p><p>You need to get a version of the application made for this system.</p><p>Cleaning and canceling ...</p>"
+msgstr "<p>היישום זקוק לחבילות שאינן זמינות עבור מערכת זו:</p><p><b>%1</b></p><p>נדרשת גרסה של היישום המיועדת למערכת זו.</p><p>מנקה ומבטל ...</p>"
+
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
 msgstr "<p>אזהרה: ביטול ההתקנה בשלב זה עלול לגרום לכשל במערכת החבילות.</p><p>האם באמת להפסיק את תהליך ההתקנה כעת ?</p>"
 
 msgid "<p>You may not run setup under root !</p><p> Canceling installation ...</p>"
 msgstr "<p>אין להפעיל את ההתקנה כמשתמש root !</p><p> ההתקנה מבוטלת ...</p>"
+
+msgid "<p>You need an administrator account to install applications.</p><p> Canceling installation ...</p>"
+msgstr "<p>נדרש חשבון מנהל מערכת כדי להתקין יישומים.</p><p> ההתקנה מבוטלת ...</p>"
 
 msgid "Adding security keys ..."
 msgstr "מוסיף מפתחות אבטחה ..."
