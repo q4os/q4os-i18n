@@ -232,6 +232,12 @@ msgstr "Chcete pokračovat?"
 msgid "Do you want to import it ?"
 msgstr "Chcete jej importovat?"
 
+msgid "Do you want to import the profile anyway ?"
+msgstr "Chcete profil přesto importovat?"
+
+msgid "Do you want to install the profile anyway ?"
+msgstr "Chcete profil přesto nainstalovat?"
+
 msgid "Download here"
 msgstr "Stáhnout sem"
 
@@ -526,6 +532,9 @@ msgstr "Odhlášení odebere profily účtu z tohoto počítače, online zůstan
 msgid "Software profile:"
 msgstr "Softwarový profil:"
 
+msgid "Some of its software may be missing or may not work here."
+msgstr "Některé jeho programy zde mohou chybět nebo nemusí fungovat."
+
 msgid "Source:"
 msgstr "Zdroj:"
 
@@ -574,6 +583,9 @@ msgstr "Profil se nepodařilo úplně nainstalovat, kód chyby:"
 msgid "The profile has been saved in your q4os.org account:"
 msgstr "Profil byl uložen do vašeho účtu q4os.org:"
 
+msgid "The profile is made for:"
+msgstr "Profil je určen pro:"
+
 msgid "The profile is sent to q4os.org as it is: its software packages, repositories, settings and commands."
 msgstr "Profil se odešle na q4os.org tak, jak je: jeho softwarové balíčky, repozitáře, nastavení a příkazy."
 
@@ -588,6 +600,9 @@ msgstr "Stav před instalací:"
 
 msgid "There is not enough free disk space, the profile cannot be installed."
 msgstr "Na disku není dost volného místa, profil nelze nainstalovat."
+
+msgid "This computer has:"
+msgstr "Tento počítač má:"
 
 msgid "This computer is signed in to q4os.org as:"
 msgstr "Tento počítač je přihlášen k q4os.org jako:"

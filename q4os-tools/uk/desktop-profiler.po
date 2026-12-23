@@ -232,6 +232,12 @@ msgstr "Продовжити?"
 msgid "Do you want to import it ?"
 msgstr "Імпортувати його ?"
 
+msgid "Do you want to import the profile anyway ?"
+msgstr "Все одно імпортувати профіль?"
+
+msgid "Do you want to install the profile anyway ?"
+msgstr "Все одно встановити профіль?"
+
 msgid "Download here"
 msgstr "Завантажити сюди"
 
@@ -526,6 +532,9 @@ msgstr "Вихід з облікового запису вилучає його 
 msgid "Software profile:"
 msgstr "Профіль програмного забезпечення:"
 
+msgid "Some of its software may be missing or may not work here."
+msgstr "Деякі його програми можуть бути відсутні або не працювати тут."
+
 msgid "Source:"
 msgstr "Джерело:"
 
@@ -574,6 +583,9 @@ msgstr "Не вдалося повністю встановити профіль
 msgid "The profile has been saved in your q4os.org account:"
 msgstr "Профіль збережено у вашому обліковому записі q4os.org:"
 
+msgid "The profile is made for:"
+msgstr "Профіль призначено для:"
+
 msgid "The profile is sent to q4os.org as it is: its software packages, repositories, settings and commands."
 msgstr "Профіль надсилається на q4os.org таким, як є: його пакунки програм, репозиторії, налаштування і команди."
 
@@ -588,6 +600,9 @@ msgstr "Стан до встановлення:"
 
 msgid "There is not enough free disk space, the profile cannot be installed."
 msgstr "Недостатньо вільного місця на диску, профіль неможливо встановити."
+
+msgid "This computer has:"
+msgstr "На цьому комп'ютері:"
 
 msgid "This computer is signed in to q4os.org as:"
 msgstr "Цей комп'ютер увійшов до q4os.org як:"

@@ -233,6 +233,12 @@ msgstr "続行しますか？"
 msgid "Do you want to import it ?"
 msgstr "インポートしますか ?"
 
+msgid "Do you want to import the profile anyway ?"
+msgstr "それでもプロファイルをインポートしますか？"
+
+msgid "Do you want to install the profile anyway ?"
+msgstr "それでもプロファイルをインストールしますか？"
+
 msgid "Download here"
 msgstr "ここにダウンロード"
 
@@ -527,6 +533,9 @@ msgstr "サインアウトすると、このコンピューターからアカウ
 msgid "Software profile:"
 msgstr "ソフトウェアプロファイル："
 
+msgid "Some of its software may be missing or may not work here."
+msgstr "一部のソフトウェアは、ここでは見つからないか、動作しない可能性があります。"
+
 msgid "Source:"
 msgstr "入手元:"
 
@@ -575,6 +584,9 @@ msgstr "プロファイルを完全にはインストールできませんでし
 msgid "The profile has been saved in your q4os.org account:"
 msgstr "プロファイルを q4os.org アカウントに保存しました:"
 
+msgid "The profile is made for:"
+msgstr "プロファイルの対象:"
+
 msgid "The profile is sent to q4os.org as it is: its software packages, repositories, settings and commands."
 msgstr "プロファイルはそのまま q4os.org に送信されます: ソフトウェアパッケージ、リポジトリ、設定、コマンド。"
 
@@ -589,6 +601,9 @@ msgstr "インストール前の状態:"
 
 msgid "There is not enough free disk space, the profile cannot be installed."
 msgstr "ディスクの空き容量が不足しているため、プロファイルをインストールできません。"
+
+msgid "This computer has:"
+msgstr "このコンピューター:"
 
 msgid "This computer is signed in to q4os.org as:"
 msgstr "このコンピューターは次のユーザーとして q4os.org にサインインしています:"

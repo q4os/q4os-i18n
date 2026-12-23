@@ -233,6 +233,12 @@ msgstr "Wilt u doorgaan?"
 msgid "Do you want to import it ?"
 msgstr "Wilt u het importeren ?"
 
+msgid "Do you want to import the profile anyway ?"
+msgstr "Wilt u het profiel toch importeren?"
+
+msgid "Do you want to install the profile anyway ?"
+msgstr "Wilt u het profiel toch installeren?"
+
 msgid "Download here"
 msgstr "Hierheen downloaden"
 
@@ -527,6 +533,9 @@ msgstr "Afmelden verwijdert de profielen van het account van deze computer, ze b
 msgid "Software profile:"
 msgstr "Softwareprofiel:"
 
+msgid "Some of its software may be missing or may not work here."
+msgstr "Sommige programma's ervan ontbreken hier mogelijk of werken niet."
+
 msgid "Source:"
 msgstr "Bron:"
 
@@ -575,6 +584,9 @@ msgstr "Het profiel kon niet volledig worden geïnstalleerd, foutcode:"
 msgid "The profile has been saved in your q4os.org account:"
 msgstr "Het profiel is opgeslagen in uw q4os.org-account:"
 
+msgid "The profile is made for:"
+msgstr "Het profiel is gemaakt voor:"
+
 msgid "The profile is sent to q4os.org as it is: its software packages, repositories, settings and commands."
 msgstr "Het profiel wordt verzonden naar q4os.org zoals het is: de softwarepakketten, bronnen, instellingen en opdrachten ervan."
 
@@ -589,6 +601,9 @@ msgstr "De toestand vóór de installatie:"
 
 msgid "There is not enough free disk space, the profile cannot be installed."
 msgstr "Er is niet genoeg vrije schijfruimte, het profiel kan niet worden geïnstalleerd."
+
+msgid "This computer has:"
+msgstr "Deze computer heeft:"
 
 msgid "This computer is signed in to q4os.org as:"
 msgstr "Deze computer is bij q4os.org aangemeld als:"

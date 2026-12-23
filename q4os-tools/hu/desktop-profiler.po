@@ -233,6 +233,12 @@ msgstr "Szeretnéd folytatni?"
 msgid "Do you want to import it ?"
 msgstr "Szeretnéd importálni ?"
 
+msgid "Do you want to import the profile anyway ?"
+msgstr "Mindenképpen importálja a profilt?"
+
+msgid "Do you want to install the profile anyway ?"
+msgstr "Mindenképpen telepíti a profilt?"
+
 msgid "Download here"
 msgstr "Letöltés ide"
 
@@ -527,6 +533,9 @@ msgstr "A kijelentkezés eltávolítja a fiók profiljait erről a számítógé
 msgid "Software profile:"
 msgstr "Szoftverprofil:"
 
+msgid "Some of its software may be missing or may not work here."
+msgstr "Egyes programjai itt hiányozhatnak, vagy nem működnek."
+
 msgid "Source:"
 msgstr "Forrás:"
 
@@ -575,6 +584,9 @@ msgstr "A profilt nem sikerült teljesen telepíteni, hibakód:"
 msgid "The profile has been saved in your q4os.org account:"
 msgstr "A profil mentve a q4os.org-fiókodba:"
 
+msgid "The profile is made for:"
+msgstr "A profil ehhez készült:"
+
 msgid "The profile is sent to q4os.org as it is: its software packages, repositories, settings and commands."
 msgstr "A profil úgy kerül elküldésre a q4os.org-ra, ahogy van: szoftvercsomagjaival, tárolóival, beállításaival és parancsaival."
 
@@ -589,6 +601,9 @@ msgstr "A telepítés előtti állapot:"
 
 msgid "There is not enough free disk space, the profile cannot be installed."
 msgstr "Nincs elég szabad lemezterület, a profil nem telepíthető."
+
+msgid "This computer has:"
+msgstr "Ezen a számítógépen ez van:"
 
 msgid "This computer is signed in to q4os.org as:"
 msgstr "Ez a számítógép a következőként van bejelentkezve a q4os.org-ra:"

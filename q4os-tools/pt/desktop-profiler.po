@@ -235,6 +235,12 @@ msgstr "Quer continuar ?"
 msgid "Do you want to import it ?"
 msgstr "Deseja importá-lo ?"
 
+msgid "Do you want to import the profile anyway ?"
+msgstr "Deseja importar o perfil mesmo assim?"
+
+msgid "Do you want to install the profile anyway ?"
+msgstr "Deseja instalar o perfil mesmo assim?"
+
 msgid "Download here"
 msgstr "Transferir para aqui"
 
@@ -529,6 +535,9 @@ msgstr "Terminar sessão remove deste computador os perfis da conta; continuam g
 msgid "Software profile:"
 msgstr "Perfil de software:"
 
+msgid "Some of its software may be missing or may not work here."
+msgstr "Alguns dos seus programas podem faltar ou não funcionar aqui."
+
 msgid "Source:"
 msgstr "Origem:"
 
@@ -577,6 +586,9 @@ msgstr "Não foi possível instalar o perfil por completo, código de erro:"
 msgid "The profile has been saved in your q4os.org account:"
 msgstr "O perfil foi guardado na sua conta q4os.org:"
 
+msgid "The profile is made for:"
+msgstr "O perfil foi feito para:"
+
 msgid "The profile is sent to q4os.org as it is: its software packages, repositories, settings and commands."
 msgstr "O perfil é enviado para q4os.org tal como está: os seus pacotes de software, repositórios, definições e comandos."
 
@@ -591,6 +603,9 @@ msgstr "O estado antes da instalação:"
 
 msgid "There is not enough free disk space, the profile cannot be installed."
 msgstr "Não há espaço livre suficiente no disco, o perfil não pode ser instalado."
+
+msgid "This computer has:"
+msgstr "Este computador tem:"
 
 msgid "This computer is signed in to q4os.org as:"
 msgstr "Este computador tem sessão iniciada em q4os.org como:"

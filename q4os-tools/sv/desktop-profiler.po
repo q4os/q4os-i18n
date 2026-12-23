@@ -232,6 +232,12 @@ msgstr "Vill du fortsätta?"
 msgid "Do you want to import it ?"
 msgstr "Vill du importera den?"
 
+msgid "Do you want to import the profile anyway ?"
+msgstr "Vill du importera profilen ändå?"
+
+msgid "Do you want to install the profile anyway ?"
+msgstr "Vill du installera profilen ändå?"
+
 msgid "Download here"
 msgstr "Ladda ner hit"
 
@@ -526,6 +532,9 @@ msgstr "Utloggning tar bort kontots profiler från den här datorn, men de ligge
 msgid "Software profile:"
 msgstr "Programprofil:"
 
+msgid "Some of its software may be missing or may not work here."
+msgstr "En del av dess program kan saknas eller inte fungera här."
+
 msgid "Source:"
 msgstr "Källa:"
 
@@ -574,6 +583,9 @@ msgstr "Profilen kunde inte installeras helt, felkod:"
 msgid "The profile has been saved in your q4os.org account:"
 msgstr "Profilen har sparats på ditt q4os.org-konto:"
 
+msgid "The profile is made for:"
+msgstr "Profilen är gjord för:"
+
 msgid "The profile is sent to q4os.org as it is: its software packages, repositories, settings and commands."
 msgstr "Profilen skickas till q4os.org som den är: dess programpaket, programförråd, inställningar och kommandon."
 
@@ -588,6 +600,9 @@ msgstr "Tillståndet före installationen:"
 
 msgid "There is not enough free disk space, the profile cannot be installed."
 msgstr "Det finns inte tillräckligt med ledigt diskutrymme, profilen kan inte installeras."
+
+msgid "This computer has:"
+msgstr "Den här datorn har:"
 
 msgid "This computer is signed in to q4os.org as:"
 msgstr "Den här datorn är inloggad på q4os.org som:"
