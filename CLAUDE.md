@@ -55,3 +55,8 @@ Translations for volunteers: `q4os-tools/<lang>/<catalog>.po`, templates in the 
 - Machine-drafted translations: mark each new entry `#, fuzzy` so it is not compiled until a native speaker
   reviews it, and check every file with `msgfmt -c --check-format`.
 - Forks older than the 2024 history rewrite produce huge PRs (~2000 files); don't base work on one.
+- Tool names are translated, one name per tool and language: the name in the tool's window title and menu
+  entry (`q4os-shortcuts`) is the name, and every other string that mentions the tool uses exactly it
+  (Desktop Profiler, Software Centre, Look Switcher, Update Manager, Welcome Screen, the Start menu). Q4OS,
+  Trinity, Plasma and package names are not translated. Where a language has no translated title yet, keep
+  the English name and ask the translator; don't invent a second name.
