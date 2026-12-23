@@ -44,6 +44,9 @@ msgstr "<p>Automatisch aanmelden is uitgeschakeld.</p>"
 msgid "<p>Automatic login is now enabled.</p>"
 msgstr "<p>Automatisch aanmelden is ingeschakeld.</p>"
 
+msgid "<p>Automatic login is on. Do you want to turn it off ?</p>"
+msgstr "<p>Automatisch aanmelden is ingeschakeld. Wilt u het uitschakelen?</p>"
+
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>Werkomgevingseffecten zijn uitgeschakeld.</p>"
 
@@ -202,6 +205,9 @@ msgstr "Met deze optie worden de werkomgevingseffecten ingeschakeld."
 
 msgid "Turn ON"
 msgstr "Inschakelen"
+
+msgid "Turn off"
+msgstr "Uitschakelen"
 
 msgid "Two panel menu with search line"
 msgstr "Menu met twee panelen en een zoekbalk"

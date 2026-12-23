@@ -44,6 +44,9 @@ msgstr "<p>Az automatikus bejelentkezés le van tiltva.</p>"
 msgid "<p>Automatic login is now enabled.</p>"
 msgstr "<p>Az automatikus bejelentkezés engedélyezve van.</p>"
 
+msgid "<p>Automatic login is on. Do you want to turn it off ?</p>"
+msgstr "<p>Az automatikus bejelentkezés be van kapcsolva. Szeretnéd kikapcsolni?</p>"
+
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>Asztali effektek letiltásra kerültek.</p>"
 
@@ -202,6 +205,9 @@ msgstr "Ezzel a beállítással bekapcsolod a simító és szépítő asztali ef
 
 msgid "Turn ON"
 msgstr "Bekapcsolás"
+
+msgid "Turn off"
+msgstr "Kikapcsolás"
 
 msgid "Two panel menu with search line"
 msgstr "Kétpaneles menü keresősorral"

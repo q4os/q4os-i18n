@@ -45,6 +45,9 @@ msgstr "<p>O início de sessão automático está desativado.</p>"
 msgid "<p>Automatic login is now enabled.</p>"
 msgstr "<p>O início de sessão automático está ativado.</p>"
 
+msgid "<p>Automatic login is on. Do you want to turn it off ?</p>"
+msgstr "<p>O início de sessão automático está ativado. Quer desativá-lo ?</p>"
+
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>Os efeitos do desktop foram desativados.</p>"
 
@@ -203,6 +206,9 @@ msgstr "Esta opção ativa os efeitos de suavização e embelezamento da área d
 
 msgid "Turn ON"
 msgstr "Ligar"
+
+msgid "Turn off"
+msgstr "Desativar"
 
 msgid "Two panel menu with search line"
 msgstr "Menu de dois painéis com linha de pesquisa"

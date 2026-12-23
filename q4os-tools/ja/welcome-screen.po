@@ -44,6 +44,9 @@ msgstr "<p>自動ログインは現在無効化されてます。</p>"
 msgid "<p>Automatic login is now enabled.</p>"
 msgstr "<p>自動ログインは現在有効化されてます。</p>"
 
+msgid "<p>Automatic login is on. Do you want to turn it off ?</p>"
+msgstr "<p>自動ログインは有効です。無効にしますか？</p>"
+
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>視覚効果は無効です。</p>"
 
@@ -202,6 +205,9 @@ msgstr "このオプションは視覚効果のスムージングと見栄えを
 
 msgid "Turn ON"
 msgstr "「オン」にする"
+
+msgid "Turn off"
+msgstr "無効にする"
 
 msgid "Two panel menu with search line"
 msgstr "検索欄付きの2パネルメニュー"

@@ -43,6 +43,9 @@ msgstr "<p>Automatické přihlašování je nyní vypnuto.</p>"
 msgid "<p>Automatic login is now enabled.</p>"
 msgstr "<p>Automatické přihlašování je nyní zapnuto.</p>"
 
+msgid "<p>Automatic login is on. Do you want to turn it off ?</p>"
+msgstr "<p>Automatické přihlášení je zapnuté. Chcete ho vypnout ?</p>"
+
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>Efekty desktopu byly zakázány.</p>"
 
@@ -201,6 +204,9 @@ msgstr "Touto volbou zapnete vyhlazovací a zkrášlovací efekty plochy."
 
 msgid "Turn ON"
 msgstr "Zapnout"
+
+msgid "Turn off"
+msgstr "Vypnout"
 
 msgid "Two panel menu with search line"
 msgstr "Dvoupanelová nabídka s vyhledávacím řádkem"

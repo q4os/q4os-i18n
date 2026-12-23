@@ -43,6 +43,9 @@ msgstr "<p>Login otomatis kini dinonaktifkan.</p>"
 msgid "<p>Automatic login is now enabled.</p>"
 msgstr "<p>Login otomatis kini diaktifkan.</p>"
 
+msgid "<p>Automatic login is on. Do you want to turn it off ?</p>"
+msgstr "<p>Login otomatis aktif. Apakah Anda ingin menonaktifkannya?</p>"
+
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>Efek desktop telah dinonaktifkan.</p>"
 
@@ -201,6 +204,9 @@ msgstr "Opsi ini mengaktifkan efek desktop yang menghaluskan dan mempercantik ta
 
 msgid "Turn ON"
 msgstr "Aktifkan"
+
+msgid "Turn off"
+msgstr "Nonaktifkan"
 
 msgid "Two panel menu with search line"
 msgstr "Menu dua panel dengan baris pencarian"

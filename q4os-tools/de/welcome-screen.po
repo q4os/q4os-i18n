@@ -44,6 +44,9 @@ msgstr "<p>Automatische Anmeldung ist jetzt deaktiviert.</p>"
 msgid "<p>Automatic login is now enabled.</p>"
 msgstr "<p>Automatische Anmeldung ist jetzt aktiviert.</p>"
 
+msgid "<p>Automatic login is on. Do you want to turn it off ?</p>"
+msgstr "<p>Die automatische Anmeldung ist eingeschaltet. Möchten Sie sie ausschalten?</p>"
+
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>Schreibtisch-Effekte sind deaktiviert worden.</p>"
 
@@ -202,6 +205,9 @@ msgstr "Diese Option schaltet Glättung und verschönernde Schreibtisch-Effekte 
 
 msgid "Turn ON"
 msgstr "EINschalten"
+
+msgid "Turn off"
+msgstr "Ausschalten"
 
 msgid "Two panel menu with search line"
 msgstr "Zwei-Panel-Menü mit Suchzeile"

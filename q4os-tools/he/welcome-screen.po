@@ -44,6 +44,9 @@ msgstr "<p>הכניסה האוטומטית מושבתת כעת.</p>"
 msgid "<p>Automatic login is now enabled.</p>"
 msgstr "<p>הכניסה האוטומטית מופעלת כעת.</p>"
 
+msgid "<p>Automatic login is on. Do you want to turn it off ?</p>"
+msgstr "<p>הכניסה האוטומטית מופעלת. האם ברצונך לכבות אותה?</p>"
+
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>אפקטים בשולחן העבודה בוטלו.</p>"
 
@@ -202,6 +205,9 @@ msgstr "אפשרות זו מפעילה אפקטי שולחן עבודה מחלי
 
 msgid "Turn ON"
 msgstr "הפעלה"
+
+msgid "Turn off"
+msgstr "כיבוי"
 
 msgid "Two panel menu with search line"
 msgstr "תפריט בשתי חלוניות עם שורת חיפוש"

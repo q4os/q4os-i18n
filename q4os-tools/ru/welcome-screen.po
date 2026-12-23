@@ -44,6 +44,9 @@ msgstr "<p>Автоматический вход теперь отключён.<
 msgid "<p>Automatic login is now enabled.</p>"
 msgstr "<p>Автоматический вход теперь включён.</p>"
 
+msgid "<p>Automatic login is on. Do you want to turn it off ?</p>"
+msgstr "<p>Автоматический вход включён. Вы хотите его отключить?</p>"
+
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>Эффекты рабочего стола отключены.</p>"
 
@@ -202,6 +205,9 @@ msgstr "Этот параметр позволяет включить эффек
 
 msgid "Turn ON"
 msgstr "Включить"
+
+msgid "Turn off"
+msgstr "Отключить"
 
 msgid "Two panel menu with search line"
 msgstr "Двухпанельное меню со строкой поиска"

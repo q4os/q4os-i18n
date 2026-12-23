@@ -43,6 +43,9 @@ msgstr "<p>自动登录现已禁用。</p>"
 msgid "<p>Automatic login is now enabled.</p>"
 msgstr "<p>自动登录现已启用。</p>"
 
+msgid "<p>Automatic login is on. Do you want to turn it off ?</p>"
+msgstr "<p>自动登录已启用。是否将其关闭？</p>"
+
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>桌面特效已禁用。</p>"
 
@@ -201,6 +204,9 @@ msgstr "此选项用于开启平滑与美化的桌面特效。"
 
 msgid "Turn ON"
 msgstr "开启"
+
+msgid "Turn off"
+msgstr "关闭"
 
 msgid "Two panel menu with search line"
 msgstr "带搜索栏的双面板菜单"

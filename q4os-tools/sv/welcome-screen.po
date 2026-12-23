@@ -43,6 +43,9 @@ msgstr "<p>Automatisk inloggning är nu inaktiverad.</p>"
 msgid "<p>Automatic login is now enabled.</p>"
 msgstr "<p>Automatisk inloggning är nu aktiverad.</p>"
 
+msgid "<p>Automatic login is on. Do you want to turn it off ?</p>"
+msgstr "<p>Automatisk inloggning är aktiverad. Vill du inaktivera den?</p>"
+
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>Skrivbordseffekter har inaktiverats.</p>"
 
@@ -201,6 +204,9 @@ msgstr "Det här alternativet slår på utjämnande och visuella skrivbordseffek
 
 msgid "Turn ON"
 msgstr "Slå PÅ"
+
+msgid "Turn off"
+msgstr "Inaktivera"
 
 msgid "Two panel menu with search line"
 msgstr "Tvåpanelsmeny med sökfält"

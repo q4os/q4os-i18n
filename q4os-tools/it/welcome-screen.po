@@ -44,6 +44,9 @@ msgstr "<p>Il login automatico è ora disabilitato.</p>"
 msgid "<p>Automatic login is now enabled.</p>"
 msgstr "<p>Il login automatico è ora abilitato.</p>"
 
+msgid "<p>Automatic login is on. Do you want to turn it off ?</p>"
+msgstr "<p>Il login automatico è attivo. Vuoi disattivarlo?</p>"
+
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>Gli effetti grafici del desktop sono stati disabilitati.</p>"
 
@@ -202,6 +205,9 @@ msgstr "Questa opzione consente di abilitare gli effetti grafici desktop, come l
 
 msgid "Turn ON"
 msgstr "Abilita"
+
+msgid "Turn off"
+msgstr "Disattiva"
 
 msgid "Two panel menu with search line"
 msgstr "Menu con due pannelli e barra di ricerca"

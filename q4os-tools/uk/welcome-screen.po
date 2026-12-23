@@ -43,6 +43,9 @@ msgstr "<p>Автоматичний вхід тепер вимкнено.</p>"
 msgid "<p>Automatic login is now enabled.</p>"
 msgstr "<p>Автоматичний вхід тепер увімкнено.</p>"
 
+msgid "<p>Automatic login is on. Do you want to turn it off ?</p>"
+msgstr "<p>Автоматичний вхід увімкнено. Вимкнути його?</p>"
+
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>Ефекти стільниці вимкнено.</p>"
 
@@ -201,6 +204,9 @@ msgstr "Цей параметр вмикає ефекти стільниці, щ
 
 msgid "Turn ON"
 msgstr "Увімкнути"
+
+msgid "Turn off"
+msgstr "Вимкнути"
 
 msgid "Two panel menu with search line"
 msgstr "Двопанельне меню з рядком пошуку"

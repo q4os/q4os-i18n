@@ -19,3 +19,5 @@ Edited pt_BR catalogs: appsetup2, calamares-debian, cpuqinfo, desktop-profiler, 
 - 2026-12-23 (a220): translations corrected in 19 languages after a two-reviewer read by Claude; only agreed, clear errors, not reviewed by native speakers; the same corrections are in every owning package (copies identical, drift check clean).
   Checked: msgfmt -c, msgids unchanged, placeholders, tags, accelerators, line breaks. Not checked: on screen (no build, no VM).
   Before / after / reason per string: task record a220 (REPORT.html).
+
+- 2026-12-23 (a224): welcome-screen: two new strings (autologin on, "Turn off") synced from q4os-welcome, 19 languages. Written by Claude, not native-reviewed. Checked: msgfmt -c; copies identical. Not checked: on screen.

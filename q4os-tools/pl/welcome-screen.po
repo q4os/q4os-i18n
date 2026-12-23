@@ -45,6 +45,9 @@ msgstr "<p>Automatyczne logowanie nie jest obecnie aktywne.</p>"
 msgid "<p>Automatic login is now enabled.</p>"
 msgstr "<p>Automatyczne logowanie jest obecnie aktywne.</p>"
 
+msgid "<p>Automatic login is on. Do you want to turn it off ?</p>"
+msgstr "<p>Automatyczne logowanie jest włączone. Czy chcesz je wyłączyć?</p>"
+
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>Efekty pulpitu zostały wyłączone.</p>"
 
@@ -203,6 +206,9 @@ msgstr "Ta opcja włącza wygładzające i upiększające efekty pulpitu."
 
 msgid "Turn ON"
 msgstr "Włącz"
+
+msgid "Turn off"
+msgstr "Wyłącz"
 
 msgid "Two panel menu with search line"
 msgstr "Menu z dwoma panelami oraz wyszukiwarką"

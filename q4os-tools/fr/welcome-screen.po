@@ -44,6 +44,9 @@ msgstr "<p>La connexion automatique est désactivée.</p>"
 msgid "<p>Automatic login is now enabled.</p>"
 msgstr "<p>La connexion automatique est activée.</p>"
 
+msgid "<p>Automatic login is on. Do you want to turn it off ?</p>"
+msgstr "<p>La connexion automatique est activée. Souhaitez-vous la désactiver ?</p>"
+
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>Les effets visuels sont désactivés.</p>"
 
@@ -202,6 +205,9 @@ msgstr "Cette option permet d'activer les effets de lissage et d'embellissement 
 
 msgid "Turn ON"
 msgstr "Activer"
+
+msgid "Turn off"
+msgstr "Désactiver"
 
 msgid "Two panel menu with search line"
 msgstr "Menu double affichage avec ligne de recherche"
