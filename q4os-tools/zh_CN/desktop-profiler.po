@@ -439,6 +439,9 @@ msgstr "请选择默认桌面环境。"
 msgid "Please select default desktop environment. The lightweight and efficient Trinity desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced KDE Plasma desktop environment."
 msgstr "请选择默认桌面环境。目前已安装并预设为默认的是轻量高效的 Trinity 桌面。不过，Q4OS 安装程序检测到您的计算机性能足以运行更先进的 KDE Plasma 桌面环境。"
 
+msgid "Please try again a few minutes later."
+msgstr "请在几分钟后重试。"
+
 msgid "Profile applied, but some flatpak applications were not installed or removed. You need to check the Internet connection and install the profile again."
 msgstr "配置已应用，但部分 Flatpak 应用程序未能安装或删除。您需要检查 Internet 连接并重新安装该配置。"
 
@@ -565,6 +568,9 @@ msgstr "q4os.org 的在线配置服务报告了一个问题："
 msgid "The package system could not work it out completely, the installation may differ."
 msgstr "软件包系统无法完全计算，实际安装可能有所不同。"
 
+msgid "The profile could not be installed completely, error code:"
+msgstr "配置文件未能完全安装，错误代码："
+
 msgid "The profile has been saved in your q4os.org account:"
 msgstr "配置已保存到您的 q4os.org 帐户："
 
@@ -580,6 +586,9 @@ msgstr "无法创建还原点，将无法恢复安装前的状态。"
 msgid "The state before installing:"
 msgstr "安装前的状态："
 
+msgid "There is not enough free disk space, the profile cannot be installed."
+msgstr "磁盘可用空间不足，无法安装该配置文件。"
+
 msgid "This computer is signed in to q4os.org as:"
 msgstr "此计算机已登录 q4os.org，身份为："
 
@@ -591,6 +600,9 @@ msgstr "此配置文件不仅仅安装软件包。应用后将会："
 
 msgid "This profile has been already imported."
 msgstr "此配置已经导入过。"
+
+msgid "This profile is made for another system version or computer type, file: "
+msgstr "此配置文件适用于其他系统版本或计算机类型，文件："
 
 msgid "To restore it on any computer, sign in there: it appears in the list of profiles."
 msgstr "要在任何计算机上恢复它，请在该计算机上登录：它会出现在配置列表中。"
@@ -651,6 +663,9 @@ msgstr "现在您可以按自己的喜好编辑该文件。"
 
 msgid "You need a web browser to open the account page. Please install one and try again."
 msgstr "您需要网页浏览器才能打开帐户页面。请安装一个后重试。"
+
+msgid "You need to free some disk space and try again."
+msgstr "您需要释放一些磁盘空间，然后重试。"
 
 msgid "add these software repositories:"
 msgstr "添加以下软件源："

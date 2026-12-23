@@ -282,8 +282,8 @@ msgid "You can review and install them in the <b>Hardware info</b> tool, on its 
 msgstr "ניתן לעיין בהם ולהתקין אותם בכלי <b>מידע על החומרה</b>, בלשונית <b>מנהלי התקן</b>."
 
 #, sh-format
-msgid "You may want to enlarge text and widgets size to improve readability. Click OK to run a configuration tool for screen setup and scaling."
-msgstr "ייתכן שתרצו להגדיל את הטקסט והפקדים כדי לשפר את הקריאות. לחצו על OK כדי להפעיל כלי להגדרת המסך וקנה המידה."
+msgid "Text may be hard to read on this screen. Do you want to open the screen setup and scaling tool?"
+msgstr "ייתכן שיהיה קשה לקרוא טקסט במסך זה. האם לפתוח את הכלי להגדרת המסך ולשינוי קנה המידה?"
 
 #, sh-format
 msgid "You will be able to create new custom submenus/folders structure and fill it with desired menu entries. You can create new shortcuts using right mouse click, or drag&drop icons from start menu or desktop into the MenuEditor window."

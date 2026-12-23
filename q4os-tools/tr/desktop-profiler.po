@@ -439,6 +439,9 @@ msgstr "Lütfen varsayılan masaüstü ortamını seçin."
 msgid "Please select default desktop environment. The lightweight and efficient Trinity desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced KDE Plasma desktop environment."
 msgstr "Lütfen varsayılan masaüstü ortamını seçin. Şu anda hafif ve verimli Trinity masaüstü kurulu ve varsayılan olarak önceden yapılandırılmış durumda. Bununla birlikte Q4OS kurucusu, bilgisayarınızın daha gelişmiş KDE Plasma masaüstü ortamını çalıştırabilecek kadar güçlü olduğunu algıladı."
 
+msgid "Please try again a few minutes later."
+msgstr "Lütfen birkaç dakika sonra yeniden deneyin."
+
 msgid "Profile applied, but some flatpak applications were not installed or removed. You need to check the Internet connection and install the profile again."
 msgstr "Profil uygulandı, ancak bazı Flatpak uygulamaları kurulmadı veya kaldırılmadı. İnternet bağlantısını denetlemeniz ve profili yeniden kurmanız gerekiyor."
 
@@ -565,6 +568,9 @@ msgstr "q4os.org'daki çevrimiçi profiller bir sorun bildirdi:"
 msgid "The package system could not work it out completely, the installation may differ."
 msgstr "Paket sistemi bunu tamamen hesaplayamadı, kurulum farklı olabilir."
 
+msgid "The profile could not be installed completely, error code:"
+msgstr "Profil tam olarak kurulamadı, hata kodu:"
+
 msgid "The profile has been saved in your q4os.org account:"
 msgstr "Profil q4os.org hesabınıza kaydedildi:"
 
@@ -580,6 +586,9 @@ msgstr "Geri yükleme noktası oluşturulamadı, kurulumdan önceki durum geri y
 msgid "The state before installing:"
 msgstr "Kurulumdan önceki durum:"
 
+msgid "There is not enough free disk space, the profile cannot be installed."
+msgstr "Diskte yeterli boş alan yok, profil kurulamıyor."
+
 msgid "This computer is signed in to q4os.org as:"
 msgstr "Bu bilgisayar q4os.org'a şu kullanıcı olarak bağlı:"
 
@@ -591,6 +600,9 @@ msgstr "Bu profil paket kurmaktan fazlasını yapar. Uygulandığında:"
 
 msgid "This profile has been already imported."
 msgstr "Bu profil zaten içe aktarılmış."
+
+msgid "This profile is made for another system version or computer type, file: "
+msgstr "Bu profil başka bir sistem sürümü veya bilgisayar türü için hazırlanmış, dosya: "
 
 msgid "To restore it on any computer, sign in there: it appears in the list of profiles."
 msgstr "Herhangi bir bilgisayarda geri yüklemek için orada oturum açın: profil listesinde görünür."
@@ -651,6 +663,9 @@ msgstr "Artık dosyayı tercihlerinize göre düzenleyebilirsiniz."
 
 msgid "You need a web browser to open the account page. Please install one and try again."
 msgstr "Hesap sayfasını açmak için bir web tarayıcısı gerekiyor. Lütfen bir tane kurup yeniden deneyin."
+
+msgid "You need to free some disk space and try again."
+msgstr "Diskte yer açıp yeniden denemeniz gerekiyor."
 
 msgid "add these software repositories:"
 msgstr "şu yazılım depolarını ekler:"

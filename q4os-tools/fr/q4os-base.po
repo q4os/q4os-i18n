@@ -281,8 +281,8 @@ msgid "You can review and install them in the <b>Hardware info</b> tool, on its 
 msgstr "Vous pouvez les consulter et les installer dans l'outil <b>Informations matérielles</b>, dans son onglet <b>Pilotes</b>."
 
 #, sh-format
-msgid "You may want to enlarge text and widgets size to improve readability. Click OK to run a configuration tool for screen setup and scaling."
-msgstr "Vous voulez peut-être agrandir la taille du texte et des widgets pour améliorer la lisibilité. Cliquez sur OK pour exécuter un outil de configuration pour la configuration de l'écran et la mise à l'échelle."
+msgid "Text may be hard to read on this screen. Do you want to open the screen setup and scaling tool?"
+msgstr "Le texte peut être difficile à lire sur cet écran. Voulez-vous ouvrir l'outil de configuration et de mise à l'échelle de l'écran ?"
 
 #, sh-format
 msgid "You will be able to create new custom submenus/folders structure and fill it with desired menu entries. You can create new shortcuts using right mouse click, or drag&drop icons from start menu or desktop into the MenuEditor window."

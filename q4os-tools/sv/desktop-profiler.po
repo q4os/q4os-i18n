@@ -439,6 +439,9 @@ msgstr "Välj standardskrivbordsmiljö."
 msgid "Please select default desktop environment. The lightweight and efficient Trinity desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced KDE Plasma desktop environment."
 msgstr "Välj standardskrivbordsmiljö. Det lättviktiga och effektiva Trinity-skrivbordet är installerat och förkonfigurerat som standard just nu. Installationsprogrammet för Q4OS har dock upptäckt att din dator är tillräckligt kraftfull för att köra den mer avancerade skrivbordsmiljön KDE Plasma."
 
+msgid "Please try again a few minutes later."
+msgstr "Försök igen om några minuter."
+
 msgid "Profile applied, but some flatpak applications were not installed or removed. You need to check the Internet connection and install the profile again."
 msgstr "Profilen har tillämpats, men vissa Flatpak-program kunde inte installeras eller tas bort. Kontrollera internetanslutningen och installera profilen igen."
 
@@ -565,6 +568,9 @@ msgstr "Onlineprofilerna på q4os.org rapporterade ett problem:"
 msgid "The package system could not work it out completely, the installation may differ."
 msgstr "Paketsystemet kunde inte lösa allt helt och hållet, så installationen kan avvika."
 
+msgid "The profile could not be installed completely, error code:"
+msgstr "Profilen kunde inte installeras helt, felkod:"
+
 msgid "The profile has been saved in your q4os.org account:"
 msgstr "Profilen har sparats på ditt q4os.org-konto:"
 
@@ -580,6 +586,9 @@ msgstr "Återställningspunkten kunde inte skapas. Tillståndet före installati
 msgid "The state before installing:"
 msgstr "Tillståndet före installationen:"
 
+msgid "There is not enough free disk space, the profile cannot be installed."
+msgstr "Det finns inte tillräckligt med ledigt diskutrymme, profilen kan inte installeras."
+
 msgid "This computer is signed in to q4os.org as:"
 msgstr "Den här datorn är inloggad på q4os.org som:"
 
@@ -591,6 +600,9 @@ msgstr "Den här profilen gör mer än att installera paket. Om du tillämpar de
 
 msgid "This profile has been already imported."
 msgstr "Den här profilen har redan importerats."
+
+msgid "This profile is made for another system version or computer type, file: "
+msgstr "Den här profilen är gjord för en annan systemversion eller en annan typ av dator, fil: "
 
 msgid "To restore it on any computer, sign in there: it appears in the list of profiles."
 msgstr "För att återställa den på valfri dator loggar du in där, så visas den i listan över profiler."
@@ -651,6 +663,9 @@ msgstr "Nu kan du redigera filen efter dina önskemål."
 
 msgid "You need a web browser to open the account page. Please install one and try again."
 msgstr "Du behöver en webbläsare för att öppna kontosidan. Installera en och försök igen."
+
+msgid "You need to free some disk space and try again."
+msgstr "Du behöver frigöra diskutrymme och försöka igen."
 
 msgid "add these software repositories:"
 msgstr "lägga till dessa programförråd:"

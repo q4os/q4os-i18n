@@ -440,6 +440,9 @@ msgstr "既定のデスクトップ環境を選択してください。"
 msgid "Please select default desktop environment. The lightweight and efficient Trinity desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced KDE Plasma desktop environment."
 msgstr "既定のデスクトップ環境を選択してください。現在は軽量で効率的な Trinity デスクトップがインストールされ、既定として設定されています。しかし Q4OS インストーラーは、お使いのコンピューターがより高機能な KDE Plasma デスクトップ環境を動作させるのに十分な性能を持っていることを検出しました。"
 
+msgid "Please try again a few minutes later."
+msgstr "数分後にもう一度お試しください。"
+
 msgid "Profile applied, but some flatpak applications were not installed or removed. You need to check the Internet connection and install the profile again."
 msgstr "プロファイルを適用しましたが、一部の Flatpak アプリケーションはインストールまたは削除されませんでした。インターネット接続を確認して、プロファイルをもう一度インストールする必要があります。"
 
@@ -566,6 +569,9 @@ msgstr "q4os.org のオンラインプロファイルから問題が報告され
 msgid "The package system could not work it out completely, the installation may differ."
 msgstr "パッケージシステムが完全には算出できなかったため、インストール内容が異なる場合があります。"
 
+msgid "The profile could not be installed completely, error code:"
+msgstr "プロファイルを完全にはインストールできませんでした。エラーコード:"
+
 msgid "The profile has been saved in your q4os.org account:"
 msgstr "プロファイルを q4os.org アカウントに保存しました:"
 
@@ -581,6 +587,9 @@ msgstr "復元ポイントを作成できませんでした。インストール
 msgid "The state before installing:"
 msgstr "インストール前の状態:"
 
+msgid "There is not enough free disk space, the profile cannot be installed."
+msgstr "ディスクの空き容量が不足しているため、プロファイルをインストールできません。"
+
 msgid "This computer is signed in to q4os.org as:"
 msgstr "このコンピューターは次のユーザーとして q4os.org にサインインしています:"
 
@@ -592,6 +601,9 @@ msgstr "このプロファイルはパッケージのインストール以外の
 
 msgid "This profile has been already imported."
 msgstr "このプロファイルはすでにインポートされています。"
+
+msgid "This profile is made for another system version or computer type, file: "
+msgstr "このプロファイルは別のシステムバージョンまたは別の種類のコンピューター用です。ファイル: "
 
 msgid "To restore it on any computer, sign in there: it appears in the list of profiles."
 msgstr "どのコンピューターでも復元するには、そこでサインインしてください: プロファイルの一覧に表示されます。"
@@ -652,6 +664,9 @@ msgstr "ファイルを好みに合わせて編集できます。"
 
 msgid "You need a web browser to open the account page. Please install one and try again."
 msgstr "アカウントのページを開くにはウェブブラウザーが必要です。インストールしてからもう一度お試しください。"
+
+msgid "You need to free some disk space and try again."
+msgstr "ディスクの空き容量を増やしてから、もう一度お試しください。"
 
 msgid "add these software repositories:"
 msgstr "次のソフトウェアリポジトリを追加します:"

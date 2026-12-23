@@ -442,6 +442,9 @@ msgstr "Selecione o ambiente de trabalho predefinido."
 msgid "Please select default desktop environment. The lightweight and efficient Trinity desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced KDE Plasma desktop environment."
 msgstr "Selecione o ambiente de trabalho predefinido. O leve e eficiente ambiente de trabalho Trinity está instalado e pré-configurado como predefinido no momento. No entanto, o instalador do Q4OS detetou automaticamente que o seu computador é suficientemente potente para operar o ambiente de trabalho mais avançado do KDE Plasma."
 
+msgid "Please try again a few minutes later."
+msgstr "Tente novamente dentro de alguns minutos."
+
 msgid "Profile applied, but some flatpak applications were not installed or removed. You need to check the Internet connection and install the profile again."
 msgstr "Perfil aplicado, mas algumas aplicações Flatpak não foram instaladas ou removidas. Tem de verificar a ligação à Internet e instalar o perfil novamente."
 
@@ -568,6 +571,9 @@ msgstr "Os perfis online de q4os.org comunicaram um problema:"
 msgid "The package system could not work it out completely, the installation may differ."
 msgstr "O sistema de pacotes não conseguiu determinar tudo, a instalação pode ser diferente."
 
+msgid "The profile could not be installed completely, error code:"
+msgstr "Não foi possível instalar o perfil por completo, código de erro:"
+
 msgid "The profile has been saved in your q4os.org account:"
 msgstr "O perfil foi guardado na sua conta q4os.org:"
 
@@ -583,6 +589,9 @@ msgstr "Não foi possível criar o ponto de restauro, o estado anterior à insta
 msgid "The state before installing:"
 msgstr "O estado antes da instalação:"
 
+msgid "There is not enough free disk space, the profile cannot be installed."
+msgstr "Não há espaço livre suficiente no disco, o perfil não pode ser instalado."
+
 msgid "This computer is signed in to q4os.org as:"
 msgstr "Este computador tem sessão iniciada em q4os.org como:"
 
@@ -594,6 +603,9 @@ msgstr "Este perfil faz mais do que instalar pacotes. Ao aplicá-lo irá:"
 
 msgid "This profile has been already imported."
 msgstr "Este perfil já foi importado."
+
+msgid "This profile is made for another system version or computer type, file: "
+msgstr "Este perfil foi feito para outra versão do sistema ou outro tipo de computador, ficheiro: "
 
 msgid "To restore it on any computer, sign in there: it appears in the list of profiles."
 msgstr "Para o restaurar em qualquer computador, inicie sessão lá: aparece na lista de perfis."
@@ -654,6 +666,9 @@ msgstr "Pode agora editar o ficheiro de acordo com as suas preferências."
 
 msgid "You need a web browser to open the account page. Please install one and try again."
 msgstr "Precisa de um navegador web para abrir a página da conta. Instale um e tente novamente."
+
+msgid "You need to free some disk space and try again."
+msgstr "Precisa de libertar espaço no disco e tentar novamente."
 
 msgid "add these software repositories:"
 msgstr "adicionar estes repositórios de software:"

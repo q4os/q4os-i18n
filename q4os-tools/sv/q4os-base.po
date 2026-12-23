@@ -281,8 +281,8 @@ msgid "You can review and install them in the <b>Hardware info</b> tool, on its 
 msgstr "Du kan granska och installera dem i verktyget <b>Hårdvaruinformation</b> under fliken <b>Drivrutiner</b>."
 
 #, sh-format
-msgid "You may want to enlarge text and widgets size to improve readability. Click OK to run a configuration tool for screen setup and scaling."
-msgstr "Du kan förstora text och gränssnittselement för bättre läsbarhet. Klicka på OK för att köra verktyget för skärminställning och skalning."
+msgid "Text may be hard to read on this screen. Do you want to open the screen setup and scaling tool?"
+msgstr "Texten kan vara svår att läsa på den här skärmen. Vill du öppna verktyget för skärminställning och skalning?"
 
 #, sh-format
 msgid "You will be able to create new custom submenus/folders structure and fill it with desired menu entries. You can create new shortcuts using right mouse click, or drag&drop icons from start menu or desktop into the MenuEditor window."

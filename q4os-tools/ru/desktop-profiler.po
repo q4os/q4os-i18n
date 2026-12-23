@@ -440,6 +440,9 @@ msgstr "Пожалуйста, выберите среду рабочего ст�
 msgid "Please select default desktop environment. The lightweight and efficient Trinity desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced KDE Plasma desktop environment."
 msgstr "Пожалуйста, выберите среду рабочего стола по умолчанию. На данный момент установлен и предварительно настроен лёгкий и эффективный рабочий стол Trinity. Тем не менее, программа установки Q4OS автоматически определила, что ваш компьютер достаточно мощный для работы с более совершенной средой рабочего стола KDE Plasma."
 
+msgid "Please try again a few minutes later."
+msgstr "Повторите попытку через несколько минут."
+
 msgid "Profile applied, but some flatpak applications were not installed or removed. You need to check the Internet connection and install the profile again."
 msgstr "Профиль применён, но некоторые приложения Flatpak не были установлены или удалены. Нужно проверить подключение к Интернету и установить профиль ещё раз."
 
@@ -566,6 +569,9 @@ msgstr "Онлайн-профили на q4os.org сообщили о пробл
 msgid "The package system could not work it out completely, the installation may differ."
 msgstr "Система пакетов не смогла рассчитать всё полностью, установка может отличаться."
 
+msgid "The profile could not be installed completely, error code:"
+msgstr "Не удалось полностью установить профиль, код ошибки:"
+
 msgid "The profile has been saved in your q4os.org account:"
 msgstr "Профиль сохранён в вашей учётной записи q4os.org:"
 
@@ -581,6 +587,9 @@ msgstr "Не удалось создать точку восстановлени
 msgid "The state before installing:"
 msgstr "Состояние до установки:"
 
+msgid "There is not enough free disk space, the profile cannot be installed."
+msgstr "Недостаточно свободного места на диске, профиль нельзя установить."
+
 msgid "This computer is signed in to q4os.org as:"
 msgstr "Этот компьютер вошёл в q4os.org как:"
 
@@ -592,6 +601,9 @@ msgstr "Этот профиль не только устанавливает п�
 
 msgid "This profile has been already imported."
 msgstr "Этот профиль уже был импортирован."
+
+msgid "This profile is made for another system version or computer type, file: "
+msgstr "Этот профиль предназначен для другой версии системы или другого типа компьютера, файл: "
 
 msgid "To restore it on any computer, sign in there: it appears in the list of profiles."
 msgstr "Чтобы восстановить его на любом компьютере, войдите там в учётную запись: он появится в списке профилей."
@@ -652,6 +664,9 @@ msgstr "Теперь вы можете изменить файл в соотве
 
 msgid "You need a web browser to open the account page. Please install one and try again."
 msgstr "Чтобы открыть страницу учётной записи, нужен веб-браузер. Установите его и повторите попытку."
+
+msgid "You need to free some disk space and try again."
+msgstr "Нужно освободить место на диске и повторить попытку."
 
 msgid "add these software repositories:"
 msgstr "добавит эти репозитории программ:"

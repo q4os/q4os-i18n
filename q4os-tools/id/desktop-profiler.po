@@ -439,6 +439,9 @@ msgstr "Silakan pilih lingkungan desktop bawaan."
 msgid "Please select default desktop environment. The lightweight and efficient Trinity desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced KDE Plasma desktop environment."
 msgstr "Silakan pilih lingkungan desktop bawaan. Saat ini desktop Trinity yang ringan dan efisien telah terpasang dan dikonfigurasi sebagai bawaan. Namun, pemasang Q4OS mendeteksi bahwa komputer Anda cukup kuat untuk menjalankan lingkungan desktop yang lebih canggih, KDE Plasma."
 
+msgid "Please try again a few minutes later."
+msgstr "Silakan coba lagi beberapa menit lagi."
+
 msgid "Profile applied, but some flatpak applications were not installed or removed. You need to check the Internet connection and install the profile again."
 msgstr "Profil diterapkan, tetapi beberapa aplikasi Flatpak tidak terpasang atau tidak terhapus. Anda perlu memeriksa koneksi Internet dan memasang profil lagi."
 
@@ -565,6 +568,9 @@ msgstr "Profil daring di q4os.org melaporkan masalah:"
 msgid "The package system could not work it out completely, the installation may differ."
 msgstr "Sistem paket tidak dapat menghitungnya sepenuhnya, pemasangan mungkin berbeda."
 
+msgid "The profile could not be installed completely, error code:"
+msgstr "Profil tidak dapat dipasang sepenuhnya, kode kesalahan:"
+
 msgid "The profile has been saved in your q4os.org account:"
 msgstr "Profil telah disimpan di akun q4os.org Anda:"
 
@@ -580,6 +586,9 @@ msgstr "Titik pemulihan tidak dapat dibuat, keadaan sebelum pemasangan tidak dap
 msgid "The state before installing:"
 msgstr "Keadaan sebelum pemasangan:"
 
+msgid "There is not enough free disk space, the profile cannot be installed."
+msgstr "Ruang disk kosong tidak cukup, profil tidak dapat dipasang."
+
 msgid "This computer is signed in to q4os.org as:"
 msgstr "Komputer ini masuk ke q4os.org sebagai:"
 
@@ -591,6 +600,9 @@ msgstr "Profil ini melakukan lebih dari sekadar memasang paket. Menerapkannya ak
 
 msgid "This profile has been already imported."
 msgstr "Profil ini sudah diimpor."
+
+msgid "This profile is made for another system version or computer type, file: "
+msgstr "Profil ini dibuat untuk versi sistem atau jenis komputer lain, berkas: "
 
 msgid "To restore it on any computer, sign in there: it appears in the list of profiles."
 msgstr "Untuk memulihkannya di komputer mana pun, masuklah di sana: profil akan muncul di daftar profil."
@@ -651,6 +663,9 @@ msgstr "Sekarang Anda dapat menyunting berkas sesuai keinginan Anda."
 
 msgid "You need a web browser to open the account page. Please install one and try again."
 msgstr "Anda memerlukan peramban web untuk membuka halaman akun. Silakan pasang peramban lalu coba lagi."
+
+msgid "You need to free some disk space and try again."
+msgstr "Anda perlu mengosongkan ruang disk lalu mencoba lagi."
 
 msgid "add these software repositories:"
 msgstr "menambahkan repositori perangkat lunak ini:"
