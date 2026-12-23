@@ -638,6 +638,9 @@ msgstr "Feltöltöd a kiválasztott profilt a q4os.org-fiókodba?"
 msgid "Use it only if you trust where it came from."
 msgstr "Csak akkor használd, ha megbízol a forrásában."
 
+msgid "Warning:"
+msgstr "Figyelmeztetés:"
+
 msgid "Without signing in, the restore code works too - for anyone who has it:"
 msgstr "Bejelentkezés nélkül is működik a visszaállítási kód - bárkinek, akinél megvan:"
 

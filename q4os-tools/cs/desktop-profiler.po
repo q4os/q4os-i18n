@@ -637,6 +637,9 @@ msgstr "Nahrát vybraný profil do vašeho účtu q4os.org?"
 msgid "Use it only if you trust where it came from."
 msgstr "Použijte jej, pouze pokud důvěřujete jeho původu."
 
+msgid "Warning:"
+msgstr "Varování:"
+
 msgid "Without signing in, the restore code works too - for anyone who has it:"
 msgstr "I bez přihlášení funguje kód pro obnovení - pro každého, kdo jej má:"
 

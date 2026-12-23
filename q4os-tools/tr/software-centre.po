@@ -127,6 +127,9 @@ msgstr "Veriler yükleniyor ..."
 msgid "More options"
 msgstr "Diğer seçenekler"
 
+msgid "Most applications are shown only after the list of applications is updated. Do you want to update it now?"
+msgstr "Uygulamaların çoğu ancak uygulama listesi güncellendikten sonra gösterilir. Listeyi şimdi güncellemek istiyor musunuz?"
+
 msgid "Not installed:"
 msgstr "Kurulu değil:"
 
@@ -183,6 +186,12 @@ msgstr "Kaldır"
 
 msgid "Uninstall now"
 msgstr "Şimdi kaldır"
+
+msgid "Update now"
+msgstr "Şimdi güncelle"
+
+msgid "Updating the list of applications ..."
+msgstr "Uygulama listesi güncelleniyor ..."
 
 msgid "action1"
 msgstr "action1"

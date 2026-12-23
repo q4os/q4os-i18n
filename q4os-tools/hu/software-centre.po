@@ -128,6 +128,9 @@ msgstr "Adatok betöltése ..."
 msgid "More options"
 msgstr "További opciók"
 
+msgid "Most applications are shown only after the list of applications is updated. Do you want to update it now?"
+msgstr "A legtöbb alkalmazás csak az alkalmazáslista frissítése után jelenik meg. Szeretnéd most frissíteni?"
+
 msgid "Not installed:"
 msgstr "Nincs telepítve:"
 
@@ -184,6 +187,12 @@ msgstr "Eltávolítás"
 
 msgid "Uninstall now"
 msgstr "Eltávolítás most"
+
+msgid "Update now"
+msgstr "Frissítés most"
+
+msgid "Updating the list of applications ..."
+msgstr "Az alkalmazáslista frissítése ..."
 
 msgid "action1"
 msgstr "action1"

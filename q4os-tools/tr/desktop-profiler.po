@@ -637,6 +637,9 @@ msgstr "Seçili profil q4os.org hesabınıza yüklensin mi?"
 msgid "Use it only if you trust where it came from."
 msgstr "Yalnızca kaynağına güveniyorsanız kullanın."
 
+msgid "Warning:"
+msgstr "Uyarı:"
+
 msgid "Without signing in, the restore code works too - for anyone who has it:"
 msgstr "Oturum açmadan da geri yükleme kodu çalışır - ona sahip olan herkes için:"
 

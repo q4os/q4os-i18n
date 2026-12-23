@@ -637,6 +637,9 @@ msgstr "Unggah profil yang dipilih ke akun q4os.org Anda?"
 msgid "Use it only if you trust where it came from."
 msgstr "Gunakan hanya jika Anda memercayai sumbernya."
 
+msgid "Warning:"
+msgstr "Peringatan:"
+
 msgid "Without signing in, the restore code works too - for anyone who has it:"
 msgstr "Tanpa masuk, kode pemulihan juga berfungsi - bagi siapa pun yang memilikinya:"
 

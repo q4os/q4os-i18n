@@ -638,6 +638,9 @@ msgstr "¿Subir el perfil seleccionado a su cuenta de q4os.org?"
 msgid "Use it only if you trust where it came from."
 msgstr "Úselo solo si confía en su procedencia."
 
+msgid "Warning:"
+msgstr "Advertencia:"
+
 msgid "Without signing in, the restore code works too - for anyone who has it:"
 msgstr "Sin iniciar sesión, el código de restauración también funciona, para cualquiera que lo tenga:"
 

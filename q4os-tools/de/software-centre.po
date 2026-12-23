@@ -128,6 +128,9 @@ msgstr "Daten werden geladen ..."
 msgid "More options"
 msgstr "Mehr Optionen"
 
+msgid "Most applications are shown only after the list of applications is updated. Do you want to update it now?"
+msgstr "Die meisten Anwendungen werden erst angezeigt, wenn die Anwendungsliste aktualisiert ist. Möchten Sie sie jetzt aktualisieren?"
+
 msgid "Not installed:"
 msgstr "Nicht installiert:"
 
@@ -184,6 +187,12 @@ msgstr "Deinstallieren"
 
 msgid "Uninstall now"
 msgstr "Jetzt deinstallieren"
+
+msgid "Update now"
+msgstr "Jetzt aktualisieren"
+
+msgid "Updating the list of applications ..."
+msgstr "Anwendungsliste wird aktualisiert ..."
 
 msgid "action1"
 msgstr "Aktion1"

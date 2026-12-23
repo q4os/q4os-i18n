@@ -127,6 +127,9 @@ msgstr "Memuat data ..."
 msgid "More options"
 msgstr "Opsi lainnya"
 
+msgid "Most applications are shown only after the list of applications is updated. Do you want to update it now?"
+msgstr "Sebagian besar aplikasi baru ditampilkan setelah daftar aplikasi diperbarui. Apakah Anda ingin memperbaruinya sekarang?"
+
 msgid "Not installed:"
 msgstr "Belum terpasang:"
 
@@ -183,6 +186,12 @@ msgstr "Copot"
 
 msgid "Uninstall now"
 msgstr "Copot sekarang"
+
+msgid "Update now"
+msgstr "Perbarui sekarang"
+
+msgid "Updating the list of applications ..."
+msgstr "Memperbarui daftar aplikasi ..."
 
 msgid "action1"
 msgstr "action1"

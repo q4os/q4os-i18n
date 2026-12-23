@@ -129,6 +129,9 @@ msgstr "Wczytywanie danych ..."
 msgid "More options"
 msgstr "Więcej opcji"
 
+msgid "Most applications are shown only after the list of applications is updated. Do you want to update it now?"
+msgstr "Większość aplikacji jest widoczna dopiero po zaktualizowaniu listy aplikacji. Czy chcesz ją teraz zaktualizować?"
+
 msgid "Not installed:"
 msgstr "Niezainstalowany:"
 
@@ -185,6 +188,12 @@ msgstr "Odinstaluj"
 
 msgid "Uninstall now"
 msgstr "Odinstaluj teraz"
+
+msgid "Update now"
+msgstr "Zaktualizuj teraz"
+
+msgid "Updating the list of applications ..."
+msgstr "Aktualizowanie listy aplikacji ..."
 
 msgid "action1"
 msgstr "action1"

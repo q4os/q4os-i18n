@@ -127,6 +127,9 @@ msgstr "正在加载数据 ..."
 msgid "More options"
 msgstr "更多选项"
 
+msgid "Most applications are shown only after the list of applications is updated. Do you want to update it now?"
+msgstr "大多数应用程序在更新应用程序列表后才会显示。您要现在更新吗？"
+
 msgid "Not installed:"
 msgstr "未安装："
 
@@ -183,6 +186,12 @@ msgstr "卸载"
 
 msgid "Uninstall now"
 msgstr "立即卸载"
+
+msgid "Update now"
+msgstr "立即更新"
+
+msgid "Updating the list of applications ..."
+msgstr "正在更新应用程序列表 ..."
 
 msgid "action1"
 msgstr "action1"

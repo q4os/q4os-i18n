@@ -127,6 +127,9 @@ msgstr "Läser in data..."
 msgid "More options"
 msgstr "Fler alternativ"
 
+msgid "Most applications are shown only after the list of applications is updated. Do you want to update it now?"
+msgstr "De flesta program visas först när programlistan har uppdaterats. Vill du uppdatera den nu?"
+
 msgid "Not installed:"
 msgstr "Inte installerat:"
 
@@ -183,6 +186,12 @@ msgstr "Avinstallera"
 
 msgid "Uninstall now"
 msgstr "Avinstallera nu"
+
+msgid "Update now"
+msgstr "Uppdatera nu"
+
+msgid "Updating the list of applications ..."
+msgstr "Uppdaterar programlistan ..."
 
 msgid "action1"
 msgstr "action1"

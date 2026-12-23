@@ -638,6 +638,9 @@ msgstr "Отправить выбранный профиль в вашу учё�
 msgid "Use it only if you trust where it came from."
 msgstr "Используйте его, только если доверяете источнику."
 
+msgid "Warning:"
+msgstr "Предупреждение:"
+
 msgid "Without signing in, the restore code works too - for anyone who has it:"
 msgstr "И без входа код восстановления работает — для любого, у кого он есть:"
 

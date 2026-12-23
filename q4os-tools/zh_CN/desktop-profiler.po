@@ -637,6 +637,9 @@ msgstr "将所选配置上传到您的 q4os.org 帐户？"
 msgid "Use it only if you trust where it came from."
 msgstr "仅在您信任其来源时才使用。"
 
+msgid "Warning:"
+msgstr "警告："
+
 msgid "Without signing in, the restore code works too - for anyone who has it:"
 msgstr "不登录时恢复代码也有效——任何拥有它的人都可使用："
 

@@ -127,6 +127,9 @@ msgstr "Načítají se data ..."
 msgid "More options"
 msgstr "Další možnosti"
 
+msgid "Most applications are shown only after the list of applications is updated. Do you want to update it now?"
+msgstr "Většina aplikací se zobrazí až po aktualizaci seznamu aplikací. Chcete ho nyní aktualizovat?"
+
 msgid "Not installed:"
 msgstr "Nenainstalováno:"
 
@@ -183,6 +186,12 @@ msgstr "Odinstalovat"
 
 msgid "Uninstall now"
 msgstr "Odinstalovat nyní"
+
+msgid "Update now"
+msgstr "Aktualizovat"
+
+msgid "Updating the list of applications ..."
+msgstr "Aktualizuje se seznam aplikací ..."
 
 msgid "action1"
 msgstr "action1"

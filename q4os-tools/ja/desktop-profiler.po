@@ -638,6 +638,9 @@ msgstr "選択したプロファイルを q4os.org アカウントにアップ�
 msgid "Use it only if you trust where it came from."
 msgstr "入手元を信頼できる場合にのみ使用してください。"
 
+msgid "Warning:"
+msgstr "警告:"
+
 msgid "Without signing in, the restore code works too - for anyone who has it:"
 msgstr "サインインしなくても、復元コードは使えます - それを持っている人なら誰でも:"
 

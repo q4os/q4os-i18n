@@ -637,6 +637,9 @@ msgstr "Vill du ladda upp den valda profilen till ditt q4os.org-konto?"
 msgid "Use it only if you trust where it came from."
 msgstr "Använd den bara om du litar på dess källa."
 
+msgid "Warning:"
+msgstr "Varning:"
+
 msgid "Without signing in, the restore code works too - for anyone who has it:"
 msgstr "Utan inloggning fungerar även återställningskoden – för alla som har den:"
 

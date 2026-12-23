@@ -637,6 +637,9 @@ msgstr "Надіслати вибраний профіль до вашого о�
 msgid "Use it only if you trust where it came from."
 msgstr "Використовуйте його, лише якщо довіряєте джерелу."
 
+msgid "Warning:"
+msgstr "Попередження:"
+
 msgid "Without signing in, the restore code works too - for anyone who has it:"
 msgstr "І без входу код відновлення працює - для будь-кого, хто його має:"
 

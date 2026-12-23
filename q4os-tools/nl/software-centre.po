@@ -128,6 +128,9 @@ msgstr "Gegevens worden geladen ..."
 msgid "More options"
 msgstr "Meer opties"
 
+msgid "Most applications are shown only after the list of applications is updated. Do you want to update it now?"
+msgstr "De meeste toepassingen worden pas getoond nadat de lijst met toepassingen is bijgewerkt. Wilt u deze nu bijwerken?"
+
 msgid "Not installed:"
 msgstr "Niet geïnstalleerd:"
 
@@ -184,6 +187,12 @@ msgstr "Deïnstalleren"
 
 msgid "Uninstall now"
 msgstr "Nu deïnstalleren"
+
+msgid "Update now"
+msgstr "Nu bijwerken"
+
+msgid "Updating the list of applications ..."
+msgstr "Lijst met toepassingen wordt bijgewerkt ..."
 
 msgid "action1"
 msgstr "actie1"

@@ -637,6 +637,9 @@ msgstr "להעלות את הפרופיל הנבחר לחשבון q4os.org שלך
 msgid "Use it only if you trust where it came from."
 msgstr "השתמש בו רק אם אתה סומך על המקור שלו."
 
+msgid "Warning:"
+msgstr "אזהרה:"
+
 msgid "Without signing in, the restore code works too - for anyone who has it:"
 msgstr "גם ללא התחברות קוד השחזור עובד - לכל מי שמחזיק בו:"
 

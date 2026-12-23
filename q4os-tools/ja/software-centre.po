@@ -127,6 +127,9 @@ msgstr "データを読み込み中 ..."
 msgid "More options"
 msgstr "その他のオプション"
 
+msgid "Most applications are shown only after the list of applications is updated. Do you want to update it now?"
+msgstr "ほとんどのアプリケーションは、アプリケーション一覧を更新した後に表示されます。今すぐ更新しますか？"
+
 msgid "Not installed:"
 msgstr "未インストール:"
 
@@ -183,6 +186,12 @@ msgstr "アンインストール"
 
 msgid "Uninstall now"
 msgstr "今すぐアンインストール"
+
+msgid "Update now"
+msgstr "今すぐ更新"
+
+msgid "Updating the list of applications ..."
+msgstr "アプリケーション一覧を更新しています ..."
 
 msgid "action1"
 msgstr "action1"
