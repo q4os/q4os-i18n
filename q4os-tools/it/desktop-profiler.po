@@ -18,7 +18,7 @@ msgstr ""
 "X-Generator: Poedit 3.2.2\n"
 
 msgid "  Install >"
-msgstr "  Installazione >"
+msgstr "  Installa >"
 
 msgid "* select please *"
 msgstr "* seleziona, per favore *"
@@ -75,7 +75,7 @@ msgid "<p align=justify>This dialog lets you choose an additional desktop enviro
 msgstr "<p align=justify>Questa finestra di dialogo ti permette di scegliere un ambiente desktop (Desktop Environment, DE) addizionale, da installare parallelamente all'ambiente desktop predefinito di Q4OS.</p><p align=justify>Si prega di non usare questa opzione se non si è sicuri di quello che si sta facendo.</p>"
 
 msgid "<p>Couldn't open file.</p>"
-msgstr "p>E' stato impossibile aprire il file</p>"
+msgstr "<p>È stato impossibile aprire il file.</p>"
 
 msgid "<p>Do you want to cancel pending operation ?</p>"
 msgstr "<p>Vuoi annullare l'operazione in sospeso ?</p>"
@@ -114,7 +114,7 @@ msgid "Additional desktops to install:"
 msgstr "Desktop aggiuntivi da installare:"
 
 msgid "Additional repositories:"
-msgstr "Repositories aggiuntivi:"
+msgstr "Repository aggiuntivi:"
 
 msgid "All the details, the dependencies included: right click > Profile info."
 msgstr "Tutti i dettagli, dipendenze incluse: clic destro > Descrizione profilo."
@@ -183,7 +183,7 @@ msgid "Command to run before the installation:"
 msgstr "Comando da eseguire prima dell'installazione:"
 
 msgid "Configuration file:"
-msgstr "File di confirazione:"
+msgstr "File di configurazione:"
 
 msgid "DEB packages:"
 msgstr "Pacchetti DEB:"
@@ -246,7 +246,7 @@ msgid "Error: profile not found, file: "
 msgstr "Errore: profilo non trovato, file: "
 
 msgid "Exit code: "
-msgstr "Lo script prerun ha richiesto l’uscita. Codice di uscita: "
+msgstr "Codice di uscita: "
 
 msgid "Export"
 msgstr "Esporta"
@@ -255,7 +255,7 @@ msgid "Failed to read packages list, file: "
 msgstr "Errore nella lettura della lista dei pacchetti, file: "
 
 msgid "Failed to read repositories list, file: "
-msgstr "Errore nella lettura della lista dei repositories, file: "
+msgstr "Errore nella lettura della lista dei repository, file: "
 
 msgid "Finish >"
 msgstr "Fine >"
@@ -264,7 +264,7 @@ msgid "Flatpak applications:"
 msgstr "Applicazioni Flatpak:"
 
 msgid "Flatpak plugin completed, Ok"
-msgstr "Installazione del plugin per Flatpak completata, Ok"
+msgstr "Plugin Flatpak completato, Ok"
 
 msgid "For experts only. Ultimately minimal desktop, you will be free to set anything up by yourself."
 msgstr "Solo per esperti. Desktop ridotto al minimo, potrai configurare tutto da solo."
@@ -423,10 +423,10 @@ msgid "Please enter restore code, or Internet address:"
 msgstr "Inserisci il codice di ripristino o l'indirizzo Internet:"
 
 msgid "Please re-login active session as soon as possible."
-msgstr "Per favore riavvia il server X il prima possibile."
+msgstr "Per favore esci e rientra nella sessione il prima possibile."
 
 msgid "Please reboot as soon as possible."
-msgstr "Per favore riavvia il server X il prima possibile."
+msgstr "Per favore riavvia il computer il prima possibile."
 
 msgid "Please reboot your computer as soon as possible. Do you want reboot just now ?"
 msgstr "Per favore riavvia il tuo computer il prima possibile. Vuoi riavviare ora?"
@@ -435,14 +435,10 @@ msgid "Please restart X server as soon as possible."
 msgstr "Per favore riavvia il server X il prima possibile."
 
 msgid "Please select default desktop environment."
-msgstr "Desktop profiler - seleziona l'ambiente desktop predefinito."
+msgstr "Seleziona l'ambiente desktop predefinito."
 
 msgid "Please select default desktop environment. The lightweight and efficient Trinity desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced KDE Plasma desktop environment."
-msgstr ""
-"<html>\n"
-"<font size=\"5\"><p>Seleziona l'ambiente desktop predefinito.</p></font>\n"
-"<p align=justify>L'ambiente desktop <b>Trinity</b> , leggero ed efficiente, è stato installato e selezionato come ambiente desktop predefinito. Tuttavia, il programma di installazione di Q4OS ha rilevato automaticamente che il computer è abbastanza potente da utilizzare l'ambiente desktop<b>KDE Plasma</b> più avanzato.</p>\n"
-"</html>."
+msgstr "Seleziona l'ambiente desktop predefinito. L'ambiente desktop Trinity, leggero ed efficiente, è al momento installato e preconfigurato come predefinito. Tuttavia, il programma di installazione di Q4OS ha rilevato automaticamente che il computer è abbastanza potente da utilizzare il più avanzato ambiente desktop KDE Plasma."
 
 msgid "Profile applied, but some flatpak applications were not installed or removed. You need to check the Internet connection and install the profile again."
 msgstr "Profilo applicato, ma alcune applicazioni Flatpak non sono state installate o rimosse. Devi controllare la connessione a Internet e installare di nuovo il profilo."
@@ -643,13 +639,13 @@ msgid "Yes, I really want to install additional DE"
 msgstr "Sì, voglio davvero installare un altro ambiente desktop"
 
 msgid "You are about to cancel desktop profiler without installing a profile. Are you sure ?"
-msgstr "Si sta per cancellareun profilo deskot senza averne installato un altro. Continuare ?"
+msgstr "Stai per chiudere Desktop Profiler senza aver installato un profilo. Sei sicuro ?"
 
 msgid "You are about to import a profile downloaded from the Internet:"
 msgstr "Stai per importare un profilo scaricato da Internet:"
 
 msgid "You are calling for an alternative desktop installation, but it's not compatible with the profile selected. Please select another profile or desktop."
-msgstr "<p>Stai cercando di installare un ambiente desktop alternativo, ma non è compatibile con il profilo selezionato. Per favore, seleziona un altro profilo dallo strumento Desktop Profiler.</p>."
+msgstr "Stai cercando di installare un ambiente desktop alternativo, ma non è compatibile con il profilo selezionato. Per favore, seleziona un altro profilo o un altro desktop."
 
 msgid "You can now edit the file to your preferences."
 msgstr "Adesso puoi modificare il file in base alle tue preferenze."

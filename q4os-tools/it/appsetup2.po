@@ -24,7 +24,7 @@ msgid "<b>Fast system checks</b><br>&nbsp;&nbsp;&nbsp;System is prechecking inst
 msgstr "<b>Veloce controllo del sistema</b><br>&nbsp;&nbsp;&nbsp;Il sistema sta verificando preliminarmente l'ambiente di installazione"
 
 msgid "<b>Get permissions</b><br>&nbsp;&nbsp;&nbsp;System asks for installation permissions"
-msgstr "<b>Ottenimento permessi/b><br>&nbsp;&nbsp;&nbsp;Il sistema richiede permessi per installazione"
+msgstr "<b>Ottenimento permessi</b><br>&nbsp;&nbsp;&nbsp;Il sistema richiede permessi per installazione"
 
 msgid "<b>Installing</b><br>&nbsp;&nbsp;&nbsp;Please wait while software is being installed"
 msgstr "<b>Installazione</b><br>&nbsp;&nbsp;&nbsp;Per favore attendere mentre il software viene installato"
@@ -38,9 +38,9 @@ msgid ""
 "<p>Click Finish to close the wizard.<br><br><br><br><br></p>\n"
 "<p>Visit _SUBST_SWNAME_ website for the latest news, FAQs and support</p>"
 msgstr ""
-"<p><h2>il programma di installazione ha completato la configurazione di _SUBST_SWNAME_</h2><br></p>\n"
+"<p><h2>Il programma di installazione ha completato la configurazione di _SUBST_SWNAME_</h2><br></p>\n"
 "<p>Il programma _SUBST_SWNAME_ è stato installato sul tuo computer.<br></p>\n"
-"<p>Clicca su \"Finish\" per chiudere lil programma di installazione<br><br><br><br><br><br></p>\n"
+"<p>Clicca su \"Finito\" per chiudere il programma di installazione.<br><br><br><br><br></p>\n"
 "<p>Visita il sito di _SUBST_SWNAME_ per le ultime novità, le domande frequenti e il supporto</p>"
 
 msgid ""
@@ -63,7 +63,7 @@ msgstr "<p>Impossibile rilevare la versione del sistema Q4OS.</p><p>Annullamento
 
 # Dati iniziali incompleti! Installazione annullata.
 msgid "<p>Initial data incomplete !</p><p> Canceling installation ...</p>"
-msgstr "<p>Inizializzazione dei dati incompleta !</p><p> Cancellazione dell'installazione ...</p>"
+msgstr "<p>Inizializzazione dei dati incompleta !</p><p> Annullamento dell'installazione ...</p>"
 
 msgid "<p>Internet connection is inactive or very slow. Installer needs to download application packages from Q4OS Internet sources. Setup cannot continue ...</p>"
 msgstr "<p>La connessione ad Internet non è attiva oppure è troppo lenta. L'assistente ne ha bisogno per connettersi ai server di Q4OS e scaricare i pacchetti del programma. L'installazione non può continuare ... </p>"
@@ -114,7 +114,7 @@ msgid "Cancel"
 msgstr "Annulla"
 
 msgid "Canceling installation ..."
-msgstr "Cancellazione dell'installazione ..."
+msgstr "Annullamento dell'installazione ..."
 
 msgid "Cannot lock APT database, exiting ..."
 msgstr "Impossibile bloccare il database di APT, uscita in corso..."
@@ -222,7 +222,7 @@ msgid "Failed. Configuration file doesn't exist."
 msgstr "Non riuscito. Il file di configurazione non esiste."
 
 msgid "Failed. Input file doesn't exist."
-msgstr "Non riuscito.  Il file di input non esiste."
+msgstr "Non riuscito. Il file di input non esiste."
 
 msgid "Finish >"
 msgstr "Finito >"
@@ -240,7 +240,7 @@ msgid "Flatpak is not installed, so cancelling installation. Please install flat
 msgstr "Flatpak non è installato, quindi l’installazione viene annullata. Per favore installa prima il pacchetto flatpak..."
 
 msgid "Flatpak isn't installed ... Cancel !"
-msgstr "Flatpak non è installato... Cancellazione in corso!"
+msgstr "Flatpak non è installato ... Annullamento !"
 
 msgid "Flatpak isn't installed, exiting ..."
 msgstr "Flatpak non è installato, uscita ..."
@@ -249,7 +249,7 @@ msgid "I Agree"
 msgstr "Accetto"
 
 msgid "If you accept the terms of the agreement, click I Agree to continue. You must accept the agreement to install _SUBST_SWNAME_ software."
-msgstr "Se accetti i termini di licenza, premi Accetto per continuare. Devi accettare i termini di licenza per installare _SUBST_SWNAME_ ."
+msgstr "Se accetti i termini di licenza, premi Accetto per continuare. Devi accettare i termini di licenza per installare _SUBST_SWNAME_."
 
 msgid "Install >"
 msgstr "Installa >"
@@ -273,7 +273,7 @@ msgid "Installing package ..."
 msgstr "Installazione dei pacchetti ..."
 
 msgid "Insufficient permissions, user isn't member of \"sudo\" group, exiting ..."
-msgstr "Permessi insufficienti, l’utente non haa i permessi diamministratore, uscita in corso ..."
+msgstr "Permessi insufficienti, l’utente non ha i permessi di amministratore, uscita in corso ..."
 
 msgid "License text ..."
 msgstr "Contratto di licenza..."
@@ -282,7 +282,7 @@ msgid "Next >"
 msgstr "Avanti >"
 
 msgid "No Flathub repository ... Cancel !"
-msgstr "Repository Flathub non presente ... cancellazione in corso !"
+msgstr "Repository Flathub non presente ... annullamento in corso !"
 
 msgid "No Flathub repository, exiting ..."
 msgstr "Repository Flathub non presente, uscita in corso ..."
@@ -306,10 +306,10 @@ msgid "Package system still not consistent, canceling installation ..."
 msgstr "Sistema di gestione dei pacchetti ancora non consistente, annullamento dell'installazione ..."
 
 msgid "Partial update sw database ..."
-msgstr "Update parziale del database delle applicazioni ..."
+msgstr "Aggiornamento parziale del database delle applicazioni ..."
 
 msgid "Partial update sw database ... Done"
-msgstr "Update parziale del database delle applicazioni … Fatto"
+msgstr "Aggiornamento parziale del database delle applicazioni … Fatto"
 
 msgid "Passed OK"
 msgstr "Superato"
@@ -357,7 +357,7 @@ msgid "Running custom scripts ..."
 msgstr "Esecuzione di script personalizzati in corso..."
 
 msgid "Running custom scripts ... Done"
-msgstr "Esecuzione dei pacchetti di sistema … Fatto"
+msgstr "Esecuzione di script personalizzati ... Fatto"
 
 msgid "Searching for language packages ..."
 msgstr "Ricerca dei pacchetti della lingua …"
@@ -390,7 +390,7 @@ msgid "Testing Internet connection ... Failed !"
 msgstr "Test della connessione ad Internet … Fallito!"
 
 msgid "Testing Internet connection ... OK"
-msgstr "Test della connessione ad Internet ...OK"
+msgstr "Test della connessione ad Internet ... OK"
 
 msgid "Testing installation ..."
 msgstr "Test dell'installazione ..."
@@ -414,13 +414,13 @@ msgid "Unsupported distro"
 msgstr "Distribuzione non supportata"
 
 msgid "Update Apt database ..."
-msgstr "Aggiornamento Apt database ..."
+msgstr "Aggiornamento del database Apt ..."
 
 msgid "Update sw database ..."
-msgstr "Update del database delle applicazioni …"
+msgstr "Aggiornamento del database delle applicazioni …"
 
 msgid "Update sw database ... Done"
-msgstr "Update del database delle applicazioni … Fatto"
+msgstr "Aggiornamento del database delle applicazioni … Fatto"
 
 msgid "Update system cache ..."
 msgstr "Aggiornamento della cache di sistema …"
@@ -441,7 +441,7 @@ msgid "Warning: cannot terminate proc_lock !"
 msgstr "Attenzione: impossibile terminare proc_lock !"
 
 msgid "Warning: proc_lock is already running, trying to rerun qprocess !"
-msgstr "Attenzione: proc_lock è già in esecuzione, provare a ricaricare qprocess !"
+msgstr "Attenzione: proc_lock è già in esecuzione, tentativo di rieseguire qprocess !"
 
 msgid "You are trying to install flatpak based software."
 msgstr "Si sta tentando di installare un software basato su Flatpak."
@@ -450,7 +450,7 @@ msgid "already installed, exiting ..."
 msgstr "già installato, uscita in corso ..."
 
 msgid "clean"
-msgstr "pulizia"
+msgstr "pulito"
 
 msgid "evaluating..."
 msgstr "valutazione in corso..."
@@ -462,7 +462,7 @@ msgid "good"
 msgstr "buono"
 
 msgid "installed ... Cancel !"
-msgstr "installato... Cancellazione !"
+msgstr "installato ... Annullamento !"
 
 msgid "installed, newer version to upgrade"
 msgstr "installato, versione più recente da aggiornare"

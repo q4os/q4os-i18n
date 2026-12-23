@@ -60,7 +60,7 @@ msgid "&Update now"
 msgstr "Jetzt &aktualisieren"
 
 msgid "Update Manager"
-msgstr "Update-Manager"
+msgstr "Aktualisierungs-Verwaltung"
 
 msgid "Another instance of Update Manager is running, leaving ..."
 msgstr "Eine weitere Instanz der Aktualisierungs-Verwaltung wird bereits ausgeführt; wird beendet ..."
@@ -144,7 +144,7 @@ msgid "Checking permissions"
 msgstr "Überprüfung der Berechtigungen"
 
 msgid "Checking SW database to be free"
-msgstr "Überprüfung der Software-Datenbank, frei zu sein"
+msgstr "Überprüfung, ob die Software-Datenbank frei ist"
 
 msgid "Locking SW database"
 msgstr "Sperren der Software-Datenbank"
@@ -236,7 +236,7 @@ msgstr ""
 "Bitte starten Sie Ihren Computer so bald wie möglich neu, um die Aktualisierung abzuschließen."
 
 msgid "<p>Another instance of Update Manager is running, leaving ...<p>"
-msgstr "<p>Eine weitere Instanz von Aktualisierungs-Verwaltung wird ausgeführt, Verlassen ...<p>"
+msgstr "<p>Eine weitere Instanz der Aktualisierungs-Verwaltung wird ausgeführt, Verlassen ...<p>"
 
 msgid "<p>You are not allowed to perform system upgrades. You need to be member of administrative group \"sudo\" first, please contact system administrator.</p>"
 msgstr "<p>Sie sind nicht berechtigt, System-Aktualisierungen durchzuführen. Sie müssen zuerst Mitglied der administrativen Gruppe \"sudo\" sein, bitte kontaktieren Sie den Systemadministrator.</p>"
@@ -251,10 +251,10 @@ msgid "! Reboot required"
 msgstr "! Neustart erforderlich"
 
 msgid "<p>System has received security fixes and important updates.</p><p>Please <b>Reboot</b> your computer as soon as possible to complete the upgrade.</p>"
-msgstr "<p>Das System hat Sicherheitskorrekturen und wichtige Aktualisierungen bekommen.</p><p>Bitte <b>neustarten</b>Sie Ihren Computer so bald wie möglich, um die Aktualisierung abzuschließen.</p>"
+msgstr "<p>Das System hat Sicherheitskorrekturen und wichtige Aktualisierungen bekommen.</p><p>Bitte starten Sie Ihren Computer so bald wie möglich <b>neu</b>, um die Aktualisierung abzuschließen.</p>"
 
 msgid "Please, try to run Update Manager a few minutes later again."
-msgstr "Versuchen Sie bitte, die Aktualisierungs-Verwaltung in wenigen Minuten später erneut auszuführen."
+msgstr "Versuchen Sie bitte, die Aktualisierungs-Verwaltung einige Minuten später erneut auszuführen."
 
 msgid "Update manager has been exited with <b>error code: "
 msgstr "Aktualisierungs-Verwaltung ist beendet worden mit <b>Fehlercode: "

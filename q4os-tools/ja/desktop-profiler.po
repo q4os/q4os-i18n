@@ -18,7 +18,7 @@ msgstr ""
 "X-Generator: Poedit 3.2.2\n"
 
 msgid "  Install >"
-msgstr " インストール>"
+msgstr "  インストール >"
 
 msgid "* select please *"
 msgstr "[選択してください]"
@@ -72,7 +72,7 @@ msgid "<"
 msgstr "<"
 
 msgid "<p align=justify>This dialog lets you choose an additional desktop environment (DE) to install alongside the default Q4OS desktop.</p><p align=justify>Please do not use this option, unless you are absolutely sure what you are doing.</p>"
-msgstr "<p align=justify>ここでは、既存のQ4OS デスクトップの一緒にインストールする別のデスクトップ環境を選択できます。</p><p align=justify>ただし、明確な目的がない限り、使用すべきではありません。</p>"
+msgstr "<p align=justify>ここでは、既存のQ4OS デスクトップと一緒にインストールする別のデスクトップ環境を選択できます。</p><p align=justify>ただし、明確な目的がない限り、使用すべきではありません。</p>"
 
 msgid "<p>Couldn't open file.</p>"
 msgstr "<p>ファイルを開けませんでした。</p>"
@@ -84,16 +84,16 @@ msgid "<p>Install and set <span style=\"font-weight:600\">KDE Plasma</span> envi
 msgstr "<p><span style=\"font-weight:600\">KDE Plasma</span> 環境を標準とし、 Trinityはオプションのデスクトップ環境になります。</p>"
 
 msgid "<p>Insufficient hardware detected !</p><p>Your CPU lacks SSE2 support, SSE2 is necessary for required software.</p>"
-msgstr "<p>ハードウェアの一部がシステム要件を満たしていません！</p><p>お使いのCPUはSSE2対応していません, 必要なソフトウェアを動作させるには、SSE2に対応している必要があります。</p>"
+msgstr "<p>ハードウェアの一部がシステム要件を満たしていません！</p><p>お使いのCPUはSSE2に対応していません。必要なソフトウェアを動作させるには、SSE2に対応している必要があります。</p>"
 
 msgid "<p>Insufficient hardware detected !</p><p>Your computer is low in hardware resources for profile you have selected, it's not recommended to install the profile.</p>"
 msgstr "<p>ハードウェアの一部が要件を満たしていません！</p><p>お使いのPCのハードウェア構成は、このプロファイルを使用するには性能が不十分です。インストールしないことをおすすめします。</p>"
 
 msgid "<p>Keep the <span style=\"font-weight:600\">Trinity</span> desktop as default, no Plasma will be installed. You can start Plasma installation later using the Desktop profiler tool.</p>"
-msgstr "<p>Keep the <span style=\"font-weight:600\">Trinity</span> を標準デスクトップ環境とし、Plasmaはインストールしません。ですが、デスクトッププロファイルをつかってあとからインストールすることは可能です。</p>"
+msgstr "<p><span style=\"font-weight:600\">Trinity</span> を標準デスクトップ環境とし、Plasmaはインストールしません。ですが、デスクトッププロファイラーをつかってあとからインストールすることは可能です。</p>"
 
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, most likely, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p>"
-msgstr "<p>パッケージシステムがビジー状態です。セットアップは続行できません。</p><p>この問題は大抵の場合、バッググラウンドでシステムの更新が行われているときなどに発生します。その場合、まずはその処理が完了するまで待たなければなりません。他のアプリケーションがインストール処理を行っていないことを確認し、しばらくしてからもう一度やり直してください。</p>"
+msgstr "<p>パッケージシステムがビジー状態です。セットアップは続行できません。</p><p>この問題は大抵の場合、バックグラウンドでシステムの更新が行われているときなどに発生します。その場合、まずはその処理が完了するまで待たなければなりません。他のアプリケーションがインストール処理を行っていないことを確認し、しばらくしてからもう一度やり直してください。</p>"
 
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
 msgstr "<p>警告: この段階でインストールをキャンセルすると、パッケージ システムに異常が生じるおそれがあります。</p><p>それでもインストール プロセスを今すぐ中断してもよろしいですか？</p>"
@@ -285,7 +285,7 @@ msgid "Help"
 msgstr "ヘルプ"
 
 msgid "If you are not sure, just press <b>[ KDE Plasma ]</b> button to select the recommended option."
-msgstr "よくわからないのであれば、[KDE Plasma]を選択するのが良いでしょう。"
+msgstr "よくわからないのであれば、<b>[ KDE Plasma ]</b>を選択するのが良いでしょう。"
 
 msgid "Import"
 msgstr "インポート"
@@ -438,7 +438,7 @@ msgid "Please select default desktop environment."
 msgstr "既定のデスクトップ環境を選択してください。"
 
 msgid "Please select default desktop environment. The lightweight and efficient Trinity desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced KDE Plasma desktop environment."
-msgstr "既定のデスクトップ環境を選択してください。現在は軽量で効率的な Trinity デスクトップがインストールされ、既定として設定されています。しかし Q4OS インストーラーは、お使いのコンピュータがより高機能な KDE Plasma デスクトップ環境を動作させるのに十分な性能を持っていることを検出しました。"
+msgstr "既定のデスクトップ環境を選択してください。現在は軽量で効率的な Trinity デスクトップがインストールされ、既定として設定されています。しかし Q4OS インストーラーは、お使いのコンピューターがより高機能な KDE Plasma デスクトップ環境を動作させるのに十分な性能を持っていることを検出しました。"
 
 msgid "Profile applied, but some flatpak applications were not installed or removed. You need to check the Internet connection and install the profile again."
 msgstr "プロファイルを適用しましたが、一部の Flatpak アプリケーションはインストールまたは削除されませんでした。インターネット接続を確認して、プロファイルをもう一度インストールする必要があります。"
@@ -552,10 +552,10 @@ msgid "The description cannot be empty."
 msgstr "説明は空にできません。"
 
 msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced <b>KDE Plasma</b> desktop environment."
-msgstr "現在は軽量で効率的な <b>Trinity</b> デスクトップがインストールされ、既定として設定されています。しかし Q4OS インストーラーは、お使いのコンピュータがより高機能な <b>KDE Plasma</b> デスクトップ環境を動作させるのに十分な性能を持っていることを検出しました。"
+msgstr "現在は軽量で効率的な <b>Trinity</b> デスクトップがインストールされ、既定として設定されています。しかし Q4OS インストーラーは、お使いのコンピューターがより高機能な <b>KDE Plasma</b> デスクトップ環境を動作させるのに十分な性能を持っていることを検出しました。"
 
 msgid "The list of installed software packages, the software repositories and the profile settings are added to your list of profiles. Install it later to restore this state, here or on another computer after exporting it."
-msgstr "インストール済みのソフトウェアパッケージの一覧、ソフトウェアリポジトリ、プロファイルの設定がプロファイルの一覧に追加されます。後でこれをインストールすると、この状態を復元できます。ここで、またはエクスポートした後に別のコンピューターで。"
+msgstr "インストール済みのソフトウェアパッケージの一覧、ソフトウェアリポジトリ、プロファイルの設定がプロファイルの一覧に追加されます。後でこれをインストールすると、このコンピューターで、またはエクスポートして別のコンピューターで、この状態を復元できます。"
 
 msgid "The online profile could not be downloaded."
 msgstr "オンラインプロファイルをダウンロードできませんでした。"
@@ -663,10 +663,10 @@ msgid "adds 1 new software repository"
 msgstr "新しいソフトウェアリポジトリを 1 個追加"
 
 msgid "and %1 dependencies"
-msgstr "と依存関係 %1 個"
+msgstr "(ほかに依存関係 %1 個)"
 
 msgid "and 1 dependency"
-msgstr "と依存関係 1 個"
+msgstr "(ほかに依存関係 1 個)"
 
 msgid "change these settings:"
 msgstr "次の設定を変更します:"

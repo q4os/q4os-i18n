@@ -18,4 +18,4 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "Launching Look Switcher..."
-msgstr "正在启动 Look Switcher..."
+msgstr "正在启动外观切换器..."

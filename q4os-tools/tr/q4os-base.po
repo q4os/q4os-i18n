@@ -91,7 +91,7 @@ msgstr "Devam etmek istiyor musunuz?"
 
 #, sh-format
 msgid "Do you want to install <b>${APF1}</b> just now ?"
-msgstr "<b>${APF1}</b>'i şimdi yüklemek istiyor musunuz?"
+msgstr "<b>${APF1}</b> uygulamasını şimdi yüklemek istiyor musunuz?"
 
 #, sh-format
 msgid "Do you want to keep English as default system language ?"
@@ -251,7 +251,7 @@ msgstr "Kablosuz ağ kartı algılandı, WiFi desteği etkinleştirildi."
 
 #, sh-format
 msgid "Would you like to be <b>notified at the next login</b> ? If you say \"No\", this dialog never appears again. You can install ${APD} anytime from <b>Software centre</b>."
-msgstr "<b>Bir sonraki girişte bilgilendirilmek</b> ister misiniz? \"Hayır\" derseniz, bu iletişim kutusu bir daha görünmez. ${APD}'yi istediğiniz zaman <b>Yazılım Merkezi</b>'nden yükleyebilirsiniz."
+msgstr "<b>Bir sonraki girişte bilgilendirilmek</b> ister misiniz? \"Hayır\" derseniz, bu iletişim kutusu bir daha görünmez. ${APD} yazılımını istediğiniz zaman <b>Yazılım Merkezi</b>'nden yükleyebilirsiniz."
 
 #, sh-format
 msgid "Would you like to be <b>notified at the next login</b> ? If you say \"No\", this dialog never appears again. You can review the drivers anytime in the <b>Hardware info</b> tool."
@@ -283,7 +283,7 @@ msgstr "Bunları <b>Donanım bilgisi</b> aracının <b>Sürücüler</b> sekmesin
 
 #, sh-format
 msgid "You may want to enlarge text and widgets size to improve readability. Click OK to run a configuration tool for screen setup and scaling."
-msgstr "Okunabilirliği artırmak için metin ve widget boyutunu büyütmek isteyebilirsiniz. Ekran ayarları ve ölçeklendirme için bir yapılandırma aracını çalıştırmak üzere Tamam'a tıklayın."
+msgstr "Okunabilirliği artırmak için metin ve arayüz öğelerinin boyutunu büyütmek isteyebilirsiniz. Ekran ayarları ve ölçeklendirme için bir yapılandırma aracını çalıştırmak üzere Tamam'a tıklayın."
 
 #, sh-format
 msgid "You will be able to create new custom submenus/folders structure and fill it with desired menu entries. You can create new shortcuts using right mouse click, or drag&drop icons from start menu or desktop into the MenuEditor window."

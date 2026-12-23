@@ -59,7 +59,7 @@ msgid "Hide updater tray icon when no updates are available"
 msgstr "Updatepictogram verbergen als er geen updates beschikbaar zijn"
 
 msgid "Add all repositories to Allowed-origins"
-msgstr "Alle repository's toevoegen aan toegestane bronnen"
+msgstr "Alle pakketbronnen toevoegen aan toegestane bronnen"
 
 msgid "Hide upgradable packages lists and confirmation dialogs"
 msgstr "Lijsten met bijwerkbare pakketten en bevestigingsvensters verbergen"
@@ -68,7 +68,7 @@ msgid "Start updater window minimized"
 msgstr "Updatevenster geminimaliseerd starten"
 
 msgid "Auto close updater window on finish"
-msgstr "Updatevenster sluiten als na installeren van updates"
+msgstr "Updatevenster sluiten na installeren van updates"
 
 msgid "Make use of Synaptic package manager, if available"
 msgstr "Synaptic-pakketbeheer gebruiken (indien beschikbaar)"
@@ -99,7 +99,7 @@ msgid ""
 "repository, matching the interactive updater, and stays current if a "
 "repository is added later. Unchecked: restrict to unattended-upgrades' own "
 "already-configured allowed origins (e.g. security updates only)."
-msgstr "Aangevinkt: unattended-upgrades installeert vanuit elke momenteel geconfigureerde opslagplaats, net als de interactieve updater, en blijft actueel als er later een opslagplaats wordt toegevoegd. Niet aangevinkt: beperkt tot de reeds geconfigureerde toegestane bronnen van unattended-upgrades zelf (bijv. alleen beveiligingsupdates)."
+msgstr "Aangevinkt: unattended-upgrades installeert vanuit elke momenteel geconfigureerde pakketbron, net als de interactieve updater, en blijft actueel als er later een pakketbron wordt toegevoegd. Niet aangevinkt: beperkt tot de reeds geconfigureerde toegestane bronnen van unattended-upgrades zelf (bijv. alleen beveiligingsupdates)."
 
 msgid "Updater mode: Unattended"
 msgstr "Updatermodus: Onbeheerd"
@@ -114,7 +114,7 @@ msgid ""
 "Fully unattended updates require the 'unattended-upgrades' package, which "
 "isn't installed. Install it (e.g. via Synaptic or 'sudo apt install "
 "unattended-upgrades'), then enable this option again."
-msgstr "Volledig onbeheerde updates vereisen het pakket \\\"unattended-upgrades\\\", dat niet is geïnstalleerd. Installeer het (bijv. via Synaptic of met \\\"sudo apt install unattended-upgrades\\\") en schakel deze optie daarna opnieuw in."
+msgstr "Volledig onbeheerde updates vereisen het pakket 'unattended-upgrades', dat niet is geïnstalleerd. Installeer het (bijv. via Synaptic of met 'sudo apt install unattended-upgrades') en schakel deze optie daarna opnieuw in."
 
 #, c-format
 msgid "%n minute"

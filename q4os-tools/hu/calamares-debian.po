@@ -20,7 +20,7 @@ msgstr ""
 
 msgctxt "show|"
 msgid "Welcome to Q4OS"
-msgstr "Üdvözlünk a Q4OS-ban"
+msgstr "Üdvözlünk a Q4OS-ben"
 
 msgctxt "show|"
 msgid "This is Q4OS"
@@ -72,7 +72,7 @@ msgstr "A Q4OS könnyen használható, hatékony és konfigurálható."
 
 msgctxt "show|"
 msgid "It's safe and stable, you don't need an antivirus, an anti-spyware, a defragmentation tool or a registry cleaner."
-msgstr "Biztonságos és stabil, nincs szükség vírusirtóra, kémelhárítóra, defragmentáló eszközre vagy registry cleanerre."
+msgstr "Biztonságos és stabil, nincs szükség vírusirtóra, kémprogramirtóra, töredezettségmentesítő eszközre vagy beállításjegyzék-tisztítóra."
 
 msgctxt "show|"
 msgid "Q4OS can detect other operating systems and install itself beside them. You can choose which operating system to launch when you start the computer."
@@ -132,15 +132,15 @@ msgstr "Sikertelen:"
 
 msgctxt "ProfileSourceDialog|"
 msgid "Downloading your profiles ..."
-msgstr "Profiljai letöltése ..."
+msgstr "Profiljaid letöltése ..."
 
 msgctxt "ProfileSourceDialog|"
 msgid "You are signed in, but there are no profiles saved in your account."
-msgstr "Be van jelentkezve, de a fiókjában nincsenek mentett profilok."
+msgstr "Be vagy jelentkezve, de a fiókodban nincsenek mentett profilok."
 
 msgctxt "ProfileSourceDialog|"
 msgid "Enter your forum name and password."
-msgstr "Adja meg a fórumnevét és a jelszavát."
+msgstr "Add meg a fórumnevedet és a jelszavadat."
 
 msgctxt "ProfileSourceDialog|"
 msgid "Signing in ..."
@@ -204,19 +204,19 @@ msgstr "Hibás fórumnév vagy jelszó."
 
 msgctxt "ProfileSourceDialog|"
 msgid "Please log in once on the q4os.org forum with your web browser, then sign in here again."
-msgstr "Jelentkezzen be egyszer a q4os.org fórumra a webböngészőjével, majd jelentkezzen be itt újra."
+msgstr "Jelentkezz be egyszer a q4os.org fórumra a webböngésződdel, majd jelentkezz be itt újra."
 
 msgctxt "ProfileSourceDialog|"
 msgid "Too many attempts, please try again in an hour."
-msgstr "Túl sok próbálkozás, próbálja újra egy óra múlva."
+msgstr "Túl sok próbálkozás, próbáld újra egy óra múlva."
 
 msgctxt "ProfileSourceDialog|"
 msgid "q4os.org could not be reached. Check the internet connection."
-msgstr "A q4os.org nem érhető el. Ellenőrizze az internetkapcsolatot."
+msgstr "A q4os.org nem érhető el. Ellenőrizd az internetkapcsolatot."
 
 msgctxt "show|"
 msgid "Support Q4OS"
-msgstr "Támogassa a Q4OS-t"
+msgstr "Támogasd a Q4OS-t"
 
 msgctxt "show|"
 msgid "Q4OS is free and funded by donations."
@@ -224,7 +224,7 @@ msgstr "A Q4OS ingyenes, és adományokból működik."
 
 msgctxt "show|"
 msgid "If you enjoy it, you can support its development at www.q4os.org. Thank you."
-msgstr "Ha tetszik, a www.q4os.org oldalon támogathatja a fejlesztését. Köszönjük."
+msgstr "Ha tetszik, a www.q4os.org oldalon támogathatod a fejlesztését. Köszönjük."
 
 msgctxt "ProfileSourceDialog|"
 msgid "Signed in: %1"
@@ -236,4 +236,4 @@ msgstr "Az asztali profil nem lett alkalmazva."
 
 msgctxt "FinishedPage|"
 msgid "You need to apply it in Desktop Profiler after the restart."
-msgstr "Az újraindítás után alkalmaznia kell a Desktop Profiler programban."
+msgstr "Az újraindítás után alkalmaznod kell a Desktop Profiler programban."

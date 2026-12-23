@@ -64,7 +64,7 @@ msgstr "Alternatif untuk sistem operasi arus utama"
 
 msgctxt "show|"
 msgid "Q4OS is easy to use, powerful and configurable."
-msgstr "Q4OS mudah digunakan, andal, dan dapat dikonfigurasi."
+msgstr "Q4OS mudah digunakan, tangguh, dan dapat dikonfigurasi."
 
 msgctxt "show|"
 msgid "It's safe and stable, you don't need an antivirus, an anti-spyware, a defragmentation tool or a registry cleaner."
@@ -120,7 +120,7 @@ msgstr "Lanjutkan"
 
 msgctxt "ProfileSourceDialog|"
 msgid "it did not work"
-msgstr "galat tak dikenal"
+msgstr "tidak berhasil"
 
 msgctxt "ProfileSourceDialog|"
 msgid "Failed:"

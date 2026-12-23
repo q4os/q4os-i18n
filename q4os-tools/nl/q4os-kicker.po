@@ -70,7 +70,7 @@ msgid "Change account settings"
 msgstr "Accountinstellingen wijzigen"
 
 msgid "Drag applications here, or right-click one and choose \"Pin to Start\"."
-msgstr "Sleep toepassingen hierheen, of klik er met de rechtermuisknop op één en kies \"Aan Start vastmaken\"."
+msgstr "Sleep toepassingen hierheen, of klik met de rechtermuisknop op een toepassing en kies \"Aan Start vastmaken\"."
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;

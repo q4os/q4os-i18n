@@ -141,4 +141,4 @@ msgid "Users and groups"
 msgstr "ユーザーとグループ"
 
 msgid "Web Browser"
-msgstr "ウェブブラウザ"
+msgstr "ウェブブラウザー"

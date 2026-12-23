@@ -62,7 +62,7 @@ msgid "Update Manager"
 msgstr "Manajer Pembaruan"
 
 msgid "Another instance of Update Manager is running, leaving ..."
-msgstr "Instansi lain dari Manajer Pembaruan sedang berjalan, keluar ..."
+msgstr "Manajer Pembaruan sudah berjalan, keluar ..."
 
 msgid "Checking apt pinning"
 msgstr "Memeriksa pin apt"
@@ -143,7 +143,7 @@ msgid "Checking permissions"
 msgstr "Memeriksa izin"
 
 msgid "Checking SW database to be free"
-msgstr "Memeriksa basis data perangkat lunak agar bebas"
+msgstr "Memeriksa apakah basis data perangkat lunak tidak terkunci"
 
 msgid "Locking SW database"
 msgstr "Mengunci basis data perangkat lunak"
@@ -235,7 +235,7 @@ msgstr ""
 "Silakan Boot Ulang komputer Anda sesegera mungkin untuk menyelesaikan peningkatan."
 
 msgid "<p>Another instance of Update Manager is running, leaving ...<p>"
-msgstr "<p>Instansi lain dari Manajer Pembaruan sedang berjalan, keluar ...<p>"
+msgstr "<p>Manajer Pembaruan sudah berjalan, keluar ...<p>"
 
 msgid "<p>You are not allowed to perform system upgrades. You need to be member of administrative group \"sudo\" first, please contact system administrator.</p>"
 msgstr "<p>Anda tidak diizinkan untuk melakukan peningkatan sistem. Anda perlu menjadi anggota grup administratif \"sudo\" terlebih dahulu, silakan hubungi administrator sistem.</p>"

@@ -33,7 +33,7 @@ msgid "<p>%1 is already installed, do you want to uninstall ?</p>"
 msgstr "<p>%1 כבר מותקן, להסיר אותו?</p>"
 
 msgid "<p>NVIDIA installation has been detected !</p><p>Actions are disabled during NVIDIA setup, please wait until end of the NVIDIA installation.</p>"
-msgstr "<p>זוהתה חומרה של NVIDIA!</p><p>האפשרויות מושבתות במהלך התקנת מנהלי ההתקנים של NVIDIA, נא להמתין עד לסיום ההתקנה.</p>"
+msgstr "<p>זוהתה התקנה של NVIDIA!</p><p>האפשרויות מושבתות במהלך התקנת מנהלי ההתקנים של NVIDIA, נא להמתין עד לסיום ההתקנה.</p>"
 
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, most likely, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p>"
 msgstr "<p>מערכת החבילות עסוקה ואינה מוכנה להתקנה כעת. ההתקנה אינה יכולה להימשך.</p><p>הנעילה נגרמת, ככל הנראה, מעדכוני מערכת שרצים ברקע. במקרה כזה יש להמתין מעט עד שמערכת החבילות תסיים את הפעולות האלה. נא לוודא שאינך מתקין יישום אחר ולנסות שוב בעוד כמה דקות.</p>"

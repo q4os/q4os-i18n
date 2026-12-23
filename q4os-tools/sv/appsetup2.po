@@ -481,7 +481,7 @@ msgid "seems good"
 msgstr "verkar bra"
 
 msgid "software is already installed, so cancelling installation ..."
-msgstr "programvaran är redan installerad, så installationen avbryts..."
+msgstr "är redan installerat, så installationen avbryts..."
 
 msgid "sufficient"
 msgstr "tillräcklig"

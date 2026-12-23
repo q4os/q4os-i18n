@@ -30,13 +30,13 @@ msgid "<font size=\"4\"><p>Other useful configuration options.</p></font>"
 msgstr "<font size=\"4\"><p>Altre opzioni utili di configurazione.</p></font>"
 
 msgid "<font size=\"4\"><p>Run an interactive script to install extra collection of professional quality codecs.</p><p>Media players such as VLC or Mplayer make use of these codecs in order to provide support for playback of DVD and multimedia files encoded through these codecs.</p></font>"
-msgstr "<font size=\"4\"><p>Esegui un programma interattivo per installare altri codec di qualità professionale.</p><p>I lettori multimediali come VLC o Mplayer useranno questi codec per poter leggere i DVD e i files multimediali codificati con questi codec.</p></font>"
+msgstr "<font size=\"4\"><p>Esegui un programma interattivo per installare altri codec di qualità professionale.</p><p>I lettori multimediali come VLC o Mplayer useranno questi codec per poter leggere i DVD e i file multimediali codificati con questi codec.</p></font>"
 
 msgid "<font size=\"4\"><p>Switch to alternative Kickoff Start menu.</p><p>Well arranged, modern style start menu offers search bar, favorites tab, history and more.</p></font>"
 msgstr "<font size=\"4\"><p>Usa il menu di avvio alternativo Kickoff.</p><p>Ben disposto, con uno stile moderno questo menu offre una barra di ricerca, mostra i programmi preferiti, la cronologia ed altro.</p></font>"
 
 msgid "<font size=\"4\"><p>You will be directed to Q4OS web resources to download and install standalone useful applications.</p></font>"
-msgstr "<font size=\"4\"><p>Sarai riindirizzato sul sito web di Q4OS per scaricare e installare applicazioni utili selezionandole una ad una.</p></font>"
+msgstr "<font size=\"4\"><p>Sarai reindirizzato sul sito web di Q4OS per scaricare e installare applicazioni utili selezionandole una ad una.</p></font>"
 
 msgid "<p>Automatic login is now disabled.</p>"
 msgstr "<p>Il login automatico è ora disabilitato.</p>"
@@ -153,7 +153,7 @@ msgid "Note, desktop effects will work flawlessly on modern hardware only, it's 
 msgstr "Nota: gli effetti del desktop funzioneranno perfettamente solo su hardware moderno; non è consigliato usarli su hardware obsoleto. Verrà eseguito un breve test di sistema per assicurarsi che l’hardware sia pronto ad accettare la configurazione."
 
 msgid "Q4OS"
-msgstr "Q4OA"
+msgstr "Q4OS"
 
 msgid "Q4OS is installed as a very basic and clean desktop environment with the minimal software kit. Now it's the right time to adjust your new desktop, you might want to make use of tweaking shortcuts below."
 msgstr "Q4OS è installato con un ambiente desktop molto semplice e pulito, con il kit software minimo. Ora è il momento giusto per personalizzare il tuo nuovo desktop; potresti voler sfruttare le scorciatoie di personalizzazione riportate di seguito."
@@ -171,10 +171,10 @@ msgid "Run Desktop Profiler"
 msgstr "Esegui Desktop Profiler"
 
 msgid "Screen scaling"
-msgstr "Screen scaling"
+msgstr "Ingrandimento dello schermo"
 
 msgid "Screen scaling tool not found."
-msgstr "Tool di screen scaling non trovato."
+msgstr "Strumento di ingrandimento dello schermo non trovato."
 
 msgid "Set Autologin"
 msgstr "Imposta login automatico"

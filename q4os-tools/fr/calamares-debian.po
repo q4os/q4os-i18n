@@ -223,7 +223,7 @@ msgstr "Q4OS est gratuit et financé par des dons."
 
 msgctxt "show|"
 msgid "If you enjoy it, you can support its development at www.q4os.org. Thank you."
-msgstr "S'il vous plaît, vous pouvez soutenir son développement sur www.q4os.org. Merci."
+msgstr "Si vous l'appréciez, vous pouvez soutenir son développement sur www.q4os.org. Merci."
 
 msgctxt "ProfileSourceDialog|"
 msgid "Signed in: %1"

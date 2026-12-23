@@ -196,7 +196,7 @@ msgstr "Inicie uma nova sessão para que as alterações entrem em vigor."
 
 #, sh-format
 msgid "Printing subsystem is now deactivated, you need to install <b>CUPS layer and printer driver</b> first. If you want to activate printing subsystem and full set of drivers, install following packages:"
-msgstr "O subsistema de impressão está agora desativado, você precisa de instalar a <b>camada CUPS e o driver de impressora</b> primeiro. Se quiser ativar o subsistema de impressão e o conjunto completo de drivers, instale os seguintes pacotes:"
+msgstr "O subsistema de impressão está agora desativado, você precisa instalar a <b>camada CUPS e o driver de impressora</b> primeiro. Se quiser ativar o subsistema de impressão e o conjunto completo de drivers, instale os seguintes pacotes:"
 
 #, sh-format
 msgid "Q4OS autodetected <b>drivers</b> available <b>!</b>"

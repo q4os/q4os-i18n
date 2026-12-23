@@ -24,7 +24,7 @@ msgstr "Bienvenido/a a Q4OS"
 
 msgctxt "show|"
 msgid "This is Q4OS"
-msgstr "Ésto es Q4OS"
+msgstr "Esto es Q4OS"
 
 msgctxt "show|"
 msgid "We hope you'll enjoy your operating system."
@@ -44,7 +44,7 @@ msgstr "Q4OS es libre y de código abierto."
 
 msgctxt "show|"
 msgid "Tens of thousands free software applications are available from package manager."
-msgstr "Hay decenas de miles de programas de software gratuitas (e incluso libres) disponibles desde el administrador de paquetes."
+msgstr "Hay decenas de miles de programas de software gratuitos (e incluso libres) disponibles desde el administrador de paquetes."
 
 msgctxt "show|"
 msgid "Out of the box"
@@ -112,7 +112,7 @@ msgstr "Los perfiles guardados en mi cuenta de q4os.org"
 
 msgctxt "ProfileSourceDialog|"
 msgid "Forum name:"
-msgstr "Nombre del foro:"
+msgstr "Usuario del foro:"
 
 msgctxt "ProfileSourceDialog|"
 msgid "Password:"
@@ -140,7 +140,7 @@ msgstr "Iniciaste sesión, pero no hay perfiles guardados en tu cuenta."
 
 msgctxt "ProfileSourceDialog|"
 msgid "Enter your forum name and password."
-msgstr "Ingresá tu nombre del foro y tu contraseña."
+msgstr "Ingresá tu usuario del foro y tu contraseña."
 
 msgctxt "ProfileSourceDialog|"
 msgid "Signing in ..."
@@ -200,7 +200,7 @@ msgstr "Cancelar"
 
 msgctxt "ProfileSourceDialog|"
 msgid "Wrong forum name or password."
-msgstr "Nombre del foro o contraseña incorrectos."
+msgstr "Usuario del foro o contraseña incorrectos."
 
 msgctxt "ProfileSourceDialog|"
 msgid "Please log in once on the q4os.org forum with your web browser, then sign in here again."

@@ -35,22 +35,22 @@ msgid "Contacting q4os.org ..."
 msgstr "Kapcsolódás a q4os.org-hoz ..."
 
 msgid "Enter your forum name and password."
-msgstr "Adja meg a fórumnevét és a jelszavát."
+msgstr "Add meg a fórumnevedet és a jelszavadat."
 
 msgid "Forgot your password?"
-msgstr "Elfelejtette a jelszavát?"
+msgstr "Elfelejtetted a jelszavadat?"
 
 msgid "Forum name:"
 msgstr "Fórumnév:"
 
 msgid "No account yet?"
-msgstr "Még nincs fiókja?"
+msgstr "Még nincs fiókod?"
 
 msgid "Password:"
 msgstr "Jelszó:"
 
 msgid "Please log in once on the q4os.org forum with your web browser, then sign in here again."
-msgstr "Jelentkezzen be egyszer a q4os.org fórumra a webböngészőjével, majd jelentkezzen be itt újra."
+msgstr "Jelentkezz be egyszer a q4os.org fórumra a webböngésződdel, majd jelentkezz be itt újra."
 
 msgid "Register on the forum"
 msgstr "Regisztráció a fórumon"
@@ -59,7 +59,7 @@ msgid "Sign in"
 msgstr "Bejelentkezés"
 
 msgid "Sign in with your q4os.org forum account to keep your desktop profiles online and restore them on any computer."
-msgstr "Jelentkezzen be q4os.org fórumfiókjával, hogy asztali profiljait online tárolhassa, és bármely számítógépen visszaállíthassa."
+msgstr "Jelentkezz be a q4os.org fórumfiókoddal, hogy az asztali profiljaidat online tárolhasd, és bármely számítógépen visszaállíthasd."
 
 msgid "Sign out"
 msgstr "Kijelentkezés"
@@ -68,16 +68,16 @@ msgid "This computer is signed in to q4os.org as:"
 msgstr "Ez a számítógép a következőként van bejelentkezve a q4os.org-ra:"
 
 msgid "Too many attempts, please try again in an hour."
-msgstr "Túl sok próbálkozás, próbálja újra egy óra múlva."
+msgstr "Túl sok próbálkozás, próbáld újra egy óra múlva."
 
 msgid "Wrong forum name or password."
 msgstr "Hibás fórumnév vagy jelszó."
 
 msgid "You need a web browser to open this page. Please install one and try again."
-msgstr "Az oldal megnyitásához webböngésző szükséges. Telepítsen egyet, és próbálja újra."
+msgstr "Az oldal megnyitásához webböngésző szükséges. Telepíts egyet, és próbáld újra."
 
 msgid "q4os.org account"
 msgstr "q4os.org-fiók"
 
 msgid "q4os.org could not be reached. Check the internet connection."
-msgstr "A q4os.org nem érhető el. Ellenőrizze az internetkapcsolatot."
+msgstr "A q4os.org nem érhető el. Ellenőrizd az internetkapcsolatot."

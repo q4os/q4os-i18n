@@ -422,7 +422,7 @@ msgid "Please enter restore code, or Internet address:"
 msgstr "Lütfen geri yükleme kodunu veya İnternet adresini girin:"
 
 msgid "Please re-login active session as soon as possible."
-msgstr "Lütfen en kısa sürede etkin oturuma yeniden giriş yapın."
+msgstr "Lütfen en kısa sürede oturumu kapatıp yeniden açın."
 
 msgid "Please reboot as soon as possible."
 msgstr "Lütfen en kısa sürede yeniden başlatın."

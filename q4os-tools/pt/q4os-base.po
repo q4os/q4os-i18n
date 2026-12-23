@@ -81,7 +81,7 @@ msgstr "Idioma atual do sistema: <b>Português</b>"
 
 #, sh-format
 msgid "Default language: <b>${LANC}</b>"
-msgstr "Idioma predefinido:<b>${LANC}</b>"
+msgstr "Idioma predefinido: <b>${LANC}</b>"
 
 #, sh-format
 msgid "Display setup"
@@ -165,7 +165,7 @@ msgstr "Pacote de idioma"
 
 #, sh-format
 msgid "Live media detected. Printers management may be limited within the live media environment. It will be fully available after Q4OS installation."
-msgstr "Live media detectada. A gestão de impressoras pode ser limitada dento do ambiente 'live media'. Estará totalmente disponível após a instalação do Q4OS."
+msgstr "Live media detectada. A gestão de impressoras pode ser limitada dentro do ambiente 'live media'. Estará totalmente disponível após a instalação do Q4OS."
 
 #, sh-format
 msgid "NVIDIA graphics driver"
@@ -173,7 +173,7 @@ msgstr "Controlador gráfico NVIDIA"
 
 #, sh-format
 msgid "Newly created items will appear in the start menu <b>after closing</b> the MenuEditor window."
-msgstr "Os itens recém-criados aparecerão no menu iniciar <b>após fechar</b>a janela do Editor do Menu."
+msgstr "Os itens recém-criados aparecerão no menu iniciar <b>após fechar</b> a janela do Editor do Menu."
 
 #, sh-format
 msgid "No desktop profile has been applied yet. It's highly recommended to run <b>Desktop Profiler</b> tool and apply one of available profiles as soon as possible."
@@ -269,7 +269,7 @@ msgstr "Gostaria de instalar o idioma agora mesmo ?"
 
 #, sh-format
 msgid "Wow, Q4OS autodetected, that it is running inside <b>${APF}</b> host <b>!</b>"
-msgstr "Uau, Q4OS detectado automaticamente, a ser executado dentro de <b>${APF}</b> host <b>!</b>"
+msgstr "Uau, o Q4OS detetou automaticamente que está a ser executado dentro de um anfitrião <b>${APF}</b> <b>!</b>"
 
 #, sh-format
 msgid "Yes, this is the right way to test Q4OS operating system. It is <b>highly recommended</b> to install <b>${APD}</b> within this virtual machine. It will be possible to display in fullscreen mode, use ${APF} networking, mouse drivers and other functionality."

@@ -96,13 +96,13 @@ msgid "Q4OS Welcome Screen"
 msgstr "Pantalla de Bienvenida Q4OS"
 
 msgid "Q4OS documentation on-line"
-msgstr "Documentación en linea de Q4OS"
+msgstr "Documentación en línea de Q4OS"
 
 msgid "Screen scaling"
 msgstr "Escalado de pantalla"
 
 msgid "Settings"
-msgstr "Configuraciónes"
+msgstr "Configuración"
 
 msgid "Start menu"
 msgstr "Menú inicio"
@@ -132,7 +132,7 @@ msgid "Uninstall Chromium"
 msgstr "Desinstalar Chromium"
 
 msgid "Update Manager"
-msgstr "Administrador de actualizaciónes"
+msgstr "Administrador de actualizaciones"
 
 msgid "Update Manager Settings"
 msgstr "Configuración del Administrador de actualizaciones"

@@ -94,7 +94,7 @@ msgid "<p>Keep the <span style=\"font-weight:600\">Trinity</span> desktop as def
 msgstr "<p>Mantenha o desktop <span style=\"font-weight:600\">Trinity</span> como padrão; o Plasma não será instalado. Você poderá iniciar a instalação do Plasma mais tarde com a ferramenta Desktop Profiler.</p>"
 
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, most likely, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p>"
-msgstr "<p>Sistema de pacotes ocupado, não está pronto para instalar agora. A instalação não pode continuar.</p><p>O bloqueio é causado, muito provavelmente, por atualizações em segundo plano do sistema. Se este for o caso, você tem que esperar um momento para o sistema de pacotes concluir essas operações. Por favor, verifique se você não está instalando outro aplicativo e repita a configuração alguns minutos depois.</p>"
+msgstr "<p>Sistema de pacotes ocupado, não está pronto para instalar agora. A instalação não pode continuar.</p><p>O bloqueio é causado, muito provavelmente, por atualizações em segundo plano do sistema. Se este for o caso, você tem que esperar um momento para o sistema de pacotes concluir essas operações. Por favor, verifique se você não está instalando outro aplicativo e repita a instalação alguns minutos depois.</p>"
 
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
 msgstr "<p>Aviso: Cancelar a instalação durante esta fase pode resultar em falha do sistema de pacotes.</p><p>Tem certeza de que deseja interromper o processo de instalação agora ?</p>"
@@ -121,10 +121,10 @@ msgid "All the details, the dependencies included: right click > Profile info."
 msgstr "Todos os detalhes, incluindo as dependências: clique direito > Informações do perfil."
 
 msgid "Also remove packages installed outside the profiler"
-msgstr "Remover também os pacotes instalados fora do perfilador"
+msgstr "Remover também os pacotes instalados fora do Desktop Profiler"
 
 msgid "Another instance of Desktop Profiler is running, leaving ..."
-msgstr "Outra instância do Perfil de ambiente de trabalho está em execução, deixando ..."
+msgstr "Outra instância do Perfil de ambiente de trabalho está em execução, saindo ..."
 
 msgid "Applying a profile within the live systems isn't supported."
 msgstr "Não há suporte para aplicar um perfil em sistemas live."
@@ -715,7 +715,7 @@ msgid "removes 1 package left over from the previous profile"
 msgstr "remove 1 pacote que sobrou do perfil anterior"
 
 msgid "removes the packages installed outside the profiler too"
-msgstr "remove também os pacotes instalados fora do perfilador"
+msgstr "remove também os pacotes instalados fora do Desktop Profiler"
 
 msgid "run this command after the installation:"
 msgstr "executar este comando após a instalação:"

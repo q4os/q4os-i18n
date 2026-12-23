@@ -111,7 +111,7 @@ msgid "Host"
 msgstr "מארח"
 
 msgid "Install"
-msgstr "התקן"
+msgstr "התקנה"
 
 msgid "Installable"
 msgstr "ניתן להתקנה"

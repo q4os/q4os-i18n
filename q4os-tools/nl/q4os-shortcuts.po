@@ -18,7 +18,7 @@ msgstr ""
 "X-Generator: Lokalize 19.08.2\n"
 
 msgid "Accessories"
-msgstr "Accessories"
+msgstr "Accessoires"
 
 msgid "Configure the Q4OS Update Manager"
 msgstr "Q4OS Updatebeheer instellen"

@@ -138,7 +138,7 @@ msgid "Cancel"
 msgstr "Annuleren"
 
 msgid "You are not allowed to perform system upgrades. You need to be member of administrative group \"sudo\" first, please contact system administrator."
-msgstr "U mag geen systeemupgrades uitvoeren. U moet eerst lid zijn van de administratieve groep \\\"sudo\\\", neem contact op met de systeembeheerder."
+msgstr "U mag geen systeemupgrades uitvoeren. U moet eerst lid zijn van de administratieve groep \"sudo\", neem contact op met de systeembeheerder."
 
 msgid "Checking permissions"
 msgstr "Bezig met controleren van machtigingen…"

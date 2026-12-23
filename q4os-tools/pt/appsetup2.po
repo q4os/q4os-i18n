@@ -83,7 +83,7 @@ msgid "<p>Packages couldn't be downloaded, please check your Internet connection
 msgstr "<p>Os pacotes não puderam ser transferidos, verifique a ligação com a Internet. Não foi possível instalar agora.</p><p>A limpar e cancelar ...</p>"
 
 msgid "<p>Simulation not successful, sorry, I cannot install now.</p><p>Cleaning and canceling ...</p>"
-msgstr "<p>A simulação não foi bem sucedida, não foi possível instalar agora.</p><p>A limpar e cancelar ...</p>"
+msgstr "<p>A simulação não foi bem-sucedida, não foi possível instalar agora.</p><p>A limpar e cancelar ...</p>"
 
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
 msgstr "<p>Aviso: Cancelar a instalação durante esta fase pode resultar em falha do sistema de pacotes.</p><p>Tem certeza de que deseja interromper o processo de instalação agora ?</p>"
@@ -260,7 +260,7 @@ msgid "Installation failed !"
 msgstr "Ocorreu um erro ao instalar !"
 
 msgid "Installation not successful."
-msgstr "A instalação não foi bem sucedida."
+msgstr "A instalação não foi bem-sucedida."
 
 msgid "Installation successfully completed :-)"
 msgstr "Instalação concluída com sucesso :-)"
@@ -452,7 +452,7 @@ msgid "already installed, exiting ..."
 msgstr "já está instalado, a sair ..."
 
 msgid "clean"
-msgstr "limpar"
+msgstr "limpo"
 
 msgid "evaluating..."
 msgstr "a avaliar..."
@@ -473,7 +473,7 @@ msgid "not installed"
 msgstr "não instalado"
 
 msgid "not supported, exiting ..."
-msgstr "não suportado, a sair ..."
+msgstr "não suportada, a sair ..."
 
 msgid "ready"
 msgstr "pronto"

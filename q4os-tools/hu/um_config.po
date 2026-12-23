@@ -115,7 +115,7 @@ msgid ""
 "Fully unattended updates require the 'unattended-upgrades' package, which "
 "isn't installed. Install it (e.g. via Synaptic or 'sudo apt install "
 "unattended-upgrades'), then enable this option again."
-msgstr "A teljesen felügyelet nélküli frissítésekhez szükséges az „unattended-upgrades” csomag, amely nincs telepítve. Telepítse (pl. a Synaptic segítségével vagy a „sudo apt install unattended-upgrades” paranccsal), majd engedélyezze újra ezt a beállítást."
+msgstr "A teljesen felügyelet nélküli frissítésekhez szükséges az „unattended-upgrades” csomag, amely nincs telepítve. Telepítsd (pl. a Synaptic segítségével vagy a „sudo apt install unattended-upgrades” paranccsal), majd engedélyezd újra ezt a beállítást."
 
 #, c-format
 msgid "%n minute"
@@ -127,4 +127,4 @@ msgstr "%n óra"
 
 #. added 2026-10-06 with the string itself, not yet reviewed by a translator
 msgid "The settings could not be saved. Please check them and apply again."
-msgstr "A beállításokat nem sikerült menteni. Ellenőrizze őket, majd alkalmazza újra."
+msgstr "A beállításokat nem sikerült menteni. Ellenőrizd őket, majd alkalmazd újra."

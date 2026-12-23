@@ -140,12 +140,12 @@ msgstr "アプリケーション、連絡先、ドキュメント"
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
 #. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
 msgid "Start '%1'"
-msgstr "'%1' を開始"
+msgstr "'%1' を起動"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
 #. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
 msgid "Start '%1' (current)"
-msgstr "'%1' を開始 (現在)"
+msgstr "'%1' を起動 (現在)"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
 #. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).

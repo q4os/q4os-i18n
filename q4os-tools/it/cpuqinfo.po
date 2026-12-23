@@ -106,7 +106,7 @@ msgid "Hardware Info"
 msgstr "Informazioni Hardware"
 
 msgid "Hardware info - Details"
-msgstr "Informazioni Hardware- Dettagli"
+msgstr "Informazioni Hardware - Dettagli"
 
 msgid "Host"
 msgstr "Host"

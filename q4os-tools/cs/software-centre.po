@@ -35,7 +35,7 @@ msgid "<p>NVIDIA installation has been detected !</p><p>Actions are disabled dur
 msgstr "<p>Byla zjištěna instalace ovladače NVIDIA!</p><p>Během instalace NVIDIA jsou akce zakázány, počkejte prosím na dokončení instalace NVIDIA.</p>"
 
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, most likely, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p>"
-msgstr "<p>Balíčkovací systém je zaneprázdněn, instalace nyní není možná. Nastavení nemůže pokračovat.</p><p>Zámek je nejspíše způsoben probíhajícími aktualizacemi systému na pozadí. V takovém případě je třeba chvíli počkat, než balíčkovací systém tyto operace dokončí. Ujistěte se prosím, že neinstalujete jinou aplikaci, a za několik minut instalaci opakujte.</p>"
+msgstr "<p>Balíčkovací systém je zaneprázdněn, instalace nyní není možná. Instalace nemůže pokračovat.</p><p>Zámek je nejspíše způsoben probíhajícími aktualizacemi systému na pozadí. V takovém případě je třeba chvíli počkat, než balíčkovací systém tyto operace dokončí. Ujistěte se prosím, že neinstalujete jinou aplikaci, a za několik minut instalaci opakujte.</p>"
 
 msgid "<p>Select an application to install from the list of featured applications.</p>"
 msgstr "<p>Vyberte aplikaci k instalaci ze seznamu doporučených aplikací.</p>"

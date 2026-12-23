@@ -63,7 +63,7 @@ msgid "Konsole"
 msgstr "Konsole"
 
 msgid "Language Pack installation"
-msgstr "Встановлення мовного пакунка"
+msgstr "Встановлення мовного пакета"
 
 msgid "Look Switcher"
 msgstr "Перемикач вигляду"

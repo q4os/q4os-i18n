@@ -74,7 +74,7 @@ msgid "<"
 msgstr "<"
 
 msgid "<p align=justify>This dialog lets you choose an additional desktop environment (DE) to install alongside the default Q4OS desktop.</p><p align=justify>Please do not use this option, unless you are absolutely sure what you are doing.</p>"
-msgstr "<p align=justify> Esta janela permite que escolha um ambiente de trabalho adicional(DE) para instalar juntamente com o ambiente de trabalho padrão do Q4OS.</p><p align=justify> Não use esta opção, a menos que tenha certeza absoluta do que está a fazer.</p>"
+msgstr "<p align=justify>Esta janela permite que escolha um ambiente de trabalho adicional (DE) para instalar juntamente com o ambiente de trabalho padrão do Q4OS.</p><p align=justify>Não use esta opção, a menos que tenha certeza absoluta do que está a fazer.</p>"
 
 msgid "<p>Couldn't open file.</p>"
 msgstr "<p>Não foi possível abrir o ficheiro.</p>"
@@ -440,13 +440,13 @@ msgid "Please select default desktop environment."
 msgstr "Selecione o ambiente de trabalho predefinido."
 
 msgid "Please select default desktop environment. The lightweight and efficient Trinity desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced KDE Plasma desktop environment."
-msgstr "Selecione o ambiente de trabalho predefinido. O leve e eficiente ambiente de trabalho Trinity, está instalado e pré-configurado como predefinido no momento. No entanto, o instalador do Q4OS detetou automaticamente que o seu computador é suficientemente potente para operar o ambiente de trabalho mais avançado do KDE Plasma."
+msgstr "Selecione o ambiente de trabalho predefinido. O leve e eficiente ambiente de trabalho Trinity está instalado e pré-configurado como predefinido no momento. No entanto, o instalador do Q4OS detetou automaticamente que o seu computador é suficientemente potente para operar o ambiente de trabalho mais avançado do KDE Plasma."
 
 msgid "Profile applied, but some flatpak applications were not installed or removed. You need to check the Internet connection and install the profile again."
 msgstr "Perfil aplicado, mas algumas aplicações Flatpak não foram instaladas ou removidas. Tem de verificar a ligação à Internet e instalar o perfil novamente."
 
 msgid "Profile applied, installation successful."
-msgstr "Perfil aplicado, instalação bem sucedida."
+msgstr "Perfil aplicado, instalação bem-sucedida."
 
 msgid "Profile description"
 msgstr "Descrição do perfil"
@@ -689,7 +689,7 @@ msgid "installs %1 new packages with their dependencies"
 msgstr "instala %1 pacotes novos com as suas dependências"
 
 msgid "installs %1 packages from the software repositories it adds, with what they need"
-msgstr "instala %1 pacotes dos repositórios de software que adiciona, com o que precisam"
+msgstr "instala %1 pacotes dos repositórios de software que adiciona, com aquilo de que precisam"
 
 msgid "installs 1 flatpak application"
 msgstr "instala 1 aplicação Flatpak"
@@ -701,7 +701,7 @@ msgid "installs 1 new package with its dependencies"
 msgstr "instala 1 pacote novo com as suas dependências"
 
 msgid "installs 1 package from the software repositories it adds, with what it needs"
-msgstr "instala 1 pacote dos repositórios de software que adiciona, com o que precisa"
+msgstr "instala 1 pacote dos repositórios de software que adiciona, com aquilo de que precisa"
 
 msgid "removes %1 flatpak applications"
 msgstr "remove %1 aplicações Flatpak"

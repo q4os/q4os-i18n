@@ -139,7 +139,7 @@ msgid "Cancel"
 msgstr "Cancelar"
 
 msgid "You are not allowed to perform system upgrades. You need to be member of administrative group \"sudo\" first, please contact system administrator."
-msgstr "Você não tem permissão para realizar atualizações do sistema. Você precisa ser membro do grupo administrativo \\\"sudo\\\" primeiro, entre em contato com o administrador do sistema."
+msgstr "Você não tem permissão para realizar atualizações do sistema. Você precisa ser membro do grupo administrativo \"sudo\" primeiro, entre em contato com o administrador do sistema."
 
 msgid "Checking permissions"
 msgstr "Verificando permissões"
@@ -160,11 +160,11 @@ msgid ""
 "\n"
 "Please make sure you are not installing another application and repeat setup a few minutes later."
 msgstr ""
-"O sistema de pacotes está ocupado, não está pronto para instalar agora. A configuração não pode continuar.\n"
+"O sistema de pacotes está ocupado, não está pronto para instalar agora. A instalação não pode continuar.\n"
 "\n"
 "O bloqueio é muito provavelmente causado por atualizações do sistema em andamento em segundo plano. Se for esse o caso, você precisa esperar um momento até o sistema de pacotes terminar essas operações.\n"
 "\n"
-"Certifique-se de que não está instalando outro aplicativo e repita a configuração daqui a alguns minutos."
+"Certifique-se de que não está instalando outro aplicativo e tente novamente daqui a alguns minutos."
 
 msgid "Close"
 msgstr "Fechar"
@@ -243,7 +243,7 @@ msgid "<p>You are not allowed to perform system upgrades. You need to be member 
 msgstr "<p>Você não tem permissão para realizar atualizações do sistema. Você precisa ser membro do grupo administrativo \"sudo\", entre em contato com o administrador do sistema.</p>"
 
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, very probably, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations.</p><p>Please make sure you are not installing another application and repeat setup a few minutes later.</p>"
-msgstr "<p>O sistema de pacotes está ocupado, não está pronto para instalar agora. A configuração não pode continuar.</p><p>O bloqueio é muito provavelmente causado por atualizações do sistema em andamento em segundo plano. Se for esse o caso, você precisa esperar um momento até o sistema de pacotes terminar essas operações.</p><p>Certifique-se de que não está instalando outro aplicativo e repita a configuração daqui a alguns minutos.</p>"
+msgstr "<p>O sistema de pacotes está ocupado, não está pronto para instalar agora. A instalação não pode continuar.</p><p>O bloqueio é muito provavelmente causado por atualizações do sistema em andamento em segundo plano. Se for esse o caso, você precisa esperar um momento até o sistema de pacotes terminar essas operações.</p><p>Certifique-se de que não está instalando outro aplicativo e tente novamente daqui a alguns minutos.</p>"
 
 msgid "Canceled !"
 msgstr "Cancelado!"

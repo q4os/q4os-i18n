@@ -16,7 +16,7 @@ msgid "Connected"
 msgstr "Csatlakozva"
 
 msgid "Connection not successful, check the Wifi password please."
-msgstr "A csatlakozás nem sikerül, ellenőrizd a Wifi jelszót."
+msgstr "A csatlakozás nem sikerült, ellenőrizd a Wifi jelszót."
 
 msgid "Enter the password of the wireless network."
 msgstr "Add meg a vezeték nélküli hálózat jelszavát."

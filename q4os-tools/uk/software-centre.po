@@ -35,7 +35,7 @@ msgid "<p>NVIDIA installation has been detected !</p><p>Actions are disabled dur
 msgstr "<p>Виявлено встановлення NVIDIA!</p><p>Під час встановлення NVIDIA дії вимкнено, зачекайте, будь ласка, до завершення встановлення NVIDIA.</p>"
 
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, most likely, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p>"
-msgstr "<p>Система пакунків зайнята, встановлення зараз неможливе. Налаштування не може бути продовжене.</p><p>Блокування, найімовірніше, спричинене фоновим оновленням системи. У такому разі зачекайте, поки система пакунків завершить ці операції. Переконайтеся, що ви не встановлюєте іншу програму, і повторіть спробу за кілька хвилин.</p>"
+msgstr "<p>Система пакунків зайнята, встановлення зараз неможливе. Встановлення неможливо продовжити.</p><p>Блокування, найімовірніше, спричинене фоновим оновленням системи. У такому разі зачекайте, поки система пакунків завершить ці операції. Переконайтеся, що ви не встановлюєте іншу програму, і повторіть спробу за кілька хвилин.</p>"
 
 msgid "<p>Select an application to install from the list of featured applications.</p>"
 msgstr "<p>Виберіть програму для встановлення зі списку рекомендованих програм.</p>"

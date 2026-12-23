@@ -164,7 +164,7 @@ msgstr "Виберіть профіль"
 
 msgctxt "PackageChooserPage|"
 msgid "Desktop profile files (*.qdprrc)"
-msgstr "Файли профілів робочого столу (*.qdprrc)"
+msgstr "Файли профілів стільниці (*.qdprrc)"
 
 msgctxt "PackageChooserPage|"
 msgid "Warning loading profile"
@@ -228,7 +228,7 @@ msgstr "Вхід виконано: %1"
 
 msgctxt "FinishedPage|"
 msgid "The desktop profile was not applied."
-msgstr "Профіль робочого столу не було застосовано."
+msgstr "Профіль стільниці не було застосовано."
 
 msgctxt "FinishedPage|"
 msgid "You need to apply it in Desktop Profiler after the restart."

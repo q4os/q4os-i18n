@@ -76,7 +76,7 @@ msgid "open"
 msgstr "відкрита"
 
 msgid "This network needs an enterprise login, which cannot be set up here. Use the network manager of your desktop."
-msgstr "Ця мережа потребує корпоративного входу, який тут налаштувати неможливо. Скористайтеся мережевим менеджером робочого столу."
+msgstr "Ця мережа потребує корпоративного входу, який тут налаштувати неможливо. Скористайтеся мережевим менеджером вашої стільниці."
 
 msgid "Disconnect"
 msgstr "Відключитися"

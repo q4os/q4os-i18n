@@ -40,7 +40,7 @@ msgid ""
 msgstr ""
 "<p><h2>Завершение мастера установки _SUBST_SWNAME_</h2><br></p>\n"
 "<p>Приложение _SUBST_SWNAME_ успешно установлено на ваш компьютер.<br></p>\n"
-"<p>Нажмите кнопку Завершить для закрытия мастера.<br><br><br><br><br><br></p>\n"
+"<p>Нажмите кнопку Завершить для закрытия мастера.<br><br><br><br><br></p>\n"
 "<p>Посетите сайт _SUBST_SWNAME_ для получения последних новостей и поддержки</p>"
 
 msgid ""
@@ -68,13 +68,13 @@ msgid "<p>Internet connection is inactive or very slow. Installer needs to downl
 msgstr "<p>Соединение с Интернетом неактивно или медленное. Установщику необходимо загрузить пакеты приложений из сетевых источников Q4OS. Установку невозможно продолжить…</p>"
 
 msgid "<p>No system access permissions, you are not in \"sudo\" group !</p><p> Canceling installation ...</p>"
-msgstr "<p>Нет прав доступа к системе, вы не входите в группу \"sudo\" !</p><p> Отмена установки ...</p>"
+msgstr "<p>Нет прав доступа к системе, вы не входите в группу \"sudo\"!</p><p> Отмена установки ...</p>"
 
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, very probably, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p><p>Cleaning and canceling now ...</p>"
 msgstr "<p>Система пакетов занята и не готова к установке. Установку нельзя продолжить.</p><p>Блокировка, скорее всего, вызвана текущими фоновыми обновлениями системы. В этом случае вам придётся подождать некоторое время, пока система пакетов завершит эти операции. Убедитесь, что вы не устанавливаете другое приложение и повторите установку через несколько минут.</p><p>Производится очистка и отмена…</p>"
 
 msgid "<p>Package system is in non consistent state, it has to be recovered manually. Installation cannot continue now.</p><p>Cleaning and canceling ...</p>"
-msgstr "<p>Система пакетов система находится в несогласованном состоянии, её необходимо восстановить вручную. Установку нельзя продолжить сейчас.</p><p>Производится очистка и отмена…</p>"
+msgstr "<p>Система пакетов находится в несогласованном состоянии, её необходимо восстановить вручную. Установку нельзя продолжить сейчас.</p><p>Производится очистка и отмена…</p>"
 
 msgid "<p>Packages couldn't be downloaded, please check your Internet connection. Sorry, I cannot install now.</p><p>Cleaning and canceling ...</p>"
 msgstr "<p>Пакеты не удалось загрузить, пожалуйста, проверьте подключение к Интернету. Извините, сейчас установка невозможна.</p><p>Производится очистка и отмена…</p>"
@@ -86,7 +86,7 @@ msgid "<p>Warning: Canceling installation during this phase could result in pack
 msgstr "<p>Предупреждение: Отмена установки на этом этапе может привести к сбою системы пакетов.</p><p>Вы уверены, что хотите прервать процесс установки сейчас?</p>"
 
 msgid "<p>You may not run setup under root !</p><p> Canceling installation ...</p>"
-msgstr "<p>Нельзя запускать установку от имени root !</p><p> Отмена установки ...</p>"
+msgstr "<p>Нельзя запускать установку от имени root!</p><p> Отмена установки ...</p>"
 
 msgid "Adding security keys ..."
 msgstr "Добавляются ключи защиты…"
@@ -98,7 +98,7 @@ msgid "Autofix not needed ... OK"
 msgstr "Автоисправление не требуется… ОК"
 
 msgid "Bad password !"
-msgstr "Неверный пароль !"
+msgstr "Неверный пароль!"
 
 msgid "Busy !"
 msgstr "В работе!"
@@ -215,7 +215,7 @@ msgid "Failed"
 msgstr "Ошибка"
 
 msgid "Failed !"
-msgstr "Ошибка !"
+msgstr "Ошибка!"
 
 msgid "Failed. Configuration file doesn't exist."
 msgstr "Ошибка. Файл конфигурации не существует."
@@ -281,10 +281,10 @@ msgid "Next >"
 msgstr "Далее >"
 
 msgid "No Flathub repository ... Cancel !"
-msgstr "Нет репозитория Flayhub… Отмена!"
+msgstr "Нет репозитория Flathub… Отмена!"
 
 msgid "No Flathub repository, exiting ..."
-msgstr "Нет репозитория Flayhub, выход…"
+msgstr "Нет репозитория Flathub, выход…"
 
 msgid "Not ready"
 msgstr "Не готово"
@@ -314,7 +314,7 @@ msgid "Passed OK"
 msgstr "Прошло успешно"
 
 msgid "Please make sure you are not installing another software and repeat setup few moments later."
-msgstr "Пожалуйста, убедитесь, что вы не устанавливаете другое ПО, и повторите настройку через несколько минут."
+msgstr "Пожалуйста, убедитесь, что вы не устанавливаете другое ПО, и повторите установку через несколько минут."
 
 msgid "Please make sure you are not installing another software and repeat the setup."
 msgstr "Пожалуйста, убедитесь, что вы не устанавливаете другое ПО, и повторите установку."
@@ -347,7 +347,7 @@ msgid "Recovered ... OK"
 msgstr "Восстановлено… ОК"
 
 msgid "Registering application ... OK"
-msgstr "Регистрируется приложения… ОК"
+msgstr "Регистрируется приложение… ОК"
 
 msgid "Root permissions needed, exiting ..."
 msgstr "Требуются права root, выход…"
@@ -371,7 +371,7 @@ msgid "Setup action:  "
 msgstr "Действие установки:  "
 
 msgid "Setup logfile \"%1\" cannot be saved !"
-msgstr "Не удалось сохранить файл журнала установки \"%1\" !"
+msgstr "Не удалось сохранить файл журнала установки \"%1\"!"
 
 msgid "Setup messages were recorded into logfile:"
 msgstr "Сообщения установки записаны в файл журнала:"
@@ -401,7 +401,7 @@ msgid "The application doesn't support this system CPU architecture:"
 msgstr "Приложение не поддерживает архитектуру этого системного процессора:"
 
 msgid "The lock can also be caused by a system update in progress in the background. In this case, you need to wait a few minutes for the package system to complete these operations."
-msgstr "Блокировка также может быть вызвана обновлением системы, выполняемым в фоновом режиме. В этом случае необходимо подождать несколько минут, пока система пакета завершит эти операции."
+msgstr "Блокировка также может быть вызвана обновлением системы, выполняемым в фоновом режиме. В этом случае необходимо подождать несколько минут, пока система пакетов завершит эти операции."
 
 msgid "The post installation check failed, the software may not have been installed correctly."
 msgstr "Проверка после установки не удалась, возможно, ПО было установлено неправильно."

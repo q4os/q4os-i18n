@@ -18,7 +18,7 @@ msgstr ""
 "X-Generator: Poedit 3.5\n"
 
 msgid "<font size=\"4\"><p align=justify><b>Welcome to Q4OS</b>, fast and powerful desktop operating system focused on long-term stability, reliability and classic style user interface.</p><p align=justify>Q4OS is installed as a very basic and clean desktop environment with the minimal software kit. Now it's the right time to adjust your new desktop, you might want to make use of tweaking shortcuts below.</p></font>"
-msgstr "<font size=\"4\"><p align=justify><b>Üdvözlünk a Q40S-ben</b>, a gyors és erőteljes operációs rendszerben, amely a stabilitásra, a megbízhatóságra és a klasszikus felhasználói felületre összpontosít.</p><p align=justify>A Q40S egy letisztult asztali környezetként települ, minimális szoftverkészlettel. Itt az ideje, hogy testre szabd az asztalt, az alábbi gyorsgombok ebben segítenek.</p></font>"
+msgstr "<font size=\"4\"><p align=justify><b>Üdvözlünk a Q4OS-ben</b>, a gyors és erőteljes operációs rendszerben, amely a stabilitásra, a megbízhatóságra és a klasszikus felhasználói felületre összpontosít.</p><p align=justify>A Q4OS egy letisztult asztali környezetként települ, minimális szoftverkészlettel. Itt az ideje, hogy testre szabd az asztalt, az alábbi gyorsgombok ebben segítenek.</p></font>"
 
 msgid "<font size=\"4\"><p>Bypass login screen and login without entering your password after the system boot.</p></font>"
 msgstr "<font size=\"4\"><p>A bejelentkezési képernyő megkerülése és bejelentkezés jelszó megadása nélkül rendszerindításkor.</p></font>"
@@ -84,7 +84,7 @@ msgid "Bourbon"
 msgstr "Bourbon"
 
 msgid "Cancel"
-msgstr "Visszavon"
+msgstr "Mégsem"
 
 msgid "Categories"
 msgstr "Kategóriák"
@@ -108,7 +108,7 @@ msgid "Documents online"
 msgstr "Online dokumentáció"
 
 msgid "Donate to Q4OS"
-msgstr "Támogatás a Q4OS-nak"
+msgstr "Támogatás a Q4OS-nek"
 
 msgid "Enable Autologin"
 msgstr "Autologin engedélyezése"
@@ -126,7 +126,7 @@ msgid "Install Applications"
 msgstr "Alkalmazások telepítése"
 
 msgid "Install Proprietary Codecs"
-msgstr "Saját codec-ek telepítése"
+msgstr "Zárt kodekek telepítése"
 
 msgid "KickOff"
 msgstr "KickOff"
@@ -189,7 +189,7 @@ msgid "Support us on Patreon"
 msgstr "Támogass minket a Patreonon"
 
 msgid "Switch start menu"
-msgstr "Váltás start menü"
+msgstr "Start menü váltása"
 
 msgid "Switch to Bourbon"
 msgstr "Váltás Bourbonra"
@@ -249,7 +249,7 @@ msgstr "textLabel1"
 #~ msgstr "<p>A Virtualbox telepítését észleltük !</p><p>A Virtualbox telepítése alatt a műveletek le vannak tiltva, kérlek, várj a Virtualbox telepítésének végéig.</p>"
 
 msgid "<p>No web browser is installed yet.</p><p>Please install one first, for example with Install Applications.</p>"
-msgstr "<p>Még nincs telepítve webböngésző.</p><p>Először telepítsen egyet, például az „Alkalmazások telepítése” gombbal.</p>"
+msgstr "<p>Még nincs telepítve webböngésző.</p><p>Először telepíts egyet, például az „Alkalmazások telepítése” gombbal.</p>"
 
 msgid "Sign in"
 msgstr "Bejelentkezés"
@@ -261,7 +261,7 @@ msgid "signed in"
 msgstr "bejelentkezve"
 
 msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
-msgstr "A q4os.org-fiók eszköz nincs telepítve. Telepítenie kell a q4os-account-trinity vagy a q4os-account5 csomagot."
+msgstr "A q4os.org-fiók eszköz nincs telepítve. Telepítened kell a q4os-account-trinity vagy a q4os-account5 csomagot."
 
 msgid "Live system"
 msgstr "Élő rendszer"

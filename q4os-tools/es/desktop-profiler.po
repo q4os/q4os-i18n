@@ -72,7 +72,7 @@ msgid "<"
 msgstr "<"
 
 msgid "<p align=justify>This dialog lets you choose an additional desktop environment (DE) to install alongside the default Q4OS desktop.</p><p align=justify>Please do not use this option, unless you are absolutely sure what you are doing.</p>"
-msgstr "<p align = justify> Este cuadro de diálogo le permite elegir un entorno de escritorio adicional (EE) para instalar junto con el escritorio Q4OS predeterminado.</p><p align = justify> Por favor, no use esta opción, a menos que esté absolutamente seguro de lo que están haciendo.</p>"
+msgstr "<p align=justify>Este cuadro de diálogo le permite elegir un entorno de escritorio adicional (EE) para instalar junto con el escritorio Q4OS predeterminado.</p><p align=justify>Por favor, no use esta opción, a menos que esté absolutamente seguro de lo que está haciendo.</p>"
 
 msgid "<p>Couldn't open file.</p>"
 msgstr "<p>No se pudo abrir el archivo.</p>"
@@ -84,13 +84,13 @@ msgid "<p>Install and set <span style=\"font-weight:600\">KDE Plasma</span> envi
 msgstr "<p>Instale y configure el escritorio <span style=\"font-weight: 600\">KDE Plasma </span> como predeterminado y deje Trinity como una opción.</p>"
 
 msgid "<p>Insufficient hardware detected !</p><p>Your CPU lacks SSE2 support, SSE2 is necessary for required software.</p>"
-msgstr "<p>¡Se detectó hardware insuficiente!</p><p>Su CPU carece de soporte SSE2, SSE2 el cual es necesario para el software requerido.</p>"
+msgstr "<p>¡Se detectó hardware insuficiente!</p><p>Su CPU carece de soporte SSE2, el cual es necesario para el software requerido.</p>"
 
 msgid "<p>Insufficient hardware detected !</p><p>Your computer is low in hardware resources for profile you have selected, it's not recommended to install the profile.</p>"
 msgstr "<p>¡Se detectó hardware insuficiente!</p> <p> Su computadora tiene pocos recursos de hardware para el perfil que ha seleccionado, no se recomienda instalar el perfil.</p>"
 
 msgid "<p>Keep the <span style=\"font-weight:600\">Trinity</span> desktop as default, no Plasma will be installed. You can start Plasma installation later using the Desktop profiler tool.</p>"
-msgstr "<p>Mantenga el escritorio <span style=\"font-weight: 600\">Trinity</span>como predeterminado, no se instalará Plasma. Puede iniciar la instalación de Plasma más tarde utilizando la herramienta Desktop Profiler.</p>"
+msgstr "<p>Mantenga el escritorio <span style=\"font-weight: 600\">Trinity</span> como predeterminado, no se instalará Plasma. Puede iniciar la instalación de Plasma más tarde utilizando la herramienta Desktop Profiler.</p>"
 
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, most likely, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p>"
 msgstr "<p>El sistema de paquetes está ocupado, no está listo para instalar ahora. La instalación no puede continuar.</p><p> El bloqueo es causado, muy probablemente, por actualizaciones continuas del sistema en segundo plano. Si este es el caso, debe esperar un momento para que el sistema de paquetes finalice estas operaciones. Asegúrese de no estar instalando otra aplicación y repita la configuración unos minutos más tarde.</p>"
@@ -120,13 +120,13 @@ msgid "All the details, the dependencies included: right click > Profile info."
 msgstr "Todos los detalles, incluidas las dependencias: clic derecho > Información del perfil."
 
 msgid "Also remove packages installed outside the profiler"
-msgstr "Eliminar también los paquetes instalados fuera del perfilador"
+msgstr "Eliminar también los paquetes instalados fuera de Desktop Profiler"
 
 msgid "Another instance of Desktop Profiler is running, leaving ..."
 msgstr "Se está ejecutando otra instancia de Desktop Profiler, saliendo ..."
 
 msgid "Applying a profile within the live systems isn't supported."
-msgstr "No se admite aplicar un perfil en los sistemas live."
+msgstr "No se admite aplicar un perfil en los sistemas en vivo."
 
 msgid "Applying profile settings ..."
 msgstr "Aplicando la configuración del perfil ..."
@@ -231,7 +231,7 @@ msgid "Do you want to continue ?"
 msgstr "¿Desea continuar?"
 
 msgid "Do you want to import it ?"
-msgstr "¿Desea importarlo ?"
+msgstr "¿Desea importarlo?"
 
 msgid "Download here"
 msgstr "Descargar aquí"
@@ -285,7 +285,7 @@ msgid "Help"
 msgstr "Ayuda"
 
 msgid "If you are not sure, just press <b>[ KDE Plasma ]</b> button to select the recommended option."
-msgstr "Si no está seguro, simplemente presione el botón<b>[KDE Plasma]</b>para seleccionar la opción recomendada."
+msgstr "Si no está seguro, simplemente presione el botón <b>[ KDE Plasma ]</b> para seleccionar la opción recomendada."
 
 msgid "Import"
 msgstr "Importar"
@@ -393,7 +393,7 @@ msgid "Not implemented yet."
 msgstr "Aún no implementado."
 
 msgid "Note "
-msgstr "Nota"
+msgstr "Nota "
 
 msgid "Nothing to install or remove: this computer already has what the profile asks for."
 msgstr "Nada que instalar ni eliminar: este equipo ya tiene lo que pide el perfil."
@@ -714,7 +714,7 @@ msgid "removes 1 package left over from the previous profile"
 msgstr "elimina 1 paquete sobrante del perfil anterior"
 
 msgid "removes the packages installed outside the profiler too"
-msgstr "elimina también los paquetes instalados fuera del perfilador"
+msgstr "elimina también los paquetes instalados fuera de Desktop Profiler"
 
 msgid "run this command after the installation:"
 msgstr "ejecutará este comando después de la instalación:"

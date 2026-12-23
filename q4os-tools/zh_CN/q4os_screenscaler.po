@@ -35,7 +35,7 @@ msgid "Form1"
 msgstr "表单1"
 
 msgid "If you align the scale, fonts and elements on primary screen will match the real size."
-msgstr "如果您对齐比例尺，主屏幕上的字体和元素将与实际尺寸相符。"
+msgstr "如果您对齐标尺，主屏幕上的字体和元素将与实际尺寸相符。"
 
 msgid "Reset screen scaling configuration to system defaults"
 msgstr "将屏幕缩放配置重置为系统默认值"

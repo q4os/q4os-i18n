@@ -21,13 +21,13 @@ msgid "#Filter: "
 msgstr "#Filtro: "
 
 msgid "#Records: "
-msgstr "# Records: "
+msgstr "#Record: "
 
 msgid "---  Menu  ---"
 msgstr "---  Menu  ---"
 
 msgid "<"
-msgstr "1"
+msgstr "<"
 
 msgid "<p>%1 is already installed, do you want to uninstall ?</p>"
 msgstr "<p>%1 è già installato, vuoi disinstallarlo?</p>"
@@ -51,7 +51,7 @@ msgid ">"
 msgstr ">"
 
 msgid "APT database hasn't been updated yet."
-msgstr "Il database APT non è ancora stato aggiornati."
+msgstr "Il database APT non è ancora stato aggiornato."
 
 msgid "Application"
 msgstr "Applicazione"
@@ -132,7 +132,7 @@ msgid "Not installed:"
 msgstr "Non installato:"
 
 msgid "Open Flathub repository in the preferred web browser"
-msgstr "Apri il repository Flathun nel web browser preferito"
+msgstr "Apri il repository Flathub nel web browser preferito"
 
 msgid "Origin"
 msgstr "Origine"
@@ -156,7 +156,7 @@ msgid "Run 'Synaptic' advanced software manager"
 msgstr "Esegui 'Synaptic', il gestore avanzato di pacchetti di sistema"
 
 msgid "Run comfortable package installer and Flatpak installer"
-msgstr "Esegui il programma di installazione dei pacchetti Comfortable e l’installer Flatpak"
+msgstr "Esegui il comodo programma di installazione dei pacchetti e il programma di installazione Flatpak"
 
 msgid "Search:"
 msgstr "Cerca:"
@@ -177,7 +177,7 @@ msgid "Synaptic manager"
 msgstr "Gestore Synaptic"
 
 msgid "Synaptic package manager isn't installed, do you want to install it now ?"
-msgstr "Il gestore dei  pacchetti Synaptic non è installato, vuoi installarlo adesso ?"
+msgstr "Il gestore dei pacchetti Synaptic non è installato, vuoi installarlo adesso ?"
 
 msgid "Uninstall"
 msgstr "Disinstalla"

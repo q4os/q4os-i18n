@@ -48,7 +48,7 @@ msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>Werkomgevingseffecten zijn uitgeschakeld.</p>"
 
 msgid "<p>Desktop effects have been enabled. Please login again to take changes effect.</p>"
-msgstr "<p>Werkomgevingseffecten zijn ingeschakeld. Meldt u af en weer aan om de wijzigingen toe te passen.</p>"
+msgstr "<p>Werkomgevingseffecten zijn ingeschakeld. Meld u af en weer aan om de wijzigingen toe te passen.</p>"
 
 msgid "<p>Do you want to enable Automatic login ?</p>"
 msgstr "<p>Wilt u automatisch aanmelden inschakelen?</p>"
@@ -222,7 +222,7 @@ msgid "Working ..."
 msgstr "Bezig met uitvoeren…"
 
 msgid "Your hardware seems to be low to run desktop effects, it's not recommended to turn effects on."
-msgstr "Het lijkt er op dat uw hardware niet krachtig genoeg is om werkomgevingseffecten te gebruiken. Wij raden dit dan ook sterk af."
+msgstr "Het lijkt erop dat uw hardware niet krachtig genoeg is om werkomgevingseffecten te gebruiken. Wij raden dit dan ook sterk af."
 
 msgid "fast and powerful desktop operating system focused on long-term stability, reliability and classic style user interface."
 msgstr "een snel doch krachtig besturingssysteem waarbij de focus ligt op langdurige stabiliteit, betrouwbaarheid en een klassieke werkomgeving."

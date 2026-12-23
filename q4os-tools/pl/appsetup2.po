@@ -73,7 +73,7 @@ msgid "<p>Package system is busy, not ready to install now. Setup cannot continu
 msgstr "<p>System pakietów jest zajęty, niegotowy do przeprowadzenia instalacji. Instalator nie może kontynuować.</p><p>Blokada jest spowodowana najprawdopodobniej przez aktualizacje systemu działające w tle. Jeśli tak jest, musisz chwilę poczekać aby system skończył obecne działania. Proszę upewnij się, że nie instalujesz w tle innej aplikacji i spróbuj ponownie za parę minut.</p><p>Czyszczenie i anulowanie ...</p>"
 
 msgid "<p>Package system is in non consistent state, it has to be recovered manually. Installation cannot continue now.</p><p>Cleaning and canceling ...</p>"
-msgstr "<p>System pakietów spójny, spójność musi być przywrócona manualnie. Instalacja nie może obecnie kontynuować.</p><p>Czyszczenie i anulowanie ...</p>"
+msgstr "<p>System pakietów nie jest spójny, spójność musi być przywrócona ręcznie. Instalacja nie może być teraz kontynuowana.</p><p>Czyszczenie i anulowanie ...</p>"
 
 msgid "<p>Packages couldn't be downloaded, please check your Internet connection. Sorry, I cannot install now.</p><p>Cleaning and canceling ...</p>"
 msgstr "<p>Pakiety nie mogą być obecnie pobrane, sprawdź połączenie internetowe. Przepraszamy, nie można obecnie zainstalować.</p><p>Czyszczenie i anulowanie ...</p>"
@@ -369,7 +369,7 @@ msgid "Setup action:"
 msgstr "Wykonywana operacja:"
 
 msgid "Setup action:  "
-msgstr "Wykonywana operacja: "
+msgstr "Wykonywana operacja:  "
 
 msgid "Setup logfile \"%1\" cannot be saved !"
 msgstr "Nie można zapisać pliku dziennika instalacji \"%1\" !"
@@ -420,7 +420,7 @@ msgid "Update sw database ..."
 msgstr "Aktualizacja bazy danych ..."
 
 msgid "Update sw database ... Done"
-msgstr "Aktualizacja bazy danych ... Done"
+msgstr "Aktualizacja bazy danych ... Gotowe"
 
 msgid "Update system cache ..."
 msgstr "Aktualizacja pamięci podręcznej systemu ..."

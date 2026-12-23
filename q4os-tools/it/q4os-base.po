@@ -23,7 +23,7 @@ msgstr "<b>Clicca su Sì</b> per far partire l'installazione automatica guidata,
 
 #, sh-format
 msgid "<b>Q4OS optimized</b> ${APD} is preferred to original Oracle's CD, to achieve the best performance. This setup will download and auto-install all the needed just now."
-msgstr "<b>L'ottimizzazione di Q4OS di</b> ${APD} sarebbe preferita al CD originale di Oracle, per ottenere le migliori prestazioni. Questa configurazione scarica e installerà ora automaticamente tutto il necessario."
+msgstr "<b>La versione ottimizzata per Q4OS</b> di ${APD} è da preferire al CD originale di Oracle, per ottenere le migliori prestazioni. Questa procedura scaricherà e installerà ora automaticamente tutto il necessario."
 
 #, sh-format
 msgid "<b>Warning</b>"
@@ -195,7 +195,7 @@ msgstr "Per favore, esci e rifai il login perché le modifiche abbiano effetto."
 
 #, sh-format
 msgid "Printing subsystem is now deactivated, you need to install <b>CUPS layer and printer driver</b> first. If you want to activate printing subsystem and full set of drivers, install following packages:"
-msgstr "Il sottosistema di gestione di stampa è disattivato: devi prima installare i componenti <b>CUPS layer and printer driver</b>. Se vuoi attivarlo e scaricare tutti i driver, installa i seguenti pacchetti:"
+msgstr "Il sottosistema di gestione di stampa è disattivato: devi prima installare <b>il livello CUPS e il driver della stampante</b>. Se vuoi attivarlo e scaricare tutti i driver, installa i seguenti pacchetti:"
 
 #, sh-format
 msgid "Q4OS autodetected <b>drivers</b> available <b>!</b>"
@@ -223,7 +223,7 @@ msgstr "La struttura del menu Start è fatta da due parti, il <b>sistema globale
 
 #, sh-format
 msgid "System is ready to download and install ${LANC} language pack, you need an active Internet link."
-msgstr "Il sistema è pronto per scaricare ed installare il pacchetto della lingua: ${LANC} . Hai bisogno di una connessione ad internet."
+msgstr "Il sistema è pronto per scaricare ed installare il pacchetto della lingua: ${LANC}. Hai bisogno di una connessione ad Internet."
 
 #, sh-format
 msgid "Thank you for using Konqueror web browser. Konqueror is a minimalist and very fast browser for users who need lightweight Internet access."
@@ -251,7 +251,7 @@ msgstr "Scheda di rete wireless rilevata, supporto alle connessioni Wi-Fi attiva
 
 #, sh-format
 msgid "Would you like to be <b>notified at the next login</b> ? If you say \"No\", this dialog never appears again. You can install ${APD} anytime from <b>Software centre</b>."
-msgstr "Vorresti ricevere una <b>notifica al prossimo login</b> ? Se clicchi su \"No\", questa finestra di dialogo non apparirà più. Potrai installare ${APD} in qualunque momento dal<b>Centro Programmi di Q4OS</b>."
+msgstr "Vorresti ricevere una <b>notifica al prossimo login</b> ? Se clicchi su \"No\", questa finestra di dialogo non apparirà più. Potrai installare ${APD} in qualunque momento dal <b>Centro Programmi di Q4OS</b>."
 
 #, sh-format
 msgid "Would you like to be <b>notified at the next login</b> ? If you say \"No\", this dialog never appears again. You can review the drivers anytime in the <b>Hardware info</b> tool."

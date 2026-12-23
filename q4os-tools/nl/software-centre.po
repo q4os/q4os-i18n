@@ -45,7 +45,7 @@ msgid "<p>Virtualbox installation has been detected !</p><p>Actions are disabled
 msgstr "<p>VirtualBox-installatie aangetroffen!</p><p>Acties zijn uitgeschakeld tijdens het instellen van VirtualBox; even geduld.</p>"
 
 msgid "<p>You have applied no desktop profile yet. It's highly recommended to apply a desktop profile before installing applications.</p><p>Please run <b>Desktop Profiler</b> tool to choose and apply a profile.</p>"
-msgstr "<p>U hebt nog geen bureaubladprofiel toegepast. Het wordt sterk aanbevolen een bureaubladprofiel toe te passen voordat u toepassingen installeert.</p><p>Start het hulpmiddel <b>Desktop Profiler</b> om een profiel te kiezen en toe te passen.</p>"
+msgstr "<p>U hebt nog geen werkomgevingsprofiel toegepast. Het wordt sterk aanbevolen een werkomgevingsprofiel toe te passen voordat u programma's installeert.</p><p>Start het programma <b>Werkomgevingsprofielen</b> om een profiel te kiezen en toe te passen.</p>"
 
 msgid ">"
 msgstr ">"
@@ -96,7 +96,7 @@ msgid "Found: %1 of %2"
 msgstr "Gevonden: %1 van %2"
 
 msgid "In order to get more applications in the featured list, refresh APT database and start the Software center again."
-msgstr "Om meer toepassingen in de aanbevolen lijst te krijgen, vernieuwt u de APT-database en start u het Softwarecentrum opnieuw."
+msgstr "Om meer programma's in de lijst met uitgelichte programma's te krijgen, vernieuwt u de APT-database en start u het softwarecentrum opnieuw."
 
 msgid "Info"
 msgstr "Informatie"

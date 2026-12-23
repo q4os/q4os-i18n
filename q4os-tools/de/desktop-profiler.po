@@ -93,7 +93,7 @@ msgid "<p>Keep the <span style=\"font-weight:600\">Trinity</span> desktop as def
 msgstr "<p>Behalten Sie den <span style=\"font-weight:600\">Trinity</span>-Schreibtisch als Voreinstellung, es wird kein Plasma installiert. Sie können die Plasma-Installation später unter Verwendung des Schreibtisch-Werkzeugs starten.</p>"
 
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, most likely, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p>"
-msgstr "<p>Paketsystem ist ausgelastet, nicht bereit, jetzt zu installieren. Installation kann nicht fortgesetzt werden.</p><p>Die Sperre wird höchstwahrscheinlich durch kontinuierliche Systemaktualisierungen im Hintergrund verursacht. Wenn dies der Fall ist, müssen Sie einen Moment warten, bis das Paketsystem diese Operationen abgeschlossen hat. Bitte vergewissern Sie sich, dass Sie keine andere Anwendung installieren und wiederholen Sie die Aktualisierung in wenigen Minuten noch einmal.</p>"
+msgstr "<p>Paketsystem ist ausgelastet, nicht bereit, jetzt zu installieren. Installation kann nicht fortgesetzt werden.</p><p>Die Sperre wird höchstwahrscheinlich durch kontinuierliche Systemaktualisierungen im Hintergrund verursacht. Wenn dies der Fall ist, müssen Sie einen Moment warten, bis das Paketsystem diese Operationen abgeschlossen hat. Bitte vergewissern Sie sich, dass Sie keine andere Anwendung installieren, und wiederholen Sie die Installation in wenigen Minuten noch einmal.</p>"
 
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
 msgstr "<p>Warnung: Ein Abbruch der Installation während dieser Phase könnte in einem Ausfall des Paketsystems resultieren.</p><p>Sind Sie wirklich sicher, dass Sie den Installationsprozess jetzt unterbrechen wollen?</p>"
@@ -159,7 +159,7 @@ msgid "Checking ..."
 msgstr "Wird geprüft ..."
 
 msgid "Choose a new filename to save the profile to"
-msgstr "Wählen Sie einen neuen Dateiname, unter dem das Profil gespeichert werden soll"
+msgstr "Wählen Sie einen neuen Dateinamen, unter dem das Profil gespeichert werden soll"
 
 msgid "Choose an additional desktop environment to install."
 msgstr "Wählen Sie eine zusätzliche Schreibtisch-Umgebung zum Installieren."
@@ -231,7 +231,7 @@ msgid "Do you want to continue ?"
 msgstr "Möchten Sie fortfahren?"
 
 msgid "Do you want to import it ?"
-msgstr "Möchten Sie es importieren ?"
+msgstr "Möchten Sie es importieren?"
 
 msgid "Download here"
 msgstr "Hierher herunterladen"
@@ -270,7 +270,7 @@ msgid "For experts only. Ultimately minimal desktop, you will be free to set any
 msgstr "Nur für Experten. Absolut minimale Arbeitsumgebung, Sie können alles selbst einrichten."
 
 msgid "Full featured Desktop with Web Browser, Office Suite and recommended applications set."
-msgstr "Voll ausgestattete Arbeitsumgebung mit Webbrauser, Büro-Paket und empfohlener Anwendungsauswahl."
+msgstr "Voll ausgestattete Arbeitsumgebung mit Webbrowser, Büro-Paket und empfohlener Anwendungsauswahl."
 
 msgid "Get a local copy of this online profile"
 msgstr "Eine lokale Kopie dieses Online-Profils erstellen"
@@ -438,7 +438,7 @@ msgid "Please select default desktop environment."
 msgstr "Bitte wählen Sie die per Voreinstellung vorgegebene Schreibtisch-Umgebung aus."
 
 msgid "Please select default desktop environment. The lightweight and efficient Trinity desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced KDE Plasma desktop environment."
-msgstr "Bitte wählen Sie die per Voreinstellung vorgegebene Schreibtisch-Umgebung aus. Der leichtgewichtige und effiziente Trinity-Schreibtisch ist momentan als Voreinstelung installiert und vorkonfiguriert. Dennoch hat das Q4OS-Installationsprogramm automatisch erkannt, dass Ihr Computer leistungsstark genug ist, um mit der fortschrittlicheren KDE Plasma-Schreibtisch-Umgebung zu agieren."
+msgstr "Bitte wählen Sie die per Voreinstellung vorgegebene Schreibtisch-Umgebung aus. Der leichtgewichtige und effiziente Trinity-Schreibtisch ist momentan als Voreinstellung installiert und vorkonfiguriert. Dennoch hat das Q4OS-Installationsprogramm automatisch erkannt, dass Ihr Computer leistungsstark genug ist, um mit der fortschrittlicheren KDE Plasma-Schreibtisch-Umgebung zu agieren."
 
 msgid "Profile applied, but some flatpak applications were not installed or removed. You need to check the Internet connection and install the profile again."
 msgstr "Profil angewendet, aber einige Flatpak-Anwendungen wurden nicht installiert oder entfernt. Sie müssen die Internetverbindung prüfen und das Profil erneut installieren."
@@ -480,7 +480,7 @@ msgid "QSI applications:"
 msgstr "QSI-Anwendungen:"
 
 msgid "Recommended for regular users. Full featured Desktop with Web Browser, Office Suite and recommended applications set. Installation could take a while."
-msgstr "Empfohlen für normale Benutzer. Voll ausgestattete Arbeitsumgebung mit Webbrauser, Büro-Paket und empfohlener Anwendungsauswahl. Die Installation kann eine Weile dauern."
+msgstr "Empfohlen für normale Benutzer. Voll ausgestattete Arbeitsumgebung mit Webbrowser, Büro-Paket und empfohlener Anwendungsauswahl. Die Installation kann eine Weile dauern."
 
 msgid "Remote profile not found."
 msgstr "Entferntes (Remote-) Profil nicht gefunden."

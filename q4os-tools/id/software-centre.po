@@ -20,7 +20,7 @@ msgid "#Filter: "
 msgstr "#Filter: "
 
 msgid "#Records: "
-msgstr "#Rekaman: "
+msgstr "#Entri: "
 
 msgid "---  Menu  ---"
 msgstr "---  Menu  ---"

@@ -222,7 +222,7 @@ msgid "The driver status could not be determined."
 msgstr "Der Treiberstatus konnte nicht ermittelt werden."
 
 msgid "Threads"
-msgstr "Diskussionsstränge"
+msgstr "Threads"
 
 msgid "Topology"
 msgstr "Topologie"

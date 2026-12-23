@@ -59,7 +59,7 @@ msgstr "Klik op ‘Oké’ om uw computer opnieuw op te starten."
 
 #, sh-format
 msgid "Configuring desktop theme ..."
-msgstr "Bezig instellen van werkomgevingsthema…"
+msgstr "Bezig met instellen van werkomgevingsthema…"
 
 #, sh-format
 msgid "Configuring the profile ..."
@@ -191,7 +191,7 @@ msgstr "Het pakketsysteem is bezig omdat er al een programma wordt geïnstalleer
 
 #, sh-format
 msgid "Please login again to take changes effect."
-msgstr "Meldt u af en weer aan om de wijzigingen toe te passen."
+msgstr "Meld u af en weer aan om de wijzigingen toe te passen."
 
 #, sh-format
 msgid "Printing subsystem is now deactivated, you need to install <b>CUPS layer and printer driver</b> first. If you want to activate printing subsystem and full set of drivers, install following packages:"
@@ -219,7 +219,7 @@ msgstr "Geen geluidskaart gedetecteerd. De systeemgeluiden zijn uitgeschakeld."
 
 #, sh-format
 msgid "Start menu structure consists of two logical parts mixed, the <b>system global and user part</b>. You can edit, delete and add custom menu entries for the user part only, global menu entries are not visible in the MenuEditor."
-msgstr "Het startmenu bestaat uit twee gemengde onderdelen: het <b>systeemonderdeel</b> en het <b>gebruikersonderdeel</b>. U kunt alleen menu-items in het gebruikersonderdeel toevoegen, bewerken en verwijderen. Menu-items uit het het systeemonderdeel zijn verborgen in de menubewerker."
+msgstr "Het startmenu bestaat uit twee gemengde onderdelen: het <b>systeemonderdeel</b> en het <b>gebruikersonderdeel</b>. U kunt alleen menu-items in het gebruikersonderdeel toevoegen, bewerken en verwijderen. Menu-items uit het systeemonderdeel zijn verborgen in de menubewerker."
 
 #, sh-format
 msgid "System is ready to download and install ${LANC} language pack, you need an active Internet link."
@@ -251,11 +251,11 @@ msgstr "Draadloze netwerkkaart gedetecteerd. Wi-Fi-ondersteuning is ingeschakeld
 
 #, sh-format
 msgid "Would you like to be <b>notified at the next login</b> ? If you say \"No\", this dialog never appears again. You can install ${APD} anytime from <b>Software centre</b>."
-msgstr "Wilt u een <b>melding ontvangen zodra u opnieuw aanmeldt</b>? Als u ‘Nee’ kiest, dan wordt dit venster nooit meer getoond. U kunt ${APD} altijd installeren middels het softwarecentrum."
+msgstr "Wilt u een <b>melding ontvangen zodra u zich opnieuw aanmeldt</b>? Als u ‘Nee’ kiest, dan wordt dit venster nooit meer getoond. U kunt ${APD} altijd installeren middels het softwarecentrum."
 
 #, sh-format
 msgid "Would you like to be <b>notified at the next login</b> ? If you say \"No\", this dialog never appears again. You can review the drivers anytime in the <b>Hardware info</b> tool."
-msgstr "Wilt u een <b>melding ontvangen zodra u opnieuw aanmeldt</b>? Als u ‘Nee’ kiest, dan wordt dit venster nooit meer getoond. U kunt de stuurprogramma's altijd bekijken in het hulpprogramma <b>Hardware-informatie</b>."
+msgstr "Wilt u een <b>melding ontvangen zodra u zich opnieuw aanmeldt</b>? Als u ‘Nee’ kiest, dan wordt dit venster nooit meer getoond. U kunt de stuurprogramma's altijd bekijken in het hulpprogramma <b>Hardware-informatie</b>."
 
 #, sh-format
 msgid "Would you like to be notified later ?"

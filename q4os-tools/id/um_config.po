@@ -46,7 +46,7 @@ msgid "Standard interactive mode"
 msgstr "Mode interaktif standar"
 
 msgid "Full unattended-upgrades"
-msgstr "Peningkatan tanpa pengawasan penuh"
+msgstr "Peningkatan sepenuhnya tanpa pengawasan"
 
 msgid "Standard mode options"
 msgstr "Opsi mode standar"
@@ -61,7 +61,7 @@ msgid "Hide upgradable packages lists and confirmation dialogs"
 msgstr "Sembunyikan daftar paket yang dapat ditingkatkan dan dialog konfirmasi"
 
 msgid "Start updater window minimized"
-msgstr "Mulai jendela pembaru dalam keadaan minimal"
+msgstr "Mulai jendela pembaru dalam keadaan diminimalkan"
 
 msgid "Auto close updater window on finish"
 msgstr "Tutup otomatis jendela pembaru setelah selesai"
@@ -103,7 +103,7 @@ msgid "Package required"
 msgstr "Paket diperlukan"
 
 msgid "Fully unattended updates require the 'unattended-upgrades' package, which isn't installed. Install it (e.g. via Synaptic or 'sudo apt install unattended-upgrades'), then enable this option again."
-msgstr "Pembaruan tanpa pengawasan penuh memerlukan paket 'unattended-upgrades', yang belum terpasang. Pasang paket tersebut (misalnya melalui Synaptic atau 'sudo apt install unattended-upgrades'), lalu aktifkan opsi ini lagi."
+msgstr "Pembaruan sepenuhnya tanpa pengawasan memerlukan paket 'unattended-upgrades', yang belum terpasang. Pasang paket tersebut (misalnya melalui Synaptic atau 'sudo apt install unattended-upgrades'), lalu aktifkan opsi ini lagi."
 
 #, c-format
 msgid "%n minute"

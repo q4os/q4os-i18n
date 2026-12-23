@@ -20,15 +20,15 @@ msgstr ""
 
 #, c-format
 msgid "%n important update available"
-msgstr "%n ważna aktualizacja dostępna"
+msgstr "Dostępne ważne aktualizacje: %n"
 
 #, c-format
 msgid "%n other update available"
-msgstr "%n inna aktualizacja dostępna"
+msgstr "Dostępne inne aktualizacje: %n"
 
 #, c-format
 msgid "%n update available"
-msgstr "%n aktualizacja dostępna"
+msgstr "Dostępne aktualizacje: %n"
 
 msgid "No updates available."
 msgstr "Brak dostępnych aktualizacji."
@@ -79,7 +79,7 @@ msgid "Checking Internet connection"
 msgstr "Sprawdzanie połączenia internetowego"
 
 msgid "Not available!"
-msgstr "Nie dostępne!"
+msgstr "Niedostępne!"
 
 msgid "Update SW database"
 msgstr "Aktualizowanie bazy danych"
@@ -160,11 +160,11 @@ msgid ""
 "\n"
 "Please make sure you are not installing another application and repeat setup a few minutes later."
 msgstr ""
-"System pakietów jest zajęty, nie jest teraz gotowy do instalacji. Konfiguracja nie może być kontynuowana.\n"
+"System pakietów jest zajęty, nie jest teraz gotowy do instalacji. Instalacja nie może być kontynuowana.\n"
 "\n"
 "Blokada jest najprawdopodobniej spowodowana trwającymi aktualizacjami systemu w tle. Jeśli tak jest, musisz chwilę poczekać, aż system pakietów zakończy te operacje.\n"
 "\n"
-"Upewnij się, że nie instalujesz innej aplikacji, i powtórz konfigurację za kilka minut."
+"Upewnij się, że nie instalujesz innej aplikacji, i powtórz instalację za kilka minut."
 
 msgid "Close"
 msgstr "Zamknij"
@@ -243,7 +243,7 @@ msgid "<p>You are not allowed to perform system upgrades. You need to be member 
 msgstr "<p>Nie masz uprawnień do przeprowadzenia aktualizacji. Musisz być członkiem grupy \"sudo\", skontaktuj się z administratorem Twojego systemu.</p>"
 
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, very probably, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations.</p><p>Please make sure you are not installing another application and repeat setup a few minutes later.</p>"
-msgstr "<p>System pakietów jest zajęty, nie jest teraz gotowy do instalacji. Konfiguracja nie może być kontynuowana.</p><p>Blokada jest najprawdopodobniej spowodowana trwającymi aktualizacjami systemu w tle. Jeśli tak jest, musisz chwilę poczekać, aż system pakietów zakończy te operacje.</p><p>Upewnij się, że nie instalujesz innej aplikacji, i powtórz konfigurację za kilka minut.</p>"
+msgstr "<p>System pakietów jest zajęty, nie jest teraz gotowy do instalacji. Instalacja nie może być kontynuowana.</p><p>Blokada jest najprawdopodobniej spowodowana trwającymi aktualizacjami systemu w tle. Jeśli tak jest, musisz chwilę poczekać, aż system pakietów zakończy te operacje.</p><p>Upewnij się, że nie instalujesz innej aplikacji, i powtórz instalację za kilka minut.</p>"
 
 msgid "Canceled !"
 msgstr "Anulowano !"

@@ -18,10 +18,10 @@ msgstr ""
 "X-Generator: Poedit 3.5\n"
 
 msgid "#Filter: "
-msgstr "#Szűrő:"
+msgstr "#Szűrő: "
 
 msgid "#Records: "
-msgstr "#Jelentések:"
+msgstr "#Rekordok: "
 
 msgid "---  Menu  ---"
 msgstr "---  Menü  ---"
@@ -30,7 +30,7 @@ msgid "<"
 msgstr "<"
 
 msgid "<p>%1 is already installed, do you want to uninstall ?</p>"
-msgstr "<p>A(z) %1 már telepítve van, el szeretné távolítani?</p>"
+msgstr "<p>A(z) %1 már telepítve van, el szeretnéd távolítani?</p>"
 
 msgid "<p>NVIDIA installation has been detected !</p><p>Actions are disabled during NVIDIA setup, please wait until end of the NVIDIA installation.</p>"
 msgstr "<p>NVIDIA telepítést észleltünk !</p><p>Az NVIDIA telepítés során a funkciók le vannak tiltva, kérlek, várj az NVIDIA telepítés végéig.</p>"
@@ -45,7 +45,7 @@ msgid "<p>Virtualbox installation has been detected !</p><p>Actions are disabled
 msgstr "<p>A Virtualbox telepítését észleltük !</p><p>A Virtualbox telepítése során a műveletek le vannak tiltva, kérlek, várj a Virtualbox telepítésének végéig.</p>"
 
 msgid "<p>You have applied no desktop profile yet. It's highly recommended to apply a desktop profile before installing applications.</p><p>Please run <b>Desktop Profiler</b> tool to choose and apply a profile.</p>"
-msgstr "<p>Még nem alkalmazott asztali profilt. Erősen ajánlott az alkalmazások telepítése előtt egy asztali profilt alkalmazni.</p><p>Kérjük, futtassa a <b>Desktop Profiler</b> eszközt egy profil kiválasztásához és alkalmazásához.</p>"
+msgstr "<p>Még nem alkalmaztál asztali profilt. Erősen ajánlott az alkalmazások telepítése előtt egy asztali profilt alkalmazni.</p><p>Kérlek, futtasd a <b>Desktop Profiler</b> eszközt egy profil kiválasztásához és alkalmazásához.</p>"
 
 msgid ">"
 msgstr ">"
@@ -132,7 +132,7 @@ msgid "Not installed:"
 msgstr "Nincs telepítve:"
 
 msgid "Open Flathub repository in the preferred web browser"
-msgstr "Nyisd meg a Flathub tároló-t a kívánt böngészőben"
+msgstr "Nyisd meg a Flathub tárolót a kívánt böngészőben"
 
 msgid "Origin"
 msgstr "Eredet"

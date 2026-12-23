@@ -120,7 +120,7 @@ msgid "Finished :)"
 msgstr "Terminé :)"
 
 msgid "Running Synaptic"
-msgstr "Synaptic est en cours d'exécution"
+msgstr "Lancement de Synaptic"
 
 msgid "Synaptic package manager is not installed"
 msgstr "Le gestionnaire de paquets Synaptic n'est pas installé"
@@ -257,13 +257,13 @@ msgid "Please, try to run Update Manager a few minutes later again."
 msgstr "Veuillez réessayer de lancer le gestionnaire de mises à jour dans quelques minutes."
 
 msgid "Update manager has been exited with <b>error code: "
-msgstr "Le gestionnaire de mises à jour s'est terminé avec <b>le code erreur: "
+msgstr "Le gestionnaire de mises à jour s'est terminé avec <b>le code d'erreur : "
 
 msgid "<b>Reboot is required<b> to complete the upgrade."
 msgstr "<b>Redémarrage nécessaire<b> pour finir la mise à jour."
 
 msgid "Success. The most recent update has been implemented."
-msgstr "Terminé. Les mises à jours les plus récentes sont installées."
+msgstr "Terminé. Les mises à jour les plus récentes sont installées."
 
 msgid "Your system is up to date and healthy."
 msgstr "Votre système est à niveau et sain."

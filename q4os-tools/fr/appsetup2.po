@@ -79,7 +79,7 @@ msgid "<p>Simulation not successful, sorry, I cannot install now.</p><p>Cleaning
 msgstr "<p>La simulation n'a pas abouti, désolé, je ne peux pas installer maintenant.</p><p>Nettoyage et annulation ...</p>"
 
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
-msgstr "<p>Attention: l'annulation de l'installation à ce stade peut mettre le système de paquet en panne.</p><p>Etes vous vraiment sûr de vouloir interrompre le processus d'installation maintenant ?</p>"
+msgstr "<p>Attention : l'annulation de l'installation à ce stade peut mettre le système de paquets en panne.</p><p>Êtes-vous vraiment sûr de vouloir interrompre le processus d'installation maintenant ?</p>"
 
 msgid "<p>You may not run setup under root !</p><p> Canceling installation ...</p>"
 msgstr "<p>Vous ne pouvez pas lancer l'installation en tant que root !</p><p> Annulation de l'installation ...</p>"
@@ -163,10 +163,10 @@ msgid "Configuring Apt ... Done"
 msgstr "Configuration d'Apt ... Terminé"
 
 msgid "Copying system packages ..."
-msgstr "Copie du système de paquets ..."
+msgstr "Copie des paquets système ..."
 
 msgid "Copying system packages ... Done"
-msgstr "Copie du système de paquets … Terminée"
+msgstr "Copie des paquets système … Terminée"
 
 msgid "Could not initialize, incorrect data header !"
 msgstr "Initialisation impossible, en-tête de données incorrect !"
@@ -364,7 +364,7 @@ msgid "Setup action:"
 msgstr "Configuration :"
 
 msgid "Setup action:  "
-msgstr "Configuration :"
+msgstr "Configuration :  "
 
 msgid "Setup logfile \"%1\" cannot be saved !"
 msgstr "Le fichier journal de l'installation \"%1\" ne peut pas être enregistré !"
@@ -412,10 +412,10 @@ msgid "Update Apt database ..."
 msgstr "Mise à jour de la base de données Apt ..."
 
 msgid "Update sw database ..."
-msgstr "Mise à jour de la base de donnée logiciels (sw) ..."
+msgstr "Mise à jour de la base de données logiciels (sw) ..."
 
 msgid "Update sw database ... Done"
-msgstr "Mise à jour de la base de donnée logiciels (sw) … Terminé"
+msgstr "Mise à jour de la base de données logiciels (sw) … Terminé"
 
 msgid "Update system cache ..."
 msgstr "Mise à jour du cache système ..."

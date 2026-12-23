@@ -92,7 +92,7 @@ msgid "<p>Keep the <span style=\"font-weight:600\">Trinity</span> desktop as def
 msgstr "<p>Ponechat desktop <span style=\"font-weight:600\">Trinity</span> jako výchozí, Plasma se nenainstaluje. Instalaci prostředí Plasma můžete spustit později nástrojem Desktop Profiler.</p>"
 
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, most likely, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p>"
-msgstr "<p>Balíčkovací systém je zaneprázdněn, instalace teď není možná. Nastavení nemůže pokračovat.</p><p>Zámek nejspíše drží probíhající aktualizace systému na pozadí. Pokud je to tak, počkejte chvíli, než balíčkovací systém tyto operace dokončí. Ujistěte se prosím, že neinstalujete jinou aplikaci, a opakujte nastavení za několik minut.</p>"
+msgstr "<p>Balíčkovací systém je zaneprázdněn, instalace teď není možná. Instalace nemůže pokračovat.</p><p>Zámek nejspíše drží probíhající aktualizace systému na pozadí. Pokud je to tak, počkejte chvíli, než balíčkovací systém tyto operace dokončí. Ujistěte se prosím, že neinstalujete jinou aplikaci, a opakujte instalaci za několik minut.</p>"
 
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
 msgstr "<p>Varování: Přerušení instalace v této fázi může vést k poškození balíčkovacího systému.</p><p>Opravdu chcete instalační proces nyní přerušit?</p>"
@@ -170,7 +170,7 @@ msgid "Choose desktop environment"
 msgstr "Zvolte desktopové prostředí"
 
 msgid "Click to select profile"
-msgstr "Klepnutím vyberte profil"
+msgstr "Kliknutím vyberte profil"
 
 msgid "Close"
 msgstr "Zavřít"
@@ -230,7 +230,7 @@ msgid "Do you want to continue ?"
 msgstr "Chcete pokračovat?"
 
 msgid "Do you want to import it ?"
-msgstr "Chcete jej importovat ?"
+msgstr "Chcete jej importovat?"
 
 msgid "Download here"
 msgstr "Stáhnout sem"

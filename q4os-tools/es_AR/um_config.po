@@ -114,7 +114,7 @@ msgid ""
 "Fully unattended updates require the 'unattended-upgrades' package, which "
 "isn't installed. Install it (e.g. via Synaptic or 'sudo apt install "
 "unattended-upgrades'), then enable this option again."
-msgstr "Las actualizaciones totalmente automáticas requieren el paquete \\\"unattended-upgrades\\\", que no está instalado. Instalalo (por ejemplo, mediante Synaptic o con \\\"sudo apt install unattended-upgrades\\\") y volvé a activar esta opción."
+msgstr "Las actualizaciones totalmente automáticas requieren el paquete 'unattended-upgrades', que no está instalado. Instalalo (por ejemplo, mediante Synaptic o con 'sudo apt install unattended-upgrades') y volvé a activar esta opción."
 
 #, c-format
 msgid "%n minute"
@@ -126,4 +126,4 @@ msgstr "%n hora"
 
 #. added 2026-10-06 with the string itself, not yet reviewed by a translator
 msgid "The settings could not be saved. Please check them and apply again."
-msgstr "No se pudo guardar la configuración. Revísela y aplíquela de nuevo."
+msgstr "No se pudo guardar la configuración. Revisala y aplicala de nuevo."

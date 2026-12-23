@@ -47,7 +47,7 @@ msgid "System has installed important updates. Please reboot your computer as so
 msgstr "系统已安装重要更新。请尽快重新启动计算机以完成升级。"
 
 msgid "A reboot is required to complete the update. Reboot now? Any unsaved work will be lost."
-msgstr "需要重新启动才能完成更新。是否立即重新启动?未保存的工作将会丢失。"
+msgstr "需要重新启动才能完成更新。是否立即重新启动？未保存的工作将会丢失。"
 
 msgid "&Reboot now"
 msgstr "立即重启(&R)"
@@ -62,7 +62,7 @@ msgid "Update Manager"
 msgstr "更新管理器"
 
 msgid "Another instance of Update Manager is running, leaving ..."
-msgstr "更新管理器的另一个实例正在运行,即将退出……"
+msgstr "更新管理器的另一个实例正在运行，即将退出……"
 
 msgid "Checking apt pinning"
 msgstr "正在检查 apt 锁定版本设置"
@@ -77,7 +77,7 @@ msgid "Checking Internet connection"
 msgstr "正在检查网络连接"
 
 msgid "Not available!"
-msgstr "不可用!"
+msgstr "不可用！"
 
 msgid "Update SW database"
 msgstr "更新软件数据库"
@@ -104,7 +104,7 @@ msgid "Performing upgrade"
 msgstr "正在执行升级"
 
 msgid "Failed!"
-msgstr "失败!"
+msgstr "失败！"
 
 msgid "Removing unnecessary packages"
 msgstr "正在删除不需要的软件包"
@@ -137,7 +137,7 @@ msgid "Cancel"
 msgstr "取消"
 
 msgid "You are not allowed to perform system upgrades. You need to be member of administrative group \"sudo\" first, please contact system administrator."
-msgstr "您无权执行系统升级。您需要先成为管理组 \"sudo\" 的成员,请联系系统管理员。"
+msgstr "您无权执行系统升级。您需要先成为管理组 \"sudo\" 的成员，请联系系统管理员。"
 
 msgid "Checking permissions"
 msgstr "正在检查权限"
@@ -158,11 +158,11 @@ msgid ""
 "\n"
 "Please make sure you are not installing another application and repeat setup a few minutes later."
 msgstr ""
-"软件包系统正忙,现在无法安装。安装程序无法继续。\n"
+"软件包系统正忙，现在无法安装。安装程序无法继续。\n"
 "\n"
-"此锁定很可能是由正在进行的后台系统更新引起的。如果是这种情况,请稍等片刻,让软件包系统完成这些操作。\n"
+"此锁定很可能是由正在进行的后台系统更新引起的。如果是这种情况，请稍等片刻，让软件包系统完成这些操作。\n"
 "\n"
-"请确保您没有在安装其他应用程序,并在几分钟后重新运行安装程序。"
+"请确保您没有在安装其他应用程序，并在几分钟后重新运行安装程序。"
 
 msgid "Close"
 msgstr "关闭"
@@ -172,7 +172,7 @@ msgid ""
 "\n"
 "Please, try to run Update Manager a few minutes later again."
 msgstr ""
-"更新管理器已退出,错误代码:%1。\n"
+"更新管理器已退出，错误代码：%1。\n"
 "\n"
 "请几分钟后再次尝试运行更新管理器。"
 
@@ -183,7 +183,7 @@ msgid "Additional updates have been detected"
 msgstr "检测到其他更新"
 
 msgid "Synaptic package manager is not installed so using default updater for now ..."
-msgstr "未安装 Synaptic 软件包管理器,暂时使用默认更新程序……"
+msgstr "未安装 Synaptic 软件包管理器，暂时使用默认更新程序……"
 
 msgid "Couldn't run Synaptic. Using default updater for now ..."
 msgstr "无法运行 Synaptic。暂时使用默认更新程序……"
@@ -204,7 +204,7 @@ msgid "Waiting"
 msgstr "正在等待"
 
 msgid "Do you want to continue?"
-msgstr "是否要继续?"
+msgstr "是否要继续？"
 
 msgid "Don't show this dialog again"
 msgstr "不再显示此对话框"
@@ -213,7 +213,7 @@ msgid ""
 "If checked, next updates will be performed without user confirmation.\n"
 "You can also configure update manager later."
 msgstr ""
-"如果选中,后续更新将无需用户确认即可执行。\n"
+"如果选中，后续更新将无需用户确认即可执行。\n"
 "您也可以稍后配置更新管理器。"
 
 msgid "No"
@@ -223,7 +223,7 @@ msgid "Yes"
 msgstr "是"
 
 msgid "Canceled!"
-msgstr "已取消!"
+msgstr "已取消！"
 
 msgid ""
 "System has received security fixes and important updates.\n"
@@ -235,16 +235,16 @@ msgstr ""
 "请尽快重新启动计算机以完成升级。"
 
 msgid "<p>Another instance of Update Manager is running, leaving ...<p>"
-msgstr "<p>更新管理器的另一个实例正在运行,即将退出……<p>"
+msgstr "<p>更新管理器的另一个实例正在运行，即将退出……<p>"
 
 msgid "<p>You are not allowed to perform system upgrades. You need to be member of administrative group \"sudo\" first, please contact system administrator.</p>"
-msgstr "<p>您无权执行系统升级。您需要先成为管理组 \"sudo\" 的成员,请联系系统管理员。</p>"
+msgstr "<p>您无权执行系统升级。您需要先成为管理组 \"sudo\" 的成员，请联系系统管理员。</p>"
 
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, very probably, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations.</p><p>Please make sure you are not installing another application and repeat setup a few minutes later.</p>"
-msgstr "<p>软件包系统正忙,现在无法安装。安装程序无法继续。</p><p>此锁定很可能是由正在进行的后台系统更新引起的。如果是这种情况,请稍等片刻,让软件包系统完成这些操作。</p><p>请确保您没有在安装其他应用程序,并在几分钟后重新运行安装程序。</p>"
+msgstr "<p>软件包系统正忙，现在无法安装。安装程序无法继续。</p><p>此锁定很可能是由正在进行的后台系统更新引起的。如果是这种情况，请稍等片刻，让软件包系统完成这些操作。</p><p>请确保您没有在安装其他应用程序，并在几分钟后重新运行安装程序。</p>"
 
 msgid "Canceled !"
-msgstr "已取消 !"
+msgstr "已取消！"
 
 msgid "! Reboot required"
 msgstr "! 需要重新启动"
@@ -256,7 +256,7 @@ msgid "Please, try to run Update Manager a few minutes later again."
 msgstr "请几分钟后再次尝试运行更新管理器。"
 
 msgid "Update manager has been exited with <b>error code: "
-msgstr "更新管理器已退出,<b>错误代码: "
+msgstr "更新管理器已退出，<b>错误代码： "
 
 msgid "<b>Reboot is required<b> to complete the upgrade."
 msgstr "<b>需要重新启动<b>才能完成升级。"
@@ -271,7 +271,7 @@ msgid "Finish >"
 msgstr "完成 >"
 
 msgid "Do you want to continue ?"
-msgstr "是否要继续 ?"
+msgstr "是否要继续？"
 
 msgid "Installing.."
 msgstr "正在安装.."

@@ -55,13 +55,13 @@ msgid "<p>Failed to detect Q4OS system version.</p><p>Canceling installation ...
 msgstr "<p>无法检测 Q4OS 系统版本。</p><p>正在取消安装 ...</p>"
 
 msgid "<p>Initial data incomplete !</p><p> Canceling installation ...</p>"
-msgstr "<p>初始数据不完整 !</p><p> 正在取消安装 ...</p>"
+msgstr "<p>初始数据不完整！</p><p> 正在取消安装 ...</p>"
 
 msgid "<p>Internet connection is inactive or very slow. Installer needs to download application packages from Q4OS Internet sources. Setup cannot continue ...</p>"
 msgstr "<p>互联网连接不可用或非常缓慢。安装程序需要从 Q4OS 的互联网软件源下载应用程序软件包。安装无法继续 ...</p>"
 
 msgid "<p>No system access permissions, you are not in \"sudo\" group !</p><p> Canceling installation ...</p>"
-msgstr "<p>没有系统访问权限，您不在 \"sudo\" 组中 !</p><p> 正在取消安装 ...</p>"
+msgstr "<p>没有系统访问权限，您不在 \"sudo\" 组中！</p><p> 正在取消安装 ...</p>"
 
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, very probably, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p><p>Cleaning and canceling now ...</p>"
 msgstr "<p>软件包系统正忙，现在无法安装。安装无法继续。</p><p>该锁定很可能是由后台正在进行的系统更新引起的。如果是这样，您需要稍等片刻，让软件包系统完成这些操作。请确认您没有在安装其他应用程序，并在几分钟后重新运行安装。</p><p>正在清理并取消 ...</p>"
@@ -76,10 +76,10 @@ msgid "<p>Simulation not successful, sorry, I cannot install now.</p><p>Cleaning
 msgstr "<p>模拟安装未成功，抱歉，现在无法安装。</p><p>正在清理并取消 ...</p>"
 
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
-msgstr "<p>警告：在此阶段取消安装可能导致软件包系统故障。</p><p>您确定要现在中断安装过程吗 ?</p>"
+msgstr "<p>警告：在此阶段取消安装可能导致软件包系统故障。</p><p>您确定要现在中断安装过程吗？</p>"
 
 msgid "<p>You may not run setup under root !</p><p> Canceling installation ...</p>"
-msgstr "<p>不能以 root 身份运行安装程序 !</p><p> 正在取消安装 ...</p>"
+msgstr "<p>不能以 root 身份运行安装程序！</p><p> 正在取消安装 ...</p>"
 
 msgid "Adding security keys ..."
 msgstr "正在添加安全密钥 ..."
@@ -91,10 +91,10 @@ msgid "Autofix not needed ... OK"
 msgstr "无需自动修复 ... OK"
 
 msgid "Bad password !"
-msgstr "密码错误 !"
+msgstr "密码错误！"
 
 msgid "Busy !"
-msgstr "忙 !"
+msgstr "忙！"
 
 msgid "CPU architecture doesn't match, exiting"
 msgstr "CPU 架构不匹配，正在退出"
@@ -133,7 +133,7 @@ msgid "Checking installation ..."
 msgstr "正在检查安装 ..."
 
 msgid "Checking installation ... Error !"
-msgstr "正在检查安装 ... 错误 !"
+msgstr "正在检查安装 ... 错误！"
 
 msgid "Checking installation ... OK"
 msgstr "正在检查安装 ... OK"
@@ -166,13 +166,13 @@ msgid "Copying system packages ... Done"
 msgstr "正在复制系统软件包 ... 完成"
 
 msgid "Could not initialize, incorrect data header !"
-msgstr "无法初始化，数据头不正确 !"
+msgstr "无法初始化，数据头不正确！"
 
 msgid "Could not initialize, incorrect data header."
 msgstr "无法初始化，数据头不正确。"
 
 msgid "Could not run Q4OS low-level apt utilities ! It is a serious problem, breaking the installation ..."
-msgstr "无法运行 Q4OS 底层 apt 工具 ! 这是严重问题，安装中断 ..."
+msgstr "无法运行 Q4OS 底层 apt 工具！这是严重问题，安装中断 ..."
 
 msgid "Detecting operating system version"
 msgstr "正在检测操作系统版本"
@@ -184,7 +184,7 @@ msgid "Distro"
 msgstr "发行版"
 
 msgid "Do you really want to cancel pending operation ?"
-msgstr "您确定要取消正在进行的操作吗 ?"
+msgstr "您确定要取消正在进行的操作吗？"
 
 msgid "Done"
 msgstr "完成"
@@ -208,7 +208,7 @@ msgid "Failed"
 msgstr "失败"
 
 msgid "Failed !"
-msgstr "失败 !"
+msgstr "失败！"
 
 msgid "Failed. Configuration file doesn't exist."
 msgstr "失败。配置文件不存在。"
@@ -232,7 +232,7 @@ msgid "Flatpak is not installed, so cancelling installation. Please install flat
 msgstr "未安装 Flatpak，因此取消安装。请先安装 flatpak 软件包 ..."
 
 msgid "Flatpak isn't installed ... Cancel !"
-msgstr "未安装 Flatpak ... 取消 !"
+msgstr "未安装 Flatpak ... 取消！"
 
 msgid "Flatpak isn't installed, exiting ..."
 msgstr "未安装 Flatpak，正在退出 ..."
@@ -247,7 +247,7 @@ msgid "Install >"
 msgstr "安装 >"
 
 msgid "Installation failed !"
-msgstr "安装失败 !"
+msgstr "安装失败！"
 
 msgid "Installation not successful."
 msgstr "安装未成功。"
@@ -274,7 +274,7 @@ msgid "Next >"
 msgstr "下一步 >"
 
 msgid "No Flathub repository ... Cancel !"
-msgstr "没有 Flathub 软件源 ... 取消 !"
+msgstr "没有 Flathub 软件源 ... 取消！"
 
 msgid "No Flathub repository, exiting ..."
 msgstr "没有 Flathub 软件源，正在退出 ..."
@@ -286,7 +286,7 @@ msgid "Package"
 msgstr "软件包"
 
 msgid "Package system ... Busy !"
-msgstr "软件包系统 ... 忙 !"
+msgstr "软件包系统 ... 忙！"
 
 msgid "Package system is busy, another application is being installed just now."
 msgstr "软件包系统正忙，此刻正在安装另一个应用程序。"
@@ -364,7 +364,7 @@ msgid "Setup action:  "
 msgstr "安装步骤：  "
 
 msgid "Setup logfile \"%1\" cannot be saved !"
-msgstr "无法保存安装日志文件 \"%1\" !"
+msgstr "无法保存安装日志文件 \"%1\"！"
 
 msgid "Setup messages were recorded into logfile:"
 msgstr "安装信息已记录到日志文件："
@@ -379,7 +379,7 @@ msgid "Testing Internet connection ..."
 msgstr "正在测试互联网连接 ..."
 
 msgid "Testing Internet connection ... Failed !"
-msgstr "正在测试互联网连接 ... 失败 !"
+msgstr "正在测试互联网连接 ... 失败！"
 
 msgid "Testing Internet connection ... OK"
 msgstr "正在测试互联网连接 ... OK"
@@ -430,10 +430,10 @@ msgid "Waiting to complete current operation ... Done"
 msgstr "正在等待当前操作完成 ... 完成"
 
 msgid "Warning: cannot terminate proc_lock !"
-msgstr "警告：无法终止 proc_lock !"
+msgstr "警告：无法终止 proc_lock！"
 
 msgid "Warning: proc_lock is already running, trying to rerun qprocess !"
-msgstr "警告：proc_lock 已在运行，正在尝试重新运行 qprocess !"
+msgstr "警告：proc_lock 已在运行，正在尝试重新运行 qprocess！"
 
 msgid "You are trying to install flatpak based software."
 msgstr "您正在尝试安装基于 flatpak 的软件。"
@@ -454,7 +454,7 @@ msgid "good"
 msgstr "良好"
 
 msgid "installed ... Cancel !"
-msgstr "已安装 ... 取消 !"
+msgstr "已安装 ... 取消！"
 
 msgid "installed, newer version to upgrade"
 msgstr "已安装，有更新的版本可升级"

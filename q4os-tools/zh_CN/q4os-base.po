@@ -19,7 +19,7 @@ msgstr ""
 
 #, sh-format
 msgid "<b>Press Yes</b> button to run auto-install wizard, which will guide you through installation process of the latest stable version with automatic updates. Otherwise click No and use Konqueror as a default option. It is possible to get ${APF1} installer from Q4OS Software Centre anytime."
-msgstr "点击<b>“是”</b>按钮运行自动安装向导，它将引导您完成最新稳定版本的安装过程并自动更新。否则请点击“否”并使用 Konqueror 作为默认选项。您随时可以从 Q4OS 软件中心获取 ${APF1} 安装程序。"
+msgstr "点击<b>“是”</b>按钮运行自动安装向导，它将引导您安装带自动更新的最新稳定版本。否则请点击“否”并使用 Konqueror 作为默认选项。您随时可以从 Q4OS 软件中心获取 ${APF1} 安装程序。"
 
 #, sh-format
 msgid "<b>Q4OS optimized</b> ${APD} is preferred to original Oracle's CD, to achieve the best performance. This setup will download and auto-install all the needed just now."
@@ -43,7 +43,7 @@ msgstr "请检查网络连接。"
 
 #, sh-format
 msgid "Click \"Ok\" button to show the MenuEditor window."
-msgstr "点击\"Ok\"按钮以显示 MenuEditor 窗口。"
+msgstr "点击“确定”按钮以显示 MenuEditor 窗口。"
 
 #, sh-format
 msgid "Click OK to get login screen now."
@@ -63,7 +63,7 @@ msgstr "正在配置桌面主题……"
 
 #, sh-format
 msgid "Configuring the profile ..."
-msgstr "正在配置配置文件……"
+msgstr "正在配置用户配置文件……"
 
 #, sh-format
 msgid "Configuring the system ..."
@@ -163,7 +163,7 @@ msgstr "语言包"
 
 #, sh-format
 msgid "Live media detected. Printers management may be limited within the live media environment. It will be fully available after Q4OS installation."
-msgstr "检测到实时介质。在实时介质环境中，打印机管理功能可能受到限制。安装 Q4OS 后即可完全使用。"
+msgstr "检测到 Live 介质。在 Live 介质环境中，打印机管理功能可能受到限制。安装 Q4OS 后即可完全使用。"
 
 #, sh-format
 msgid "NVIDIA graphics driver"

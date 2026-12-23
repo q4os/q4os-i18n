@@ -267,11 +267,11 @@ msgstr "Хотите установить язык прямо сейчас?"
 
 #, sh-format
 msgid "Wow, Q4OS autodetected, that it is running inside <b>${APF}</b> host <b>!</b>"
-msgstr "Ого, Q4OS автоматически определила, что она запущен внутри хоста <b>${APF}</b><b>!</b>"
+msgstr "Ого, Q4OS автоматически определила, что она запущена внутри хоста <b>${APF}</b><b>!</b>"
 
 #, sh-format
 msgid "Yes, this is the right way to test Q4OS operating system. It is <b>highly recommended</b> to install <b>${APD}</b> within this virtual machine. It will be possible to display in fullscreen mode, use ${APF} networking, mouse drivers and other functionality."
-msgstr "Да, это правильный способ попробовать операционную систему Q4OS. Настоятельно рекомендуется установить ${APD} на эту виртуальную машину. Это позволит работать в полном экране, использовать сеть ${APF}, драйверы мыши и другие функциональные возможности."
+msgstr "Да, это правильный способ попробовать операционную систему Q4OS. <b>Настоятельно рекомендуется</b> установить <b>${APD}</b> на эту виртуальную машину. Это позволит работать в полном экране, использовать сеть ${APF}, драйверы мыши и другие функциональные возможности."
 
 #, sh-format
 msgid "You are going to edit Start Menu."

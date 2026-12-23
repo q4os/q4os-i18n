@@ -20,7 +20,7 @@ msgstr ""
 "X-Generator: Poedit 3.6\n"
 
 msgid "<font size=\"4\"><p align=justify><b>Welcome to Q4OS</b>, fast and powerful desktop operating system focused on long-term stability, reliability and classic style user interface.</p><p align=justify>Q4OS is installed as a very basic and clean desktop environment with the minimal software kit. Now it's the right time to adjust your new desktop, you might want to make use of tweaking shortcuts below.</p></font>"
-msgstr "<font size=\"4\"><p align=justify><b>Bem-vindo(a) ao Q4OS</b>, um sistema operativo para o ambiente de trabalho, rápido e poderoso focado na estabilidade a longo prazo, interface de utilizador de estilo clássico e confiável.</p><p align=justify>Q4OS é instalado como um ambiente de trabalho muito limpo e básico com um conjunto de programas reduzido. Agora é o momento certo para ajustar o seu novo ambiente de trabalho, pode querer fazer uso dos atalhos de ajustes abaixo.</p></font>"
+msgstr "<font size=\"4\"><p align=justify><b>Bem-vindo(a) ao Q4OS</b>, um sistema operativo para o ambiente de trabalho, rápido e poderoso, focado na estabilidade a longo prazo, fiabilidade e interface de utilizador de estilo clássico.</p><p align=justify>Q4OS é instalado como um ambiente de trabalho muito limpo e básico com um conjunto de programas reduzido. Agora é o momento certo para ajustar o seu novo ambiente de trabalho, pode querer fazer uso dos atalhos de ajustes abaixo.</p></font>"
 
 msgid "<font size=\"4\"><p>Bypass login screen and login without entering your password after the system boot.</p></font>"
 msgstr "<font size=\"4\"><p>Evita o ecrã de início de sessão e inicia a sessão sem introduzir a sua palavra-passe após o arranque do sistema.</p></font>"
@@ -185,7 +185,7 @@ msgid "Show this dialog on startup"
 msgstr "Mostrar este diálogo no início"
 
 msgid "Start menu configuration"
-msgstr "Começar a configuração do menu"
+msgstr "Configuração do menu Iniciar"
 
 msgid "Support us on Patreon"
 msgstr "Apoie-nos no Patreon"

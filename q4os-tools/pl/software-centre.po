@@ -46,7 +46,7 @@ msgid "<p>Virtualbox installation has been detected !</p><p>Actions are disabled
 msgstr "<p>Została wykryta instalacja Virtualbox !</p><p>Wszystkie działania są wyłączone na czas instalacji Virtualbox, proszę zaczekać do końca instalacji Virtualbox.</p>"
 
 msgid "<p>You have applied no desktop profile yet. It's highly recommended to apply a desktop profile before installing applications.</p><p>Please run <b>Desktop Profiler</b> tool to choose and apply a profile.</p>"
-msgstr "<p>Nie zastosowano jeszcze żadnego profilu pulpitu. Zdecydowanie zaleca się zastosowanie profilu pulpitu przed instalacją aplikacji.</p><p>Uruchom narzędzie <b>Desktop Profiler</b>, aby wybrać i zastosować profil.</p>"
+msgstr "<p>Nie zastosowano jeszcze żadnego profilu pulpitu. Zdecydowanie zaleca się zastosowanie profilu pulpitu przed instalacją aplikacji.</p><p>Uruchom narzędzie <b>Konfigurator Pulpitu</b>, aby wybrać i zastosować profil.</p>"
 
 msgid ">"
 msgstr ">"
@@ -97,7 +97,7 @@ msgid "Found: %1 of %2"
 msgstr "Znaleziono: %1 z %2"
 
 msgid "In order to get more applications in the featured list, refresh APT database and start the Software center again."
-msgstr "Aby uzyskać więcej aplikacji na liście polecanych, odśwież bazę danych APT i uruchom ponownie Centrum oprogramowania."
+msgstr "Aby uzyskać więcej aplikacji na liście polecanych, odśwież bazę danych APT i uruchom ponownie Centrum Oprogramowania."
 
 msgid "Info"
 msgstr "Info"

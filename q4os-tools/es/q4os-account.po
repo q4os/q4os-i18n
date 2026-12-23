@@ -35,13 +35,13 @@ msgid "Contacting q4os.org ..."
 msgstr "Conectando con q4os.org ..."
 
 msgid "Enter your forum name and password."
-msgstr "Introduzca su nombre del foro y su contraseña."
+msgstr "Introduzca su nombre en el foro y su contraseña."
 
 msgid "Forgot your password?"
 msgstr "¿Olvidó su contraseña?"
 
 msgid "Forum name:"
-msgstr "Nombre del foro:"
+msgstr "Nombre en el foro:"
 
 msgid "No account yet?"
 msgstr "¿Aún no tiene cuenta?"
@@ -71,7 +71,7 @@ msgid "Too many attempts, please try again in an hour."
 msgstr "Demasiados intentos, inténtelo de nuevo dentro de una hora."
 
 msgid "Wrong forum name or password."
-msgstr "Nombre del foro o contraseña incorrectos."
+msgstr "Nombre en el foro o contraseña incorrectos."
 
 msgid "You need a web browser to open this page. Please install one and try again."
 msgstr "Necesita un navegador web para abrir esta página. Instale uno e inténtelo de nuevo."

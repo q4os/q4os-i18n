@@ -17,10 +17,10 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "#Filter: "
-msgstr "#筛选: "
+msgstr "#筛选： "
 
 msgid "#Records: "
-msgstr "#记录数: "
+msgstr "#记录数： "
 
 msgid "---  Menu  ---"
 msgstr "---  菜单  ---"
@@ -86,13 +86,13 @@ msgid "Featured applications"
 msgstr "推荐应用程序"
 
 msgid "Featured applications: #"
-msgstr "推荐应用程序: #"
+msgstr "推荐应用程序： #"
 
 msgid "Flathub apps"
 msgstr "Flathub 应用"
 
 msgid "Found: %1 of %2"
-msgstr "找到: %1 / %2"
+msgstr "找到： %1 / %2"
 
 msgid "In order to get more applications in the featured list, refresh APT database and start the Software center again."
 msgstr "要在推荐列表中获得更多应用程序，请刷新 APT 数据库并重新启动软件中心。"
@@ -119,7 +119,7 @@ msgid "Install or uninstall selected application from the featured applications 
 msgstr "安装或卸载下方推荐应用程序列表中选中的应用程序"
 
 msgid "Installed:"
-msgstr "已安装:"
+msgstr "已安装："
 
 msgid "Loading data ..."
 msgstr "正在加载数据 ..."
@@ -128,7 +128,7 @@ msgid "More options"
 msgstr "更多选项"
 
 msgid "Not installed:"
-msgstr "未安装:"
+msgstr "未安装："
 
 msgid "Open Flathub repository in the preferred web browser"
 msgstr "在首选网页浏览器中打开 Flathub 仓库"
@@ -158,7 +158,7 @@ msgid "Run comfortable package installer and Flatpak installer"
 msgstr "运行便捷的软件包安装器和 Flatpak 安装器"
 
 msgid "Search:"
-msgstr "搜索:"
+msgstr "搜索："
 
 msgid "Settings"
 msgstr "设置"
@@ -170,7 +170,7 @@ msgid "Status"
 msgstr "状态"
 
 msgid "Status:"
-msgstr "状态:"
+msgstr "状态："
 
 msgid "Synaptic manager"
 msgstr "Synaptic 管理器"

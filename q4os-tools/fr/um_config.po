@@ -71,7 +71,7 @@ msgid "Auto close updater window on finish"
 msgstr "Fermer automatiquement la fenêtre de mise à jour quand terminé"
 
 msgid "Make use of Synaptic package manager, if available"
-msgstr "Utilisez le gestionnaire de paquet Synaptic, si disponible"
+msgstr "Utiliser le gestionnaire de paquets Synaptic, si disponible"
 
 msgid "Update Flatpak applications"
 msgstr "Mettre à jour les applications Flatpak"

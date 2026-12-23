@@ -110,7 +110,7 @@ msgstr "Los perfiles guardados en mi cuenta de q4os.org"
 
 msgctxt "ProfileSourceDialog|"
 msgid "Forum name:"
-msgstr "Nombre del foro:"
+msgstr "Nombre en el foro:"
 
 msgctxt "ProfileSourceDialog|"
 msgid "Password:"
@@ -138,7 +138,7 @@ msgstr "Ha iniciado sesión, pero no hay perfiles guardados en su cuenta."
 
 msgctxt "ProfileSourceDialog|"
 msgid "Enter your forum name and password."
-msgstr "Introduzca su nombre del foro y su contraseña."
+msgstr "Introduzca su nombre en el foro y su contraseña."
 
 msgctxt "ProfileSourceDialog|"
 msgid "Signing in ..."
@@ -198,7 +198,7 @@ msgstr "Cancelar"
 
 msgctxt "ProfileSourceDialog|"
 msgid "Wrong forum name or password."
-msgstr "Nombre del foro o contraseña incorrectos."
+msgstr "Nombre en el foro o contraseña incorrectos."
 
 msgctxt "ProfileSourceDialog|"
 msgid "Please log in once on the q4os.org forum with your web browser, then sign in here again."

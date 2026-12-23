@@ -37,7 +37,7 @@ msgid ""
 "<p>Software _SUBST_SWNAME_ has been installed on your computer.<br></p>\n"
 "<p>Click Finish to close the wizard.<br><br><br><br><br></p>\n"
 "<p>Visit _SUBST_SWNAME_ website for the latest news, FAQs and support</p>"
-msgstr "<p><h2>De installatiewizard van _SUBST_SWNAME_ voltooien</h2><br></p>\n<p>De software _SUBST_SWNAME_ is op uw computer geïnstalleerd.<br></p>\n<p>Klik op Voltooien om de wizard te sluiten.<br><br><br><br><br></p>\n<p>Bezoek de website van _SUBST_SWNAME_ voor het laatste nieuws, veelgestelde vragen en ondersteuning</p>"
+msgstr "<p><h2>De _SUBST_SWNAME_-instelhulp voltooien</h2><br></p>\n<p>De software _SUBST_SWNAME_ is op uw computer geïnstalleerd.<br></p>\n<p>Klik op 'Afronden' om de instelhulp te sluiten.<br><br><br><br><br></p>\n<p>Bezoek de website van _SUBST_SWNAME_ voor het laatste nieuws, veelgestelde vragen en ondersteuning</p>"
 
 msgid ""
 "<p><h2>Welcome to the _SUBST_SWNAME_ setup wizard</h2></p>\n"
@@ -97,7 +97,7 @@ msgid "Bad password !"
 msgstr "Onjuist wachtwoord !"
 
 msgid "Busy !"
-msgstr "Bezet !"
+msgstr "Bezig !"
 
 msgid "CPU architecture doesn't match, exiting"
 msgstr "CPU-architectuur komt niet overeen, afsluiten"
@@ -226,7 +226,7 @@ msgid "Finishing installation ..."
 msgstr "Bezig met afronden van installatie..."
 
 msgid "Flatpak framework is busy, another application is being installed just now."
-msgstr "Flatpak is bezet, er wordt op dit moment een andere toepassing geïnstalleerd."
+msgstr "Flatpak is bezig, er wordt op dit moment een andere toepassing geïnstalleerd."
 
 msgid "Flatpak is installed, but the Flathub repository isn't included. Please add Flathub repository first. Canceling installation ..."
 msgstr "Flatpak is geïnstalleerd, maar de Flathub-bron ontbreekt. Voeg eerst de Flathub-bron toe. Installatie wordt geannuleerd ..."
@@ -292,7 +292,7 @@ msgid "Package system ... Busy !"
 msgstr "Het pakketsysteem is bezig!"
 
 msgid "Package system is busy, another application is being installed just now."
-msgstr "Het pakketsysteem is bezet, er wordt op dit moment een andere toepassing geïnstalleerd."
+msgstr "Het pakketsysteem is bezig, er wordt op dit moment een andere toepassing geïnstalleerd."
 
 msgid "Package system not consistent ..."
 msgstr "Het pakketsysteem is verward..."
@@ -373,7 +373,7 @@ msgid "Setup messages were recorded into logfile:"
 msgstr "De installatieberichten zijn opgeslagen in het logbestand:"
 
 msgid "Setup wizard"
-msgstr "Installatiewizard"
+msgstr "Instelhulp"
 
 msgid "Temporary setup directory not deleted."
 msgstr "De tijdelijke installatiemap is niet verwijderd."
@@ -403,7 +403,7 @@ msgid "The post installation check failed, the software may not have been instal
 msgstr "De controle na de installatie is mislukt, de software is mogelijk niet correct geïnstalleerd."
 
 msgid "Trying to recover APT integrity ..."
-msgstr "Bezig met proberen ATP-integriteit te herstellen..."
+msgstr "Bezig met proberen APT-integriteit te herstellen..."
 
 msgid "Unsupported distro"
 msgstr "Niet-ondersteunde distributie"

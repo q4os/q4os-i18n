@@ -45,7 +45,7 @@ msgstr "Zehntausende freie Softwareanwendungen sind über die Paketverwaltung ve
 
 msgctxt "show|"
 msgid "Out of the box"
-msgstr "Hervorragend"
+msgstr "Sofort einsatzbereit"
 
 msgctxt "show|"
 msgid "Google Chrome, Firefox, Thunderbird and LibreOffice are easily installable, so you can get started with the desktop and the Internet."
@@ -69,7 +69,7 @@ msgstr "Q4OS ist einfach zu bedienen, leistungsstark und konfigurierbar."
 
 msgctxt "show|"
 msgid "It's safe and stable, you don't need an antivirus, an anti-spyware, a defragmentation tool or a registry cleaner."
-msgstr "Es ist sicher und stabil, Sie brauchen kein Antivirusprogramm, keine Anti-Spyware, kein Defragmentierungstool oder einen Registry Cleaner."
+msgstr "Es ist sicher und stabil, Sie brauchen kein Antivirusprogramm, keine Anti-Spyware, kein Defragmentierungstool und keinen Registry Cleaner."
 
 msgctxt "show|"
 msgid "Q4OS can detect other operating systems and install itself beside them. You can choose which operating system to launch when you start the computer."

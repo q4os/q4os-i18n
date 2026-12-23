@@ -18,7 +18,7 @@ msgstr ""
 "X-Generator: Poedit 2.2.1\n"
 
 msgid "<font size=\"4\"><p align=justify><b>Welcome to Q4OS</b>, fast and powerful desktop operating system focused on long-term stability, reliability and classic style user interface.</p><p align=justify>Q4OS is installed as a very basic and clean desktop environment with the minimal software kit. Now it's the right time to adjust your new desktop, you might want to make use of tweaking shortcuts below.</p></font>"
-msgstr "<font size=\"4\"><p align = justify><b>Bienvenido a Q4OS </b>,un sistema operativo de escritorio rápido y potente centrado en la estabilidad a largo plazo, la confiabilidad y la interfaz de usuario de estilo clásico. </p>< p align = justify>Q4OS se instala como un entorno de escritorio muy básico y limpio con un kit de aplicaciones mínimo. Ahora es el momento adecuado para ajustar su nuevo escritorio. Es posible que desee utilizar los siguientes accesos directos.</p></font>"
+msgstr "<font size=\"4\"><p align=justify><b>Bienvenido a Q4OS</b>, un sistema operativo de escritorio rápido y potente centrado en la estabilidad a largo plazo, la confiabilidad y la interfaz de usuario de estilo clásico.</p><p align=justify>Q4OS se instala como un entorno de escritorio muy básico y limpio con un kit de aplicaciones mínimo. Ahora es el momento adecuado para ajustar su nuevo escritorio. Es posible que desee utilizar los siguientes accesos directos.</p></font>"
 
 msgid "<font size=\"4\"><p>Bypass login screen and login without entering your password after the system boot.</p></font>"
 msgstr "<font size=\"4\"><p>Omita la pantalla de inicio de sesión e inicie sesión sin ingresar su contraseña después del inicio del sistema.</p></font>"
@@ -33,16 +33,16 @@ msgid "<font size=\"4\"><p>Run an interactive script to install extra collection
 msgstr "<font size=\"4\"><p>Ejecute un script interactivo para instalar una colección adicional de códecs de calidad profesional.</p><p>Los reproductores multimedia como VLC o Mplayer hacen uso de estos códecs para brindar soporte en la reproducción de archivos multimedia y de DVD codificados mediante estos códecs.</p></font>"
 
 msgid "<font size=\"4\"><p>Switch to alternative Kickoff Start menu.</p><p>Well arranged, modern style start menu offers search bar, favorites tab, history and more.</p></font>"
-msgstr "<font size=\"4\"><p>Cambie al menú de inicio alternativo KickOff.</p><p>Un menú de inicio de estilo moderno y bien organizado que ofrece barra de búsqueda, pestaña de favoritos, historial y más. </p></font >"
+msgstr "<font size=\"4\"><p>Cambie al menú de inicio alternativo KickOff.</p><p>Un menú de inicio de estilo moderno y bien organizado que ofrece barra de búsqueda, pestaña de favoritos, historial y más.</p></font>"
 
 msgid "<font size=\"4\"><p>You will be directed to Q4OS web resources to download and install standalone useful applications.</p></font>"
 msgstr "<font size=\"4\"><p>Será redireccionado a los recursos web de Q4OS para descargar e instalar aplicaciones únicas útiles.</p></font>"
 
 msgid "<p>Automatic login is now disabled.</p>"
-msgstr "<p>Inicio de sesión automático esta desactivado.</p>"
+msgstr "<p>El inicio de sesión automático está desactivado.</p>"
 
 msgid "<p>Automatic login is now enabled.</p>"
-msgstr "<p>Inicio de sesión automático esta activado.</p>"
+msgstr "<p>El inicio de sesión automático está activado.</p>"
 
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>Los efectos de escritorio han sido deshabilitados</p>"
@@ -66,19 +66,19 @@ msgid "<p>Start Menu is now set to Kickoff style.</p>"
 msgstr "<p>Se ha establecido el estilo Kickoff para el menú inicio.</p>"
 
 msgid "<p>This action is available for Trinity and Plasma desktops only.</p>"
-msgstr "<p>Esta acción esta disponible solo para los escritorios Trinity y Plasma</p>"
+msgstr "<p>Esta acción está disponible solo para los escritorios Trinity y Plasma.</p>"
 
 msgid "<p>This action is available for Trinity desktop only.</p>"
-msgstr "<p>Esta acción esta disponible solo para el escritorio Trinity</p>"
+msgstr "<p>Esta acción está disponible solo para el escritorio Trinity.</p>"
 
 msgid "Apply"
 msgstr "Aplicar"
 
 msgid "Autologin configuration"
-msgstr "Configuración de inicio de sesión automático "
+msgstr "Configuración de inicio de sesión automático"
 
 msgid "Automatic login"
-msgstr "Inicio de sesión automático "
+msgstr "Inicio de sesión automático"
 
 msgid "Bourbon"
 msgstr "Borbón"
@@ -87,7 +87,7 @@ msgid "Cancel"
 msgstr "Cancelar"
 
 msgid "Categories"
-msgstr "Categorías "
+msgstr "Categorías"
 
 msgid "Classic"
 msgstr "Clásico"
@@ -99,19 +99,19 @@ msgid "Desktop effects"
 msgstr "Efectos de escritorio"
 
 msgid "Do you really want to turn Desktop Effects on ?"
-msgstr "¿Quiere activarlos?"
+msgstr "¿Realmente desea activar los efectos de escritorio?"
 
 msgid "Do you want to turn Desktop Effects on ?"
 msgstr "¿Desea activar los efectos de escritorio?"
 
 msgid "Documents online"
-msgstr "Documentos en linea"
+msgstr "Documentos en línea"
 
 msgid "Donate to Q4OS"
 msgstr "Donar a Q4OS"
 
 msgid "Enable Autologin"
-msgstr "Activar inicio de sesión automático "
+msgstr "Activar inicio de sesión automático"
 
 msgid "Form2"
 msgstr "Form2"
@@ -120,7 +120,7 @@ msgid "Hardware info"
 msgstr "Información de Hardware"
 
 msgid "Info"
-msgstr "Información "
+msgstr "Información"
 
 msgid "Install Applications"
 msgstr "Instalar Aplicaciones"
@@ -177,10 +177,10 @@ msgid "Screen scaling tool not found."
 msgstr "No se encontró la herramienta de escalado de pantalla."
 
 msgid "Set Autologin"
-msgstr "Establecer Inicio  de sesión automatico"
+msgstr "Establecer inicio de sesión automático"
 
 msgid "Show this dialog on startup"
-msgstr "Mostrar este dialogo al inicio de sesión "
+msgstr "Mostrar este diálogo al inicio de sesión"
 
 msgid "Start menu configuration"
 msgstr "Configuración del menú inicio"
@@ -204,7 +204,7 @@ msgid "Turn ON"
 msgstr "Habilitar"
 
 msgid "Two panel menu with search line"
-msgstr "Menú de doble panel con linea de búsqueda"
+msgstr "Menú de doble panel con línea de búsqueda"
 
 msgid "Warning !"
 msgstr "¡Advertencia!"

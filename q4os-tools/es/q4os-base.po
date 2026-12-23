@@ -19,11 +19,11 @@ msgstr ""
 
 #, sh-format
 msgid "<b>Press Yes</b> button to run auto-install wizard, which will guide you through installation process of the latest stable version with automatic updates. Otherwise click No and use Konqueror as a default option. It is possible to get ${APF1} installer from Q4OS Software Centre anytime."
-msgstr "<b>Presione el botón Sí</b>para ejecutar el asistente de instalación automática, que lo guiará a través del proceso de instalación de la última versión estable con actualizaciones automáticas. De lo contrario, haga clic en No y utilice Konqueror como opción predeterminada. Es posible obtener el instalador ${APF1} desde el centro de aplicaciones Q4OS en cualquier momento."
+msgstr "<b>Presione el botón Sí</b> para ejecutar el asistente de instalación automática, que lo guiará a través del proceso de instalación de la última versión estable con actualizaciones automáticas. De lo contrario, haga clic en No y utilice Konqueror como opción predeterminada. Es posible obtener el instalador ${APF1} desde el centro de aplicaciones Q4OS en cualquier momento."
 
 #, sh-format
 msgid "<b>Q4OS optimized</b> ${APD} is preferred to original Oracle's CD, to achieve the best performance. This setup will download and auto-install all the needed just now."
-msgstr "Se prefiere<b>optimizado para Q4OS </b> ${APD} al CD original de Oracle, para lograr el mejor rendimiento. Esta configuración descargará e instalará automáticamente todo lo necesario en este momento."
+msgstr "Se prefiere <b>optimizado para Q4OS</b> ${APD} al CD original de Oracle, para lograr el mejor rendimiento. Esta configuración descargará e instalará automáticamente todo lo necesario en este momento."
 
 #, sh-format
 msgid "<b>Warning</b>"
@@ -91,7 +91,7 @@ msgstr "¿Quiere continuar?"
 
 #, sh-format
 msgid "Do you want to install <b>${APF1}</b> just now ?"
-msgstr "¿Quiere instalar<b>${APF1}</b>ahora mismo?"
+msgstr "¿Quiere instalar <b>${APF1}</b> ahora mismo?"
 
 #, sh-format
 msgid "Do you want to keep English as default system language ?"
@@ -127,7 +127,7 @@ msgstr "Se detectó una computadora portátil IBM Thinkpad R51, se realizará un
 
 #, sh-format
 msgid "If you want to get the best experience and latest Internet technologies, we recommend you to install <b>${APF1}</b> within Q4OS system."
-msgstr "Si desea obtener la mejor experiencia y las últimas tecnologías de Internet, le recomendamos que instale<b>${APF1}</b>dentro del sistema Q4OS."
+msgstr "Si desea obtener la mejor experiencia y las últimas tecnologías de Internet, le recomendamos que instale <b>${APF1}</b> dentro del sistema Q4OS."
 
 #, sh-format
 msgid "Install wizard"
@@ -135,7 +135,7 @@ msgstr "Asistente de instalación"
 
 #, sh-format
 msgid "Installation has not completed, package system is busy. Try it few minutes later please."
-msgstr "La instalación no se ha completado, el sistema de paquetes está ocupado. Intente de nuevo en unos minutos más tarde, por favor."
+msgstr "La instalación no se ha completado, el sistema de paquetes está ocupado. Inténtelo de nuevo unos minutos más tarde, por favor."
 
 #, sh-format
 msgid "Installation has not completed, package system is busy. You can easily install language pack later, using a desktop icon."
@@ -200,7 +200,7 @@ msgstr "El subsistema de impresión ahora está desactivado, primero debe instal
 
 #, sh-format
 msgid "Q4OS autodetected <b>drivers</b> available <b>!</b>"
-msgstr "Q4OS ha detectado automáticamente <b>controladores</b> disponibles<b>!</b>"
+msgstr "¡Q4OS ha detectado automáticamente <b>controladores</b> disponibles<b>!</b>"
 
 #, sh-format
 msgid "Select your language:"
@@ -220,7 +220,7 @@ msgstr "No se detectó la tarjeta de sonido, el sonido del sistema se desactivó
 
 #, sh-format
 msgid "Start menu structure consists of two logical parts mixed, the <b>system global and user part</b>. You can edit, delete and add custom menu entries for the user part only, global menu entries are not visible in the MenuEditor."
-msgstr "La estructura del menú de inicio consta de dos partes lógicas mezcladas, la<b>parte global del sistema y la parte del usuario</b>. Puede editar, eliminar y agregar entradas de menú personalizadas solo para la parte del usuario, las entradas del menú global no están visibles en el editor de menús."
+msgstr "La estructura del menú de inicio consta de dos partes lógicas mezcladas, la <b>parte global del sistema y la parte del usuario</b>. Puede editar, eliminar y agregar entradas de menú personalizadas solo para la parte del usuario, las entradas del menú global no están visibles en el editor de menús."
 
 #, sh-format
 msgid "System is ready to download and install ${LANC} language pack, you need an active Internet link."
@@ -252,7 +252,7 @@ msgstr "Se detectó una tarjeta de red inalámbrica, soporte WiFi habilitado."
 
 #, sh-format
 msgid "Would you like to be <b>notified at the next login</b> ? If you say \"No\", this dialog never appears again. You can install ${APD} anytime from <b>Software centre</b>."
-msgstr "¿Le gustaría ser<b>notificado en el próximo inicio de sesión</b>? Si dice \"No\", este cuadro de diálogo nunca volverá a aparecer. Puede instalar ${APD} en cualquier momento desde el <b>centro de aplicaciones</b>."
+msgstr "¿Le gustaría ser <b>notificado en el próximo inicio de sesión</b>? Si dice \"No\", este cuadro de diálogo nunca volverá a aparecer. Puede instalar ${APD} en cualquier momento desde el <b>centro de aplicaciones</b>."
 
 #, sh-format
 msgid "Would you like to be <b>notified at the next login</b> ? If you say \"No\", this dialog never appears again. You can review the drivers anytime in the <b>Hardware info</b> tool."
@@ -268,11 +268,11 @@ msgstr "¿Le gustaría instalar el idioma ahora mismo?"
 
 #, sh-format
 msgid "Wow, Q4OS autodetected, that it is running inside <b>${APF}</b> host <b>!</b>"
-msgstr "¡Vaya, Q4OS ha detectado automáticamente, que se está ejecutando dentro de<b>${APF}</b>host<b>!</b>"
+msgstr "¡Vaya, Q4OS ha detectado automáticamente que se está ejecutando dentro de un host <b>${APF}</b><b>!</b>"
 
 #, sh-format
 msgid "Yes, this is the right way to test Q4OS operating system. It is <b>highly recommended</b> to install <b>${APD}</b> within this virtual machine. It will be possible to display in fullscreen mode, use ${APF} networking, mouse drivers and other functionality."
-msgstr "Sí, esta es la forma correcta de probar el sistema operativo Q4OS. Es<b>muy recomendable</b>instalar <b>${APD}</b>dentro de esta máquina virtual. Será posible mostrar en modo de pantalla completa, usar redes ${APF}, controladores de mouse y otras funciones."
+msgstr "Sí, esta es la forma correcta de probar el sistema operativo Q4OS. Es <b>muy recomendable</b> instalar <b>${APD}</b> dentro de esta máquina virtual. Será posible mostrar en modo de pantalla completa, usar redes ${APF}, controladores de mouse y otras funciones."
 
 #, sh-format
 msgid "You are going to edit Start Menu."

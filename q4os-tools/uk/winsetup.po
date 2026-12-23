@@ -63,7 +63,7 @@ msgstr "Диск [%s] зашифровано (BitLocker / Шифрування �
 
 #, python-format
 msgid "Drive %s is encrypted (BitLocker / Device encryption). You need to turn off its encryption to install Linux64."
-msgstr "Диск %s зашифровано (BitLocker / Шифрування пристрою). Вимкніть його, щоб встановити Linux64."
+msgstr "Диск %s зашифровано (BitLocker / Шифрування пристрою). Щоб встановити Linux64, вимкніть його шифрування."
 
 #, python-format
 msgid "Drive %s is still encrypted."

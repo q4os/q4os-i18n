@@ -92,7 +92,7 @@ msgid "<p>Keep the <span style=\"font-weight:600\">Trinity</span> desktop as def
 msgstr "<p>להשאיר את שולחן העבודה <span style=\"font-weight:600\">Trinity</span> כברירת מחדל, Plasma לא יותקן. ניתן להתחיל את התקנת Plasma מאוחר יותר באמצעות הכלי Desktop Profiler.</p>"
 
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, most likely, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p>"
-msgstr "<p>מערכת החבילות עסוקה ואינה מוכנה להתקנה כעת. ההגדרה אינה יכולה להימשך.</p><p>הנעילה נגרמת ככל הנראה מעדכוני מערכת שרצים ברקע. אם זה המצב, יש להמתין מעט עד שמערכת החבילות תסיים פעולות אלה. נא לוודא שאינך מתקין יישום אחר ולחזור על ההגדרה בעוד כמה דקות.</p>"
+msgstr "<p>מערכת החבילות עסוקה ואינה מוכנה להתקנה כעת. ההתקנה אינה יכולה להימשך.</p><p>הנעילה נגרמת ככל הנראה מעדכוני מערכת שרצים ברקע. אם זה המצב, יש להמתין מעט עד שמערכת החבילות תסיים פעולות אלה. נא לוודא שאינך מתקין יישום אחר ולחזור על ההתקנה בעוד כמה דקות.</p>"
 
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
 msgstr "<p>אזהרה: ביטול ההתקנה בשלב זה עלול לגרום לכשל במערכת החבילות.</p><p>האם באמת ברצונך להפסיק את תהליך ההתקנה כעת?</p>"
@@ -134,7 +134,7 @@ msgid "Apt configured, no additional action needed."
 msgstr "Apt מוגדר, לא נדרשת פעולה נוספת."
 
 msgid "Apt plugin completed, Ok"
-msgstr "תוסף Apt הושלם, אישור"
+msgstr "תוסף Apt הושלם, OK"
 
 msgid "Authentication is required to import a desktop profile from the Internet."
 msgstr "נדרש אימות כדי לייבא פרופיל שולחן עבודה מהאינטרנט."
@@ -263,7 +263,7 @@ msgid "Flatpak applications:"
 msgstr "יישומי Flatpak:"
 
 msgid "Flatpak plugin completed, Ok"
-msgstr "תוסף Flatpak הושלם, אישור"
+msgstr "תוסף Flatpak הושלם, OK"
 
 msgid "For experts only. Ultimately minimal desktop, you will be free to set anything up by yourself."
 msgstr "למומחים בלבד. שולחן עבודה מינימלי ביותר, תוכלו להגדיר הכול בעצמכם."
@@ -299,7 +299,7 @@ msgid "Import it only if you trust where it came from."
 msgstr "ייבא אותו רק אם אתה סומך על המקור שלו."
 
 msgid "Import shared"
-msgstr "ייבוא משותף"
+msgstr "ייבוא פרופיל משותף"
 
 msgid "Import shared profile"
 msgstr "ייבוא פרופיל משותף"
@@ -386,7 +386,7 @@ msgid "Not authenticated, the profile has not been imported."
 msgstr "האימות נכשל, הפרופיל לא יובא."
 
 msgid "Not authenticated, the profile has not been used."
-msgstr "האימות נכשל, הפרופיל לא נוצל."
+msgstr "האימות נכשל, לא נעשה שימוש בפרופיל."
 
 msgid "Not implemented yet."
 msgstr "טרם מומש."

@@ -20,15 +20,15 @@ msgstr ""
 
 #, c-format
 msgid "%n important update available"
-msgstr "%n важное обновление доступно"
+msgstr "Доступно важных обновлений: %n"
 
 #, c-format
 msgid "%n other update available"
-msgstr "%n другое обновление доступно"
+msgstr "Доступно других обновлений: %n"
 
 #, c-format
 msgid "%n update available"
-msgstr "%n обновление доступно"
+msgstr "Доступно обновлений: %n"
 
 msgid "No updates available."
 msgstr "Нет доступных обновлений."
@@ -52,7 +52,7 @@ msgid "A reboot is required to complete the update. Reboot now? Any unsaved work
 msgstr "Для завершения обновления требуется перезагрузка. Перезагрузить сейчас? Все несохранённые данные будут потеряны."
 
 msgid "&Reboot now"
-msgstr "&Перезагрузить сейчас"
+msgstr "Пе&резагрузить сейчас"
 
 msgid "No updates available"
 msgstr "Нет доступных обновлений"
@@ -61,10 +61,10 @@ msgid "&Update now"
 msgstr "&Обновить сейчас"
 
 msgid "Update Manager"
-msgstr "Менеджер обновления"
+msgstr "Менеджер обновлений"
 
 msgid "Another instance of Update Manager is running, leaving ..."
-msgstr "Уже запущен другой экземпляр Менеджера обновления, завершение работы..."
+msgstr "Уже запущен другой экземпляр Менеджера обновлений, завершение работы..."
 
 msgid "Checking apt pinning"
 msgstr "Проверка привязки apt"
@@ -79,7 +79,7 @@ msgid "Checking Internet connection"
 msgstr "Проверяется подключение к Интернету"
 
 msgid "Not available!"
-msgstr "Не доступно!"
+msgstr "Недоступно!"
 
 msgid "Update SW database"
 msgstr "Обновить базу данных ПО"
@@ -127,7 +127,7 @@ msgid "Synaptic package manager is not installed"
 msgstr "Менеджер пакетов Synaptic не установлен"
 
 msgid "using default updater instead"
-msgstr "вместо этого используется стандартный менеджер обновления"
+msgstr "вместо этого используется стандартный менеджер обновлений"
 
 msgid "Show details"
 msgstr "Показать подробности"
@@ -145,7 +145,7 @@ msgid "Checking permissions"
 msgstr "Проверка разрешений"
 
 msgid "Checking SW database to be free"
-msgstr "Проверка доступны базы программного обеспечения"
+msgstr "Проверка доступности базы программного обеспечения"
 
 msgid "Locking SW database"
 msgstr "Блокируется база программного обеспечения"
@@ -160,11 +160,11 @@ msgid ""
 "\n"
 "Please make sure you are not installing another application and repeat setup a few minutes later."
 msgstr ""
-"Система пакетов занята, сейчас она не готова к установке. Настройка не может быть продолжена.\n"
+"Система пакетов занята, сейчас она не готова к установке. Установка не может быть продолжена.\n"
 "\n"
 "Блокировка, вероятнее всего, вызвана выполняющимися в фоновом режиме обновлениями системы. Если это так, вам нужно немного подождать, пока система пакетов завершит эти операции.\n"
 "\n"
-"Убедитесь, что вы не устанавливаете другое приложение, и повторите настройку через несколько минут."
+"Убедитесь, что вы не устанавливаете другое приложение, и повторите установку через несколько минут."
 
 msgid "Close"
 msgstr "Закрыть"
@@ -174,9 +174,9 @@ msgid ""
 "\n"
 "Please, try to run Update Manager a few minutes later again."
 msgstr ""
-"Менеджер обновления завершил работу с кодом ошибки: %1.\n"
+"Менеджер обновлений завершил работу с кодом ошибки: %1.\n"
 "\n"
-"Попробуйте запустить Менеджер обновления снова через несколько минут."
+"Попробуйте запустить Менеджер обновлений снова через несколько минут."
 
 msgid "Available updates"
 msgstr "Доступные обновления"
@@ -188,7 +188,7 @@ msgid "Synaptic package manager is not installed so using default updater for no
 msgstr "Менеджер пакетов Synaptic не установлен, поэтому сейчас используется стандартное средство обновления…"
 
 msgid "Couldn't run Synaptic. Using default updater for now ..."
-msgstr "Не удалось запустить Synaptic. Пока используется стандартный менеджер обновления..."
+msgstr "Не удалось запустить Synaptic. Пока используется стандартный менеджер обновлений..."
 
 msgid "Closing.."
 msgstr "Закрывается…"
@@ -216,7 +216,7 @@ msgid ""
 "You can also configure update manager later."
 msgstr ""
 "Если отмечено, следующие обновления будут выполнены без подтверждения пользователем.\n"
-"Вы также можете настроить менеджер обновления позже."
+"Вы также можете настроить менеджер обновлений позже."
 
 msgid "No"
 msgstr "Нет"
@@ -243,7 +243,7 @@ msgid "<p>You are not allowed to perform system upgrades. You need to be member 
 msgstr "<p>Вам не разрешено выполнять обновление системы. Вам необходимо сначала стать частью административной группы «sudo». Пожалуйста, обратитесь к системному администратору.</p>"
 
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, very probably, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations.</p><p>Please make sure you are not installing another application and repeat setup a few minutes later.</p>"
-msgstr "<p>Система пакетов занята, сейчас она не готова к установке. Настройка не может быть продолжена.</p><p>Блокировка, вероятнее всего, вызвана выполняющимися в фоновом режиме обновлениями системы. Если это так, вам нужно немного подождать, пока система пакетов завершит эти операции.</p><p>Убедитесь, что вы не устанавливаете другое приложение, и повторите настройку через несколько минут.</p>"
+msgstr "<p>Система пакетов занята, сейчас она не готова к установке. Установка не может быть продолжена.</p><p>Блокировка, вероятнее всего, вызвана выполняющимися в фоновом режиме обновлениями системы. Если это так, вам нужно немного подождать, пока система пакетов завершит эти операции.</p><p>Убедитесь, что вы не устанавливаете другое приложение, и повторите установку через несколько минут.</p>"
 
 msgid "Canceled !"
 msgstr "Отменено!"
@@ -252,7 +252,7 @@ msgid "! Reboot required"
 msgstr "! Требуется перезагрузка"
 
 msgid "<p>System has received security fixes and important updates.</p><p>Please <b>Reboot</b> your computer as soon as possible to complete the upgrade.</p>"
-msgstr "<p>Система получила исправления безопасности и важные обновления.</p><p>Пожалуйста, <b>перезагрузите</b> свой компьютер как можно скорее для завершения обновление.</p>"
+msgstr "<p>Система получила исправления безопасности и важные обновления.</p><p>Пожалуйста, <b>перезагрузите</b> свой компьютер как можно скорее для завершения обновления.</p>"
 
 msgid "Please, try to run Update Manager a few minutes later again."
 msgstr "Пожалуйста, попробуйте снова запустить Менеджер обновлений через несколько минут."

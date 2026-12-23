@@ -41,15 +41,15 @@ msgstr ""
 "<p><h2>Terminando el asistente de instalación de _SUBST_SWNAME_</h2><br></p>\n"
 "<p>El software _SUBST_SWNAME_ ha sido instalado en tu computadora.<br></p>\n"
 "<p>Hacé clic en Finalizar para cerrar el asistente.<br><br><br><br><br></p>\n"
-"<p>Visitá el sitio web de _SUBST_SWNAME_ para obtener las últimas noticias, preguntas frecuentes y asistencia</p> <p>"
+"<p>Visitá el sitio web de _SUBST_SWNAME_ para obtener las últimas noticias, preguntas frecuentes y asistencia</p>"
 
 msgid ""
 "<p><h2>Welcome to the _SUBST_SWNAME_ setup wizard</h2></p>\n"
 "<p>This wizard will guide you through the installation of the _SUBST_SWNAME_ application.</p>\n"
 "<p>Click Next to continue.</p>\n"
 msgstr ""
-"<p><h2>Bienvenido al asistente de instalación de _SUBST_SWNAME_</h2></p> <p>Este asistente le guiará a través de la instalación de la aplicación _SUBST_SWNAME_.\n"
-"<p>Éste asistente le guiará a través de la instalación de la aplicación _SUBST_SWNAME_.</p>\n"
+"<p><h2>Bienvenido al asistente de instalación de _SUBST_SWNAME_</h2></p>\n"
+"<p>Este asistente te guiará a través de la instalación de la aplicación _SUBST_SWNAME_.</p>\n"
 "<p>Hacé clic en Siguiente para continuar.</p>\n"
 
 msgid "<p>Detected operating system version: Q4OS <b>%1</b>.</p><p>This %2 installation requires Q4OS <b>%3</b> as maximum.</p><p> Canceling installation ...</p>"
@@ -68,25 +68,25 @@ msgid "<p>Internet connection is inactive or very slow. Installer needs to downl
 msgstr "<p>La conexión a Internet está inactiva o es muy lenta. El instalador necesita descargar paquetes de aplicaciones de fuentes de Internet Q4OS. La instalación no puede continuar ...</p>"
 
 msgid "<p>No system access permissions, you are not in \"sudo\" group !</p><p> Canceling installation ...</p>"
-msgstr "<p>Sin permisos de acceso al sistema, usted no pertenece al grupo \"sudo\" !</p><p> Cancelando la instalación ...</p>"
+msgstr "<p>¡Sin permisos de acceso al sistema, no pertenecés al grupo \"sudo\"!</p><p> Cancelando la instalación ...</p>"
 
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, very probably, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p><p>Cleaning and canceling now ...</p>"
-msgstr "<p>El sistema de paquetes está ocupado, no está listo para instalar ahora. La instalación no puede continuar.</p><p>El bloqueo es causado, muy probablemente, por actualizaciones en curso del sistema en segundo plano. Si éste es el caso, tendrás que esperar un momento hasta que el sistema de paquetes finalice estas operaciones. Por favor, asegurate de que no estás instalando otro programa y repetí la instalación unos minutos más tarde.</p><p>Limpiando y cancelando ahora ...</p><p>"
+msgstr "<p>El sistema de paquetes está ocupado, no está listo para instalar ahora. La instalación no puede continuar.</p><p>El bloqueo es causado, muy probablemente, por actualizaciones en curso del sistema en segundo plano. Si éste es el caso, tendrás que esperar un momento hasta que el sistema de paquetes finalice estas operaciones. Por favor, asegurate de que no estás instalando otro programa y repetí la instalación unos minutos más tarde.</p><p>Limpiando y cancelando ahora ...</p>"
 
 msgid "<p>Package system is in non consistent state, it has to be recovered manually. Installation cannot continue now.</p><p>Cleaning and canceling ...</p>"
-msgstr "<p>El sistema de paquetes se encuentra en un estado no consistente, hay que recuperarlo manualmente. La instalación no puede continuar ahora.</p><p>Limpieza y cancelación...</p> <p>Limpieza y cancelación..."
+msgstr "<p>El sistema de paquetes se encuentra en un estado no consistente, hay que recuperarlo manualmente. La instalación no puede continuar ahora.</p><p>Limpiando y cancelando ...</p>"
 
 msgid "<p>Packages couldn't be downloaded, please check your Internet connection. Sorry, I cannot install now.</p><p>Cleaning and canceling ...</p>"
-msgstr "<p>No se han podido descargar los paquetes, por favor comprobá tu conexión a Internet. Lo sentimos, no puedo instalar ahora.</p><p>Limpiar y cancelar...</p> <p>Limpiar y cancelar..."
+msgstr "<p>No se han podido descargar los paquetes, por favor comprobá tu conexión a Internet. Lo sentimos, no puedo instalar ahora.</p><p>Limpiando y cancelando ...</p>"
 
 msgid "<p>Simulation not successful, sorry, I cannot install now.</p><p>Cleaning and canceling ...</p>"
-msgstr "<p>Simulación fallida, lo sentimos, no puedo instalar ahora.</p><p>Limpiando y cancelando...</p><p>Simulación fallida."
+msgstr "<p>Simulación fallida, lo sentimos, no puedo instalar ahora.</p><p>Limpiando y cancelando ...</p>"
 
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
-msgstr "<p>Atención: Si cancelás la instalación durante ésta fase, podría producirse un fallo en el sistema de paquetes.</p><p>¿Estás realmente seguro de que querés interrumpir el proceso de instalación ahora?</p> <p>"
+msgstr "<p>Atención: Si cancelás la instalación durante esta fase, podría producirse un fallo en el sistema de paquetes.</p><p>¿Estás realmente seguro de que querés interrumpir el proceso de instalación ahora?</p>"
 
 msgid "<p>You may not run setup under root !</p><p> Canceling installation ...</p>"
-msgstr "<p>No puede ejecutar la instalación como root !</p><p> Cancelando la instalación ...</p>"
+msgstr "<p>¡No podés ejecutar la instalación como root!</p><p> Cancelando la instalación ...</p>"
 
 msgid "Adding security keys ..."
 msgstr "Añadir claves de seguridad ..."
@@ -98,7 +98,7 @@ msgid "Autofix not needed ... OK"
 msgstr "Autofix no es necesario ... OK"
 
 msgid "Bad password !"
-msgstr "Contraseña incorrecta !"
+msgstr "¡Contraseña incorrecta!"
 
 msgid "Busy !"
 msgstr "¡Ocupado!"
@@ -137,7 +137,7 @@ msgid "Checking for %1 software"
 msgstr "Buscando el software %1"
 
 msgid "Checking installation ..."
-msgstr "Checkeando de la instalación ..."
+msgstr "Comprobando la instalación ..."
 
 msgid "Checking installation ... Error !"
 msgstr "Comprobando la instalación ... ¡Error !"
@@ -179,7 +179,7 @@ msgid "Could not initialize, incorrect data header."
 msgstr "No se ha podido inicializar, cabecera de datos incorrecta."
 
 msgid "Could not run Q4OS low-level apt utilities ! It is a serious problem, breaking the installation ..."
-msgstr "¡No se puede ejecutar Q4OS utilidades apt de bajo nivel ! Es un problema grave, rompiendo la instalación..."
+msgstr "¡No se pudieron ejecutar las utilidades apt de bajo nivel de Q4OS! Es un problema grave, se interrumpe la instalación ..."
 
 msgid "Detecting operating system version"
 msgstr "Detectando la versión del sistema operativo"
@@ -215,7 +215,7 @@ msgid "Failed"
 msgstr "Falló"
 
 msgid "Failed !"
-msgstr "Falló !"
+msgstr "¡Falló!"
 
 msgid "Failed. Configuration file doesn't exist."
 msgstr "Error. El archivo de configuración no existe."
@@ -224,19 +224,19 @@ msgid "Failed. Input file doesn't exist."
 msgstr "Error. El fichero de entrada no existe."
 
 msgid "Finish >"
-msgstr "Acabado >"
+msgstr "Finalizar >"
 
 msgid "Finishing installation ..."
-msgstr "Instalación de acabado ..."
+msgstr "Finalizando la instalación ..."
 
 msgid "Flatpak framework is busy, another application is being installed just now."
-msgstr "Flatpak framework está ocupado, se está instalando otro programa en éste momento."
+msgstr "El marco Flatpak está ocupado, se está instalando otro programa en este momento."
 
 msgid "Flatpak is installed, but the Flathub repository isn't included. Please add Flathub repository first. Canceling installation ..."
 msgstr "Flatpak está instalado, pero el repositorio Flathub no está incluido. Por favor, añadí primero el repositorio Flathub. Cancelando la instalación ..."
 
 msgid "Flatpak is not installed, so cancelling installation. Please install flatpak package first ..."
-msgstr "Flatpak no está instalado, por lo que se cancelás la instalación. Por favor, instalá primero el paquete flatpak ..."
+msgstr "Flatpak no está instalado, por lo que se cancela la instalación. Por favor, instalá primero el paquete flatpak ..."
 
 msgid "Flatpak isn't installed ... Cancel !"
 msgstr "Flatpak no está instalado ... ¡Cancelar !"
@@ -338,7 +338,7 @@ msgid "Prerun script requested exit. Exit code:"
 msgstr "Salida solicitada por el script de preejecución. Código de salida:"
 
 msgid "Press Page Down to see the rest of agreement."
-msgstr "Pulsá Av Pág para ver el resto de acuerdos."
+msgstr "Pulsá Av Pág para ver el resto del acuerdo."
 
 msgid "Q4OS Install System v1.0"
 msgstr "Sistema de instalación Q4OS v1.0"
@@ -371,7 +371,7 @@ msgid "Setup action:  "
 msgstr "Acción de configuración:  "
 
 msgid "Setup logfile \"%1\" cannot be saved !"
-msgstr "No se puede guardar el archivo de registro \"%1\" !"
+msgstr "¡No se puede guardar el archivo de registro \"%1\"!"
 
 msgid "Setup messages were recorded into logfile:"
 msgstr "Los mensajes de configuración se registraron en un archivo de registro:"
@@ -392,7 +392,7 @@ msgid "Testing Internet connection ... OK"
 msgstr "Probando la conexión a Internet ... OK"
 
 msgid "Testing installation ..."
-msgstr "Instalación de pruebas ..."
+msgstr "Probando la instalación ..."
 
 msgid "Testing installation ... Done"
 msgstr "Probando la instalación ... Hecho"
@@ -401,7 +401,7 @@ msgid "The application doesn't support this system CPU architecture:"
 msgstr "La aplicación no es compatible con la arquitectura de CPU de este sistema:"
 
 msgid "The lock can also be caused by a system update in progress in the background. In this case, you need to wait a few minutes for the package system to complete these operations."
-msgstr "El bloqueo también puede deberse a una actualización del sistema en curso en segundo plano. En éste caso, es necesario esperar unos minutos a que el sistema de paquetes complete estas operaciones."
+msgstr "El bloqueo también puede deberse a una actualización del sistema en curso en segundo plano. En este caso, es necesario esperar unos minutos a que el sistema de paquetes complete estas operaciones."
 
 msgid "The post installation check failed, the software may not have been installed correctly."
 msgstr "La comprobación posterior a la instalación ha fallado, es posible que el software no se haya instalado correctamente."
@@ -482,7 +482,7 @@ msgid "seems good"
 msgstr "parece correcto"
 
 msgid "software is already installed, so cancelling installation ..."
-msgstr "el software ya está instalado, por lo que cancelar la instalación ..."
+msgstr "el software ya está instalado, por lo que se cancela la instalación ..."
 
 msgid "sufficient"
 msgstr "suficientes"

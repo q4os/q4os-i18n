@@ -166,10 +166,10 @@ msgid "Copying system packages ... Done"
 msgstr "Menyalin paket sistem ... Selesai"
 
 msgid "Could not initialize, incorrect data header !"
-msgstr "Tidak dapat menginisialisasi, kepala data salah !"
+msgstr "Tidak dapat menginisialisasi, header data salah !"
 
 msgid "Could not initialize, incorrect data header."
-msgstr "Tidak dapat menginisialisasi, kepala data salah."
+msgstr "Tidak dapat menginisialisasi, header data salah."
 
 msgid "Could not run Q4OS low-level apt utilities ! It is a serious problem, breaking the installation ..."
 msgstr "Tidak dapat menjalankan utilitas apt tingkat rendah Q4OS ! Ini masalah serius, pemasangan dihentikan ..."

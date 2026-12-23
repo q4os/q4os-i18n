@@ -126,7 +126,7 @@ msgid "Install Applications"
 msgstr "アプリケーションをインストール"
 
 msgid "Install Proprietary Codecs"
-msgstr "詳細なコーデックをインストール"
+msgstr "プロプライエタリなコーデックをインストール"
 
 msgid "KickOff"
 msgstr "キックオフ"
@@ -156,7 +156,7 @@ msgid "Q4OS"
 msgstr "Q4OS"
 
 msgid "Q4OS is installed as a very basic and clean desktop environment with the minimal software kit. Now it's the right time to adjust your new desktop, you might want to make use of tweaking shortcuts below."
-msgstr "Q4OSは、持続的な安定性、信頼性と、クラシックなスタイルの使いやすいユーザーインターフェースに焦点を当てた、高速かつパワフルなデスクトップオペレーティングシステムです。</p><p align=justify>Q4OSは最小限のソフトウェアキットで、とても基本的・かつクリーンなデスクトップ環境として構築されています。 より使いやすくカスタマイズするために、以下のショートカットを使ってみましょう。"
+msgstr "Q4OSは最小限のソフトウェアキットで、とても基本的・かつクリーンなデスクトップ環境として構築されています。 より使いやすくカスタマイズするために、以下のショートカットを使ってみましょう。"
 
 msgid "Resize fonts and icons to adjust them according to the current screen resolution and make them more readable."
 msgstr "現在の解像度でより見やすくするために、フォントとアイコンのサイズをリサイズします。"
@@ -180,7 +180,7 @@ msgid "Set Autologin"
 msgstr "自動ログインを設定"
 
 msgid "Show this dialog on startup"
-msgstr "起動時にこのダイアログをを表示"
+msgstr "起動時にこのダイアログを表示"
 
 msgid "Start menu configuration"
 msgstr "スタートメニュー設定"

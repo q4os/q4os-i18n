@@ -54,7 +54,7 @@ msgid "<p>Do you want to enable Automatic login ?</p>"
 msgstr "<p>Möchten Sie die automatische Anmeldung aktivieren?</p>"
 
 msgid "<p>Do you want to switch the Start Menu ?</p>"
-msgstr "<p>Möchten sie das Startmenü wechseln?</p>"
+msgstr "<p>Möchten Sie das Startmenü wechseln?</p>"
 
 msgid "<p>Start Menu is now set to Bourbon style.</p>"
 msgstr "<p>Startmenü ist jetzt auf Bourbon-Stil gesetzt.</p>"
@@ -270,7 +270,7 @@ msgstr "textLabel1"
 #~ msgstr "<p>Das Startmenü wird nun im Classic-Stile angezeigt.</p>"
 
 msgid "<p>No web browser is installed yet.</p><p>Please install one first, for example with Install Applications.</p>"
-msgstr "<p>Es ist noch kein Webbrauser installiert.</p><p>Bitte installieren Sie zuerst einen, zum Beispiel über „Anwendungen installieren“.</p>"
+msgstr "<p>Es ist noch kein Webbrowser installiert.</p><p>Bitte installieren Sie zuerst einen, zum Beispiel über „Anwendungen installieren“.</p>"
 
 msgid "Sign in"
 msgstr "Anmelden"

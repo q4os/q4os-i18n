@@ -43,7 +43,7 @@ msgid "Reset screen scaling configuration to system defaults"
 msgstr "A képernyő méretezési konfigurációjának visszaállítása a rendszer alapértelmezett beállításaira"
 
 msgid "Reset screen scaling configuration to system defaults now?"
-msgstr "Visszaállítja most a képernyő méretezési konfigurációját a rendszer alapértelmezett beállításaira?"
+msgstr "Visszaállítod most a képernyő méretezési konfigurációját a rendszer alapértelmezett beállításaira?"
 
 msgid "Ruler [cm]:"
 msgstr "Vonalzó [cm]:"
@@ -58,7 +58,7 @@ msgid "Scaling factor"
 msgstr "Méretezési faktor"
 
 msgid "Scaling factor  /  DPI value to apply  /  Primary screen guessed"
-msgstr "Méretezési faktor  /  alkalmazandó DPI érté  /  Elsődleges képernyő becslés"
+msgstr "Méretezési faktor  /  alkalmazandó DPI érték  /  Elsődleges képernyő becslés"
 
 msgid "Screen scaling configuration has been saved. You need to login again for changes to take effect."
 msgstr "A képernyő méretezési konfigurációja mentésre került. A módosítások érvénybe lépéséhez újra be kell jelentkezni."
@@ -70,7 +70,7 @@ msgid "Show advanced options"
 msgstr "Speciális opciók megjelenítése"
 
 msgid "This tool sets screen scaling up for Trinity desktop only, exiting ..."
-msgstr "Ez az eszköz a képernyő méretezését csak a Trinity desktopra állítja be, kilépés ..."
+msgstr "Ez az eszköz a képernyő méretezését csak a Trinity asztali környezethez állítja be, kilépés ..."
 
 #~ msgid "Reset"
 #~ msgstr "Visszaállítás"

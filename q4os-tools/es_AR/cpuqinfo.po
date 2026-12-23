@@ -45,7 +45,7 @@ msgid "CPU"
 msgstr "CPU"
 
 msgid "Cache"
-msgstr "Chaché"
+msgstr "Caché"
 
 msgid "Clocks"
 msgstr "Relojes"
@@ -81,7 +81,7 @@ msgid "Drivers"
 msgstr "Controladores"
 
 msgid "FW Date"
-msgstr "FW Date"
+msgstr "Fecha FW"
 
 msgid "Family"
 msgstr "Familia"
@@ -96,7 +96,7 @@ msgid "Gathering data ..."
 msgstr "Recopilando datos ..."
 
 msgid "Graphics"
-msgstr "Graficos"
+msgstr "Gráficos"
 
 msgid "HW Summary"
 msgstr "Resumen HW"
@@ -138,7 +138,7 @@ msgid "L1 Inst."
 msgstr "L1 Inst"
 
 msgid "L2 Cache"
-msgstr "L2 Cache"
+msgstr "Caché L2"
 
 msgid "Level 2"
 msgstr "Nivel 2"

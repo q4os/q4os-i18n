@@ -60,7 +60,7 @@ msgid "Core Speed"
 msgstr "Velocidad del núcleo"
 
 msgid "Cores"
-msgstr "Núcleos "
+msgstr "Núcleos"
 
 msgid "Desktop"
 msgstr "Escritorio"
@@ -96,7 +96,7 @@ msgid "Gathering data ..."
 msgstr "Recopilando datos ..."
 
 msgid "Graphics"
-msgstr "Graficos"
+msgstr "Gráficos"
 
 msgid "HW Summary"
 msgstr "Resumen"
@@ -129,7 +129,7 @@ msgid "Instructions"
 msgstr "Instrucciones"
 
 msgid "Kernel"
-msgstr "Núcleo"
+msgstr "Kernel"
 
 msgid "L1 Data"
 msgstr "L1 Datos"
@@ -150,7 +150,7 @@ msgid "Mainboard"
 msgstr "Tarjeta Madre"
 
 msgid "Max Speed"
-msgstr "Velocidad Máxima "
+msgstr "Velocidad Máxima"
 
 msgid "Microcode"
 msgstr "Microcódigo"

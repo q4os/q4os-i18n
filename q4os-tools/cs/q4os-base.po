@@ -39,7 +39,7 @@ msgstr "Ovladač WiFi Broadcom"
 
 #, sh-format
 msgid "Check Internet connection, please."
-msgstr "Zkontrolujte prosím připojení k Internetu."
+msgstr "Zkontrolujte prosím připojení k internetu."
 
 #, sh-format
 msgid "Click \"Ok\" button to show the MenuEditor window."
@@ -223,11 +223,11 @@ msgstr "Struktura nabídky Start se skládá ze dvou promíchaných logických �
 
 #, sh-format
 msgid "System is ready to download and install ${LANC} language pack, you need an active Internet link."
-msgstr "Systém je připraven stáhnout a nainstalovat jazykový balíček ${LANC}, potřebujete aktivní připojení k Internetu."
+msgstr "Systém je připraven stáhnout a nainstalovat jazykový balíček ${LANC}, potřebujete aktivní připojení k internetu."
 
 #, sh-format
 msgid "Thank you for using Konqueror web browser. Konqueror is a minimalist and very fast browser for users who need lightweight Internet access."
-msgstr "Děkujeme, že používáte webový prohlížeč Konqueror. Konqueror je minimalistický a velmi rychlý prohlížeč pro uživatele, kteří potřebují nenáročný přístup k Internetu."
+msgstr "Děkujeme, že používáte webový prohlížeč Konqueror. Konqueror je minimalistický a velmi rychlý prohlížeč pro uživatele, kteří potřebují nenáročný přístup k internetu."
 
 #, sh-format
 msgid "Trinity session not detected. Please run this tool within Trinity desktop."
@@ -235,15 +235,15 @@ msgstr "Relace Trinity nebyla rozpoznána. Spusťte prosím tento nástroj v pro
 
 #, sh-format
 msgid "Unable to download ${APD}, check Internet connection, please."
-msgstr "${APD} se nepodařilo stáhnout, zkontrolujte prosím připojení k Internetu."
+msgstr "${APD} se nepodařilo stáhnout, zkontrolujte prosím připojení k internetu."
 
 #, sh-format
 msgid "Unable to download, check Internet connection please. You can easily install language pack later, using a desktop icon."
-msgstr "Stahování se nezdařilo, zkontrolujte prosím připojení k Internetu. Jazykový balíček můžete snadno nainstalovat později pomocí ikony na ploše."
+msgstr "Stahování se nezdařilo, zkontrolujte prosím připojení k internetu. Jazykový balíček můžete snadno nainstalovat později pomocí ikony na ploše."
 
 #, sh-format
 msgid "Unable to update, check Internet connection please."
-msgstr "Aktualizace se nezdařila, zkontrolujte prosím připojení k Internetu."
+msgstr "Aktualizace se nezdařila, zkontrolujte prosím připojení k internetu."
 
 #, sh-format
 msgid "Wireless network card detected, WiFi support enabled."

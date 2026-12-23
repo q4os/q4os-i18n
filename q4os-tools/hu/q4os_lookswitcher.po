@@ -18,4 +18,4 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "Launching Look Switcher..."
-msgstr "Megjelenésváltó indítása..."
+msgstr "Nézetváltó indítása..."

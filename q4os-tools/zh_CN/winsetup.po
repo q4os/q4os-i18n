@@ -77,7 +77,7 @@ msgid "You can install Linux64 after turning off the encryption."
 msgstr "关闭加密后即可安装 Linux64。"
 
 msgid "Open the encryption settings?"
-msgstr "打开加密设置?"
+msgstr "打开加密设置？"
 
 #, python-format
 msgid "Drive %s is encrypted"

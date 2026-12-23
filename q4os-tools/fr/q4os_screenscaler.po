@@ -27,7 +27,7 @@ msgid "Cancel"
 msgstr "Annuler"
 
 msgid "Defaults"
-msgstr "Défaut"
+msgstr "Par défaut"
 
 msgid "Form (ui_form1)"
 msgstr "Formulaire (ui_form1)"

@@ -72,7 +72,7 @@ msgid "<"
 msgstr "<"
 
 msgid "<p align=justify>This dialog lets you choose an additional desktop environment (DE) to install alongside the default Q4OS desktop.</p><p align=justify>Please do not use this option, unless you are absolutely sure what you are doing.</p>"
-msgstr "<p align=justify>Cette fenêtre vous laisse choisir un environnement de bureau additionnel à installer à côté du bureau par défaut de Q4OS .</p><p align=justify>N'utilisez pas cette option, sauf si vous êtres absolument sûr de ce que vous faites.</p>"
+msgstr "<p align=justify>Cette fenêtre vous laisse choisir un environnement de bureau additionnel à installer à côté du bureau par défaut de Q4OS.</p><p align=justify>N'utilisez pas cette option, sauf si vous êtes absolument sûr de ce que vous faites.</p>"
 
 msgid "<p>Couldn't open file.</p>"
 msgstr "<p>Impossible d'ouvrir le fichier.</p>"
@@ -96,7 +96,7 @@ msgid "<p>Package system is busy, not ready to install now. Setup cannot continu
 msgstr "<p>Le gestionnaire de paquets est en cours d'utilisation et n'est donc pas prêt à installer un autre logiciel immédiatement. La configuration est interrompue.</p><p>Ce blocage est très certainement causé par une mise à jour système actuellement en cours. Si cela est le cas vous devrez attendre un instant le temps que cela soit terminé pour enfin poursuivre votre opération. Vérifiez évidemment que vous n'êtes pas en train d'installer une autre application présentement et répétez votre tentative dans quelques minutes.</p>"
 
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
-msgstr "<p>Attention : L'annulation de l'installation dans cette phase peut entraîner une panne du système.</p><p>Etes vous bien sûr de vouloir interrompre le processus d'installation maintenant ?</p>"
+msgstr "<p>Attention : L'annulation de l'installation dans cette phase peut entraîner une panne du système de paquets.</p><p>Êtes-vous bien sûr de vouloir interrompre le processus d'installation maintenant ?</p>"
 
 msgid ">"
 msgstr ">"
@@ -474,7 +474,7 @@ msgid "Profile scripts never run as root, skipped: "
 msgstr "Les scripts de profil ne s'exécutent jamais en root, ignoré : "
 
 msgid "Profile settings completed."
-msgstr "Paramètres du profil terminés."
+msgstr "Application des paramètres du profil terminée."
 
 msgid "QSI applications:"
 msgstr "Applications QSI :"
@@ -627,7 +627,7 @@ msgid "Use it only if you trust where it came from."
 msgstr "Ne l'utilisez que si vous faites confiance à sa provenance."
 
 msgid "Without signing in, the restore code works too - for anyone who has it:"
-msgstr "Sans connexion, le code de restauration fonctionne aussi - pour toute personne qui le possède :"
+msgstr "Sans se connecter, le code de restauration fonctionne aussi - pour toute personne qui le possède :"
 
 msgid "Writing log info ..."
 msgstr "Écriture des informations du journal ..."

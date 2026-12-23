@@ -51,7 +51,7 @@ msgid "Sample:"
 msgstr "Esempio:"
 
 msgid "Save changes, you will need to login again"
-msgstr "Salvate le modifiche, occorrerà rifare il login per visualizzarle"
+msgstr "Salva le modifiche, occorrerà rifare il login per visualizzarle"
 
 msgid "Scaling factor"
 msgstr "Fattore di scala"

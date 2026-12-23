@@ -17,15 +17,15 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "less than a minute"
-msgstr "менше хвилини"
+msgstr "менш ніж хвилину"
 
 #, c-format
 msgid "%n minute(s)"
-msgstr "%n хвилина(и)"
+msgstr "%n хв"
 
 #, c-format
 msgid "%n hour(s)"
-msgstr "%n година(и)"
+msgstr "%n год"
 
 msgid "Next upgrade attempt scheduled in %1."
 msgstr "Наступну спробу оновлення заплановано через %1."
@@ -37,7 +37,7 @@ msgid "Update Manager - configuration"
 msgstr "Менеджер оновлень - налаштування"
 
 msgid "<b>Note:</b> Plasma's Discover update notifier is installed and already shows update notifications on this system, so the Q4OS Updater tray icon stays hidden here to avoid showing two icons for the same thing."
-msgstr "<b>Примітка:</b> у цій системі встановлено та вже показує сповіщення про оновлення сповіщувач Discover середовища Plasma, тому піктограма Q4OS Updater у лотку тут прихована, щоб не показувати дві піктограми для того самого."
+msgstr "<b>Примітка:</b> у цій системі встановлено сповіщувач оновлень Discover із Plasma, який уже показує сповіщення про оновлення, тому піктограма Q4OS Updater у лотку тут прихована, щоб не показувати дві піктограми для того самого."
 
 msgid "Updater mode: Standard"
 msgstr "Режим засобу оновлення: стандартний"
@@ -107,11 +107,11 @@ msgstr "Для повністю автоматичних оновлень пот
 
 #, c-format
 msgid "%n minute"
-msgstr "%n хвилина(и)"
+msgstr "%n хв"
 
 #, c-format
 msgid "%n hour"
-msgstr "%n година(и)"
+msgstr "%n год"
 
 
 #. added 2026-10-06 with the string itself, not yet reviewed by a translator

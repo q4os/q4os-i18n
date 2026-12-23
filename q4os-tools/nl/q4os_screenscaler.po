@@ -51,7 +51,7 @@ msgid "Sample:"
 msgstr "Voorbeeld:"
 
 msgid "Save changes, you will need to login again"
-msgstr "Wijzigingen opslaan - meldt u daarna af en weer aan"
+msgstr "Wijzigingen opslaan - meld u daarna af en weer aan"
 
 msgid "Scaling factor"
 msgstr "Schaalfactor"
@@ -60,7 +60,7 @@ msgid "Scaling factor  /  DPI value to apply  /  Primary screen guessed"
 msgstr "Schaalfactor  /  Toe te passen DPI-waarde  /  Primair beeldscherm vastgesteld"
 
 msgid "Screen scaling configuration has been saved. You need to login again for changes to take effect."
-msgstr "De instellingen zijn opgeslagen. Meldt u af en weer aan om de wijzigingen toe te passen."
+msgstr "De instellingen zijn opgeslagen. Meld u af en weer aan om de wijzigingen toe te passen."
 
 msgid "Screen scaling setup"
 msgstr "Beeldscherminstellingen"

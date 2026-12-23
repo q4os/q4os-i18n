@@ -199,7 +199,7 @@ msgid ""
 msgstr "O Arranque Seguro está ativado, o controlador só funcionará depois de o desativar."
 
 msgid "SecureBoot"
-msgstr "Arraque Seguro"
+msgstr "Arranque Seguro"
 
 msgid "Selection"
 msgstr "Seleção"

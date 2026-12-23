@@ -15,3 +15,7 @@ Edited pt_BR catalogs: appsetup2, calamares-debian, cpuqinfo, desktop-profiler, 
   q4os-i18n was not rebuilt: at its next build, check that no `q4os-kicker.mo` lands in the package.
 
 - 2026-12-22 (a215): the 19 shipped languages are complete in all 16 catalogs. Written by Claude and not native-reviewed: cs and he update-manager, um_config, screenscaler, lookswitcher, shortcuts; es_AR winsetup; shortcuts of fr id ja tr uk zh_CN and the gaps of the others; the newest sv welcome-screen and calamares-debian strings. welcome-screen, calamares-debian (template too) and q4os-kicker synced from their packages; the untranslated skeleton languages were not merged with the two new templates.
+
+- 2026-12-23 (a220): translations corrected in 19 languages after a two-reviewer read by Claude; only agreed, clear errors, not reviewed by native speakers; the same corrections are in every owning package (copies identical, drift check clean).
+  Checked: msgfmt -c, msgids unchanged, placeholders, tags, accelerators, line breaks. Not checked: on screen (no build, no VM).
+  Before / after / reason per string: task record a220 (REPORT.html).

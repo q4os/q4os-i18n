@@ -227,7 +227,7 @@ msgstr "システムは${LANC}言語パックをダウンロードしてイン�
 
 #, sh-format
 msgid "Thank you for using Konqueror web browser. Konqueror is a minimalist and very fast browser for users who need lightweight Internet access."
-msgstr "Konquerorウェブブラウザをご利用いただきありがとうございます。Konquerorは、軽量なインターネットアクセスを必要とするユーザー向けのミニマルで非常に高速なブラウザです。"
+msgstr "Konquerorウェブブラウザーをご利用いただきありがとうございます。Konquerorは、軽量なインターネットアクセスを必要とするユーザー向けのミニマルで非常に高速なブラウザーです。"
 
 #, sh-format
 msgid "Trinity session not detected. Please run this tool within Trinity desktop."

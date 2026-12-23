@@ -24,7 +24,7 @@ msgstr "<b>Drücken Sie die Schaltfläche Ja</b>, um den Assistenten für die au
 
 #, sh-format
 msgid "<b>Q4OS optimized</b> ${APD} is preferred to original Oracle's CD, to achieve the best performance. This setup will download and auto-install all the needed just now."
-msgstr "<b>Q4OS optimiert</b> ${APD} wird der Original-CD von Oracle vorgezogen, um die beste Leistung zu erzielen. Diese Aktualisierung wird alle benötigten Komponenten gerade jetzt herunterladen und automatisch installieren."
+msgstr "<b>Q4OS optimiert</b> ${APD} wird der Original-CD von Oracle vorgezogen, um die beste Leistung zu erzielen. Diese Installation wird alle benötigten Komponenten gerade jetzt herunterladen und automatisch installieren."
 
 #, sh-format
 msgid "<b>Warning</b>"
@@ -76,7 +76,7 @@ msgstr "Herzlichen Glückwunsch, Einrichtung ist abgeschlossen."
 
 #, sh-format
 msgid "Current system language: <b>English</b>"
-msgstr "Aktuelle Systemsprache: <b>English</b>"
+msgstr "Aktuelle Systemsprache: <b>Englisch</b>"
 
 #, sh-format
 msgid "Default language: <b>${LANC}</b>"
@@ -144,7 +144,7 @@ msgstr "Installation wurde nicht abgeschlossen, Paketsystem ist ausgelastet. Sie
 
 #, sh-format
 msgid "Installer needs to download packages from Q4OS Internet resources, but no info could be retrieved. You will be asked for ${APD} installation at the next login, or you can install anytime from Software centre."
-msgstr "Das Installationsprogramm muss Pakete aus den Q4OS-Internetressourcen herunterladen, aber es konnten keine Informationen abgerufen werden. Sie werden bei der nächsten Anmeldung zurr ${APD}-Installation aufgefordert, oder Sie können jederzeit aus dem Software-Center installieren."
+msgstr "Das Installationsprogramm muss Pakete aus den Q4OS-Internetressourcen herunterladen, aber es konnten keine Informationen abgerufen werden. Sie werden bei der nächsten Anmeldung zur ${APD}-Installation aufgefordert, oder Sie können jederzeit aus dem Software-Center installieren."
 
 #, sh-format
 msgid "Installer needs to download packages from Q4OS Internet resources, but no info could be retrieved. You will be prompted for ${APF1} installation at next Konqueror run, or you can install anytime from Q4OS Software Centre."
@@ -180,15 +180,15 @@ msgstr "Es ist noch kein Schreibtisch-Profil angewendet worden. Es wird dringend
 
 #, sh-format
 msgid "Package system is busy now, setup cannot continue. You will be asked for ${APD} installation at the next login, or you can install anytime from Software centre."
-msgstr "Paketsystem ist jetzt ausgelastet, Aktualisierung kann nicht fortgesetzt werden. Sie werden bei der nächsten Anmeldung zur ${APD}-Installation aufgefordert, oder Sie können jederzeit aus dem Software-Center installieren."
+msgstr "Paketsystem ist jetzt ausgelastet, Installation kann nicht fortgesetzt werden. Sie werden bei der nächsten Anmeldung zur ${APD}-Installation aufgefordert, oder Sie können jederzeit aus dem Software-Center installieren."
 
 #, sh-format
 msgid "Package system is busy now, setup cannot continue. You will be asked for ${APF1} installation later again, or you can install anytime from Q4OS Software Centre."
-msgstr "Paketsystem ist jetzt ausgelastet, Aktualisierung kann nicht fortgesetzt werden. Sie werden später erneut zur ${APF1}-Installation aufgefordert, oder Sie können jederzeit aus dem Q4OS-Software-Center installieren."
+msgstr "Paketsystem ist jetzt ausgelastet, Installation kann nicht fortgesetzt werden. Sie werden später erneut zur ${APF1}-Installation aufgefordert, oder Sie können jederzeit aus dem Q4OS-Software-Center installieren."
 
 #, sh-format
 msgid "Package system is busy now, some other setup is running ! You will be asked for ${APF1} installation later again, or you can install anytime from Q4OS Software Centre."
-msgstr "Paketsystem ist jetzt ausgelastet, eine andere Aktualisierung wird ausgeführt! Sie werden später erneut zur ${APF1}-Installation aufgefordert, oder Sie können jederzeit aus dem Q4OS-Software-Center installieren."
+msgstr "Paketsystem ist jetzt ausgelastet, eine andere Installation wird ausgeführt! Sie werden später erneut zur ${APF1}-Installation aufgefordert, oder Sie können jederzeit aus dem Q4OS-Software-Center installieren."
 
 #, sh-format
 msgid "Please login again to take changes effect."
@@ -208,11 +208,11 @@ msgstr "Ihre Sprache auswählen:"
 
 #, sh-format
 msgid "Setup cannot continue ..."
-msgstr "Aktualisierung kann nicht fortgesetzt werden ..."
+msgstr "Installation kann nicht fortgesetzt werden ..."
 
 #, sh-format
 msgid "Setup cannot continue."
-msgstr "Aktualisierung kann nicht fortgesetzt werden."
+msgstr "Installation kann nicht fortgesetzt werden."
 
 #, sh-format
 msgid "Sound card not detected, system sound was disabled."
@@ -228,11 +228,11 @@ msgstr "System ist bereit, das Sprachpaket ${LANC} herunterzuladen und zu instal
 
 #, sh-format
 msgid "Thank you for using Konqueror web browser. Konqueror is a minimalist and very fast browser for users who need lightweight Internet access."
-msgstr "Vielen Dank, dass Sie den Webbrauser Konqueror verwenden. Konqueror ist ein minimalistischer und sehr schneller Brauser für Benutzer, die einen leichtgewichtigen Internetzugang benötigen."
+msgstr "Vielen Dank, dass Sie den Webbrowser Konqueror verwenden. Konqueror ist ein minimalistischer und sehr schneller Browser für Benutzer, die einen leichtgewichtigen Internetzugang benötigen."
 
 #, sh-format
 msgid "Trinity session not detected. Please run this tool within Trinity desktop."
-msgstr "Trinity-Sitzung nicht erkannt. Bitte führen Sie dieses Werkzeug innerhalb des Trinity-Schreibtisch aus."
+msgstr "Trinity-Sitzung nicht erkannt. Bitte führen Sie dieses Werkzeug innerhalb des Trinity-Schreibtischs aus."
 
 #, sh-format
 msgid "Unable to download ${APD}, check Internet connection, please."
@@ -256,7 +256,7 @@ msgstr "Möchten Sie <b>bei der nächsten Anmeldung benachrichtigt</b> werden? W
 
 #, sh-format
 msgid "Would you like to be <b>notified at the next login</b> ? If you say \"No\", this dialog never appears again. You can review the drivers anytime in the <b>Hardware info</b> tool."
-msgstr "Möchten Sie <b>bei der nächsten Anmeldung benachrichtigt</b> werden? Wenn Sie \"Nein\" sagen, erscheint dieser Dialog nie wieder. Sie können die Treiber jederzeit im Werkzeug <b>Hardware-Info</b> einsehen."
+msgstr "Möchten Sie <b>bei der nächsten Anmeldung benachrichtigt</b> werden? Wenn Sie \"Nein\" sagen, erscheint dieser Dialog nie wieder. Sie können die Treiber jederzeit im Werkzeug <b>Hardware-Information</b> einsehen."
 
 #, sh-format
 msgid "Would you like to be notified later ?"
@@ -268,11 +268,11 @@ msgstr "Möchten Sie die Sprache sofort installieren?"
 
 #, sh-format
 msgid "Wow, Q4OS autodetected, that it is running inside <b>${APF}</b> host <b>!</b>"
-msgstr "Wow, Q4OS hat automatisch erkannt, dass es innerhalb des <b>${APF}</b> Host <b> ausgeführt wird!</b>"
+msgstr "Wow, Q4OS hat automatisch erkannt, dass es innerhalb des <b>${APF}</b>-Hosts ausgeführt wird<b>!</b>"
 
 #, sh-format
 msgid "Yes, this is the right way to test Q4OS operating system. It is <b>highly recommended</b> to install <b>${APD}</b> within this virtual machine. It will be possible to display in fullscreen mode, use ${APF} networking, mouse drivers and other functionality."
-msgstr "Ja, das ist der richtige Weg, um das Betriebssystem Q4OS zu testen.. Es wird <b>dringend empfohlen</b>, <b>${APD}</b>innerhalb dieser virtuellen Maschine zu installieren. Es wird möglich sein, im Vollbildmodus anzuzeigen, ${APF}-Networking, Maustreiber und andere Funktionalität zu verwenden."
+msgstr "Ja, das ist der richtige Weg, um das Betriebssystem Q4OS zu testen. Es wird <b>dringend empfohlen</b>, <b>${APD}</b> innerhalb dieser virtuellen Maschine zu installieren. Es wird möglich sein, im Vollbildmodus anzuzeigen, ${APF}-Networking, Maustreiber und andere Funktionalität zu verwenden."
 
 #, sh-format
 msgid "You are going to edit Start Menu."

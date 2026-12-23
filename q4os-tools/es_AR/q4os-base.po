@@ -26,7 +26,7 @@ msgstr "<b>${APD} optimizado para Q4OS</b> es mejor que el CD original de Oracle
 
 #, sh-format
 msgid "<b>Warning</b>"
-msgstr "Aviso"
+msgstr "<b>Aviso</b>"
 
 #, sh-format
 msgid "Asus Eee PC laptop detected, extra configuration will be performed."
@@ -198,7 +198,7 @@ msgstr "El subsistema de impresión está desactivado, primero tenés que instal
 
 #, sh-format
 msgid "Q4OS autodetected <b>drivers</b> available <b>!</b>"
-msgstr "Q4OS detectó automáticamente <b>controladores</b> disponibles<b>!</b>"
+msgstr "¡Q4OS detectó automáticamente <b>controladores</b> disponibles<b>!</b>"
 
 #, sh-format
 msgid "Select your language:"
@@ -258,7 +258,7 @@ msgstr "¿Querés que te <b>notifiquemos en el próximo inicio de sesión</b>? S
 
 #, sh-format
 msgid "Would you like to be notified later ?"
-msgstr "¿Desea ser notificado más tarde?"
+msgstr "¿Querés que te notifiquemos más tarde?"
 
 #, sh-format
 msgid "Would you like to install the language right now ?"
@@ -266,11 +266,11 @@ msgstr "¿Le gustaría instalar el idioma ahora mismo?"
 
 #, sh-format
 msgid "Wow, Q4OS autodetected, that it is running inside <b>${APF}</b> host <b>!</b>"
-msgstr "¡Vaya, Q4OS ha detectado automáticamente, que se está ejecutando dentro de<b>${APF}</b>host<b>!</b>"
+msgstr "¡Vaya, Q4OS ha detectado automáticamente que se está ejecutando dentro de un host <b>${APF}</b><b>!</b>"
 
 #, sh-format
 msgid "Yes, this is the right way to test Q4OS operating system. It is <b>highly recommended</b> to install <b>${APD}</b> within this virtual machine. It will be possible to display in fullscreen mode, use ${APF} networking, mouse drivers and other functionality."
-msgstr "Sí, esta es la forma correcta de probar el sistema operativo Q4OS. Es<b>muy recomendable</b>instalar <b>${APD}</b>dentro de esta máquina virtual. Será posible mostrar en modo de pantalla completa, usar redes ${APF}, controladores de mouse y otras funciones."
+msgstr "Sí, esta es la forma correcta de probar el sistema operativo Q4OS. Es <b>muy recomendable</b> instalar <b>${APD}</b> dentro de esta máquina virtual. Será posible mostrar en modo de pantalla completa, usar redes ${APF}, controladores de mouse y otras funciones."
 
 #, sh-format
 msgid "You are going to edit Start Menu."
@@ -282,7 +282,7 @@ msgstr "Podés revisarlos e instalarlos en la herramienta <b>Información de Har
 
 #, sh-format
 msgid "You may want to enlarge text and widgets size to improve readability. Click OK to run a configuration tool for screen setup and scaling."
-msgstr "Es posible que desees ampliar el tamaño del texto y accesorios para mejorar la legibilidad. Hacé clic en Ok para ejecutar una herramienta de configuración para configurar y escalar la pantalla."
+msgstr "Es posible que desees ampliar el tamaño del texto y de los elementos gráficos para mejorar la legibilidad. Hacé clic en OK para ejecutar una herramienta de configuración para configurar y escalar la pantalla."
 
 #, sh-format
 msgid "You will be able to create new custom submenus/folders structure and fill it with desired menu entries. You can create new shortcuts using right mouse click, or drag&drop icons from start menu or desktop into the MenuEditor window."

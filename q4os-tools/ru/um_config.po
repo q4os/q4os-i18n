@@ -22,11 +22,11 @@ msgstr "менее минуты"
 
 #, c-format
 msgid "%n minute(s)"
-msgstr "%n минута(ы)"
+msgstr "%n мин"
 
 #, c-format
 msgid "%n hour(s)"
-msgstr "%n час(ов)"
+msgstr "%n ч"
 
 msgid "Next upgrade attempt scheduled in %1."
 msgstr "Следующая попытка обновления запланирована через %1."
@@ -41,10 +41,10 @@ msgid ""
 "<b>Note:</b> Plasma's Discover update notifier is installed and already "
 "shows update notifications on this system, so the Q4OS Updater tray icon "
 "stays hidden here to avoid showing two icons for the same thing."
-msgstr "<b>Примечание:</b> Уведомитель обновлений Discover от Plasma установлен и уже показывает уведомления об обновлениях в этой системе, поэтому значок Менеджера обновления Q4OS остаётся скрытым, чтобы не показывать два значка для одного и того же."
+msgstr "<b>Примечание:</b> Уведомитель обновлений Discover от Plasma установлен и уже показывает уведомления об обновлениях в этой системе, поэтому значок Менеджера обновлений Q4OS остаётся скрытым, чтобы не показывать два значка для одного и того же."
 
 msgid "Updater mode: Standard"
-msgstr "Режим менеджера обновления: Стандартный"
+msgstr "Режим менеджера обновлений: Стандартный"
 
 msgid "Standard interactive mode"
 msgstr "Стандартный интерактивный режим"
@@ -56,7 +56,7 @@ msgid "Standard mode options"
 msgstr "Параметры стандартного режима"
 
 msgid "Hide updater tray icon when no updates are available"
-msgstr "Скрывать значок обновления, если обновления недоступны"
+msgstr "Скрывать значок в системном лотке, если нет доступных обновлений"
 
 msgid "Add all repositories to Allowed-origins"
 msgstr "Добавить все репозитории в разрешённые источники"
@@ -99,10 +99,10 @@ msgid ""
 "repository, matching the interactive updater, and stays current if a "
 "repository is added later. Unchecked: restrict to unattended-upgrades' own "
 "already-configured allowed origins (e.g. security updates only)."
-msgstr "Отмечено: unattended-upgrades устанавливает обновления из каждого настроенного на данный момент репозитория, как и интерактивный менеджер обновления, и остаётся актуальным при добавлении репозитория позже. Не отмечено: ограничивается уже настроенными разрешёнными источниками самого unattended-upgrades (например, только обновления безопасности)."
+msgstr "Отмечено: unattended-upgrades устанавливает обновления из каждого настроенного на данный момент репозитория, как и интерактивный менеджер обновлений, и остаётся актуальным при добавлении репозитория позже. Не отмечено: ограничивается уже настроенными разрешёнными источниками самого unattended-upgrades (например, только обновления безопасности)."
 
 msgid "Updater mode: Unattended"
-msgstr "Режим менеджера обновления: Автоматический"
+msgstr "Режим менеджера обновлений: Автоматический"
 
 msgid "Unattended upgrades options"
 msgstr "Параметры автоматических обновлений"
@@ -118,11 +118,11 @@ msgstr "Для полностью автоматических обновлен�
 
 #, c-format
 msgid "%n minute"
-msgstr "%n минута"
+msgstr "%n мин"
 
 #, c-format
 msgid "%n hour"
-msgstr "%n час"
+msgstr "%n ч"
 
 #. added 2026-10-06 with the string itself, not yet reviewed by a translator
 msgid "The settings could not be saved. Please check them and apply again."

@@ -41,7 +41,7 @@ msgid ""
 "<b>Note:</b> Plasma's Discover update notifier is installed and already "
 "shows update notifications on this system, so the Q4OS Updater tray icon "
 "stays hidden here to avoid showing two icons for the same thing."
-msgstr "<b>Nota:</b> El notificador de actualizaciones Discover de Plasma está instalado y ya muestra notificaciones de actualización en este sistema, por lo que el icono del Administrador de actualización de Q4OS permanece oculto para evitar mostrar dos iconos para lo mismo."
+msgstr "<b>Nota:</b> El notificador de actualizaciones Discover de Plasma está instalado y ya muestra notificaciones de actualización en este sistema, por lo que el icono del Administrador de actualizaciones de Q4OS permanece oculto para evitar mostrar dos iconos para lo mismo."
 
 msgid "Updater mode: Standard"
 msgstr "Modo del actualizador: Estándar"
@@ -114,7 +114,7 @@ msgid ""
 "Fully unattended updates require the 'unattended-upgrades' package, which "
 "isn't installed. Install it (e.g. via Synaptic or 'sudo apt install "
 "unattended-upgrades'), then enable this option again."
-msgstr "Las actualizaciones totalmente automáticas requieren el paquete \\\"unattended-upgrades\\\", que no está instalado. Instálelo (por ejemplo, mediante Synaptic o con \\\"sudo apt install unattended-upgrades\\\") y vuelva a activar esta opción."
+msgstr "Las actualizaciones totalmente automáticas requieren el paquete 'unattended-upgrades', que no está instalado. Instálelo (por ejemplo, mediante Synaptic o con 'sudo apt install unattended-upgrades') y vuelva a activar esta opción."
 
 #, c-format
 msgid "%n minute"

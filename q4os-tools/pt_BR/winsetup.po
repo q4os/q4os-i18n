@@ -59,7 +59,7 @@ msgstr "Configurações"
 
 #, python-format
 msgid "Drive [%s] is encrypted (BitLocker / Device encryption), so Linux64 cannot be installed on it. Turn the encryption off, or choose another drive."
-msgstr "A unidade [%s] está criptografada (BitLocker / Criptografia de dispositivo). Desative-a ou escolha outra unidade."
+msgstr "A unidade [%s] está criptografada (BitLocker / Criptografia de dispositivo). Desative a criptografia ou escolha outra unidade."
 
 #, python-format
 msgid "Drive %s is encrypted (BitLocker / Device encryption). You need to turn off its encryption to install Linux64."

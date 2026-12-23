@@ -68,7 +68,7 @@ msgid "Another instance of Update Manager is running, leaving ..."
 msgstr "Já existe outra instância do Gestor de Atualizações em execução, a sair..."
 
 msgid "Checking apt pinning"
-msgstr "A verificar a marcação adequada"
+msgstr "A verificar o pinning do apt"
 
 msgid "Ok"
 msgstr "Ok"
@@ -140,7 +140,7 @@ msgid "Cancel"
 msgstr "Cancelar"
 
 msgid "You are not allowed to perform system upgrades. You need to be member of administrative group \"sudo\" first, please contact system administrator."
-msgstr "Não tem permissão para efetuar atualizações do sistema. Tem de ser primeiro membro do grupo administrativo \\\"sudo\\\", contacte o administrador do sistema."
+msgstr "Não tem permissão para efetuar atualizações do sistema. Tem de ser primeiro membro do grupo administrativo \"sudo\", contacte o administrador do sistema."
 
 msgid "Checking permissions"
 msgstr "A verificar permissões"
@@ -238,7 +238,7 @@ msgstr ""
 "Reinicie o computador assim que possível para concluir a atualização."
 
 msgid "<p>Another instance of Update Manager is running, leaving ...<p>"
-msgstr "<p>Outra instância do Gestor de Atualizações está em execução, saindo …<p>"
+msgstr "<p>Outra instância do Gestor de Atualizações está em execução, a sair ...<p>"
 
 msgid "<p>You are not allowed to perform system upgrades. You need to be member of administrative group \"sudo\" first, please contact system administrator.</p>"
 msgstr "<p>Não tem permissão para realizar atualizações do sistema. Precisa de ser membro do grupo administrativo \"sudo\" primeiro, entre em contacto com o administrador do sistema.</p>"
@@ -259,7 +259,7 @@ msgid "Please, try to run Update Manager a few minutes later again."
 msgstr "Tente executar o Gestor de atualização alguns minutos depois novamente."
 
 msgid "Update manager has been exited with <b>error code: "
-msgstr "O gestor de atualizações terminou com o código de erro <b>: "
+msgstr "O gestor de atualizações terminou com o <b>código de erro: "
 
 msgid "<b>Reboot is required<b> to complete the upgrade."
 msgstr "<b>O reinício é necessário<b> para concluir a atualização."

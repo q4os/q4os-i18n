@@ -40,7 +40,7 @@ msgstr "Q4OS özgür ve açık kaynaklıdır."
 
 msgctxt "show|"
 msgid "Tens of thousands free software applications are available from package manager."
-msgstr "On binlerce özgür yazılım uygulaması paket yöneticisinden kullanılabilir."
+msgstr "On binlerce özgür yazılım uygulaması paket yöneticisi üzerinden edinilebilir."
 
 msgctxt "show|"
 msgid "Out of the box"

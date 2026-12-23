@@ -81,7 +81,7 @@ msgid "<p>Do you want to cancel pending operation ?</p>"
 msgstr "<p>Törölni szeretnéd a függőben lévő műveletet ?</p>"
 
 msgid "<p>Install and set <span style=\"font-weight:600\">KDE Plasma</span> environment as default and leave the Trinity desktop as an option.</p>"
-msgstr "<p>Telepítsd és állítsd be a <span style=„font-weight:600”>KDE Plasma</span> környezetet alapértelmezettként, és hagyd a Trinity asztali környezetet opcionálisnak.</p>"
+msgstr "<p>Telepítsd és állítsd be a <span style=\"font-weight:600\">KDE Plasma</span> környezetet alapértelmezettként, és hagyd a Trinity asztali környezetet opcionálisnak.</p>"
 
 msgid "<p>Insufficient hardware detected !</p><p>Your CPU lacks SSE2 support, SSE2 is necessary for required software.</p>"
 msgstr "<p>Nem megfelelő hardvert észleltünk !</p><p>A processzorból hiányzik az SSE2 támogatás, az SSE2 szükséges a szükséges szoftverekhez.</p>"
@@ -90,13 +90,13 @@ msgid "<p>Insufficient hardware detected !</p><p>Your computer is low in hardwar
 msgstr "<p>Nem megfelelő hardvert észleltünk !</p><p>A számítógépen kevés hardver erőforrás áll rendelkezésre a kiválasztott profilhoz, nem ajánlott a profil telepítése.</p>"
 
 msgid "<p>Keep the <span style=\"font-weight:600\">Trinity</span> desktop as default, no Plasma will be installed. You can start Plasma installation later using the Desktop profiler tool.</p>"
-msgstr "<p>Maradjon a <span style=„font-weight:600”>Trinity</span> asztali környezet az alapértelmezett, nem lesz telepítve a Plasma. A Plasma telepítését később az Asztali profilozó eszközzel indíthatod el.</p>"
+msgstr "<p>Maradjon a <span style=\"font-weight:600\">Trinity</span> asztali környezet az alapértelmezett, nem lesz telepítve a Plasma. A Plasma telepítését később az Asztali profilozó eszközzel indíthatod el.</p>"
 
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, most likely, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p>"
 msgstr "<p>A csomag telepítő rendszer elfoglalt, most nem áll készen a telepítésre. A telepítés nem folytatható.</p><p>A zárolást valószínűleg a háttérben futó rendszerfrissítések okozzák. Ha ez a helyzet, várnod kell egy pillanatot, amíg a csomagrendszer befejezi ezeket a műveleteket. Győződj meg róla, hogy nem telepítesz más alkalmazást, és néhány perccel később ismételd meg a telepítést.</p>"
 
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
-msgstr "<p>Figyelmeztetés: A telepítés megszakítása ebben a fázisban a csomag telepítő rendszer meghibásodását eredményezheti.</p><p>Biztos vagy benne, hogy meg szakítod a telepítési folyamatot?</p>"
+msgstr "<p>Figyelmeztetés: A telepítés megszakítása ebben a fázisban a csomag telepítő rendszer meghibásodását eredményezheti.</p><p>Biztos vagy benne, hogy megszakítod a telepítési folyamatot?</p>"
 
 msgid ">"
 msgstr ">"
@@ -123,10 +123,10 @@ msgid "Also remove packages installed outside the profiler"
 msgstr "A profilozón kívül telepített csomagok eltávolítása is"
 
 msgid "Another instance of Desktop Profiler is running, leaving ..."
-msgstr "Az asztali környezet profilozó egy másik példánya fut, így ..."
+msgstr "Az asztali környezet profilozó egy másik példánya fut, kilépés ..."
 
 msgid "Applying a profile within the live systems isn't supported."
-msgstr "A profilok alkalmazása az éles rendszereken belül nem támogatott."
+msgstr "A profilok alkalmazása live rendszereken belül nem támogatott."
 
 msgid "Applying profile settings ..."
 msgstr "Profilbeállítások alkalmazása ..."
@@ -147,13 +147,13 @@ msgid "Cancel"
 msgstr "Mégsem"
 
 msgid "Cancel installation"
-msgstr "Telepítés visszavonása"
+msgstr "Telepítés megszakítása"
 
 msgid "Cancel menu"
-msgstr "A menü visszavonása"
+msgstr "Menü bezárása"
 
 msgid "Check to remove every package the selected profile doesn't contain, including software you have installed yourself."
-msgstr "Jelölje be, hogy minden olyan csomag törlődjön, amelyet a kiválasztott profil nem tartalmaz, beleértve a saját maga által telepített szoftvereket is."
+msgstr "Jelöld be, hogy minden olyan csomag törlődjön, amelyet a kiválasztott profil nem tartalmaz, beleértve a saját magad által telepített szoftvereket is."
 
 msgid "Checking ..."
 msgstr "Ellenőrzés ..."
@@ -204,7 +204,7 @@ msgid "Desktop Profiler - install progress"
 msgstr "Asztali környezet profilozó - telepítés folyamata"
 
 msgid "Desktop Profiler lets you to choose and apply the most appropriate desktop profile for this computer."
-msgstr "Az Asztali környezet profilozó segítségével kiválaszthatod és alkalmazhatod a számítógép számára legmegfelelőbb asztali  környezet profilt."
+msgstr "Az Asztali környezet profilozó segítségével kiválaszthatod és alkalmazhatod a számítógép számára legmegfelelőbb asztali környezet profilt."
 
 msgid "Desktop environment:"
 msgstr "Asztali környezet:"
@@ -222,16 +222,16 @@ msgid "Details"
 msgstr "Részletek"
 
 msgid "Do you really want to delete the selected profile ?"
-msgstr "Biztosan törli a kiválasztott profilt?"
+msgstr "Biztosan törlöd a kiválasztott profilt?"
 
 msgid "Do you really want to delete the selected profile from your q4os.org account ? Its restore code stops working too."
-msgstr "Biztosan törli a kiválasztott profilt a q4os.org-fiókjából? A visszaállítási kódja is megszűnik működni."
+msgstr "Biztosan törlöd a kiválasztott profilt a q4os.org-fiókodból? A visszaállítási kódja sem fog többé működni."
 
 msgid "Do you want to continue ?"
 msgstr "Szeretnéd folytatni?"
 
 msgid "Do you want to import it ?"
-msgstr "Szeretné importálni ?"
+msgstr "Szeretnéd importálni ?"
 
 msgid "Download here"
 msgstr "Letöltés ide"
@@ -243,7 +243,7 @@ msgid "Edit profile"
 msgstr "Profil szerkesztése"
 
 msgid "Error: profile not found, file: "
-msgstr "Hiba: nem található profil, fájl:"
+msgstr "Hiba: nem található profil, fájl: "
 
 msgid "Exit code: "
 msgstr "Kilépési kód: "
@@ -252,10 +252,10 @@ msgid "Export"
 msgstr "Exportálás"
 
 msgid "Failed to read packages list, file: "
-msgstr "Nem sikerült beolvasni a csomaglistát, fájl:"
+msgstr "Nem sikerült beolvasni a csomaglistát, fájl: "
 
 msgid "Failed to read repositories list, file: "
-msgstr "Nem sikerült beolvasni a tárolók listáját, fájl:  "
+msgstr "Nem sikerült beolvasni a tárolók listáját, fájl: "
 
 msgid "Finish >"
 msgstr "Befejezés >"
@@ -267,7 +267,7 @@ msgid "Flatpak plugin completed, Ok"
 msgstr "Flatpak bővítmény kész, OK"
 
 msgid "For experts only. Ultimately minimal desktop, you will be free to set anything up by yourself."
-msgstr "Csak szakértőknek. A lehető legkisebb asztal, mindent Ön állíthat be."
+msgstr "Csak szakértőknek. A lehető legkisebb asztal, mindent te állíthatsz be."
 
 msgid "Full featured Desktop with Web Browser, Office Suite and recommended applications set."
 msgstr "Teljes értékű asztal webböngészővel, irodai programcsomaggal és ajánlott alkalmazásokkal."
@@ -297,7 +297,7 @@ msgid "Import from file"
 msgstr "Importálás fájlból"
 
 msgid "Import it only if you trust where it came from."
-msgstr "Csak akkor importálja, ha megbízik a forrásában."
+msgstr "Csak akkor importáld, ha megbízol a forrásában."
 
 msgid "Import shared"
 msgstr "Megosztott importálása"
@@ -327,7 +327,7 @@ msgid "It installs packages only - it contains no commands, no settings and no a
 msgstr "Csak csomagokat telepít - nem tartalmaz parancsokat, beállításokat és további tárolókat."
 
 msgid "It is kept in your q4os.org account:"
-msgstr "A q4os.org-fiókjában lesz tárolva:"
+msgstr "A q4os.org-fiókodban lesz tárolva:"
 
 msgid "It replaces the previous profile."
 msgstr "Felváltja az előző profilt."
@@ -357,7 +357,7 @@ msgid "List all dependencies"
 msgstr "Az összes függőség listázása"
 
 msgid "List the online profiles saved in your q4os.org account"
-msgstr "A q4os.org-fiókjában mentett online profilok listázása"
+msgstr "A q4os.org-fiókodban mentett online profilok listázása"
 
 msgid "Manage online profiles"
 msgstr "Online profilok kezelése"
@@ -390,10 +390,10 @@ msgid "Not authenticated, the profile has not been used."
 msgstr "Nincs hitelesítve, a profil nem lett használva."
 
 msgid "Not implemented yet."
-msgstr "Még nem került végrehajtásra."
+msgstr "Még nincs megvalósítva."
 
 msgid "Note "
-msgstr "Megjegyzés"
+msgstr "Megjegyzés "
 
 msgid "Nothing to install or remove: this computer already has what the profile asks for."
 msgstr "Nincs mit telepíteni vagy eltávolítani: a számítógépen már megvan minden, amit a profil kér."
@@ -408,28 +408,28 @@ msgid "Online profiles cannot be edited here."
 msgstr "Az online profilok itt nem szerkeszthetők."
 
 msgid "Only profiles you made yourself can be edited."
-msgstr "Csak a saját maga által készített profilok szerkeszthetők."
+msgstr "Csak a saját magad által készített profilok szerkeszthetők."
 
 msgid "Open your q4os.org account page in the web browser"
-msgstr "A q4os.org-fiókja oldalának megnyitása a webböngészőben"
+msgstr "A q4os.org-fiókod oldalának megnyitása a webböngészőben"
 
 msgid "Options"
 msgstr "Opciók"
 
 msgid "Please connect to the Internet and try again."
-msgstr "Csatlakozzon az internethez, majd próbálja újra."
+msgstr "Csatlakozz az internethez, majd próbáld újra."
 
 msgid "Please enter restore code, or Internet address:"
-msgstr "Adja meg a visszaállítási kódot vagy az internetcímet:"
+msgstr "Add meg a visszaállítási kódot vagy az internetcímet:"
 
 msgid "Please re-login active session as soon as possible."
-msgstr "Kérjük, mielőbb jelentkezzen be újra az aktív munkamenetbe."
+msgstr "Kérlek, mielőbb jelentkezz be újra az aktív munkamenetbe."
 
 msgid "Please reboot as soon as possible."
-msgstr "Kérjük, mielőbb indítsa újra a rendszert."
+msgstr "Kérlek, mielőbb indítsd újra a rendszert."
 
 msgid "Please reboot your computer as soon as possible. Do you want reboot just now ?"
-msgstr "Minél hamarabb indítsd újra a számítógépet. Most szeretnéd ujra indítani a számítógépet ?"
+msgstr "Minél hamarabb indítsd újra a számítógépet. Most szeretnéd újraindítani a számítógépet ?"
 
 msgid "Please restart X server as soon as possible."
 msgstr "Kérlek, minél hamarabb indítsd újra az X-kiszolgálót."
@@ -441,7 +441,7 @@ msgid "Please select default desktop environment. The lightweight and efficient 
 msgstr "Válaszd ki az alapértelmezett asztali környezetet. Jelenleg a könnyű és hatékony Trinity asztali környezet van telepítve és előre konfigurálva alapértelmezettként. Azonban, a Q4OS telepítője automatikusan érzékelte, hogy a számítógép elég erős ahhoz, hogy a fejlettebb KDE Plasma asztali környezetet használd."
 
 msgid "Profile applied, but some flatpak applications were not installed or removed. You need to check the Internet connection and install the profile again."
-msgstr "A profil alkalmazva, de néhány Flatpak alkalmazás nem lett telepítve vagy eltávolítva. Ellenőriznie kell az internetkapcsolatot, és újra telepítenie a profilt."
+msgstr "A profil alkalmazva, de néhány Flatpak alkalmazás nem lett telepítve vagy eltávolítva. Ellenőrizned kell az internetkapcsolatot, és újra telepítened a profilt."
 
 msgid "Profile applied, installation successful."
 msgstr "Profil alkalmazva, a telepítés sikeres."
@@ -474,7 +474,7 @@ msgid "Profile scripts never run as root, skipped: "
 msgstr "A profilszkriptek soha nem futnak rootként, kihagyva: "
 
 msgid "Profile settings completed."
-msgstr "A profilbeállítások kész."
+msgstr "A profilbeállítások elkészültek."
 
 msgid "QSI applications:"
 msgstr "QSI alkalmazások:"
@@ -537,7 +537,7 @@ msgid "Starting profile installation ... "
 msgstr "Profil telepítésének indítása ... "
 
 msgid "Stop listing the profiles saved in your q4os.org account"
-msgstr "A q4os.org-fiókjában mentett profilok listázásának befejezése"
+msgstr "A q4os.org-fiókodban mentett profilok listázásának befejezése"
 
 msgid "System profiles cannot be deleted."
 msgstr "A rendszerprofilok nem törölhetők."
@@ -552,10 +552,10 @@ msgid "The description cannot be empty."
 msgstr "A leírás nem lehet üres."
 
 msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced <b>KDE Plasma</b> desktop environment."
-msgstr "A könnyű és hatékony <b>Trinity</b>desktop alapértelmezettként van telepítve és előre konfigurálva. Azonban, a Q4OS telepítő automatikusan érzékelte, hogy a számítógép elég erős ahhoz, hogy fejlettebb <b>KDE Plasma</b>asztali környezetet használd."
+msgstr "A könnyű és hatékony <b>Trinity</b> asztali környezet alapértelmezettként van telepítve és előre konfigurálva. Azonban, a Q4OS telepítő automatikusan érzékelte, hogy a számítógép elég erős ahhoz, hogy fejlettebb <b>KDE Plasma</b> asztali környezetet használd."
 
 msgid "The list of installed software packages, the software repositories and the profile settings are added to your list of profiles. Install it later to restore this state, here or on another computer after exporting it."
-msgstr "A telepített szoftvercsomagok listája, a szoftvertárolók és a profilbeállítások bekerülnek a profilok listájába. Később telepítse, hogy visszaállítsa ezt az állapotot, itt vagy exportálás után egy másik számítógépen."
+msgstr "A telepített szoftvercsomagok listája, a szoftvertárolók és a profilbeállítások bekerülnek a profilok listájába. Később telepítsd, hogy visszaállítsd ezt az állapotot, itt vagy exportálás után egy másik számítógépen."
 
 msgid "The online profile could not be downloaded."
 msgstr "Az online profil nem tölthető le."
@@ -567,13 +567,13 @@ msgid "The package system could not work it out completely, the installation may
 msgstr "A csomagkezelő rendszer nem tudta teljesen kiszámítani, a telepítés eltérhet."
 
 msgid "The profile has been saved in your q4os.org account:"
-msgstr "A profil mentve a q4os.org-fiókjába:"
+msgstr "A profil mentve a q4os.org-fiókodba:"
 
 msgid "The profile is sent to q4os.org as it is: its software packages, repositories, settings and commands."
 msgstr "A profil úgy kerül elküldésre a q4os.org-ra, ahogy van: szoftvercsomagjaival, tárolóival, beállításaival és parancsaival."
 
 msgid "The q4os.org account tool is not installed. You need to install the package q4os-account-trinity or q4os-account5."
-msgstr "A q4os.org-fiók eszköz nincs telepítve. Telepítenie kell a q4os-account-trinity vagy a q4os-account5 csomagot."
+msgstr "A q4os.org-fiók eszköz nincs telepítve. Telepítened kell a q4os-account-trinity vagy a q4os-account5 csomagot."
 
 msgid "The restore point could not be made, the state before installing cannot be restored."
 msgstr "A visszaállítási pont nem hozható létre, a telepítés előtti állapot nem lesz visszaállítható."
@@ -585,7 +585,7 @@ msgid "This computer is signed in to q4os.org as:"
 msgstr "Ez a számítógép a következőként van bejelentkezve a q4os.org-ra:"
 
 msgid "This is not available while the system is being installed. You can use it later in the Desktop Profiler."
-msgstr "Ez a rendszer telepítése közben nem érhető el. Később használhatja az Asztali környezet profilozóban."
+msgstr "Ez a rendszer telepítése közben nem érhető el. Később használhatod az Asztali környezet profilozóban."
 
 msgid "This profile does more than install packages. Applying it will:"
 msgstr "Ez a profil többet tesz, mint csomagokat telepít. Alkalmazásakor:"
@@ -594,7 +594,7 @@ msgid "This profile has been already imported."
 msgstr "Ez a profil már importálva lett."
 
 msgid "To restore it on any computer, sign in there: it appears in the list of profiles."
-msgstr "Ha bármely számítógépen vissza szeretné állítani, jelentkezzen be ott: megjelenik a profilok listájában."
+msgstr "Ha bármely számítógépen vissza szeretnéd állítani, jelentkezz be ott: megjelenik a profilok listájában."
 
 msgid "Trinity"
 msgstr "Trinity"
@@ -603,10 +603,10 @@ msgid "Trinity >"
 msgstr "Trinity >"
 
 msgid "Ultimately minimal desktop, you will be free to set anything up by yourself."
-msgstr "A lehető legkisebb asztal, mindent Ön állíthat be."
+msgstr "A lehető legkisebb asztal, mindent te állíthatsz be."
 
 msgid "Uncheck to preserve all currently installed packages."
-msgstr "Törölje a jelölést az összes telepített csomag megtartásához."
+msgstr "Töröld a jelölést az összes telepített csomag megtartásához."
 
 msgid "Unverified source"
 msgstr "Nem ellenőrzött forrás"
@@ -618,13 +618,13 @@ msgid "Upload online"
 msgstr "Feltöltés online"
 
 msgid "Upload the selected profile to your q4os.org account and make it online"
-msgstr "A kiválasztott profil feltöltése a q4os.org-fiókjába, online elérhetővé téve"
+msgstr "A kiválasztott profil feltöltése a q4os.org-fiókodba, online elérhetővé téve"
 
 msgid "Upload the selected profile to your q4os.org account?"
-msgstr "Feltölti a kiválasztott profilt a q4os.org-fiókjába?"
+msgstr "Feltöltöd a kiválasztott profilt a q4os.org-fiókodba?"
 
 msgid "Use it only if you trust where it came from."
-msgstr "Csak akkor használja, ha megbízik a forrásában."
+msgstr "Csak akkor használd, ha megbízol a forrásában."
 
 msgid "Without signing in, the restore code works too - for anyone who has it:"
 msgstr "Bejelentkezés nélkül is működik a visszaállítási kód - bárkinek, akinél megvan:"
@@ -639,10 +639,10 @@ msgid "Yes, I really want to install additional DE"
 msgstr "Igen, tényleg szeretnék további asztali környezeteket"
 
 msgid "You are about to cancel desktop profiler without installing a profile. Are you sure ?"
-msgstr "Asztali környezet profilozót, profil telepítése nélkül készülsz megszüntetni. Biztos vagy benne ?"
+msgstr "Arra készülsz, hogy profil telepítése nélkül kilépj az Asztali környezet profilozóból. Biztos vagy benne ?"
 
 msgid "You are about to import a profile downloaded from the Internet:"
-msgstr "Egy internetről letöltött profil importálására készül:"
+msgstr "Egy internetről letöltött profil importálására készülsz:"
 
 msgid "You are calling for an alternative desktop installation, but it's not compatible with the profile selected. Please select another profile or desktop."
 msgstr "Egy alternatív asztali telepítést kérsz, de az nem kompatibilis a kiválasztott profillal. Kérlek, válassz másik profilt vagy asztali környezetet."
@@ -651,7 +651,7 @@ msgid "You can now edit the file to your preferences."
 msgstr "Most már szerkesztheted a fájlt a kívánt módon."
 
 msgid "You need a web browser to open the account page. Please install one and try again."
-msgstr "A fiókoldal megnyitásához webböngésző szükséges. Telepítsen egyet, és próbálja újra."
+msgstr "A fiókoldal megnyitásához webböngésző szükséges. Telepíts egyet, és próbáld újra."
 
 msgid "add these software repositories:"
 msgstr "hozzáadja ezeket a szoftvertárolókat:"

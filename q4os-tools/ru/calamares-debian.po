@@ -57,7 +57,7 @@ msgstr "Другие популярные приложения, <!--такие �
 
 msgctxt "show|"
 msgid "Q4OS is compatible with most popular file formats: zip, doc, xls, pdf, rar, mp3, wmv, mpg, mp4, mkv, avi, mov ...etc"
-msgstr "Q4OS совместим с большинством популярных форматов файлов: zip, doc, xls, pdf, rar, mp3, wmv, mpg, mp4, mkv, avi, mov и прочие."
+msgstr "Q4OS совместима с большинством популярных форматов файлов: zip, doc, xls, pdf, rar, mp3, wmv, mpg, mp4, mkv, avi, mov и прочие."
 
 msgctxt "show|"
 msgid "An alternative to mainstream operating systems"
@@ -233,4 +233,4 @@ msgstr "Профиль рабочего стола не был применён.
 
 msgctxt "FinishedPage|"
 msgid "You need to apply it in Desktop Profiler after the restart."
-msgstr "Вам нужно применить его в Desktop Profiler после перезагрузки."
+msgstr "Вам нужно применить его в Профайлере рабочего стола после перезагрузки."

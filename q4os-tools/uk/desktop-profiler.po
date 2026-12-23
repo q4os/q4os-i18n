@@ -92,7 +92,7 @@ msgid "<p>Keep the <span style=\"font-weight:600\">Trinity</span> desktop as def
 msgstr "<p>Залишити стільницю <span style=\"font-weight:600\">Trinity</span> типовою, Plasma встановлено не буде. Встановлення Plasma можна розпочати пізніше за допомогою інструмента Desktop Profiler.</p>"
 
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, most likely, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p>"
-msgstr "<p>Система пакунків зайнята, встановлення зараз неможливе. Налаштування не може продовжуватися.</p><p>Найімовірніше, блокування спричинене оновленням системи, яке триває у фоновому режимі. Якщо це так, зачекайте трохи, поки система пакунків завершить ці операції. Переконайтеся, що ви не встановлюєте іншу програму, і повторіть налаштування за кілька хвилин.</p>"
+msgstr "<p>Система пакунків зайнята, встановлення зараз неможливе. Встановлення неможливо продовжити.</p><p>Найімовірніше, блокування спричинене оновленням системи, яке триває у фоновому режимі. Якщо це так, зачекайте трохи, поки система пакунків завершить ці операції. Переконайтеся, що ви не встановлюєте іншу програму, і повторіть встановлення за кілька хвилин.</p>"
 
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
 msgstr "<p>Попередження: скасування встановлення на цьому етапі може призвести до пошкодження системи пакунків.</p><p>Ви справді бажаєте перервати процес встановлення зараз?</p>"
@@ -110,7 +110,7 @@ msgid "Add profile via restore code or web address"
 msgstr "Додати профіль за кодом відновлення або веб-адресою"
 
 msgid "Additional desktops to install:"
-msgstr "Додаткові робочі середовища для встановлення:"
+msgstr "Додаткові стільничні середовища для встановлення:"
 
 msgid "Additional repositories:"
 msgstr "Додаткові сховища:"
@@ -119,7 +119,7 @@ msgid "All the details, the dependencies included: right click > Profile info."
 msgstr "Усі подробиці, разом із залежностями: правий клік > Відомості про профіль."
 
 msgid "Also remove packages installed outside the profiler"
-msgstr "Також вилучити пакунки, встановлені не через профайлер"
+msgstr "Також вилучити пакунки, встановлені не через Desktop Profiler"
 
 msgid "Another instance of Desktop Profiler is running, leaving ..."
 msgstr "Уже запущено інший екземпляр Desktop Profiler, виходимо ..."
@@ -137,10 +137,10 @@ msgid "Apt plugin completed, Ok"
 msgstr "Модуль Apt завершив роботу, Гаразд"
 
 msgid "Authentication is required to import a desktop profile from the Internet."
-msgstr "Для імпорту профілю робочого столу з Інтернету потрібна автентифікація."
+msgstr "Для імпорту профілю стільниці з Інтернету потрібна автентифікація."
 
 msgid "Authentication is required to use a desktop profile from a third-party source."
-msgstr "Для використання профілю робочого столу зі стороннього джерела потрібна автентифікація."
+msgstr "Для використання профілю стільниці зі стороннього джерела потрібна автентифікація."
 
 msgid "Cancel"
 msgstr "Скасувати"
@@ -713,7 +713,7 @@ msgid "removes 1 package left over from the previous profile"
 msgstr "вилучить 1 пакунок, що залишився від попереднього профілю"
 
 msgid "removes the packages installed outside the profiler too"
-msgstr "вилучить також пакунки, встановлені не через профайлер"
+msgstr "вилучить також пакунки, встановлені не через Desktop Profiler"
 
 msgid "run this command after the installation:"
 msgstr "виконає цю команду після встановлення:"

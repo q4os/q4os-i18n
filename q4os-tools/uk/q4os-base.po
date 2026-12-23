@@ -23,7 +23,7 @@ msgstr "Натисніть кнопку <b>Так</b>, щоб запустити
 
 #, sh-format
 msgid "<b>Q4OS optimized</b> ${APD} is preferred to original Oracle's CD, to achieve the best performance. This setup will download and auto-install all the needed just now."
-msgstr "<b>Оптимізований для Q4OS</b> ${APD} є кращим варіантом за оригінальний CD від Oracle для досягнення найкращої продуктивності. Це налаштування завантажить та автоматично встановить усе необхідне вже зараз."
+msgstr "<b>Оптимізований для Q4OS</b> ${APD} є кращим варіантом за оригінальний CD від Oracle для досягнення найкращої продуктивності. Ця програма встановлення завантажить та автоматично встановить усе необхідне вже зараз."
 
 #, sh-format
 msgid "<b>Warning</b>"
@@ -135,19 +135,19 @@ msgstr "Майстер встановлення"
 
 #, sh-format
 msgid "Installation has not completed, package system is busy. Try it few minutes later please."
-msgstr "Встановлення не завершено, система пакетів зайнята. Будь ласка, спробуйте ще раз через кілька хвилин."
+msgstr "Встановлення не завершено, система пакунків зайнята. Будь ласка, спробуйте ще раз через кілька хвилин."
 
 #, sh-format
 msgid "Installation has not completed, package system is busy. You can easily install language pack later, using a desktop icon."
-msgstr "Встановлення не завершено, система пакетів зайнята. Ви можете легко встановити мовний пакет пізніше за допомогою піктограми на стільниці."
+msgstr "Встановлення не завершено, система пакунків зайнята. Ви можете легко встановити мовний пакет пізніше за допомогою піктограми на стільниці."
 
 #, sh-format
 msgid "Installer needs to download packages from Q4OS Internet resources, but no info could be retrieved. You will be asked for ${APD} installation at the next login, or you can install anytime from Software centre."
-msgstr "Встановлювачу потрібно завантажити пакети з інтернет-ресурсів Q4OS, але інформацію не вдалося отримати. Вам буде запропоновано встановити ${APD} під час наступного входу, або ви можете встановити його будь-коли з Центру програм."
+msgstr "Встановлювачу потрібно завантажити пакунки з інтернет-ресурсів Q4OS, але інформацію не вдалося отримати. Вам буде запропоновано встановити ${APD} під час наступного входу, або ви можете встановити його будь-коли з Центру програм."
 
 #, sh-format
 msgid "Installer needs to download packages from Q4OS Internet resources, but no info could be retrieved. You will be prompted for ${APF1} installation at next Konqueror run, or you can install anytime from Q4OS Software Centre."
-msgstr "Встановлювачу потрібно завантажити пакети з інтернет-ресурсів Q4OS, але інформацію не вдалося отримати. Вам буде запропоновано встановити ${APF1} під час наступного запуску Konqueror, або ви можете встановити його будь-коли з Центру програм Q4OS."
+msgstr "Встановлювачу потрібно завантажити пакунки з інтернет-ресурсів Q4OS, але інформацію не вдалося отримати. Вам буде запропоновано встановити ${APF1} під час наступного запуску Konqueror, або ви можете встановити його будь-коли з Центру програм Q4OS."
 
 #, sh-format
 msgid "Language"
@@ -171,7 +171,7 @@ msgstr "Графічний драйвер NVIDIA"
 
 #, sh-format
 msgid "Newly created items will appear in the start menu <b>after closing</b> the MenuEditor window."
-msgstr "Новостворені елементи з'являться в меню пуск <b>після закриття</b> вікна MenuEditor."
+msgstr "Новостворені елементи з'являться в меню «Пуск» <b>після закриття</b> вікна MenuEditor."
 
 #, sh-format
 msgid "No desktop profile has been applied yet. It's highly recommended to run <b>Desktop Profiler</b> tool and apply one of available profiles as soon as possible."
@@ -179,15 +179,15 @@ msgstr "Профіль стільниці ще не застосовано. На
 
 #, sh-format
 msgid "Package system is busy now, setup cannot continue. You will be asked for ${APD} installation at the next login, or you can install anytime from Software centre."
-msgstr "Система пакетів зараз зайнята, встановлення не може продовжитися. Вам буде запропоновано встановити ${APD} під час наступного входу, або ви можете встановити його будь-коли з Центру програм."
+msgstr "Система пакунків зараз зайнята, встановлення не може продовжитися. Вам буде запропоновано встановити ${APD} під час наступного входу, або ви можете встановити його будь-коли з Центру програм."
 
 #, sh-format
 msgid "Package system is busy now, setup cannot continue. You will be asked for ${APF1} installation later again, or you can install anytime from Q4OS Software Centre."
-msgstr "Система пакетів зараз зайнята, встановлення не може продовжитися. Пізніше вам знову буде запропоновано встановити ${APF1}, або ви можете встановити його будь-коли з Центру програм Q4OS."
+msgstr "Система пакунків зараз зайнята, встановлення не може продовжитися. Пізніше вам знову буде запропоновано встановити ${APF1}, або ви можете встановити його будь-коли з Центру програм Q4OS."
 
 #, sh-format
 msgid "Package system is busy now, some other setup is running ! You will be asked for ${APF1} installation later again, or you can install anytime from Q4OS Software Centre."
-msgstr "Система пакетів зараз зайнята, виконується інше встановлення! Пізніше вам знову буде запропоновано встановити ${APF1}, або ви можете встановити його будь-коли з Центру програм Q4OS."
+msgstr "Система пакунків зараз зайнята, виконується інше встановлення! Пізніше вам знову буде запропоновано встановити ${APF1}, або ви можете встановити його будь-коли з Центру програм Q4OS."
 
 #, sh-format
 msgid "Please login again to take changes effect."
@@ -195,7 +195,7 @@ msgstr "Будь ласка, увійдіть знову, щоб зміни на
 
 #, sh-format
 msgid "Printing subsystem is now deactivated, you need to install <b>CUPS layer and printer driver</b> first. If you want to activate printing subsystem and full set of drivers, install following packages:"
-msgstr "Підсистему друку зараз вимкнено, спочатку потрібно встановити <b>рівень CUPS і драйвер принтера</b>. Якщо ви хочете активувати підсистему друку та повний набір драйверів, встановіть такі пакети:"
+msgstr "Підсистему друку зараз вимкнено, спочатку потрібно встановити <b>рівень CUPS і драйвер принтера</b>. Якщо ви хочете активувати підсистему друку та повний набір драйверів, встановіть такі пакунки:"
 
 #, sh-format
 msgid "Q4OS autodetected <b>drivers</b> available <b>!</b>"
@@ -219,7 +219,7 @@ msgstr "Звукову карту не виявлено, системний зв
 
 #, sh-format
 msgid "Start menu structure consists of two logical parts mixed, the <b>system global and user part</b>. You can edit, delete and add custom menu entries for the user part only, global menu entries are not visible in the MenuEditor."
-msgstr "Структура меню пуск складається з двох змішаних логічних частин: <b>загальносистемної та користувацької</b>. Ви можете редагувати, видаляти та додавати власні пункти меню лише для користувацької частини, загальносистемні пункти меню не відображаються в MenuEditor."
+msgstr "Структура меню «Пуск» складається з двох змішаних логічних частин: <b>загальносистемної та користувацької</b>. Ви можете редагувати, видаляти та додавати власні пункти меню лише для користувацької частини, загальносистемні пункти меню не відображаються в MenuEditor."
 
 #, sh-format
 msgid "System is ready to download and install ${LANC} language pack, you need an active Internet link."
@@ -275,7 +275,7 @@ msgstr "Так, це правильний спосіб протестувати 
 
 #, sh-format
 msgid "You are going to edit Start Menu."
-msgstr "Ви збираєтеся редагувати меню Пуск."
+msgstr "Ви збираєтеся редагувати меню «Пуск»."
 
 #, sh-format
 msgid "You can review and install them in the <b>Hardware info</b> tool, on its <b>Drivers</b> tab."
@@ -287,7 +287,7 @@ msgstr "Можливо, ви захочете збільшити розмір т
 
 #, sh-format
 msgid "You will be able to create new custom submenus/folders structure and fill it with desired menu entries. You can create new shortcuts using right mouse click, or drag&drop icons from start menu or desktop into the MenuEditor window."
-msgstr "Ви зможете створювати нову структуру власних підменю/тек та заповнювати її потрібними пунктами меню. Ви можете створювати нові ярлики за допомогою правої кнопки миші або перетягувати піктограми з меню пуск чи стільниці у вікно MenuEditor."
+msgstr "Ви зможете створювати нову структуру власних підменю/тек та заповнювати її потрібними пунктами меню. Ви можете створювати нові ярлики за допомогою правої кнопки миші або перетягувати піктограми з меню «Пуск» чи стільниці у вікно MenuEditor."
 
 #, sh-format
 msgid "download"

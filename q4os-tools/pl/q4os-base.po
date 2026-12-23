@@ -20,7 +20,7 @@ msgstr ""
 
 #, sh-format
 msgid "<b>Press Yes</b> button to run auto-install wizard, which will guide you through installation process of the latest stable version with automatic updates. Otherwise click No and use Konqueror as a default option. It is possible to get ${APF1} installer from Q4OS Software Centre anytime."
-msgstr "<b>Kliknij Tak</b> aby uruchomić automatyczny instalator, który to przeprowadzi Cię przez proces instalacji najnowszych stabilnych wersji z automatycznymi aktualizacjami. W przeciwnym razie kliknij Nie i używaj Konqueror'a jako Twojej domyślnej opcji. Możesz zainstalować ${APF1} z Centrum Oprogramowania Q4OS kiedy tylko będziesz chciał."
+msgstr "<b>Kliknij Tak</b> aby uruchomić automatyczny instalator, który to przeprowadzi Cię przez proces instalacji najnowszych stabilnych wersji z automatycznymi aktualizacjami. W przeciwnym razie kliknij Nie i używaj Konquerora jako Twojej domyślnej opcji. Możesz zainstalować ${APF1} z Centrum Oprogramowania Q4OS kiedy tylko będziesz chciał."
 
 #, sh-format
 msgid "<b>Q4OS optimized</b> ${APD} is preferred to original Oracle's CD, to achieve the best performance. This setup will download and auto-install all the needed just now."
@@ -76,7 +76,7 @@ msgstr "Gratulacje! Instalator zakończył swoją pracę."
 
 #, sh-format
 msgid "Current system language: <b>English</b>"
-msgstr "Obecnym językiem systemu jest: <b>Polski</b>"
+msgstr "Obecnym językiem systemu jest: <b>angielski</b>"
 
 #, sh-format
 msgid "Default language: <b>${LANC}</b>"
@@ -84,7 +84,7 @@ msgstr "Domyślny język: <b>${LANC}</b>"
 
 #, sh-format
 msgid "Display setup"
-msgstr "Wyświetl kreator instalacji"
+msgstr "Konfiguracja ekranu"
 
 #, sh-format
 msgid "Do you want to continue ?"
@@ -96,7 +96,7 @@ msgstr "Czy chcesz zainstalować <b>${APF1}</b> ?"
 
 #, sh-format
 msgid "Do you want to keep English as default system language ?"
-msgstr "Czy chcesz zachować Angielski jako domyślny język systemowy ?"
+msgstr "Czy chcesz zachować angielski jako domyślny język systemowy ?"
 
 #, sh-format
 msgid "Do you want to open it now ?"
@@ -124,7 +124,7 @@ msgstr "Generowanie systemowej konfiguracji języka, proszę czekać ..."
 
 #, sh-format
 msgid "IBM Thinkpad R51 laptop detected, extra configuration will be performed."
-msgstr "Wykryto laptop IMB Thinkpad R51, zostanie przeprowadzona dodatkowa konfiguracja."
+msgstr "Wykryto laptop IBM Thinkpad R51, zostanie przeprowadzona dodatkowa konfiguracja."
 
 #, sh-format
 msgid "If you want to get the best experience and latest Internet technologies, we recommend you to install <b>${APF1}</b> within Q4OS system."
@@ -144,7 +144,7 @@ msgstr "Instalacja nie zakończyła się, system pakietów jest zajęty. Możesz
 
 #, sh-format
 msgid "Installer needs to download packages from Q4OS Internet resources, but no info could be retrieved. You will be asked for ${APD} installation at the next login, or you can install anytime from Software centre."
-msgstr "Instalator potrzebuje pobrać pakiety ze źródeł internetowych Q4OS, ale nie udało się pobrać żadnych danych. Zostaniesz poproszony o instalację ${APD} podczas następnego logowania lub możesz zainstalować w dowolnym czasie z Software centre."
+msgstr "Instalator potrzebuje pobrać pakiety ze źródeł internetowych Q4OS, ale nie udało się pobrać żadnych danych. Zostaniesz poproszony o instalację ${APD} podczas następnego logowania lub możesz zainstalować w dowolnym czasie z Centrum Oprogramowania."
 
 #, sh-format
 msgid "Installer needs to download packages from Q4OS Internet resources, but no info could be retrieved. You will be prompted for ${APF1} installation at next Konqueror run, or you can install anytime from Q4OS Software Centre."
@@ -180,15 +180,15 @@ msgstr "Nie zastosowano jeszcze żadnego profilu pulpitu. Polecane jest, aby uru
 
 #, sh-format
 msgid "Package system is busy now, setup cannot continue. You will be asked for ${APD} installation at the next login, or you can install anytime from Software centre."
-msgstr "System pakietów jest obecnie zajęty, instalator nie może kontynuować. Zostaniesz poproszony o instalację ${APD} podczas następnego logowania lub w dowolnej chwili z Centrum Oprogramowania."
+msgstr "System pakietów jest obecnie zajęty, instalator nie może kontynuować. Zostaniesz poproszony o instalację ${APD} podczas następnego logowania lub możesz zainstalować w dowolnej chwili z Centrum Oprogramowania."
 
 #, sh-format
 msgid "Package system is busy now, setup cannot continue. You will be asked for ${APF1} installation later again, or you can install anytime from Q4OS Software Centre."
-msgstr "System pakietów jest obecnie zajęty, instalator nie może kontynuować. Zostaniesz poproszony o instalację ${APF1} później lub w dowolnej chwili z Centrum Oprogramowania."
+msgstr "System pakietów jest obecnie zajęty, instalator nie może kontynuować. Zostaniesz poproszony o instalację ${APF1} później lub możesz zainstalować w dowolnej chwili z Centrum Oprogramowania Q4OS."
 
 #, sh-format
 msgid "Package system is busy now, some other setup is running ! You will be asked for ${APF1} installation later again, or you can install anytime from Q4OS Software Centre."
-msgstr "System pakietów jest obecnie zajęty, jakiś inny instalator teraz pracuje ! Zostaniesz poproszony o instalację ${APF1} później lub w dowolnej chwili z Centrum Oprogramowania Q4OS."
+msgstr "System pakietów jest obecnie zajęty, jakiś inny instalator teraz pracuje ! Zostaniesz poproszony o instalację ${APF1} później lub możesz zainstalować w dowolnej chwili z Centrum Oprogramowania Q4OS."
 
 #, sh-format
 msgid "Please login again to take changes effect."
@@ -196,7 +196,7 @@ msgstr "Zaloguj się ponownie, aby zmiany zostały zastosowane."
 
 #, sh-format
 msgid "Printing subsystem is now deactivated, you need to install <b>CUPS layer and printer driver</b> first. If you want to activate printing subsystem and full set of drivers, install following packages:"
-msgstr "Subsystem drukowania jest obecnie nieaktywny, musisz najpierw zainstalować <b>CUPS layer and printer driver</b>. Jeśli chcesz aktywować subsystem drukowania i wszystkie sterowniki, zainstaluj następujące pakiety:"
+msgstr "Podsystem drukowania jest obecnie nieaktywny, musisz najpierw zainstalować <b>warstwę CUPS i sterownik drukarki</b>. Jeśli chcesz aktywować podsystem drukowania i wszystkie sterowniki, zainstaluj następujące pakiety:"
 
 #, sh-format
 msgid "Q4OS autodetected <b>drivers</b> available <b>!</b>"
@@ -220,7 +220,7 @@ msgstr "Nie wykryto karty dźwiękowej, dźwięki systemowe zostały wyłączone
 
 #, sh-format
 msgid "Start menu structure consists of two logical parts mixed, the <b>system global and user part</b>. You can edit, delete and add custom menu entries for the user part only, global menu entries are not visible in the MenuEditor."
-msgstr "Struktura menu startu zawiera dzieli się na 2 części, <b>globalną i użytkownika</b>. Możesz edytować, usuwać i dodawać własne elementy menu tylko do części użytkownika, globalne elementy nie są dostępne w MenuEditor."
+msgstr "Struktura menu startu dzieli się na 2 części, <b>globalną i użytkownika</b>. Możesz edytować, usuwać i dodawać własne elementy menu tylko do części użytkownika, globalne elementy nie są dostępne w MenuEditor."
 
 #, sh-format
 msgid "System is ready to download and install ${LANC} language pack, you need an active Internet link."
@@ -272,7 +272,7 @@ msgstr "Wow, Q4OS wykryło, że jest uruchomione na hoście <b>${APF}</b><b>!</b
 
 #, sh-format
 msgid "Yes, this is the right way to test Q4OS operating system. It is <b>highly recommended</b> to install <b>${APD}</b> within this virtual machine. It will be possible to display in fullscreen mode, use ${APF} networking, mouse drivers and other functionality."
-msgstr "Tak, to dobry sposób aby przetestować Q4OS. Jest to <b>bardzo zalecane</b> aby zainstalować <b>${APD}</b> w tej maszynie wirtualnej. Będzie możliwe wyświetlenie w trybie pełnoekranowym, używanie internetu ${APF}, sterowników and i innych funkcji."
+msgstr "Tak, to dobry sposób aby przetestować Q4OS. Jest to <b>bardzo zalecane</b> aby zainstalować <b>${APD}</b> w tej maszynie wirtualnej. Będzie możliwe wyświetlenie w trybie pełnoekranowym, używanie sieci ${APF}, sterowników myszy i innych funkcji."
 
 #, sh-format
 msgid "You are going to edit Start Menu."
@@ -288,7 +288,7 @@ msgstr "Może chcesz powiększyć tekst i widgety aby poprawić czytelność, Kl
 
 #, sh-format
 msgid "You will be able to create new custom submenus/folders structure and fill it with desired menu entries. You can create new shortcuts using right mouse click, or drag&drop icons from start menu or desktop into the MenuEditor window."
-msgstr "Będziesz mógł utworzyć nowe własne podmenu/struktury folderów i zapełniać je żądanymi pozycjami menu. Możesz tworzyć nowe skróty używając prawego przycisku myszy lub przeciągając i upuszczając ikony z menu startu lub z pulpitu do okna MenuEditur."
+msgstr "Będziesz mógł utworzyć nowe własne podmenu/struktury folderów i zapełniać je żądanymi pozycjami menu. Możesz tworzyć nowe skróty używając prawego przycisku myszy lub przeciągając i upuszczając ikony z menu startu lub z pulpitu do okna MenuEditor."
 
 #, sh-format
 msgid "download"

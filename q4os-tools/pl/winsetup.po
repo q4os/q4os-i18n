@@ -40,13 +40,13 @@ msgid "Copying installation log"
 msgstr "Kopiowanie dziennika instalacji"
 
 msgid "Remove uninstaller"
-msgstr "Usuń program dezinstalacyjny"
+msgstr "Usuwanie programu dezinstalacyjnego"
 
 msgid "Delete scheduler entry"
-msgstr "Usuń zaplanowane zadanie"
+msgstr "Usuwanie zaplanowanego zadania"
 
 msgid "No drives are available for the Linux64 installation. Please make at least one drive available for installation and then run this setup again."
-msgstr "Brak wolumenu dostępnego do instalacji Linux64. Udostępnij co najmniej jeden wolumen i uruchom ten instalator ponownie."
+msgstr "Brak dysku dostępnego do instalacji Linux64. Udostępnij co najmniej jeden dysk do instalacji i uruchom ten instalator ponownie."
 
 msgid "Exiting now."
 msgstr "Zamykanie programu."
@@ -59,19 +59,19 @@ msgstr "Otwórz ustawienia"
 
 #, python-format
 msgid "Drive [%s] is encrypted (BitLocker / Device encryption), so Linux64 cannot be installed on it. Turn the encryption off, or choose another drive."
-msgstr "Wolumen [%s] jest zaszyfrowany (BitLocker / Szyfrowanie urządzenia). Wyłącz szyfrowanie lub wybierz inny wolumen."
+msgstr "Dysk [%s] jest zaszyfrowany (BitLocker / Szyfrowanie urządzenia). Wyłącz szyfrowanie lub wybierz inny dysk."
 
 #, python-format
 msgid "Drive %s is encrypted (BitLocker / Device encryption). You need to turn off its encryption to install Linux64."
-msgstr "Wolumen %s jest zaszyfrowany (BitLocker / Szyfrowanie urządzenia). Wyłącz je, aby zainstalować Linux64."
+msgstr "Dysk %s jest zaszyfrowany (BitLocker / Szyfrowanie urządzenia). Wyłącz je, aby zainstalować Linux64."
 
 #, python-format
 msgid "Drive %s is still encrypted."
-msgstr "Wolumen %s jest nadal zaszyfrowany."
+msgstr "Dysk %s jest nadal zaszyfrowany."
 
 #, python-format
 msgid "Drive %(drive)s is still %(percentage)s%% encrypted."
-msgstr "Wolumen %(drive)s jest nadal zaszyfrowany w %(percentage)s%%."
+msgstr "Dysk %(drive)s jest nadal zaszyfrowany w %(percentage)s%%."
 
 msgid "You can install Linux64 after turning off the encryption."
 msgstr "Linux64 można zainstalować po wyłączeniu szyfrowania."
@@ -81,4 +81,4 @@ msgstr "Otworzyć ustawienia szyfrowania?"
 
 #, python-format
 msgid "Drive %s is encrypted"
-msgstr "Wolumen %s jest zaszyfrowany"
+msgstr "Dysk %s jest zaszyfrowany"

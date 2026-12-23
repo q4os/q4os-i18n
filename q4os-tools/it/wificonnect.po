@@ -16,7 +16,7 @@ msgid "Connected"
 msgstr "Connesso"
 
 msgid "Connection not successful, check the Wifi password please."
-msgstr "Connessione non riuscita, controlla password Wifi per favore."
+msgstr "Connessione non riuscita, controlla la password Wifi per favore."
 
 msgid "Enter the password of the wireless network."
 msgstr "Inserisci la password della rete wireless."

@@ -115,7 +115,7 @@ msgid "System"
 msgstr "Rendszer"
 
 msgid "TDevelop - Q4OS Development Pack"
-msgstr "TDevelop - Q40S fejlesztési csomag"
+msgstr "TDevelop - Q4OS fejlesztési csomag"
 
 msgid "TDevelop Q4OS"
 msgstr "TDevelop Q4OS"
@@ -130,7 +130,7 @@ msgid "Uninstall"
 msgstr "Eltávolítás"
 
 msgid "Uninstall Chromium"
-msgstr "A Chromium Eltávolítása"
+msgstr "A Chromium eltávolítása"
 
 msgid "Update Manager"
 msgstr "Frissítéskezelő"

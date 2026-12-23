@@ -23,7 +23,7 @@ msgid "<font size=\"4\"><p>Bypass login screen and login without entering your p
 msgstr "<font size=\"4\"><p>Přeskočte přihlašovací obrazovku a přihlašujte se po zavedení systému bez zadávání hesla.</p></font>"
 
 msgid "<font size=\"4\"><p>Desktop Profiler will automatically install and configure set of additional Applications and tools, all in single click.</p><p>You will be allowed to select between different desktop profiles.</p></font>"
-msgstr "<font size=\"4\"><p>Desktop Profiler nainstaluje a zkonfiguruje sadu dalších Aplikací a nástrojů, vše jedním kliknutím.</p><p>Budete si moci vybrat mezi různými desktopovými profily.</p></font>"
+msgstr "<font size=\"4\"><p>Desktop Profiler nainstaluje a zkonfiguruje sadu dalších aplikací a nástrojů, vše jedním kliknutím.</p><p>Budete si moci vybrat mezi různými desktopovými profily.</p></font>"
 
 msgid "<font size=\"4\"><p>Other useful configuration options.</p></font>"
 msgstr "<font size=\"4\"><p>Další užitečné možnosti nastavení.</p></font>"
@@ -47,7 +47,7 @@ msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>Efekty desktopu byly zakázány.</p>"
 
 msgid "<p>Desktop effects have been enabled. Please login again to take changes effect.</p>"
-msgstr "<p>Efekty desktopu byly povoleny. Prosím přihlašte se znovu, aby se změny projevily.</p>"
+msgstr "<p>Efekty desktopu byly povoleny. Prosím přihlaste se znovu, aby se změny projevily.</p>"
 
 msgid "<p>Do you want to enable Automatic login ?</p>"
 msgstr "<p>Chcete povolit automatické přihlášení ?</p>"
@@ -98,7 +98,7 @@ msgid "Desktop effects"
 msgstr "Efekty desktopu"
 
 msgid "Do you really want to turn Desktop Effects on ?"
-msgstr "Opravdu chcete zapnout efekty ?"
+msgstr "Opravdu chcete zapnout efekty plochy?"
 
 msgid "Do you want to turn Desktop Effects on ?"
 msgstr "Chcete zapnout efekty plochy?"
@@ -155,7 +155,7 @@ msgid "Q4OS"
 msgstr "Q4OS"
 
 msgid "Q4OS is installed as a very basic and clean desktop environment with the minimal software kit. Now it's the right time to adjust your new desktop, you might want to make use of tweaking shortcuts below."
-msgstr "Q4OS je nainstalován jako velmi základní a čisté desktopové prostředí s minimální sadou softwaru. Teď je ta pravá chvíle svůj nový desktop přizpůsobit, můžete využít zkratky pro doladění níže."
+msgstr "Q4OS je nainstalován jako velmi základní a čisté desktopové prostředí s minimální sadou softwaru. Teď je ta pravá chvíle svůj nový desktop přizpůsobit, můžete využít tlačítka pro doladění níže."
 
 msgid "Resize fonts and icons to adjust them according to the current screen resolution and make them more readable."
 msgstr "Změnit velikost písem a ikon podle aktuálního rozlišení obrazovky, aby byly lépe čitelné."
@@ -221,7 +221,7 @@ msgid "Working ..."
 msgstr "Pracuji ..."
 
 msgid "Your hardware seems to be low to run desktop effects, it's not recommended to turn effects on."
-msgstr "Váš hardware je nespíš slabý pro efekty desktopu, není doporučeno zapínat efekty."
+msgstr "Váš hardware je nejspíš slabý pro efekty desktopu, není doporučeno zapínat efekty."
 
 msgid "fast and powerful desktop operating system focused on long-term stability, reliability and classic style user interface."
 msgstr "rychlém a výkonném desktopovém operačním systému zaměřeném na dlouhodobou stabilitu, spolehlivost a uživatelské rozhraní v klasickém stylu."

@@ -78,7 +78,7 @@ msgid "<p>Couldn't open file.</p>"
 msgstr "<p>Не удалось открыть файл.</p>"
 
 msgid "<p>Do you want to cancel pending operation ?</p>"
-msgstr "<p>Хотите отменить отложенную операцию?</p>"
+msgstr "<p>Хотите отменить текущую операцию?</p>"
 
 msgid "<p>Install and set <span style=\"font-weight:600\">KDE Plasma</span> environment as default and leave the Trinity desktop as an option.</p>"
 msgstr "<p>Установить и настроить среду <span style=\"font-weight:600\">KDE Plasma</span> в качестве стандартной и оставить рабочий стол Trinity в качестве выбора.</p>"
@@ -231,7 +231,7 @@ msgid "Do you want to continue ?"
 msgstr "Хотите продолжить?"
 
 msgid "Do you want to import it ?"
-msgstr "Импортировать его ?"
+msgstr "Импортировать его?"
 
 msgid "Download here"
 msgstr "Скачать сюда"
@@ -258,7 +258,7 @@ msgid "Failed to read repositories list, file: "
 msgstr "Не удалось прочитать список репозиториев, файл: "
 
 msgid "Finish >"
-msgstr "Готово >"
+msgstr "Завершить >"
 
 msgid "Flatpak applications:"
 msgstr "Приложения Flatpak:"
@@ -324,7 +324,7 @@ msgid "Installing this profile on this computer:"
 msgstr "Установка этого профиля на этот компьютер:"
 
 msgid "It installs packages only - it contains no commands, no settings and no additional repositories."
-msgstr "Он только устанавливает пакеты - в нём нет команд, настроек и дополнительных репозиториев."
+msgstr "Он только устанавливает пакеты — в нём нет команд, настроек и дополнительных репозиториев."
 
 msgid "It is kept in your q4os.org account:"
 msgstr "Он хранится в вашей учётной записи q4os.org:"
@@ -534,7 +534,7 @@ msgid "Starting configuration for users who want to install desktop applications
 msgstr "Начальная конфигурация для пользователей, которые хотят сами установить нужные им приложения. Лёгкий и компактный рабочий стол с распространёнными утилитами, системными инструментами и библиотеками."
 
 msgid "Starting profile installation ... "
-msgstr "Запускается установка профиля…"
+msgstr "Запускается установка профиля… "
 
 msgid "Stop listing the profiles saved in your q4os.org account"
 msgstr "Больше не показывать профили, сохранённые в вашей учётной записи q4os.org"
@@ -552,7 +552,7 @@ msgid "The description cannot be empty."
 msgstr "Описание не может быть пустым."
 
 msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced <b>KDE Plasma</b> desktop environment."
-msgstr "На данный момент установлен и предварительно настроен по умолчанию лёгкий и эффективный рабочий стол Trinity. Тем не менее, программа установки Q4OS автоматически определила, что ваш компьютер достаточно мощный для работы с более совершенной рабочей средой KDE Plasma."
+msgstr "На данный момент установлен и предварительно настроен по умолчанию лёгкий и эффективный рабочий стол <b>Trinity</b>. Тем не менее, программа установки Q4OS автоматически определила, что ваш компьютер достаточно мощный для работы с более совершенной рабочей средой <b>KDE Plasma</b>."
 
 msgid "The list of installed software packages, the software repositories and the profile settings are added to your list of profiles. Install it later to restore this state, here or on another computer after exporting it."
 msgstr "Список установленных пакетов программ, репозитории программ и настройки профиля добавляются в ваш список профилей. Установите его позже, чтобы восстановить это состояние, здесь или на другом компьютере после экспорта."
@@ -627,7 +627,7 @@ msgid "Use it only if you trust where it came from."
 msgstr "Используйте его, только если доверяете источнику."
 
 msgid "Without signing in, the restore code works too - for anyone who has it:"
-msgstr "И без входа код восстановления работает - для любого, у кого он есть:"
+msgstr "И без входа код восстановления работает — для любого, у кого он есть:"
 
 msgid "Writing log info ..."
 msgstr "Записываются сведения журнала…"
@@ -744,7 +744,7 @@ msgid "skips 1 package not available for this system"
 msgstr "пропустит 1 пакет, недоступный для этой системы"
 
 msgid "some installed applications and packages may be removed as they are not part of the new profile."
-msgstr "некоторые установленные приложения и пакеты можно удалить, поскольку они не являются частью нового профиля."
+msgstr "некоторые установленные приложения и пакеты могут быть удалены, поскольку они не являются частью нового профиля."
 
 msgid "upgrades the system (%1 packages)"
 msgstr "обновит систему (пакетов: %1)"

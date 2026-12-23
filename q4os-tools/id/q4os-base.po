@@ -23,7 +23,7 @@ msgstr "Tekan tombol <b>Ya</b> untuk menjalankan wizard instalasi otomatis, yang
 
 #, sh-format
 msgid "<b>Q4OS optimized</b> ${APD} is preferred to original Oracle's CD, to achieve the best performance. This setup will download and auto-install all the needed just now."
-msgstr "${APD} <b>yang dioptimalkan untuk Q4OS</b> lebih disarankan daripada CD asli Oracle, untuk mencapai performa terbaik. Pengaturan ini akan mengunduh dan menginstal otomatis semua yang diperlukan sekarang."
+msgstr "${APD} <b>yang dioptimalkan untuk Q4OS</b> lebih disarankan daripada CD asli Oracle, untuk mencapai performa terbaik. Penyiapan ini akan mengunduh dan menginstal otomatis semua yang diperlukan sekarang."
 
 #, sh-format
 msgid "<b>Warning</b>"
@@ -179,15 +179,15 @@ msgstr "Belum ada profil desktop yang diterapkan. Sangat disarankan untuk menjal
 
 #, sh-format
 msgid "Package system is busy now, setup cannot continue. You will be asked for ${APD} installation at the next login, or you can install anytime from Software centre."
-msgstr "Sistem paket sedang sibuk sekarang, pengaturan tidak dapat dilanjutkan. Anda akan diminta untuk menginstal ${APD} pada login berikutnya, atau Anda dapat menginstalnya kapan saja dari Pusat Perangkat Lunak."
+msgstr "Sistem paket sedang sibuk sekarang, penyiapan tidak dapat dilanjutkan. Anda akan diminta untuk menginstal ${APD} pada login berikutnya, atau Anda dapat menginstalnya kapan saja dari Pusat Perangkat Lunak."
 
 #, sh-format
 msgid "Package system is busy now, setup cannot continue. You will be asked for ${APF1} installation later again, or you can install anytime from Q4OS Software Centre."
-msgstr "Sistem paket sedang sibuk sekarang, pengaturan tidak dapat dilanjutkan. Anda akan diminta lagi untuk menginstal ${APF1} nanti, atau Anda dapat menginstalnya kapan saja dari Pusat Perangkat Lunak Q4OS."
+msgstr "Sistem paket sedang sibuk sekarang, penyiapan tidak dapat dilanjutkan. Anda akan diminta lagi untuk menginstal ${APF1} nanti, atau Anda dapat menginstalnya kapan saja dari Pusat Perangkat Lunak Q4OS."
 
 #, sh-format
 msgid "Package system is busy now, some other setup is running ! You will be asked for ${APF1} installation later again, or you can install anytime from Q4OS Software Centre."
-msgstr "Sistem paket sedang sibuk sekarang, ada pengaturan lain yang sedang berjalan! Anda akan diminta lagi untuk menginstal ${APF1} nanti, atau Anda dapat menginstalnya kapan saja dari Pusat Perangkat Lunak Q4OS."
+msgstr "Sistem paket sedang sibuk sekarang, ada pemasangan lain yang sedang berjalan! Anda akan diminta lagi untuk menginstal ${APF1} nanti, atau Anda dapat menginstalnya kapan saja dari Pusat Perangkat Lunak Q4OS."
 
 #, sh-format
 msgid "Please login again to take changes effect."
@@ -207,11 +207,11 @@ msgstr "Pilih bahasa Anda:"
 
 #, sh-format
 msgid "Setup cannot continue ..."
-msgstr "Pengaturan tidak dapat dilanjutkan ..."
+msgstr "Penyiapan tidak dapat dilanjutkan ..."
 
 #, sh-format
 msgid "Setup cannot continue."
-msgstr "Pengaturan tidak dapat dilanjutkan."
+msgstr "Penyiapan tidak dapat dilanjutkan."
 
 #, sh-format
 msgid "Sound card not detected, system sound was disabled."

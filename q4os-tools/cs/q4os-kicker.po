@@ -58,7 +58,7 @@ msgid "Unpin from Start"
 msgstr "Odepnout ze Startu"
 
 msgid "Type here to search"
-msgstr "Hledejte zadáním sem"
+msgstr "Sem zadejte hledaný výraz"
 
 msgid "Power"
 msgstr "Napájení"

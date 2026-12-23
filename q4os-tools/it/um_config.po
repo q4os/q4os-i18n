@@ -116,7 +116,7 @@ msgid ""
 "Fully unattended updates require the 'unattended-upgrades' package, which "
 "isn't installed. Install it (e.g. via Synaptic or 'sudo apt install "
 "unattended-upgrades'), then enable this option again."
-msgstr "Gli aggiornamenti automatici completi richiedono il pacchetto \\\"unattended-upgrades\\\", che non è installato. Installalo (ad es. tramite Synaptic o con \\\"sudo apt install unattended-upgrades\\\"), quindi riattiva questa opzione."
+msgstr "Gli aggiornamenti automatici completi richiedono il pacchetto \"unattended-upgrades\", che non è installato. Installalo (ad es. tramite Synaptic o con \"sudo apt install unattended-upgrades\"), quindi riattiva questa opzione."
 
 #, c-format
 msgid "%n minute"

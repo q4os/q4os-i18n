@@ -18,15 +18,15 @@ msgstr ""
 
 #, c-format
 msgid "%n important update available"
-msgstr "Доступно %n важливе оновлення"
+msgstr "Доступно важливих оновлень: %n"
 
 #, c-format
 msgid "%n other update available"
-msgstr "Доступно %n інше оновлення"
+msgstr "Доступно інших оновлень: %n"
 
 #, c-format
 msgid "%n update available"
-msgstr "Доступно %n оновлення"
+msgstr "Доступно оновлень: %n"
 
 msgid "No updates available."
 msgstr "Оновлення відсутні."
@@ -158,11 +158,11 @@ msgid ""
 "\n"
 "Please make sure you are not installing another application and repeat setup a few minutes later."
 msgstr ""
-"Система пакунків зайнята, наразі не готова до встановлення. Налаштування не може продовжитися.\n"
+"Система пакунків зайнята, наразі не готова до встановлення. Оновлення неможливо продовжити.\n"
 "\n"
 "Ймовірною причиною блокування є оновлення системи у фоновому режимі. Якщо це так, зачекайте, поки система пакунків завершить ці операції.\n"
 "\n"
-"Переконайтеся, що ви не встановлюєте іншу програму, і повторіть налаштування за кілька хвилин."
+"Переконайтеся, що ви не встановлюєте іншу програму, і повторіть спробу за кілька хвилин."
 
 msgid "Close"
 msgstr "Закрити"
@@ -241,7 +241,7 @@ msgid "<p>You are not allowed to perform system upgrades. You need to be member 
 msgstr "<p>Вам не дозволено виконувати оновлення системи. Спочатку потрібно стати учасником адміністративної групи \"sudo\", зверніться до системного адміністратора.</p>"
 
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, very probably, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations.</p><p>Please make sure you are not installing another application and repeat setup a few minutes later.</p>"
-msgstr "<p>Система пакунків зайнята, наразі не готова до встановлення. Налаштування не може продовжитися.</p><p>Ймовірною причиною блокування є оновлення системи у фоновому режимі. Якщо це так, зачекайте, поки система пакунків завершить ці операції.</p><p>Переконайтеся, що ви не встановлюєте іншу програму, і повторіть налаштування за кілька хвилин.</p>"
+msgstr "<p>Система пакунків зайнята, наразі не готова до встановлення. Оновлення неможливо продовжити.</p><p>Ймовірною причиною блокування є оновлення системи у фоновому режимі. Якщо це так, зачекайте, поки система пакунків завершить ці операції.</p><p>Переконайтеся, що ви не встановлюєте іншу програму, і повторіть спробу за кілька хвилин.</p>"
 
 msgid "Canceled !"
 msgstr "Скасовано !"

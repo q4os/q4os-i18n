@@ -42,7 +42,7 @@ msgid "<p>Select an application to install from the list of featured application
 msgstr "<p>Sélectionnez une application à installer dans la liste des applications recommandées.</p>"
 
 msgid "<p>Virtualbox installation has been detected !</p><p>Actions are disabled during Virtualbox setup, please wait until end of the Virtualbox installation.</p>"
-msgstr "<p>Le système a détecté une installation de Virtualbox !</p><p>Les actions sont désactivées durant l'installation de Virtualbox, svp attentez la fin de cette installation.</p>"
+msgstr "<p>Le système a détecté une installation de Virtualbox !</p><p>Les actions sont désactivées durant l'installation de Virtualbox, svp attendez la fin de cette installation.</p>"
 
 msgid "<p>You have applied no desktop profile yet. It's highly recommended to apply a desktop profile before installing applications.</p><p>Please run <b>Desktop Profiler</b> tool to choose and apply a profile.</p>"
 msgstr "<p>Vous n'avez encore appliqué aucun profil de bureau. Il est fortement recommandé d'appliquer un profil de bureau avant d'installer des applications.</p><p>Veuillez lancer l'outil <b>Desktop Profiler</b> pour choisir et appliquer un profil.</p>"

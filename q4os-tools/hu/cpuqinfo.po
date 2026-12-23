@@ -58,7 +58,7 @@ msgid "Code Name"
 msgstr "Kódnév"
 
 msgid "Core Speed"
-msgstr "Mag sebesség"
+msgstr "Magsebesség"
 
 msgid "Cores"
 msgstr "Magok"
@@ -127,7 +127,7 @@ msgid "Installed, restart required"
 msgstr "Telepítve, újraindítás szükséges"
 
 msgid "Instructions"
-msgstr "Utasítás készlet"
+msgstr "Utasításkészlet"
 
 msgid "Kernel"
 msgstr "Kernel"
@@ -157,7 +157,7 @@ msgid "Microcode"
 msgstr "Mikrokód"
 
 msgid "Model"
-msgstr "Model"
+msgstr "Modell"
 
 msgid "Multiplier"
 msgstr "Szorzó"

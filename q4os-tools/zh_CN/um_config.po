@@ -37,10 +37,10 @@ msgid "Update Manager - configuration"
 msgstr "更新管理器 - 配置"
 
 msgid "<b>Note:</b> Plasma's Discover update notifier is installed and already shows update notifications on this system, so the Q4OS Updater tray icon stays hidden here to avoid showing two icons for the same thing."
-msgstr "<b>注意:</b> 此系统已安装 Plasma 的 Discover 更新通知程序,并已显示更新通知,因此为避免重复显示同一内容的两个图标,Q4OS 更新程序的托盘图标在此处保持隐藏。"
+msgstr "<b>注意：</b>此系统已安装 Plasma 的 Discover 更新通知程序，并已显示更新通知，因此为避免重复显示同一内容的两个图标，Q4OS 更新程序的托盘图标在此处保持隐藏。"
 
 msgid "Updater mode: Standard"
-msgstr "更新程序模式:标准"
+msgstr "更新程序模式：标准"
 
 msgid "Standard interactive mode"
 msgstr "标准交互模式"
@@ -55,7 +55,7 @@ msgid "Hide updater tray icon when no updates are available"
 msgstr "没有可用更新时隐藏更新程序托盘图标"
 
 msgid "Add all repositories to Allowed-origins"
-msgstr "将所有软件源添加到允许来源(Allowed-origins)"
+msgstr "将所有软件源添加到允许来源（Allowed-origins）"
 
 msgid "Hide upgradable packages lists and confirmation dialogs"
 msgstr "隐藏可升级软件包列表和确认对话框"
@@ -67,7 +67,7 @@ msgid "Auto close updater window on finish"
 msgstr "完成后自动关闭更新程序窗口"
 
 msgid "Make use of Synaptic package manager, if available"
-msgstr "如果可用,则使用 Synaptic 软件包管理器"
+msgstr "如果可用，则使用 Synaptic 软件包管理器"
 
 msgid "Update Flatpak applications"
 msgstr "更新 Flatpak 应用程序"
@@ -85,16 +85,16 @@ msgid "Flatpak access isn't set up on this system"
 msgstr "此系统尚未设置 Flatpak 访问权限"
 
 msgid "Requires access to qunattended-ctl, which isn't set up on this system"
-msgstr "需要访问 qunattended-ctl,但此系统尚未设置该功能"
+msgstr "需要访问 qunattended-ctl，但此系统尚未设置该功能"
 
 msgid "Enables Debian's unattended-upgrades for system updates."
 msgstr "为系统更新启用 Debian 的 unattended-upgrades。"
 
 msgid "Checked: unattended-upgrades installs from every currently configured repository, matching the interactive updater, and stays current if a repository is added later. Unchecked: restrict to unattended-upgrades' own already-configured allowed origins (e.g. security updates only)."
-msgstr "选中:unattended-upgrades 将从当前配置的所有软件源安装,与交互式更新程序一致,并在以后添加软件源时保持最新。未选中:仅限于 unattended-upgrades 自身已配置的允许来源(例如仅安全更新)。"
+msgstr "选中：unattended-upgrades 将从当前配置的所有软件源安装，与交互式更新程序一致，并在以后添加软件源时保持最新。未选中：仅限于 unattended-upgrades 自身已配置的允许来源（例如仅安全更新）。"
 
 msgid "Updater mode: Unattended"
-msgstr "更新程序模式:无人值守"
+msgstr "更新程序模式：无人值守"
 
 msgid "Unattended upgrades options"
 msgstr "无人值守升级选项"
@@ -103,7 +103,7 @@ msgid "Package required"
 msgstr "需要软件包"
 
 msgid "Fully unattended updates require the 'unattended-upgrades' package, which isn't installed. Install it (e.g. via Synaptic or 'sudo apt install unattended-upgrades'), then enable this option again."
-msgstr "完全无人值守更新需要 'unattended-upgrades' 软件包,但尚未安装。请安装它(例如通过 Synaptic 或运行 'sudo apt install unattended-upgrades'),然后再次启用此选项。"
+msgstr "完全无人值守更新需要 'unattended-upgrades' 软件包，但尚未安装。请安装它（例如通过 Synaptic 或运行 'sudo apt install unattended-upgrades'），然后再次启用此选项。"
 
 #, c-format
 msgid "%n minute"

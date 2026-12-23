@@ -61,7 +61,7 @@ msgid "Type here to search"
 msgstr "הקלד כאן כדי לחפש"
 
 msgid "Power"
-msgstr "הפעלה"
+msgstr "הפעלה/כיבוי"
 
 msgid "Restart"
 msgstr "הפעל מחדש"

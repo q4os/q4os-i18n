@@ -19,7 +19,7 @@ msgstr ""
 
 #, sh-format
 msgid "<b>Press Yes</b> button to run auto-install wizard, which will guide you through installation process of the latest stable version with automatic updates. Otherwise click No and use Konqueror as a default option. It is possible to get ${APF1} installer from Q4OS Software Centre anytime."
-msgstr "<b>לחצו על כן</b> כדי להפעיל את אשף ההתקנה האוטומטית, שינחה אתכם בתהליך ההתקנה של הגרסה היציבה העדכנית עם עדכונים אוטומטיים. אחרת לחצו על לא והשתמשו ב-Konqueror כברירת מחדל. ניתן לקבל את מתקין ${APF1} ממרכז התוכנה של Q4OS בכל עת."
+msgstr "<b>לחצו על כן</b> כדי להפעיל את אשף ההתקנה האוטומטית, שינחה אתכם בתהליך ההתקנה של הגרסה היציבה העדכנית עם עדכונים אוטומטיים. אחרת לחצו על לא והשתמשו ב-Konqueror כברירת מחדל. ניתן לקבל את מתקין ${APF1} ממרכז התוכנות של Q4OS בכל עת."
 
 #, sh-format
 msgid "<b>Q4OS optimized</b> ${APD} is preferred to original Oracle's CD, to achieve the best performance. This setup will download and auto-install all the needed just now."
@@ -143,11 +143,11 @@ msgstr "ההתקנה לא הושלמה, מערכת החבילות עסוקה. נ
 
 #, sh-format
 msgid "Installer needs to download packages from Q4OS Internet resources, but no info could be retrieved. You will be asked for ${APD} installation at the next login, or you can install anytime from Software centre."
-msgstr "המתקין צריך להוריד חבילות ממשאבי האינטרנט של Q4OS, אך לא ניתן היה לקבל מידע. תישאלו על התקנת ${APD} בכניסה הבאה, או שתוכלו להתקין בכל עת ממרכז התוכנה."
+msgstr "המתקין צריך להוריד חבילות ממשאבי האינטרנט של Q4OS, אך לא ניתן היה לקבל מידע. תישאלו על התקנת ${APD} בכניסה הבאה, או שתוכלו להתקין בכל עת ממרכז התוכנות."
 
 #, sh-format
 msgid "Installer needs to download packages from Q4OS Internet resources, but no info could be retrieved. You will be prompted for ${APF1} installation at next Konqueror run, or you can install anytime from Q4OS Software Centre."
-msgstr "המתקין צריך להוריד חבילות ממשאבי האינטרנט של Q4OS, אך לא ניתן היה לקבל מידע. תתבקשו להתקין את ${APF1} בהפעלה הבאה של Konqueror, או שתוכלו להתקין בכל עת ממרכז התוכנה של Q4OS."
+msgstr "המתקין צריך להוריד חבילות ממשאבי האינטרנט של Q4OS, אך לא ניתן היה לקבל מידע. תתבקשו להתקין את ${APF1} בהפעלה הבאה של Konqueror, או שתוכלו להתקין בכל עת ממרכז התוכנות של Q4OS."
 
 #, sh-format
 msgid "Language"
@@ -179,15 +179,15 @@ msgstr "עדיין לא הוחל פרופיל שולחן עבודה. מומלץ 
 
 #, sh-format
 msgid "Package system is busy now, setup cannot continue. You will be asked for ${APD} installation at the next login, or you can install anytime from Software centre."
-msgstr "מערכת החבילות עסוקה כעת, ההתקנה אינה יכולה להמשיך. תישאלו על התקנת ${APD} בכניסה הבאה, או שתוכלו להתקין בכל עת ממרכז התוכנה."
+msgstr "מערכת החבילות עסוקה כעת, ההתקנה אינה יכולה להמשיך. תישאלו על התקנת ${APD} בכניסה הבאה, או שתוכלו להתקין בכל עת ממרכז התוכנות."
 
 #, sh-format
 msgid "Package system is busy now, setup cannot continue. You will be asked for ${APF1} installation later again, or you can install anytime from Q4OS Software Centre."
-msgstr "מערכת החבילות עסוקה כעת, ההתקנה אינה יכולה להמשיך. תישאלו שוב על התקנת ${APF1} מאוחר יותר, או שתוכלו להתקין בכל עת ממרכז התוכנה של Q4OS."
+msgstr "מערכת החבילות עסוקה כעת, ההתקנה אינה יכולה להמשיך. תישאלו שוב על התקנת ${APF1} מאוחר יותר, או שתוכלו להתקין בכל עת ממרכז התוכנות של Q4OS."
 
 #, sh-format
 msgid "Package system is busy now, some other setup is running ! You will be asked for ${APF1} installation later again, or you can install anytime from Q4OS Software Centre."
-msgstr "מערכת החבילות עסוקה כעת, התקנה אחרת פועלת ! תישאלו שוב על התקנת ${APF1} מאוחר יותר, או שתוכלו להתקין בכל עת ממרכז התוכנה של Q4OS."
+msgstr "מערכת החבילות עסוקה כעת, התקנה אחרת פועלת ! תישאלו שוב על התקנת ${APF1} מאוחר יותר, או שתוכלו להתקין בכל עת ממרכז התוכנות של Q4OS."
 
 #, sh-format
 msgid "Please login again to take changes effect."
@@ -251,7 +251,7 @@ msgstr "זוהה כרטיס רשת אלחוטי, התמיכה ב-WiFi הופעל
 
 #, sh-format
 msgid "Would you like to be <b>notified at the next login</b> ? If you say \"No\", this dialog never appears again. You can install ${APD} anytime from <b>Software centre</b>."
-msgstr "האם ברצונכם לקבל <b>הודעה בכניסה הבאה</b> ? אם תענו \"לא\", חלון זה לא יופיע שוב. ניתן להתקין את ${APD} בכל עת מ<b>מרכז התוכנה</b>."
+msgstr "האם ברצונכם לקבל <b>הודעה בכניסה הבאה</b> ? אם תענו \"לא\", חלון זה לא יופיע שוב. ניתן להתקין את ${APD} בכל עת מ<b>מרכז התוכנות</b>."
 
 #, sh-format
 msgid "Would you like to be <b>notified at the next login</b> ? If you say \"No\", this dialog never appears again. You can review the drivers anytime in the <b>Hardware info</b> tool."

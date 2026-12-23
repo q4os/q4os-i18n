@@ -84,7 +84,7 @@ msgstr "Veilige updates"
 
 msgctxt "show|"
 msgid "The Q4OS update manager watches your system and shows an upgrade icon as soon as updates become available."
-msgstr "De Q4OS-updatebeheerder houdt uw systeem in de gaten en toont een updatepictogram zodra er updates beschikbaar zijn."
+msgstr "Q4OS-updatebeheer houdt uw systeem in de gaten en toont een updatepictogram zodra er updates beschikbaar zijn."
 
 msgctxt "show|"
 msgid "Software updates and security updates are provided, not only for the operating system but also for the software you install."
@@ -168,7 +168,7 @@ msgstr "Selecteer een profiel"
 
 msgctxt "PackageChooserPage|"
 msgid "Desktop profile files (*.qdprrc)"
-msgstr "Bureaubladprofielbestanden (*.qdprrc)"
+msgstr "Werkomgevingsprofielbestanden (*.qdprrc)"
 
 msgctxt "PackageChooserPage|"
 msgid "Warning loading profile"
@@ -232,8 +232,8 @@ msgstr "Aangemeld: %1"
 
 msgctxt "FinishedPage|"
 msgid "The desktop profile was not applied."
-msgstr "Het bureaubladprofiel is niet toegepast."
+msgstr "Het werkomgevingsprofiel is niet toegepast."
 
 msgctxt "FinishedPage|"
 msgid "You need to apply it in Desktop Profiler after the restart."
-msgstr "U moet het na de herstart toepassen in Desktop Profiler."
+msgstr "U moet het na de herstart toepassen in Werkomgevingsprofielen."

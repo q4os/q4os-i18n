@@ -212,7 +212,7 @@ msgstr "לא ניתן להתחבר ל-q4os.org. יש לבדוק את החיבו�
 
 msgctxt "show|"
 msgid "Support Q4OS"
-msgstr "תמיכה ב-Q4OS"
+msgstr "תמכו ב-Q4OS"
 
 msgctxt "show|"
 msgid "Q4OS is free and funded by donations."
@@ -220,7 +220,7 @@ msgstr "Q4OS היא חינמית וממומנת מתרומות."
 
 msgctxt "show|"
 msgid "If you enjoy it, you can support its development at www.q4os.org. Thank you."
-msgstr "אם היא מוצאת חן בעיניך, אפשר לתמוך בפיתוח שלה באתר www.q4os.org. תודה."
+msgstr "אם היא מוצאת חן בעיניכם, אפשר לתמוך בפיתוח שלה באתר www.q4os.org. תודה."
 
 msgctxt "ProfileSourceDialog|"
 msgid "Signed in: %1"

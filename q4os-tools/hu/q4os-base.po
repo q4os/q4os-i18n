@@ -24,7 +24,7 @@ msgstr "<b>Nyomd meg az Igen</b> gombot az automatikus telepítési varázsló f
 
 #, sh-format
 msgid "<b>Q4OS optimized</b> ${APD} is preferred to original Oracle's CD, to achieve the best performance. This setup will download and auto-install all the needed just now."
-msgstr "<b>A legjobb teljesítmény elérése érdekében a <b>Q4OS optimalizált</b> ${APD} előnyben részesül az eredeti Oracle CD-vel szemben. Ez a telepítés letölti és automatikusan telepíti az összes szükségeset fájlt."
+msgstr "A legjobb teljesítmény elérése érdekében a <b>Q4OS optimalizált</b> ${APD} előnyben részesül az eredeti Oracle CD-vel szemben. Ez a telepítés letölti és automatikusan telepíti az összes szükséges fájlt."
 
 #, sh-format
 msgid "<b>Warning</b>"
@@ -144,11 +144,11 @@ msgstr "A telepítés nem fejeződött be, a csomagtelepítő rendszer foglalt. 
 
 #, sh-format
 msgid "Installer needs to download packages from Q4OS Internet resources, but no info could be retrieved. You will be asked for ${APD} installation at the next login, or you can install anytime from Software centre."
-msgstr "A telepítőnek csomagokat kell letöltenie a Q4OS internetes erőforrásaiból, de nem sikerült információt szerezni. A ${APD} telepítésre a következő bejelentkezéskor kérni fogja, vagy bármikor telepítheted a Szoftverközpontból."
+msgstr "A telepítőnek csomagokat kell letöltenie a Q4OS internetes erőforrásaiból, de nem sikerült információt szerezni. A ${APD} telepítésére a következő bejelentkezéskor rákérdezünk, vagy bármikor telepítheted a Szoftverközpontból."
 
 #, sh-format
 msgid "Installer needs to download packages from Q4OS Internet resources, but no info could be retrieved. You will be prompted for ${APF1} installation at next Konqueror run, or you can install anytime from Q4OS Software Centre."
-msgstr "A telepítőnek csomagokat kell letöltenie a Q4OS internetes erőforrásaiból, de nem sikerült információt szerezni. A ${APF1} telepítésre a következő Konqueror futtatáskor fog kérni, vagy bármikor telepítheted a Q4OS Szoftverközpontból."
+msgstr "A telepítőnek csomagokat kell letöltenie a Q4OS internetes erőforrásaiból, de nem sikerült információt szerezni. A ${APF1} telepítésére a Konqueror következő indításakor rákérdezünk, vagy bármikor telepítheted a Q4OS Szoftverközpontból."
 
 #, sh-format
 msgid "Language"
@@ -180,7 +180,7 @@ msgstr "Nincs vagy még nem alkalmaztál Asztali profil-t . Erősen ajánlott az
 
 #, sh-format
 msgid "Package system is busy now, setup cannot continue. You will be asked for ${APD} installation at the next login, or you can install anytime from Software centre."
-msgstr "A csomagkezelő rendszer most foglalt, a telepítés nem folytatható. A ${APD} telepítését a következő bejelentkezéskor kérni fogja, vagy bármikor telepítheted a szoftverközpontból."
+msgstr "A csomagkezelő rendszer most foglalt, a telepítés nem folytatható. A ${APD} telepítésére a következő bejelentkezéskor rákérdezünk, vagy bármikor telepítheted a szoftverközpontból."
 
 #, sh-format
 msgid "Package system is busy now, setup cannot continue. You will be asked for ${APF1} installation later again, or you can install anytime from Q4OS Software Centre."
@@ -220,7 +220,7 @@ msgstr "A hangkártya nem lett felismerve, a rendszerhangot letiltottuk."
 
 #, sh-format
 msgid "Start menu structure consists of two logical parts mixed, the <b>system global and user part</b>. You can edit, delete and add custom menu entries for the user part only, global menu entries are not visible in the MenuEditor."
-msgstr "A Start menü szerkezete két logikai részből áll, a <b>rendszer globális és a felhasználói részből</b>. Csak a felhasználói részben lehet egyéni menübejegyzéseket szerkeszteni, törölni és hozzáadni, a globális ménű bejegyzések nem láthatók a Menü szerkesztőben."
+msgstr "A Start menü szerkezete két logikai részből áll, a <b>rendszer globális és a felhasználói részből</b>. Csak a felhasználói részben lehet egyéni menübejegyzéseket szerkeszteni, törölni és hozzáadni, a globális menübejegyzések nem láthatók a Menü szerkesztőben."
 
 #, sh-format
 msgid "System is ready to download and install ${LANC} language pack, you need an active Internet link."
@@ -288,7 +288,7 @@ msgstr "A szöveg és a widgetek méretét érdemes megnövelni az olvashatósá
 
 #, sh-format
 msgid "You will be able to create new custom submenus/folders structure and fill it with desired menu entries. You can create new shortcuts using right mouse click, or drag&drop icons from start menu or desktop into the MenuEditor window."
-msgstr "Új egyéni almenük/mappák struktúráját hozhatod létre, és töltheted ki a kívánt ménű pontokkal. Új parancsikonokat hozhatsz létre a jobb egérgombbal történő kattintással, vagy húzhatod és ejtheted az ikonokat a Start menüből vagy az asztalról a Menü szerkesztő ablakba."
+msgstr "Új egyéni almenük/mappák struktúráját hozhatod létre, és töltheted ki a kívánt menüpontokkal. Új parancsikonokat hozhatsz létre a jobb egérgombbal történő kattintással, vagy húzhatod és ejtheted az ikonokat a Start menüből vagy az asztalról a Menü szerkesztő ablakba."
 
 #, sh-format
 msgid "download"

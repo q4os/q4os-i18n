@@ -81,7 +81,7 @@ msgid "<p>Do you want to cancel pending operation ?</p>"
 msgstr "<p>Wilt u de huidige handeling afbreken?</p>"
 
 msgid "<p>Install and set <span style=\"font-weight:600\">KDE Plasma</span> environment as default and leave the Trinity desktop as an option.</p>"
-msgstr "<p>Installeer de <span style=\"font-weight:600\">KDE Plasma</span>-werkomgeving en stel deze in als standaard werkomgeving, maar behoudt de optie voor de Trinity-werkomgeving.</p>"
+msgstr "<p>Installeer de <span style=\"font-weight:600\">KDE Plasma</span>-werkomgeving en stel deze in als standaard werkomgeving, maar behoud de optie voor de Trinity-werkomgeving.</p>"
 
 msgid "<p>Insufficient hardware detected !</p><p>Your CPU lacks SSE2 support, SSE2 is necessary for required software.</p>"
 msgstr "<p>Onvoldoende krachtige hardware gedetecteerd!</p><p>Uw processor heeft geen SSE2-ondersteuning, wat nodig is voor de vereiste software.</p>"
@@ -111,7 +111,7 @@ msgid "Add profile via restore code or web address"
 msgstr "Profiel toevoegen via herstelcode of webadres"
 
 msgid "Additional desktops to install:"
-msgstr "Extra te installeren bureaubladen:"
+msgstr "Extra te installeren werkomgevingen:"
 
 msgid "Additional repositories:"
 msgstr "Extra pakketbronnen:"
@@ -120,7 +120,7 @@ msgid "All the details, the dependencies included: right click > Profile info."
 msgstr "Alle details, inclusief de afhankelijkheden: rechtsklik > Profielinformatie."
 
 msgid "Also remove packages installed outside the profiler"
-msgstr "Ook pakketten verwijderen die buiten de profiler zijn geïnstalleerd"
+msgstr "Ook pakketten verwijderen die buiten Werkomgevingsprofielen zijn geïnstalleerd"
 
 msgid "Another instance of Desktop Profiler is running, leaving ..."
 msgstr "Er draait al een proces van Werkomgevingsprofielen; bezig met afsluiten..."
@@ -141,7 +141,7 @@ msgid "Authentication is required to import a desktop profile from the Internet.
 msgstr "Authenticatie is vereist om een bureaubladprofiel van internet te importeren."
 
 msgid "Authentication is required to use a desktop profile from a third-party source."
-msgstr "Authenticatie is vereist om een bureaubladprofiel van een externe bron te gebruiken."
+msgstr "Authenticatie is vereist om een werkomgevingsprofiel van een externe bron te gebruiken."
 
 msgid "Cancel"
 msgstr "Annuleren"
@@ -210,7 +210,7 @@ msgid "Desktop environment:"
 msgstr "Werkomgeving:"
 
 msgid "Desktop environments:"
-msgstr "Bureaubladomgevingen:"
+msgstr "Werkomgevingen:"
 
 msgid "Desktop profiler - select default desktop environment"
 msgstr "Werkomgevingsprofielen - Kies de standaard werkomgeving"
@@ -435,10 +435,10 @@ msgid "Please restart X server as soon as possible."
 msgstr "Herstart de X-server zo spoedig mogelijk."
 
 msgid "Please select default desktop environment."
-msgstr "Kies de standaard bureaubladomgeving."
+msgstr "Kies de standaard werkomgeving."
 
 msgid "Please select default desktop environment. The lightweight and efficient Trinity desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced KDE Plasma desktop environment."
-msgstr "Kies de standaard bureaubladomgeving. Het lichte en efficiënte Trinity-bureaublad is op dit moment geïnstalleerd en als standaard ingesteld. Het Q4OS-installatieprogramma heeft echter vastgesteld dat uw computer krachtig genoeg is voor de geavanceerdere bureaubladomgeving KDE Plasma."
+msgstr "Kies de standaard werkomgeving. De lichte en efficiënte Trinity-werkomgeving is op dit moment geïnstalleerd en als standaard ingesteld. Het Q4OS-installatieprogramma heeft echter vastgesteld dat uw computer krachtig genoeg is voor de geavanceerdere werkomgeving KDE Plasma."
 
 msgid "Profile applied, but some flatpak applications were not installed or removed. You need to check the Internet connection and install the profile again."
 msgstr "Profiel toegepast, maar sommige Flatpak-toepassingen zijn niet geïnstalleerd of verwijderd. U moet de internetverbinding controleren en het profiel opnieuw installeren."
@@ -552,7 +552,7 @@ msgid "The description cannot be empty."
 msgstr "De omschrijving mag niet leeg zijn."
 
 msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced <b>KDE Plasma</b> desktop environment."
-msgstr "Het lichte en efficiënte <b>Trinity</b>-bureaublad is op dit moment geïnstalleerd en als standaard ingesteld. Het Q4OS-installatieprogramma heeft echter vastgesteld dat uw computer krachtig genoeg is voor de geavanceerdere bureaubladomgeving <b>KDE Plasma</b>."
+msgstr "De lichte en efficiënte <b>Trinity</b>-werkomgeving is op dit moment geïnstalleerd en als standaard ingesteld. Het Q4OS-installatieprogramma heeft echter vastgesteld dat uw computer krachtig genoeg is voor de geavanceerdere werkomgeving <b>KDE Plasma</b>."
 
 msgid "The list of installed software packages, the software repositories and the profile settings are added to your list of profiles. Install it later to restore this state, here or on another computer after exporting it."
 msgstr "De lijst met geïnstalleerde softwarepakketten, de softwarebronnen en de profielinstellingen worden aan uw lijst met profielen toegevoegd. Installeer het later om deze toestand te herstellen, hier of na het exporteren op een andere computer."
@@ -639,13 +639,13 @@ msgid "Yes, I really want to install additional DE"
 msgstr "Ja, ik weet zeker dat ik een aanvullende werkomgeving wil"
 
 msgid "You are about to cancel desktop profiler without installing a profile. Are you sure ?"
-msgstr "U staat op het punt Desktop Profiler af te sluiten zonder een profiel te installeren. Weet u het zeker?"
+msgstr "U staat op het punt Werkomgevingsprofielen af te sluiten zonder een profiel te installeren. Weet u het zeker?"
 
 msgid "You are about to import a profile downloaded from the Internet:"
 msgstr "U staat op het punt een van internet gedownload profiel te importeren:"
 
 msgid "You are calling for an alternative desktop installation, but it's not compatible with the profile selected. Please select another profile or desktop."
-msgstr "U vraagt om de installatie van een alternatief bureaublad, maar dat is niet compatibel met het gekozen profiel. Kies een ander profiel of bureaublad."
+msgstr "U vraagt om de installatie van een alternatieve werkomgeving, maar die is niet compatibel met het gekozen profiel. Kies een ander profiel of een andere werkomgeving."
 
 msgid "You can now edit the file to your preferences."
 msgstr "U kunt het bestand nu naar wens bewerken."
@@ -714,7 +714,7 @@ msgid "removes 1 package left over from the previous profile"
 msgstr "verwijdert 1 pakket dat van het vorige profiel over is"
 
 msgid "removes the packages installed outside the profiler too"
-msgstr "verwijdert ook de pakketten die buiten de profiler zijn geïnstalleerd"
+msgstr "verwijdert ook de pakketten die buiten Werkomgevingsprofielen zijn geïnstalleerd"
 
 msgid "run this command after the installation:"
 msgstr "deze opdracht na de installatie uitvoeren:"

@@ -50,7 +50,7 @@ msgid ""
 "<p>Click Next to continue.</p>\n"
 msgstr ""
 "<p><h2>Üdvözölünk a _SUBST_SWNAME_ beállítási varázslójában</h2></p>\n"
-"<p>Ez a varázsló végig vezet a _SUBST_SWNAME_ alkalmazás telepítésén.</p>\n"
+"<p>Ez a varázsló végigvezet a _SUBST_SWNAME_ alkalmazás telepítésén.</p>\n"
 "<p>A folytatáshoz kattints a Tovább gombra.</p>\n"
 
 msgid "<p>Detected operating system version: Q4OS <b>%1</b>.</p><p>This %2 installation requires Q4OS <b>%3</b> as maximum.</p><p> Canceling installation ...</p>"
@@ -69,7 +69,7 @@ msgid "<p>Internet connection is inactive or very slow. Installer needs to downl
 msgstr "<p>Az internetkapcsolat nem aktív vagy nagyon lassú. A telepítőnek le kell töltenie az alkalmazáscsomagokat a Q4OS internetes forrásaiból. A telepítés nem folytatható ...</p>"
 
 msgid "<p>No system access permissions, you are not in \"sudo\" group !</p><p> Canceling installation ...</p>"
-msgstr "<p>Nincs rendszerhozzáférési jogosultság, Ön nem tagja a \"sudo\" csoportnak !</p><p> Telepítés megszakítása ...</p>"
+msgstr "<p>Nincs rendszerhozzáférési jogosultság, nem vagy tagja a \"sudo\" csoportnak !</p><p> Telepítés megszakítása ...</p>"
 
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, very probably, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p><p>Cleaning and canceling now ...</p>"
 msgstr "<p>A csomagkezelő rendszer elfoglalt, most nem áll készen a telepítésre. A telepítés nem folytatható.</p><p>A zárolást nagy valószínűséggel a háttérben futó rendszerfrissítések okozzák. Ha ez a helyzet, várnod kell egy pillanatot, amíg a csomagkezelő rendszer befejezi ezeket a műveleteket. Kérlek, győződj meg arról, hogy nem telepítesz-e másik alkalmazást, és néhány perc múlva ismételd meg a telepítést.</p><p>Tisztítás és törlés most ...</p>"
@@ -84,7 +84,7 @@ msgid "<p>Simulation not successful, sorry, I cannot install now.</p><p>Cleaning
 msgstr "<p>Szimuláció nem sikeres, sajnálom, most nem tudom telepíteni.</p><p>Tisztítás és törlés ...</p>"
 
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
-msgstr "<p>Figyelmeztetés: A telepítés megszakítása ebben a fázisban a csomagrendszer meghibásodásához vezethet.</p><p>Biztos vagy benne, hogy most meg szakítod a telepítési folyamatot?</p>Megszakítás?"
+msgstr "<p>Figyelmeztetés: A telepítés megszakítása ebben a fázisban a csomagrendszer meghibásodásához vezethet.</p><p>Biztos vagy benne, hogy most megszakítod a telepítési folyamatot?</p>"
 
 msgid "<p>You may not run setup under root !</p><p> Canceling installation ...</p>"
 msgstr "<p>A telepítő nem futtatható root felhasználóként !</p><p> Telepítés megszakítása ...</p>"
@@ -93,7 +93,7 @@ msgid "Adding security keys ..."
 msgstr "Biztonsági kulcsok hozzáadása ..."
 
 msgid "Adding security keys ... OK"
-msgstr "Biztonsági kulcsok hozzáadása ...OK"
+msgstr "Biztonsági kulcsok hozzáadása ... OK"
 
 msgid "Autofix not needed ... OK"
 msgstr "Autofix nem szükséges ... OK"
@@ -276,7 +276,7 @@ msgid "Insufficient permissions, user isn't member of \"sudo\" group, exiting ..
 msgstr "Elégtelen jogosultságok, a felhasználó nem tagja a „sudo” csoportnak, kilépés ..."
 
 msgid "License text ..."
-msgstr "Licenc szöveg ..."
+msgstr "Licencszöveg ..."
 
 msgid "Next >"
 msgstr "Tovább >"
@@ -438,10 +438,10 @@ msgid "Waiting to complete current operation ... Done"
 msgstr "Várakozás az aktuális művelet befejezésére ... Kész"
 
 msgid "Warning: cannot terminate proc_lock !"
-msgstr "Figyelmeztetés: nem lehet lezárni a proc_lock-ot !"
+msgstr "Figyelmeztetés: nem lehet leállítani a proc_lock-ot !"
 
 msgid "Warning: proc_lock is already running, trying to rerun qprocess !"
-msgstr "Figyelmeztetés: a proc_lock már fut, próbáld újraindítani a qprocess-t !"
+msgstr "Figyelmeztetés: a proc_lock már fut, kísérlet a qprocess újraindítására !"
 
 msgid "You are trying to install flatpak based software."
 msgstr "Flatpak alapú szoftvert próbálsz telepíteni."
@@ -465,7 +465,7 @@ msgid "installed ... Cancel !"
 msgstr "telepítve ... Mégse !"
 
 msgid "installed, newer version to upgrade"
-msgstr "telepítve, újabb verzió frissíthető"
+msgstr "telepítve, frissíthető újabb verzióra"
 
 msgid "not installed"
 msgstr "nincs telepítve"

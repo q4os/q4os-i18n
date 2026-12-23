@@ -19,7 +19,7 @@ msgstr ""
 "X-Generator: Poedit 2.4.1\n"
 
 msgid "  Install >"
-msgstr " Instaluj >"
+msgstr "  Instaluj >"
 
 msgid "* select please *"
 msgstr "* proszę wybrać *"
@@ -431,10 +431,10 @@ msgid "Please reboot as soon as possible."
 msgstr "Proszę jak najszybciej uruchomić ponownie komputer."
 
 msgid "Please reboot your computer as soon as possible. Do you want reboot just now ?"
-msgstr "Proszę jak najszybciej zrestartowac komputer. Czy chcesz zrobić to teraz?"
+msgstr "Proszę jak najszybciej zrestartować komputer. Czy chcesz zrobić to teraz?"
 
 msgid "Please restart X server as soon as possible."
-msgstr "Proszę zresartować X server tak szybko, jak to możliwe."
+msgstr "Proszę zrestartować serwer X tak szybko, jak to możliwe."
 
 msgid "Please select default desktop environment."
 msgstr "Proszę wybrać domyślne środowisko graficzne."
@@ -557,7 +557,7 @@ msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre
 msgstr "Obecnie zainstalowany i wstępnie skonfigurowany jako domyślny jest lekki i wydajny pulpit <b>Trinity</b>. Instalator Q4OS wykrył jednak, że komputer jest wystarczająco wydajny, aby obsłużyć bardziej zaawansowane środowisko graficzne <b>KDE Plasma</b>."
 
 msgid "The list of installed software packages, the software repositories and the profile settings are added to your list of profiles. Install it later to restore this state, here or on another computer after exporting it."
-msgstr "Lista zainstalowanych pakietów oprogramowania, repozytoria oprogramowania i ustawienia profilu zostaną dodane do Twojej listy profili. Zainstaluj go później, aby przywrócić ten stan, tutaj lub po wyeksportowaniu na innym komputerze."
+msgstr "Lista zainstalowanych pakietów oprogramowania, repozytoria oprogramowania i ustawienia profilu zostaną dodane do Twojej listy profili. Zainstaluj ten profil później, aby przywrócić ten stan: tutaj lub, po wyeksportowaniu, na innym komputerze."
 
 msgid "The online profile could not be downloaded."
 msgstr "Nie udało się pobrać profilu online."
@@ -641,7 +641,7 @@ msgid "Yes, I really want to install additional DE"
 msgstr "Tak, na pewno chcę zainstalować dodatkowe środowisko graficzne"
 
 msgid "You are about to cancel desktop profiler without installing a profile. Are you sure ?"
-msgstr "Zamierzasz zamknąć Desktop Profiler bez instalowania profilu. Czy na pewno?"
+msgstr "Zamierzasz zamknąć Konfigurator Pulpitu bez instalowania profilu. Czy na pewno?"
 
 msgid "You are about to import a profile downloaded from the Internet:"
 msgstr "Zamierzasz zaimportować profil pobrany z Internetu:"
@@ -716,7 +716,7 @@ msgid "removes 1 package left over from the previous profile"
 msgstr "usunie 1 pakiet pozostały po poprzednim profilu"
 
 msgid "removes the packages installed outside the profiler too"
-msgstr "usunie również pakiety zainstalowane poza profilerem"
+msgstr "usunie również pakiety zainstalowane poza Konfiguratorem Pulpitu"
 
 msgid "run this command after the installation:"
 msgstr "uruchomi to polecenie po instalacji:"

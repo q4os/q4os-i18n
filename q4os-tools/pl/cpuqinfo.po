@@ -142,10 +142,10 @@ msgid "L2 Cache"
 msgstr "L2"
 
 msgid "Level 2"
-msgstr "Level 2"
+msgstr "Poziom 2"
 
 msgid "Level 3"
-msgstr "Level 3"
+msgstr "Poziom 3"
 
 msgid "Mainboard"
 msgstr "Płyta główna"
@@ -154,7 +154,7 @@ msgid "Max Speed"
 msgstr "Max Szybkość"
 
 msgid "Microcode"
-msgstr "Microcode"
+msgstr "Mikrokod"
 
 msgid "Model"
 msgstr "Model"

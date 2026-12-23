@@ -299,10 +299,10 @@ msgid "Import it only if you trust where it came from."
 msgstr "Impor hanya jika Anda memercayai sumbernya."
 
 msgid "Import shared"
-msgstr "Impor bersama"
+msgstr "Impor yang dibagikan"
 
 msgid "Import shared profile"
-msgstr "Impor profil bersama"
+msgstr "Impor profil yang dibagikan"
 
 msgid "Initializing environment ..."
 msgstr "Menyiapkan lingkungan ..."
@@ -353,7 +353,7 @@ msgid "Launching Flatpak plugin ..."
 msgstr "Menjalankan plugin Flatpak ..."
 
 msgid "List all dependencies"
-msgstr "Daftar semua dependensi"
+msgstr "Tampilkan semua dependensi"
 
 msgid "List the online profiles saved in your q4os.org account"
 msgstr "Tampilkan profil daring yang disimpan di akun q4os.org Anda"

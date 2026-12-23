@@ -18,7 +18,7 @@ msgstr ""
 "X-Generator: Poedit 1.7.6\n"
 
 msgid "<font size=\"4\"><p align=justify><b>Welcome to Q4OS</b>, fast and powerful desktop operating system focused on long-term stability, reliability and classic style user interface.</p><p align=justify>Q4OS is installed as a very basic and clean desktop environment with the minimal software kit. Now it's the right time to adjust your new desktop, you might want to make use of tweaking shortcuts below.</p></font>"
-msgstr "<p dir=rtl align=justify class=\"auto-style1\"><strong>ברוכים הבאים ל-Q4OS, </strong>מערכת הפעלה מהירה וחזקה ממוקדת בתמיכה לטווח ארוך, יציבות, אמינות וממשק בעל מראה קלאסי.</p><p dir=rtl align=justify class=\"auto-style1\">Q4OS מותקנת כמערכת בסיסית ונקיה עם מינימום תוכנות נלוות. ניתן כעת להתאים את שולחן העבודה על-ידי שימוש בקיצור הדרך שלמטה.</p>"
+msgstr "<font size=\"4\"><p dir=rtl align=justify><b>ברוכים הבאים ל-Q4OS, </b>מערכת הפעלה מהירה וחזקה ממוקדת בתמיכה לטווח ארוך, יציבות, אמינות וממשק בעל מראה קלאסי.</p><p dir=rtl align=justify>Q4OS מותקנת כמערכת בסיסית ונקיה עם מינימום תוכנות נלוות. ניתן כעת להתאים את שולחן העבודה על-ידי שימוש בקיצור הדרך שלמטה.</p></font>"
 
 msgid "<font size=\"4\"><p>Bypass login screen and login without entering your password after the system boot.</p></font>"
 msgstr "<font size=\"4\"><p>כניסה אוטומטית למערכת ללא הכנסת סיסמה אחרי אתחול. </p></font>"
@@ -51,7 +51,7 @@ msgid "<p>Desktop effects have been enabled. Please login again to take changes 
 msgstr "<p>אפקטים בשולחן העבודה הופעלו. יש לצאת מהמערכת ולהיכנס שוב כדי להפעיל שינויים.</p>"
 
 msgid "<p>Do you want to enable Automatic login ?</p>"
-msgstr "<p>האם ברצונך להיכנס למערכת באופן אוטומטי?<p/>"
+msgstr "<p>האם ברצונך להיכנס למערכת באופן אוטומטי?</p>"
 
 msgid "<p>Do you want to switch the Start Menu ?</p>"
 msgstr "<p>האם לשנות את תפריט התחל?</p>"
@@ -117,7 +117,7 @@ msgid "Form2"
 msgstr "Form2"
 
 msgid "Hardware info"
-msgstr "פרטי חומרה"
+msgstr "מידע על החומרה"
 
 msgid "Info"
 msgstr "מידע"
@@ -168,7 +168,7 @@ msgid "Revert to defaults"
 msgstr "חזרה להגדרות ברירת המחדל"
 
 msgid "Run Desktop Profiler"
-msgstr "הפעלת פרופיל שולחן עבודה"
+msgstr "הפעלת Desktop Profiler"
 
 msgid "Screen scaling"
 msgstr "שינוי קנה מידה של המסך"
@@ -180,7 +180,7 @@ msgid "Set Autologin"
 msgstr "הגדרת כניסה אוטומטית"
 
 msgid "Show this dialog on startup"
-msgstr "הראה דיאלוג זה בכניסה "
+msgstr "הראה דיאלוג זה בכניסה"
 
 msgid "Start menu configuration"
 msgstr "התאמת תפריט התחל"
@@ -195,7 +195,7 @@ msgid "Switch to Bourbon"
 msgstr "מעבר ל-Bourbon"
 
 msgid "Switch to Kickoff"
-msgstr "מעבר לתפריט התחלה"
+msgstr "מעבר ל-Kickoff"
 
 msgid "This option is to turn smoothing and beautifying desktop effects on."
 msgstr "אפשרות זו מפעילה אפקטי שולחן עבודה מחליקים ומייפים."
@@ -204,7 +204,7 @@ msgid "Turn ON"
 msgstr "הפעלה"
 
 msgid "Two panel menu with search line"
-msgstr "תפריט בשני חלוניות עם שורת חיפוש"
+msgstr "תפריט בשתי חלוניות עם שורת חיפוש"
 
 msgid "Warning !"
 msgstr "אזהרה!"

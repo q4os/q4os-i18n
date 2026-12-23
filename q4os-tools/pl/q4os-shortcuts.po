@@ -115,7 +115,7 @@ msgid "System"
 msgstr "System"
 
 msgid "TDevelop - Q4OS Development Pack"
-msgstr "TDevelop - Pakiet Deweloperska Q4OS"
+msgstr "TDevelop - Pakiet Deweloperski Q4OS"
 
 msgid "TDevelop Q4OS"
 msgstr "TDevelop Q4OS"
