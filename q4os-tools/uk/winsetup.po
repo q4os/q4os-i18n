@@ -55,7 +55,7 @@ msgid "Donate"
 msgstr "Підтримати"
 
 msgid "Open settings"
-msgstr "Параметри"
+msgstr "Відкрити параметри"
 
 #, python-format
 msgid "Drive [%s] is encrypted (BitLocker / Device encryption), so Linux64 cannot be installed on it. Turn the encryption off, or choose another drive."
@@ -82,3 +82,20 @@ msgstr "Відкрити параметри шифрування?"
 #, python-format
 msgid "Drive %s is encrypted"
 msgstr "Диск %s зашифровано"
+
+#. Uninstall page, below "Are you sure you want to uninstall?"; %s is the installed system, e.g. Q4OS Andromeda
+#: src/wubi/frontends/win32/uninstallation_page.py
+#, python-format
+msgid "All documents and other files saved in %s will be deleted."
+msgstr "Усі документи та інші файли, збережені в %s, буде видалено."
+
+#. Error message, follows "Not enough disk space to proceed"
+#: src/wubi/frontends/win32/installation_page.py
+#, python-format
+msgid "%(distro)s needs %(min_space)s GB of free disk space. Only %(max_space)s GB are free."
+msgstr "Для %(distro)s потрібно %(min_space)s ГБ вільного місця на диску. Вільно лише %(max_space)s ГБ."
+
+#. Error message, no internet or the servers do not answer
+#: src/wubi/application.py
+msgid "The installation files could not be downloaded. You need to check your internet connection and run this setup again."
+msgstr "Не вдалося завантажити файли встановлення. Потрібно перевірити з'єднання з інтернетом і запустити встановлення знову."

@@ -82,3 +82,20 @@ msgstr "暗号化の設定を開きますか?"
 #, python-format
 msgid "Drive %s is encrypted"
 msgstr "ドライブ %s は暗号化されています"
+
+#. Uninstall page, below "Are you sure you want to uninstall?"; %s is the installed system, e.g. Q4OS Andromeda
+#: src/wubi/frontends/win32/uninstallation_page.py
+#, python-format
+msgid "All documents and other files saved in %s will be deleted."
+msgstr "%s に保存されているすべてのドキュメントとその他のファイルが削除されます。"
+
+#. Error message, follows "Not enough disk space to proceed"
+#: src/wubi/frontends/win32/installation_page.py
+#, python-format
+msgid "%(distro)s needs %(min_space)s GB of free disk space. Only %(max_space)s GB are free."
+msgstr "%(distro)s には %(min_space)s GB の空きディスク容量が必要です。空き容量は %(max_space)s GB しかありません。"
+
+#. Error message, no internet or the servers do not answer
+#: src/wubi/application.py
+msgid "The installation files could not be downloaded. You need to check your internet connection and run this setup again."
+msgstr "インストールファイルをダウンロードできませんでした。インターネット接続を確認して、このセットアップをもう一度実行する必要があります。"

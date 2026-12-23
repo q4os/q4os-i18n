@@ -82,3 +82,20 @@ msgstr "Otevřít nastavení šifrování?"
 #, python-format
 msgid "Drive %s is encrypted"
 msgstr "Jednotka %s je šifrovaná"
+
+#. Uninstall page, below "Are you sure you want to uninstall?"; %s is the installed system, e.g. Q4OS Andromeda
+#: src/wubi/frontends/win32/uninstallation_page.py
+#, python-format
+msgid "All documents and other files saved in %s will be deleted."
+msgstr "Všechny dokumenty a další soubory uložené v %s budou smazány."
+
+#. Error message, follows "Not enough disk space to proceed"
+#: src/wubi/frontends/win32/installation_page.py
+#, python-format
+msgid "%(distro)s needs %(min_space)s GB of free disk space. Only %(max_space)s GB are free."
+msgstr "%(distro)s potřebuje %(min_space)s GB volného místa na disku. Volných je pouze %(max_space)s GB."
+
+#. Error message, no internet or the servers do not answer
+#: src/wubi/application.py
+msgid "The installation files could not be downloaded. You need to check your internet connection and run this setup again."
+msgstr "Instalační soubory se nepodařilo stáhnout. Je třeba zkontrolovat připojení k internetu a spustit instalaci znovu."

@@ -82,3 +82,20 @@ msgstr "打开加密设置？"
 #, python-format
 msgid "Drive %s is encrypted"
 msgstr "驱动器 %s 已加密"
+
+#. Uninstall page, below "Are you sure you want to uninstall?"; %s is the installed system, e.g. Q4OS Andromeda
+#: src/wubi/frontends/win32/uninstallation_page.py
+#, python-format
+msgid "All documents and other files saved in %s will be deleted."
+msgstr "保存在 %s 中的所有文档和其他文件都将被删除。"
+
+#. Error message, follows "Not enough disk space to proceed"
+#: src/wubi/frontends/win32/installation_page.py
+#, python-format
+msgid "%(distro)s needs %(min_space)s GB of free disk space. Only %(max_space)s GB are free."
+msgstr "%(distro)s 需要 %(min_space)s GB 的可用磁盘空间。目前只有 %(max_space)s GB 可用。"
+
+#. Error message, no internet or the servers do not answer
+#: src/wubi/application.py
+msgid "The installation files could not be downloaded. You need to check your internet connection and run this setup again."
+msgstr "无法下载安装文件。您需要检查网络连接，然后重新运行此安装程序。"

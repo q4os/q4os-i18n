@@ -63,7 +63,7 @@ msgstr "Le disque [%s] est chiffré (BitLocker / Chiffrement de l'appareil). Dé
 
 #, python-format
 msgid "Drive %s is encrypted (BitLocker / Device encryption). You need to turn off its encryption to install Linux64."
-msgstr "Le disque %s est chiffré (BitLocker / Chiffrement de l'appareil). Désactivez-le pour installer Linux64."
+msgstr "Le disque %s est chiffré (BitLocker / Chiffrement de l'appareil). Désactivez son chiffrement pour installer Linux64."
 
 #, python-format
 msgid "Drive %s is still encrypted."
@@ -82,3 +82,20 @@ msgstr "Ouvrir les paramètres de chiffrement ?"
 #, python-format
 msgid "Drive %s is encrypted"
 msgstr "Le disque %s est chiffré"
+
+#. Uninstall page, below "Are you sure you want to uninstall?"; %s is the installed system, e.g. Q4OS Andromeda
+#: src/wubi/frontends/win32/uninstallation_page.py
+#, python-format
+msgid "All documents and other files saved in %s will be deleted."
+msgstr "Tous les documents et autres fichiers enregistrés dans %s seront supprimés."
+
+#. Error message, follows "Not enough disk space to proceed"
+#: src/wubi/frontends/win32/installation_page.py
+#, python-format
+msgid "%(distro)s needs %(min_space)s GB of free disk space. Only %(max_space)s GB are free."
+msgstr "%(distro)s nécessite %(min_space)s Go d'espace disque libre. Seuls %(max_space)s Go sont libres."
+
+#. Error message, no internet or the servers do not answer
+#: src/wubi/application.py
+msgid "The installation files could not be downloaded. You need to check your internet connection and run this setup again."
+msgstr "Les fichiers d'installation n'ont pas pu être téléchargés. Vous devez vérifier votre connexion Internet et relancer cette installation."

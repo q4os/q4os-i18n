@@ -59,11 +59,11 @@ msgstr "Einstellungen"
 
 #, python-format
 msgid "Drive [%s] is encrypted (BitLocker / Device encryption), so Linux64 cannot be installed on it. Turn the encryption off, or choose another drive."
-msgstr "Laufwerk [%s] ist verschlüsselt (BitLocker / Geräteverschlüsselung). Schalten Sie sie aus oder wählen Sie ein anderes Laufwerk."
+msgstr "Laufwerk [%s] ist verschlüsselt (BitLocker / Geräteverschlüsselung), daher kann Linux64 nicht darauf installiert werden. Schalten Sie die Verschlüsselung aus oder wählen Sie ein anderes Laufwerk."
 
 #, python-format
 msgid "Drive %s is encrypted (BitLocker / Device encryption). You need to turn off its encryption to install Linux64."
-msgstr "Laufwerk %s ist verschlüsselt (BitLocker / Geräteverschlüsselung). Für Linux64 müssen Sie sie ausschalten."
+msgstr "Laufwerk %s ist verschlüsselt (BitLocker / Geräteverschlüsselung). Um Linux64 zu installieren, müssen Sie die Verschlüsselung ausschalten."
 
 #, python-format
 msgid "Drive %s is still encrypted."
@@ -82,3 +82,20 @@ msgstr "Verschlüsselungseinstellungen öffnen?"
 #, python-format
 msgid "Drive %s is encrypted"
 msgstr "Laufwerk %s ist verschlüsselt"
+
+#. Uninstall page, below "Are you sure you want to uninstall?"; %s is the installed system, e.g. Q4OS Andromeda
+#: src/wubi/frontends/win32/uninstallation_page.py
+#, python-format
+msgid "All documents and other files saved in %s will be deleted."
+msgstr "Alle in %s gespeicherten Dokumente und anderen Dateien werden gelöscht."
+
+#. Error message, follows "Not enough disk space to proceed"
+#: src/wubi/frontends/win32/installation_page.py
+#, python-format
+msgid "%(distro)s needs %(min_space)s GB of free disk space. Only %(max_space)s GB are free."
+msgstr "%(distro)s benötigt %(min_space)s GB freien Speicherplatz. Es sind nur %(max_space)s GB frei."
+
+#. Error message, no internet or the servers do not answer
+#: src/wubi/application.py
+msgid "The installation files could not be downloaded. You need to check your internet connection and run this setup again."
+msgstr "Die Installationsdateien konnten nicht heruntergeladen werden. Sie müssen Ihre Internetverbindung überprüfen und die Installation erneut starten."

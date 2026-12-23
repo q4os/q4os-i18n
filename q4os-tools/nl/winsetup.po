@@ -59,7 +59,7 @@ msgstr "Instellingen"
 
 #, python-format
 msgid "Drive [%s] is encrypted (BitLocker / Device encryption), so Linux64 cannot be installed on it. Turn the encryption off, or choose another drive."
-msgstr "Schijf [%s] is versleuteld (BitLocker / Apparaatversleuteling). Schakel de versleuteling uit of kies een andere schijf."
+msgstr "Schijf [%s] is versleuteld (BitLocker / Apparaatversleuteling), dus Linux64 kan er niet op worden geïnstalleerd. Schakel de versleuteling uit of kies een andere schijf."
 
 #, python-format
 msgid "Drive %s is encrypted (BitLocker / Device encryption). You need to turn off its encryption to install Linux64."
@@ -82,3 +82,20 @@ msgstr "Versleutelingsinstellingen openen?"
 #, python-format
 msgid "Drive %s is encrypted"
 msgstr "Schijf %s is versleuteld"
+
+#. Uninstall page, below "Are you sure you want to uninstall?"; %s is the installed system, e.g. Q4OS Andromeda
+#: src/wubi/frontends/win32/uninstallation_page.py
+#, python-format
+msgid "All documents and other files saved in %s will be deleted."
+msgstr "Alle documenten en andere bestanden die in %s zijn opgeslagen, worden verwijderd."
+
+#. Error message, follows "Not enough disk space to proceed"
+#: src/wubi/frontends/win32/installation_page.py
+#, python-format
+msgid "%(distro)s needs %(min_space)s GB of free disk space. Only %(max_space)s GB are free."
+msgstr "%(distro)s heeft %(min_space)s GB vrije schijfruimte nodig. Er is maar %(max_space)s GB vrij."
+
+#. Error message, no internet or the servers do not answer
+#: src/wubi/application.py
+msgid "The installation files could not be downloaded. You need to check your internet connection and run this setup again."
+msgstr "De installatiebestanden konden niet worden gedownload. U moet uw internetverbinding controleren en deze installatie opnieuw starten."
