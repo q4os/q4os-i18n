@@ -148,8 +148,8 @@ msgstr "Yazılım veritabanının boşta olup olmadığı denetleniyor"
 msgid "Locking SW database"
 msgstr "Yazılım veritabanı kilitleniyor"
 
-msgid "System updater has been started.."
-msgstr "Sistem güncelleyici başlatıldı.."
+msgid "System updater has been started ..."
+msgstr "Sistem güncelleyici başlatıldı ..."
 
 msgid ""
 "Package system is busy, not ready to install now. Setup cannot continue.\n"
@@ -188,8 +188,8 @@ msgstr "Synaptic paket yöneticisi kurulu değil, bu yüzden şimdilik varsayıl
 msgid "Couldn't run Synaptic. Using default updater for now ..."
 msgstr "Synaptic çalıştırılamadı. Şimdilik varsayılan güncelleyici kullanılıyor ..."
 
-msgid "Closing.."
-msgstr "Kapatılıyor.."
+msgid "Closing ..."
+msgstr "Kapatılıyor ..."
 
 msgid "Success. The most recent update has been implemented. Reboot is required to complete the upgrade."
 msgstr "Başarılı. En son güncelleme uygulandı. Yükseltmeyi tamamlamak için yeniden başlatma gerekiyor."
@@ -234,8 +234,8 @@ msgstr ""
 "\n"
 "Yükseltmeyi tamamlamak için lütfen bilgisayarınızı en kısa sürede Yeniden Başlatın."
 
-msgid "<p>Another instance of Update Manager is running, leaving ...<p>"
-msgstr "<p>Güncelleme Yöneticisi'nin başka bir örneği çalışıyor, çıkılıyor ...<p>"
+msgid "<p>Another instance of Update Manager is running, leaving ...</p>"
+msgstr "<p>Güncelleme Yöneticisi'nin başka bir örneği çalışıyor, çıkılıyor ...</p>"
 
 msgid "<p>You are not allowed to perform system upgrades. You need to be member of administrative group \"sudo\" first, please contact system administrator.</p>"
 msgstr "<p>Sistem yükseltmeleri gerçekleştirmenize izin verilmiyor. Önce \"sudo\" yönetici grubunun üyesi olmanız gerekiyor, lütfen sistem yöneticinizle iletişime geçin.</p>"
@@ -258,8 +258,8 @@ msgstr "Lütfen birkaç dakika sonra Güncelleme Yöneticisi'ni tekrar çalışt
 msgid "Update manager has been exited with <b>error code: "
 msgstr "Güncelleme Yöneticisi şu <b>hata koduyla sonlandırıldı: "
 
-msgid "<b>Reboot is required<b> to complete the upgrade."
-msgstr "Yükseltmeyi tamamlamak için <b>yeniden başlatma gerekiyor<b>."
+msgid "<b>Reboot is required</b> to complete the upgrade."
+msgstr "Yükseltmeyi tamamlamak için <b>yeniden başlatma gerekiyor</b>."
 
 msgid "Success. The most recent update has been implemented."
 msgstr "Başarılı. En son güncelleme uygulandı."
@@ -273,8 +273,8 @@ msgstr "Bitir >"
 msgid "Do you want to continue ?"
 msgstr "Devam etmek istiyor musunuz ?"
 
-msgid "Installing.."
-msgstr "Kuruluyor.."
+msgid "Installing ..."
+msgstr "Kuruluyor ..."
 
 msgid "Q4OS Update Notifier"
 msgstr "Q4OS Güncelleme Bildirici"

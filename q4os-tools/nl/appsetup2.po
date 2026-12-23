@@ -426,7 +426,7 @@ msgstr "Bezig met bijwerken van systeemcache..."
 msgid "Update system cache ... Done"
 msgstr "De systeemcache is bijgewerkt."
 
-msgid "Upgrade Apt database ..."
+msgid "Update the APT database ..."
 msgstr "Apt-database opwaarderen ..."
 
 msgid "Verified ... OK"

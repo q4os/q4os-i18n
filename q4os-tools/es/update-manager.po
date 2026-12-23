@@ -149,7 +149,7 @@ msgstr "Comprobando que la base de datos del centro de aplicaciones esté libre"
 msgid "Locking SW database"
 msgstr "Bloqueando la base de datos del centro de aplicaciones"
 
-msgid "System updater has been started.."
+msgid "System updater has been started ..."
 msgstr "Se ha iniciado la actualización del sistema."
 
 msgid ""
@@ -189,8 +189,8 @@ msgstr "El administrador de paquetes Synaptic no está instalado, se usará el a
 msgid "Couldn't run Synaptic. Using default updater for now ..."
 msgstr "No se pudo ejecutar Synaptic. Se usará el actualizador predeterminado por ahora..."
 
-msgid "Closing.."
-msgstr "Cerrando.."
+msgid "Closing ..."
+msgstr "Cerrando ..."
 
 msgid "Success. The most recent update has been implemented. Reboot is required to complete the upgrade."
 msgstr "Éxito. Se ha implementado la actualización más reciente. Es necesario reiniciar para completar la actualización."
@@ -235,8 +235,8 @@ msgstr ""
 "\n"
 "Reinicie su equipo lo antes posible para completar la actualización."
 
-msgid "<p>Another instance of Update Manager is running, leaving ...<p>"
-msgstr "<p>Se está ejecutando otra instancia del administrador de actualizaciones, saliendo ...<p>"
+msgid "<p>Another instance of Update Manager is running, leaving ...</p>"
+msgstr "<p>Se está ejecutando otra instancia del administrador de actualizaciones, saliendo ...</p>"
 
 msgid "<p>You are not allowed to perform system upgrades. You need to be member of administrative group \"sudo\" first, please contact system administrator.</p>"
 msgstr "<p>No está autorizado a realizar actualizaciones del sistema. Primero debe ser miembro del grupo administrativo \"sudo\", comuníquese con el administrador del sistema.</p>"
@@ -259,8 +259,8 @@ msgstr "Por favor, intente ejecutar el administrador de actualizaciones unos min
 msgid "Update manager has been exited with <b>error code: "
 msgstr "Se ha salido del administrador de actualizaciones con <b>código de error: "
 
-msgid "<b>Reboot is required<b> to complete the upgrade."
-msgstr "<b>Se requiere reiniciar el equipo<b> para completar la actualización."
+msgid "<b>Reboot is required</b> to complete the upgrade."
+msgstr "<b>Se requiere reiniciar el equipo</b> para completar la actualización."
 
 msgid "Success. The most recent update has been implemented."
 msgstr "Éxito. Se implementó la actualización más reciente."
@@ -274,8 +274,8 @@ msgstr "Finalizar >"
 msgid "Do you want to continue ?"
 msgstr "¿Quiere continuar?"
 
-msgid "Installing.."
-msgstr "Instalando.."
+msgid "Installing ..."
+msgstr "Instalando ..."
 
 msgid "Q4OS Update Notifier"
 msgstr "Notificador de actualizaciones de Q4OS"

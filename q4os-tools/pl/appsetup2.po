@@ -431,7 +431,7 @@ msgstr "Aktualizacja pamięci podręcznej systemu ..."
 msgid "Update system cache ... Done"
 msgstr "Aktualizacja pamięci podręcznej systemu ... Gotowe"
 
-msgid "Upgrade Apt database ..."
+msgid "Update the APT database ..."
 msgstr "Uaktualnianie bazy danych Apt ..."
 
 msgid "Verified ... OK"

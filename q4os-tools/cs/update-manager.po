@@ -148,8 +148,8 @@ msgstr "Kontrola, zda je databáze softwaru volná"
 msgid "Locking SW database"
 msgstr "Uzamykání databáze softwaru"
 
-msgid "System updater has been started.."
-msgstr "Aktualizátor systému byl spuštěn.."
+msgid "System updater has been started ..."
+msgstr "Aktualizátor systému byl spuštěn ..."
 
 msgid ""
 "Package system is busy, not ready to install now. Setup cannot continue.\n"
@@ -188,8 +188,8 @@ msgstr "Správce balíčků Synaptic není nainstalován, prozatím se použije 
 msgid "Couldn't run Synaptic. Using default updater for now ..."
 msgstr "Synaptic se nepodařilo spustit. Prozatím se použije výchozí aktualizátor ..."
 
-msgid "Closing.."
-msgstr "Zavírání.."
+msgid "Closing ..."
+msgstr "Zavírání ..."
 
 msgid "Success. The most recent update has been implemented. Reboot is required to complete the upgrade."
 msgstr "Hotovo. Nejnovější aktualizace byla nainstalována. K jejímu dokončení je nutný restart."
@@ -234,8 +234,8 @@ msgstr ""
 "\n"
 "Co nejdříve prosím restartujte počítač, aby se aktualizace dokončila."
 
-msgid "<p>Another instance of Update Manager is running, leaving ...<p>"
-msgstr "<p>Správce aktualizací už běží v jiné instanci, končím ...<p>"
+msgid "<p>Another instance of Update Manager is running, leaving ...</p>"
+msgstr "<p>Správce aktualizací už běží v jiné instanci, končím ...</p>"
 
 msgid "<p>You are not allowed to perform system upgrades. You need to be member of administrative group \"sudo\" first, please contact system administrator.</p>"
 msgstr "<p>Nemáte oprávnění aktualizovat systém. Je potřeba být členem skupiny správců \"sudo\", obraťte se prosím na správce systému.</p>"
@@ -258,7 +258,7 @@ msgstr "Zkuste prosím spustit Správce aktualizací znovu za několik minut."
 msgid "Update manager has been exited with <b>error code: "
 msgstr "Správce aktualizací skončil s <b>chybovým kódem: "
 
-msgid "<b>Reboot is required<b> to complete the upgrade."
+msgid "<b>Reboot is required</b> to complete the upgrade."
 msgstr "K dokončení aktualizace <b>je nutný restart</b>."
 
 msgid "Success. The most recent update has been implemented."
@@ -273,8 +273,8 @@ msgstr "Dokončit >"
 msgid "Do you want to continue ?"
 msgstr "Chcete pokračovat ?"
 
-msgid "Installing.."
-msgstr "Instalace.."
+msgid "Installing ..."
+msgstr "Instalace ..."
 
 msgid "Q4OS Update Notifier"
 msgstr "Oznamovač aktualizací Q4OS"

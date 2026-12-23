@@ -430,7 +430,7 @@ msgstr "Обновляется кэш системы…"
 msgid "Update system cache ... Done"
 msgstr "Обновляется кэш системы… Готово"
 
-msgid "Upgrade Apt database ..."
+msgid "Update the APT database ..."
 msgstr "Обновление базы данных Apt…"
 
 msgid "Verified ... OK"

@@ -149,7 +149,7 @@ msgstr "Bezig met controleren van softwaredatabank…"
 msgid "Locking SW database"
 msgstr "Bezig met vergrendelen van softwaredatabank…"
 
-msgid "System updater has been started.."
+msgid "System updater has been started ..."
 msgstr "Updatebeheer wordt gestart..."
 
 msgid ""
@@ -189,7 +189,7 @@ msgstr "Het pakketbeheer Synaptic is niet geïnstalleerd, de standaard-updater w
 msgid "Couldn't run Synaptic. Using default updater for now ..."
 msgstr "Kon Synaptic niet starten. De standaard-updater wordt voorlopig gebruikt..."
 
-msgid "Closing.."
+msgid "Closing ..."
 msgstr "Bezig met sluiten..."
 
 msgid "Success. The most recent update has been implemented. Reboot is required to complete the upgrade."
@@ -235,7 +235,7 @@ msgstr ""
 "\n"
 "Herstart uw computer zo snel mogelijk om de update te voltooien."
 
-msgid "<p>Another instance of Update Manager is running, leaving ...<p>"
+msgid "<p>Another instance of Update Manager is running, leaving ...</p>"
 msgstr "<p>Er is al een venster van Updatebeheer geopend - bezig met afsluiten...</p>"
 
 msgid "<p>You are not allowed to perform system upgrades. You need to be member of administrative group \"sudo\" first, please contact system administrator.</p>"
@@ -259,7 +259,7 @@ msgstr "Start Updatebeheer later nogmaals."
 msgid "Update manager has been exited with <b>error code: "
 msgstr "Updatebeheer is afgesloten met <b>afsluitcode: "
 
-msgid "<b>Reboot is required<b> to complete the upgrade."
+msgid "<b>Reboot is required</b> to complete the upgrade."
 msgstr "<b>Start opnieuw op</b> om de upgrade af te ronden."
 
 msgid "Success. The most recent update has been implemented."
@@ -274,7 +274,7 @@ msgstr "Afronden >"
 msgid "Do you want to continue ?"
 msgstr "Wilt u doorgaan?"
 
-msgid "Installing.."
+msgid "Installing ..."
 msgstr "Bezig met installeren..."
 
 msgid "Q4OS Update Notifier"

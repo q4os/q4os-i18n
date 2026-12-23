@@ -150,8 +150,8 @@ msgstr "SW adatbázis ellenőrzése, hogy szabad legyen"
 msgid "Locking SW database"
 msgstr "SW adatbázis lezárása"
 
-msgid "System updater has been started.."
-msgstr "A rendszerfrissítő elindult.."
+msgid "System updater has been started ..."
+msgstr "A rendszerfrissítő elindult ..."
 
 msgid ""
 "Package system is busy, not ready to install now. Setup cannot continue.\n"
@@ -190,8 +190,8 @@ msgstr "A Synaptic csomagkezelő nincs telepítve, egyelőre az alapértelmezett
 msgid "Couldn't run Synaptic. Using default updater for now ..."
 msgstr "A Synaptic nem indítható el. Egyelőre az alapértelmezett frissítő kerül használatra..."
 
-msgid "Closing.."
-msgstr "Bezárás.."
+msgid "Closing ..."
+msgstr "Bezárás ..."
 
 msgid "Success. The most recent update has been implemented. Reboot is required to complete the upgrade."
 msgstr "Siker. A legutóbbi frissítés megtörtént. Az újraindítás szükséges a frissítés befejezéséhez."
@@ -236,8 +236,8 @@ msgstr ""
 "\n"
 "Kérlek, a frissítés befejezéséhez indítsd újra a számítógépet, amint lehetséges."
 
-msgid "<p>Another instance of Update Manager is running, leaving ...<p>"
-msgstr "<p>A Frissítéskezelő egy másik példánya fut, kilépés ...<p>"
+msgid "<p>Another instance of Update Manager is running, leaving ...</p>"
+msgstr "<p>A Frissítéskezelő egy másik példánya fut, kilépés ...</p>"
 
 msgid "<p>You are not allowed to perform system upgrades. You need to be member of administrative group \"sudo\" first, please contact system administrator.</p>"
 msgstr "<p>Nem végezhetsz rendszerfrissítést. Először a „sudo” rendszergazdai csoport tagjának kell lenned, kérlek, fordulj a rendszergazdához.</p>"
@@ -260,8 +260,8 @@ msgstr "Kérlek, néhány perc múlva próbáld meg újra futtatni a Frissítés
 msgid "Update manager has been exited with <b>error code: "
 msgstr "A frissítéskezelő <b>hibakóddal kilépett: "
 
-msgid "<b>Reboot is required<b> to complete the upgrade."
-msgstr "<b>Újraindítás szükséges<b> a frissítés befejezéséhez."
+msgid "<b>Reboot is required</b> to complete the upgrade."
+msgstr "<b>Újraindítás szükséges</b> a frissítés befejezéséhez."
 
 msgid "Success. The most recent update has been implemented."
 msgstr "Sikeres. A legutóbbi frissítés végrehajtásra került."
@@ -275,8 +275,8 @@ msgstr "Befejezés >"
 msgid "Do you want to continue ?"
 msgstr "Szeretnéd folytatni?"
 
-msgid "Installing.."
-msgstr "Telepítés.."
+msgid "Installing ..."
+msgstr "Telepítés ..."
 
 msgid "Q4OS Update Notifier"
 msgstr "Q4OS Frissítésértesítő"

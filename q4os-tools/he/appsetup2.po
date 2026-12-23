@@ -422,7 +422,7 @@ msgstr "מעדכן את מטמון המערכת ..."
 msgid "Update system cache ... Done"
 msgstr "מעדכן את מטמון המערכת ... הושלם"
 
-msgid "Upgrade Apt database ..."
+msgid "Update the APT database ..."
 msgstr "משדרג חבילות Apt ..."
 
 msgid "Verified ... OK"

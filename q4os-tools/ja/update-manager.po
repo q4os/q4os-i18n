@@ -148,8 +148,8 @@ msgstr "ソフトウェアデータベースが解放されているか確認中
 msgid "Locking SW database"
 msgstr "ソフトウェアデータベースをロック中"
 
-msgid "System updater has been started.."
-msgstr "システムアップデーターが起動しました.."
+msgid "System updater has been started ..."
+msgstr "システムアップデーターが起動しました ..."
 
 msgid ""
 "Package system is busy, not ready to install now. Setup cannot continue.\n"
@@ -188,8 +188,8 @@ msgstr "Synaptic パッケージマネージャーがインストールされて
 msgid "Couldn't run Synaptic. Using default updater for now ..."
 msgstr "Synaptic を実行できませんでした。現在は標準のアップデーターを使用しています..."
 
-msgid "Closing.."
-msgstr "終了中.."
+msgid "Closing ..."
+msgstr "終了中 ..."
 
 msgid "Success. The most recent update has been implemented. Reboot is required to complete the upgrade."
 msgstr "成功しました。最新の更新が適用されました。アップグレードを完了するには再起動が必要です。"
@@ -234,8 +234,8 @@ msgstr ""
 "\n"
 "アップグレードを完了するには、できるだけ早くコンピューターを再起動してください。"
 
-msgid "<p>Another instance of Update Manager is running, leaving ...<p>"
-msgstr "<p>アップデートマネージャーの別のインスタンスが実行中です。終了します...<p>"
+msgid "<p>Another instance of Update Manager is running, leaving ...</p>"
+msgstr "<p>アップデートマネージャーの別のインスタンスが実行中です。終了します...</p>"
 
 msgid "<p>You are not allowed to perform system upgrades. You need to be member of administrative group \"sudo\" first, please contact system administrator.</p>"
 msgstr "<p>システムのアップグレードを実行する権限がありません。まず管理グループ \"sudo\" のメンバーになる必要があります。システム管理者に連絡してください。</p>"
@@ -258,8 +258,8 @@ msgstr "数分後にもう一度アップデートマネージャーを実行し
 msgid "Update manager has been exited with <b>error code: "
 msgstr "アップデートマネージャーの終了コード: <b>"
 
-msgid "<b>Reboot is required<b> to complete the upgrade."
-msgstr "アップグレードを完了するには<b>再起動が必要です<b>。"
+msgid "<b>Reboot is required</b> to complete the upgrade."
+msgstr "アップグレードを完了するには<b>再起動が必要です</b>。"
 
 msgid "Success. The most recent update has been implemented."
 msgstr "成功しました。最新の更新が適用されました。"
@@ -273,8 +273,8 @@ msgstr "完了 >"
 msgid "Do you want to continue ?"
 msgstr "続行しますか ?"
 
-msgid "Installing.."
-msgstr "インストール中.."
+msgid "Installing ..."
+msgstr "インストール中 ..."
 
 msgid "Q4OS Update Notifier"
 msgstr "Q4OS アップデート通知"

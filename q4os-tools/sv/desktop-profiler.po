@@ -202,7 +202,7 @@ msgstr "Skrivbordsprofilering"
 msgid "Desktop Profiler - install progress"
 msgstr "Skrivbordsprofilering – installationsförlopp"
 
-msgid "Desktop Profiler lets you to choose and apply the most appropriate desktop profile for this computer."
+msgid "Desktop Profiler lets you choose and apply the most appropriate desktop profile for this computer."
 msgstr "Med Skrivbordsprofilering kan du välja och tillämpa den mest lämpliga skrivbordsprofilen för den här datorn."
 
 msgid "Desktop environment:"

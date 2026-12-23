@@ -203,7 +203,7 @@ msgstr "Desktop Profiler"
 msgid "Desktop Profiler - install progress"
 msgstr "Desktop Profiler: progreso de la instalación"
 
-msgid "Desktop Profiler lets you to choose and apply the most appropriate desktop profile for this computer."
+msgid "Desktop Profiler lets you choose and apply the most appropriate desktop profile for this computer."
 msgstr "Desktop Profiler le permite elegir y aplicar el perfil de escritorio más apropiado para esta computadora."
 
 msgid "Desktop environment:"

@@ -50,7 +50,7 @@ msgstr "<p>自動ログインは有効です。無効にしますか？</p>"
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>視覚効果は無効です。</p>"
 
-msgid "<p>Desktop effects have been enabled. Please login again to take changes effect.</p>"
+msgid "<p>Desktop effects have been enabled. Please log in again for the changes to take effect.</p>"
 msgstr "<p>視覚効果は有効になりました。再度ログインすることで完全に適用されます。</p>"
 
 msgid "<p>Do you want to enable Automatic login ?</p>"

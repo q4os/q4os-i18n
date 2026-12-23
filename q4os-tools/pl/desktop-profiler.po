@@ -205,7 +205,7 @@ msgstr "Konfigurator Pulpitu"
 msgid "Desktop Profiler - install progress"
 msgstr "Konfigurator Pulpitu - postęp instalacji"
 
-msgid "Desktop Profiler lets you to choose and apply the most appropriate desktop profile for this computer."
+msgid "Desktop Profiler lets you choose and apply the most appropriate desktop profile for this computer."
 msgstr "Konfigurator Pulpitu pozwoli Ci wybrać najodpowiedniejszy profil dla tego komputera."
 
 msgid "Desktop environment:"

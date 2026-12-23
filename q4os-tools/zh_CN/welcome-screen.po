@@ -49,7 +49,7 @@ msgstr "<p>自动登录已启用。是否将其关闭？</p>"
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>桌面特效已禁用。</p>"
 
-msgid "<p>Desktop effects have been enabled. Please login again to take changes effect.</p>"
+msgid "<p>Desktop effects have been enabled. Please log in again for the changes to take effect.</p>"
 msgstr "<p>桌面特效已启用。请重新登录以使更改生效。</p>"
 
 msgid "<p>Do you want to enable Automatic login ?</p>"

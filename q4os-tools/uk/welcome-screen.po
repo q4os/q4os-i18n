@@ -49,7 +49,7 @@ msgstr "<p>Автоматичний вхід увімкнено. Вимкнут�
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>Ефекти стільниці вимкнено.</p>"
 
-msgid "<p>Desktop effects have been enabled. Please login again to take changes effect.</p>"
+msgid "<p>Desktop effects have been enabled. Please log in again for the changes to take effect.</p>"
 msgstr "<p>Ефекти стільниці увімкнено. Щоб зміни набули чинності, увійдіть до системи ще раз.</p>"
 
 msgid "<p>Do you want to enable Automatic login ?</p>"

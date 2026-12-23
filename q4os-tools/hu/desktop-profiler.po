@@ -203,7 +203,7 @@ msgstr "Asztali környezet profilozó"
 msgid "Desktop Profiler - install progress"
 msgstr "Asztali környezet profilozó - telepítés folyamata"
 
-msgid "Desktop Profiler lets you to choose and apply the most appropriate desktop profile for this computer."
+msgid "Desktop Profiler lets you choose and apply the most appropriate desktop profile for this computer."
 msgstr "Az Asztali környezet profilozó segítségével kiválaszthatod és alkalmazhatod a számítógép számára legmegfelelőbb asztali környezet profilt."
 
 msgid "Desktop environment:"

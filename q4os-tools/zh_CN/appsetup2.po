@@ -423,7 +423,7 @@ msgstr "正在更新系统缓存 ..."
 msgid "Update system cache ... Done"
 msgstr "正在更新系统缓存 ... 完成"
 
-msgid "Upgrade Apt database ..."
+msgid "Update the APT database ..."
 msgstr "正在升级 Apt 软件包 ..."
 
 msgid "Verified ... OK"

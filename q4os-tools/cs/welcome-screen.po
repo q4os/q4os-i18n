@@ -49,7 +49,7 @@ msgstr "<p>Automatické přihlášení je zapnuté. Chcete ho vypnout ?</p>"
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>Efekty desktopu byly zakázány.</p>"
 
-msgid "<p>Desktop effects have been enabled. Please login again to take changes effect.</p>"
+msgid "<p>Desktop effects have been enabled. Please log in again for the changes to take effect.</p>"
 msgstr "<p>Efekty desktopu byly povoleny. Prosím přihlaste se znovu, aby se změny projevily.</p>"
 
 msgid "<p>Do you want to enable Automatic login ?</p>"

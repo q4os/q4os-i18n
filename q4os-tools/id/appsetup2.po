@@ -423,7 +423,7 @@ msgstr "Memperbarui tembolok sistem ..."
 msgid "Update system cache ... Done"
 msgstr "Memperbarui tembolok sistem ... Selesai"
 
-msgid "Upgrade Apt database ..."
+msgid "Update the APT database ..."
 msgstr "Meningkatkan paket Apt ..."
 
 msgid "Verified ... OK"

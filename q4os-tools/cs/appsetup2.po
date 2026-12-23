@@ -422,7 +422,7 @@ msgstr "Aktualizace systémové mezipaměti ..."
 msgid "Update system cache ... Done"
 msgstr "Aktualizace systémové mezipaměti ... Hotovo"
 
-msgid "Upgrade Apt database ..."
+msgid "Update the APT database ..."
 msgstr "Povýšení balíčků Apt ..."
 
 msgid "Verified ... OK"

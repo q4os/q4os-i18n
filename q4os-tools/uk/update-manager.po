@@ -148,8 +148,8 @@ msgstr "Перевірка доступності бази даних прогр
 msgid "Locking SW database"
 msgstr "Блокування бази даних програмного забезпечення"
 
-msgid "System updater has been started.."
-msgstr "Засіб оновлення системи запущено.."
+msgid "System updater has been started ..."
+msgstr "Засіб оновлення системи запущено ..."
 
 msgid ""
 "Package system is busy, not ready to install now. Setup cannot continue.\n"
@@ -188,8 +188,8 @@ msgstr "Менеджер пакунків Synaptic не встановлено, 
 msgid "Couldn't run Synaptic. Using default updater for now ..."
 msgstr "Не вдалося запустити Synaptic. Наразі використовується типовий засіб оновлення..."
 
-msgid "Closing.."
-msgstr "Закриття.."
+msgid "Closing ..."
+msgstr "Закриття ..."
 
 msgid "Success. The most recent update has been implemented. Reboot is required to complete the upgrade."
 msgstr "Успішно. Останнє оновлення застосовано. Для завершення оновлення потрібне перезавантаження."
@@ -234,8 +234,8 @@ msgstr ""
 "\n"
 "Будь ласка, якнайшвидше перезавантажте комп'ютер, щоб завершити оновлення."
 
-msgid "<p>Another instance of Update Manager is running, leaving ...<p>"
-msgstr "<p>Вже запущено інший екземпляр Менеджера оновлень, завершення роботи...<p>"
+msgid "<p>Another instance of Update Manager is running, leaving ...</p>"
+msgstr "<p>Вже запущено інший екземпляр Менеджера оновлень, завершення роботи...</p>"
 
 msgid "<p>You are not allowed to perform system upgrades. You need to be member of administrative group \"sudo\" first, please contact system administrator.</p>"
 msgstr "<p>Вам не дозволено виконувати оновлення системи. Спочатку потрібно стати учасником адміністративної групи \"sudo\", зверніться до системного адміністратора.</p>"
@@ -258,8 +258,8 @@ msgstr "Спробуйте запустити Менеджер оновлень 
 msgid "Update manager has been exited with <b>error code: "
 msgstr "Менеджер оновлень завершив роботу з <b>кодом помилки: "
 
-msgid "<b>Reboot is required<b> to complete the upgrade."
-msgstr "<b>Потрібне перезавантаження<b> для завершення оновлення."
+msgid "<b>Reboot is required</b> to complete the upgrade."
+msgstr "<b>Потрібне перезавантаження</b> для завершення оновлення."
 
 msgid "Success. The most recent update has been implemented."
 msgstr "Успішно. Останнє оновлення застосовано."
@@ -273,8 +273,8 @@ msgstr "Завершити >"
 msgid "Do you want to continue ?"
 msgstr "Бажаєте продовжити ?"
 
-msgid "Installing.."
-msgstr "Встановлення.."
+msgid "Installing ..."
+msgstr "Встановлення ..."
 
 msgid "Q4OS Update Notifier"
 msgstr "Сповіщувач оновлень Q4OS"

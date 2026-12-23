@@ -149,7 +149,7 @@ msgstr "Vérification de la disponibilité de la base de données SW"
 msgid "Locking SW database"
 msgstr "Blocage de la base de données SW"
 
-msgid "System updater has been started.."
+msgid "System updater has been started ..."
 msgstr "La mise à jour du système démarre..."
 
 msgid ""
@@ -189,7 +189,7 @@ msgstr "Le gestionnaire de paquets Synaptic n'est pas installé, utilisation du 
 msgid "Couldn't run Synaptic. Using default updater for now ..."
 msgstr "Impossible de lancer Synaptic. Utilisation du gestionnaire de mises à jour par défaut pour l'instant..."
 
-msgid "Closing.."
+msgid "Closing ..."
 msgstr "Fermeture ..."
 
 msgid "Success. The most recent update has been implemented. Reboot is required to complete the upgrade."
@@ -235,8 +235,8 @@ msgstr ""
 "\n"
 "Veuillez redémarrer votre ordinateur dès que possible pour terminer la mise à niveau."
 
-msgid "<p>Another instance of Update Manager is running, leaving ...<p>"
-msgstr "<p>Une autre instance du Gestionnaire de Mise à Jour est ouverte, fermeture ...<p>"
+msgid "<p>Another instance of Update Manager is running, leaving ...</p>"
+msgstr "<p>Une autre instance du Gestionnaire de Mise à Jour est ouverte, fermeture ...</p>"
 
 msgid "<p>You are not allowed to perform system upgrades. You need to be member of administrative group \"sudo\" first, please contact system administrator.</p>"
 msgstr "<p>Vous n'êtes pas autorisé à effectuer les mises à jour système. Pour cela, vous devez être membre du groupe \"sudo\", prenez contact avec votre administrateur système.</p>"
@@ -259,8 +259,8 @@ msgstr "Veuillez réessayer de lancer le gestionnaire de mises à jour dans quel
 msgid "Update manager has been exited with <b>error code: "
 msgstr "Le gestionnaire de mises à jour s'est terminé avec <b>le code d'erreur : "
 
-msgid "<b>Reboot is required<b> to complete the upgrade."
-msgstr "<b>Redémarrage nécessaire<b> pour finir la mise à jour."
+msgid "<b>Reboot is required</b> to complete the upgrade."
+msgstr "<b>Redémarrage nécessaire</b> pour finir la mise à jour."
 
 msgid "Success. The most recent update has been implemented."
 msgstr "Terminé. Les mises à jour les plus récentes sont installées."
@@ -274,7 +274,7 @@ msgstr "Terminer >"
 msgid "Do you want to continue ?"
 msgstr "Voulez-vous continuer ?"
 
-msgid "Installing.."
+msgid "Installing ..."
 msgstr "Installation ..."
 
 msgid "Q4OS Update Notifier"

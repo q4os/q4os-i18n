@@ -50,7 +50,7 @@ msgstr "<p>Die automatische Anmeldung ist eingeschaltet. Möchten Sie sie aussch
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>Schreibtisch-Effekte sind deaktiviert worden.</p>"
 
-msgid "<p>Desktop effects have been enabled. Please login again to take changes effect.</p>"
+msgid "<p>Desktop effects have been enabled. Please log in again for the changes to take effect.</p>"
 msgstr "<p>Schreibtisch-Effekte sind aktiviert worden. Bitte melden Sie sich erneut an, damit die Änderungen wirksam werden.</p>"
 
 msgid "<p>Do you want to enable Automatic login ?</p>"

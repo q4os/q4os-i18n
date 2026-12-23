@@ -50,7 +50,7 @@ msgstr "<p>Automatisch aanmelden is ingeschakeld. Wilt u het uitschakelen?</p>"
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>Werkomgevingseffecten zijn uitgeschakeld.</p>"
 
-msgid "<p>Desktop effects have been enabled. Please login again to take changes effect.</p>"
+msgid "<p>Desktop effects have been enabled. Please log in again for the changes to take effect.</p>"
 msgstr "<p>Werkomgevingseffecten zijn ingeschakeld. Meld u af en weer aan om de wijzigingen toe te passen.</p>"
 
 msgid "<p>Do you want to enable Automatic login ?</p>"

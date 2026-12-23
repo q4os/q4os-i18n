@@ -202,7 +202,7 @@ msgstr "桌面配置器"
 msgid "Desktop Profiler - install progress"
 msgstr "桌面配置器 - 安装进度"
 
-msgid "Desktop Profiler lets you to choose and apply the most appropriate desktop profile for this computer."
+msgid "Desktop Profiler lets you choose and apply the most appropriate desktop profile for this computer."
 msgstr "桌面配置器可让您为这台计算机选择并应用最合适的桌面配置。"
 
 msgid "Desktop environment:"

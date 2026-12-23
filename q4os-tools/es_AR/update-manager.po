@@ -149,7 +149,7 @@ msgstr "Verificando que la base de datos de software esté libre"
 msgid "Locking SW database"
 msgstr "Bloqueando la base de datos de software"
 
-msgid "System updater has been started.."
+msgid "System updater has been started ..."
 msgstr "El actualizador del sistema ha iniciado..."
 
 msgid ""
@@ -189,7 +189,7 @@ msgstr "El gestor de paquetes Synaptic no está instalado, se usará el actualiz
 msgid "Couldn't run Synaptic. Using default updater for now ..."
 msgstr "No se pudo ejecutar Synaptic. Se usará el actualizador predeterminado por ahora..."
 
-msgid "Closing.."
+msgid "Closing ..."
 msgstr "Cerrando..."
 
 msgid "Success. The most recent update has been implemented. Reboot is required to complete the upgrade."
@@ -235,7 +235,7 @@ msgstr ""
 "\n"
 "Reiniciá tu equipo lo antes posible para completar la actualización."
 
-msgid "<p>Another instance of Update Manager is running, leaving ...<p>"
+msgid "<p>Another instance of Update Manager is running, leaving ...</p>"
 msgstr "<p>Otra instancia del Administrador de Actualizaciones está en ejecución, saliendo...</p>"
 
 msgid "<p>You are not allowed to perform system upgrades. You need to be member of administrative group \"sudo\" first, please contact system administrator.</p>"
@@ -259,7 +259,7 @@ msgstr "Por favor, intentá ejecutar el Administrador de Actualizaciones de nuev
 msgid "Update manager has been exited with <b>error code: "
 msgstr "El administrador de actualizaciones se cerró con <b>código de error: "
 
-msgid "<b>Reboot is required<b> to complete the upgrade."
+msgid "<b>Reboot is required</b> to complete the upgrade."
 msgstr "<b>Se necesita reiniciar</b> para completar la actualización."
 
 msgid "Success. The most recent update has been implemented."
@@ -274,7 +274,7 @@ msgstr "Finalizar >"
 msgid "Do you want to continue ?"
 msgstr "¿Querés continuar?"
 
-msgid "Installing.."
+msgid "Installing ..."
 msgstr "Instalando..."
 
 msgid "Q4OS Update Notifier"

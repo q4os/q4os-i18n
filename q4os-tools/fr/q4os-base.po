@@ -189,7 +189,7 @@ msgid "Package system is busy now, some other setup is running ! You will be ask
 msgstr "Le système de gestion des paquets est occupé pour le moment, une autre configuration est en cours d'exécution ! L'installation de ${APF1} vous sera proposée plus tard, ou vous pouvez l'installer à tout moment depuis le Centre logiciel de Q4OS."
 
 #, sh-format
-msgid "Please login again to take changes effect."
+msgid "Please log in again for the changes to take effect."
 msgstr "Veuillez vous reconnecter pour que les modifications prennent effet."
 
 #, sh-format

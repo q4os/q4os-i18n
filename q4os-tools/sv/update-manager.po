@@ -148,7 +148,7 @@ msgstr "Kontrollerar att programdatabasen är ledig"
 msgid "Locking SW database"
 msgstr "Låser programdatabasen"
 
-msgid "System updater has been started.."
+msgid "System updater has been started ..."
 msgstr "Systemuppdateraren har startats..."
 
 msgid ""
@@ -188,7 +188,7 @@ msgstr "Pakethanteraren Synaptic är inte installerad, så standarduppdateraren 
 msgid "Couldn't run Synaptic. Using default updater for now ..."
 msgstr "Kunde inte starta Synaptic. Standarduppdateraren används just nu..."
 
-msgid "Closing.."
+msgid "Closing ..."
 msgstr "Stänger..."
 
 msgid "Success. The most recent update has been implemented. Reboot is required to complete the upgrade."
@@ -234,7 +234,7 @@ msgstr ""
 "\n"
 "Starta om datorn så snart som möjligt för att slutföra uppgraderingen."
 
-msgid "<p>Another instance of Update Manager is running, leaving ...<p>"
+msgid "<p>Another instance of Update Manager is running, leaving ...</p>"
 msgstr "<p>En annan instans av Uppdateringshanteraren körs redan. Avslutar...</p>"
 
 msgid "<p>You are not allowed to perform system upgrades. You need to be member of administrative group \"sudo\" first, please contact system administrator.</p>"
@@ -258,7 +258,7 @@ msgstr "Försök att köra Uppdateringshanteraren igen om några minuter."
 msgid "Update manager has been exited with <b>error code: "
 msgstr "Uppdateringshanteraren avslutades med <b>felkod: "
 
-msgid "<b>Reboot is required<b> to complete the upgrade."
+msgid "<b>Reboot is required</b> to complete the upgrade."
 msgstr "<b>Omstart krävs</b> för att slutföra uppgraderingen."
 
 msgid "Success. The most recent update has been implemented."
@@ -273,7 +273,7 @@ msgstr "Slutför >"
 msgid "Do you want to continue ?"
 msgstr "Vill du fortsätta?"
 
-msgid "Installing.."
+msgid "Installing ..."
 msgstr "Installerar..."
 
 msgid "Q4OS Update Notifier"

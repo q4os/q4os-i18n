@@ -203,7 +203,7 @@ msgstr "デスクトッププロファイラー"
 msgid "Desktop Profiler - install progress"
 msgstr "デスクトッププロファイラー  インストールの進捗"
 
-msgid "Desktop Profiler lets you to choose and apply the most appropriate desktop profile for this computer."
+msgid "Desktop Profiler lets you choose and apply the most appropriate desktop profile for this computer."
 msgstr "デスクトッププロファイラを使用すれば、お使いのコンピュータに適した「プロファイル」を選択し、簡単にQ4OSをセットアップできます。"
 
 msgid "Desktop environment:"

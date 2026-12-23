@@ -49,7 +49,7 @@ msgstr "<p>Otomatik oturum açma etkin. Kapatmak istiyor musunuz?</p>"
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>Masaüstü efektleri devre dışı bırakıldı.</p>"
 
-msgid "<p>Desktop effects have been enabled. Please login again to take changes effect.</p>"
+msgid "<p>Desktop effects have been enabled. Please log in again for the changes to take effect.</p>"
 msgstr "<p>Masaüstü efektleri etkinleştirildi. Değişikliklerin geçerli olması için lütfen yeniden oturum açın.</p>"
 
 msgid "<p>Do you want to enable Automatic login ?</p>"

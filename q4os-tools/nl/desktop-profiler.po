@@ -203,7 +203,7 @@ msgstr "Werkomgevingsprofielen"
 msgid "Desktop Profiler - install progress"
 msgstr "Werkomgevingsprofielen - Installatievoortgang"
 
-msgid "Desktop Profiler lets you to choose and apply the most appropriate desktop profile for this computer."
+msgid "Desktop Profiler lets you choose and apply the most appropriate desktop profile for this computer."
 msgstr "Met Werkomgevingsprofielen kunt u het beste werkomgevingsprofiel voor deze computer kiezen en toepassen."
 
 msgid "Desktop environment:"

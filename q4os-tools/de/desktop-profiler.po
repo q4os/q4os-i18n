@@ -203,7 +203,7 @@ msgstr "Schreibtisch-Werkzeug"
 msgid "Desktop Profiler - install progress"
 msgstr "Schreibtisch-Werkzeug - Installationsfortschritt"
 
-msgid "Desktop Profiler lets you to choose and apply the most appropriate desktop profile for this computer."
+msgid "Desktop Profiler lets you choose and apply the most appropriate desktop profile for this computer."
 msgstr "Mit dem Schreibtisch-Werkzeug können Sie das am besten geeignete Schreibtisch-Profil für diesen Computer wählen und anwenden."
 
 msgid "Desktop environment:"

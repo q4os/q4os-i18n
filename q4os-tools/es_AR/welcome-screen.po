@@ -49,7 +49,7 @@ msgstr "<p>El inicio de sesión automático está activado. ¿Querés desactivar
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>Los efectos de escritorio han sido desactivados.</p>"
 
-msgid "<p>Desktop effects have been enabled. Please login again to take changes effect.</p>"
+msgid "<p>Desktop effects have been enabled. Please log in again for the changes to take effect.</p>"
 msgstr "<p>Los efectos de escritorio han sido activados. Por favor, cerrá sesión y volvé a ingresar para aplicar los cambios.</p>"
 
 msgid "<p>Do you want to enable Automatic login ?</p>"

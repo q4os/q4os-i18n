@@ -426,7 +426,7 @@ msgstr "Mise à jour du cache système ..."
 msgid "Update system cache ... Done"
 msgstr "Mise à jour du cache système … Terminée"
 
-msgid "Upgrade Apt database ..."
+msgid "Update the APT database ..."
 msgstr "Mise à niveau de la base de données Apt ..."
 
 msgid "Verified ... OK"

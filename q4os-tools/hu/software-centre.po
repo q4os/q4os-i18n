@@ -95,7 +95,7 @@ msgstr "Flathub alkalmazások"
 msgid "Found: %1 of %2"
 msgstr "Találat: %1 / %2"
 
-msgid "In order to get more applications in the featured list, refresh APT database and start the Software center again."
+msgid "In order to get more applications in the featured list, refresh APT database and start the Software Centre again."
 msgstr "Ahhoz, hogy több alkalmazás is megjelenjen a kiemelt listán, frissítsd az APT-adatbázist, és indítsd újra a Szoftverközpontot."
 
 msgid "Info"

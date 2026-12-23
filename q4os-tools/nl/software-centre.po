@@ -95,7 +95,7 @@ msgstr "Flathub-apps"
 msgid "Found: %1 of %2"
 msgstr "Gevonden: %1 van %2"
 
-msgid "In order to get more applications in the featured list, refresh APT database and start the Software center again."
+msgid "In order to get more applications in the featured list, refresh APT database and start the Software Centre again."
 msgstr "Om meer programma's in de lijst met uitgelichte programma's te krijgen, vernieuwt u de APT-database en start u het softwarecentrum opnieuw."
 
 msgid "Info"

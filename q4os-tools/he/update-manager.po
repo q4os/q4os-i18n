@@ -148,8 +148,8 @@ msgstr "בודק שמסד נתוני התוכנה פנוי"
 msgid "Locking SW database"
 msgstr "נועל את מסד נתוני התוכנה"
 
-msgid "System updater has been started.."
-msgstr "עדכון המערכת התחיל.."
+msgid "System updater has been started ..."
+msgstr "עדכון המערכת התחיל ..."
 
 msgid ""
 "Package system is busy, not ready to install now. Setup cannot continue.\n"
@@ -188,8 +188,8 @@ msgstr "מנהל החבילות Synaptic אינו מותקן, ולכן ייעש�
 msgid "Couldn't run Synaptic. Using default updater for now ..."
 msgstr "לא ניתן היה להפעיל את Synaptic. ייעשה בינתיים שימוש בכלי העדכון המוגדר כברירת מחדל ..."
 
-msgid "Closing.."
-msgstr "סוגר.."
+msgid "Closing ..."
+msgstr "סוגר ..."
 
 msgid "Success. The most recent update has been implemented. Reboot is required to complete the upgrade."
 msgstr "הצלחה. העדכון האחרון הותקן. נדרשת הפעלה מחדש כדי להשלים את השדרוג."
@@ -234,8 +234,8 @@ msgstr ""
 "\n"
 "נא להפעיל מחדש את המחשב בהקדם האפשרי כדי להשלים את השדרוג."
 
-msgid "<p>Another instance of Update Manager is running, leaving ...<p>"
-msgstr "<p>עותק נוסף של מנהל העדכונים כבר פועל, יוצא ...<p>"
+msgid "<p>Another instance of Update Manager is running, leaving ...</p>"
+msgstr "<p>עותק נוסף של מנהל העדכונים כבר פועל, יוצא ...</p>"
 
 msgid "<p>You are not allowed to perform system upgrades. You need to be member of administrative group \"sudo\" first, please contact system administrator.</p>"
 msgstr "<p>אין לך הרשאה לשדרג את המערכת. יש צורך בחברות בקבוצת הניהול \"sudo\", נא לפנות למנהל המערכת.</p>"
@@ -258,7 +258,7 @@ msgstr "נא לנסות להפעיל שוב את מנהל העדכונים בע�
 msgid "Update manager has been exited with <b>error code: "
 msgstr "מנהל העדכונים הסתיים עם <b>קוד שגיאה: "
 
-msgid "<b>Reboot is required<b> to complete the upgrade."
+msgid "<b>Reboot is required</b> to complete the upgrade."
 msgstr "<b>נדרשת הפעלה מחדש</b> כדי להשלים את השדרוג."
 
 msgid "Success. The most recent update has been implemented."
@@ -273,8 +273,8 @@ msgstr "סיום >"
 msgid "Do you want to continue ?"
 msgstr "האם להמשיך ?"
 
-msgid "Installing.."
-msgstr "מתקין.."
+msgid "Installing ..."
+msgstr "מתקין ..."
 
 msgid "Q4OS Update Notifier"
 msgstr "מודיע העדכונים של Q4OS"

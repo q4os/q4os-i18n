@@ -204,7 +204,7 @@ msgstr "Perfil do ambiente de trabalho"
 msgid "Desktop Profiler - install progress"
 msgstr "Perfil do ambiente de trabalho - progresso da instalação"
 
-msgid "Desktop Profiler lets you to choose and apply the most appropriate desktop profile for this computer."
+msgid "Desktop Profiler lets you choose and apply the most appropriate desktop profile for this computer."
 msgstr "O Perfil de ambiente de trabalho permite-lhe que escolha e aplique o perfil de ambiente de trabalho mais apropriado para este computador."
 
 msgid "Desktop environment:"

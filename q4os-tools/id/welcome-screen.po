@@ -49,7 +49,7 @@ msgstr "<p>Login otomatis aktif. Apakah Anda ingin menonaktifkannya?</p>"
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>Efek desktop telah dinonaktifkan.</p>"
 
-msgid "<p>Desktop effects have been enabled. Please login again to take changes effect.</p>"
+msgid "<p>Desktop effects have been enabled. Please log in again for the changes to take effect.</p>"
 msgstr "<p>Efek desktop telah diaktifkan. Silakan masuk kembali agar perubahan berlaku.</p>"
 
 msgid "<p>Do you want to enable Automatic login ?</p>"

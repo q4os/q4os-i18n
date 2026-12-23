@@ -50,7 +50,7 @@ msgstr "<p>הכניסה האוטומטית מופעלת. האם ברצונך ל�
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>אפקטים בשולחן העבודה בוטלו.</p>"
 
-msgid "<p>Desktop effects have been enabled. Please login again to take changes effect.</p>"
+msgid "<p>Desktop effects have been enabled. Please log in again for the changes to take effect.</p>"
 msgstr "<p>אפקטים בשולחן העבודה הופעלו. יש לצאת מהמערכת ולהיכנס שוב כדי להפעיל שינויים.</p>"
 
 msgid "<p>Do you want to enable Automatic login ?</p>"

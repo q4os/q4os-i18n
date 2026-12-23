@@ -148,8 +148,8 @@ msgstr "正在检查软件数据库是否空闲"
 msgid "Locking SW database"
 msgstr "正在锁定软件数据库"
 
-msgid "System updater has been started.."
-msgstr "系统更新程序已启动.."
+msgid "System updater has been started ..."
+msgstr "系统更新程序已启动 ..."
 
 msgid ""
 "Package system is busy, not ready to install now. Setup cannot continue.\n"
@@ -188,8 +188,8 @@ msgstr "未安装 Synaptic 软件包管理器，暂时使用默认更新程序�
 msgid "Couldn't run Synaptic. Using default updater for now ..."
 msgstr "无法运行 Synaptic。暂时使用默认更新程序……"
 
-msgid "Closing.."
-msgstr "正在关闭.."
+msgid "Closing ..."
+msgstr "正在关闭 ..."
 
 msgid "Success. The most recent update has been implemented. Reboot is required to complete the upgrade."
 msgstr "成功。最新的更新已实施。需要重新启动才能完成升级。"
@@ -234,8 +234,8 @@ msgstr ""
 "\n"
 "请尽快重新启动计算机以完成升级。"
 
-msgid "<p>Another instance of Update Manager is running, leaving ...<p>"
-msgstr "<p>更新管理器的另一个实例正在运行，即将退出……<p>"
+msgid "<p>Another instance of Update Manager is running, leaving ...</p>"
+msgstr "<p>更新管理器的另一个实例正在运行，即将退出……</p>"
 
 msgid "<p>You are not allowed to perform system upgrades. You need to be member of administrative group \"sudo\" first, please contact system administrator.</p>"
 msgstr "<p>您无权执行系统升级。您需要先成为管理组 \"sudo\" 的成员，请联系系统管理员。</p>"
@@ -258,8 +258,8 @@ msgstr "请几分钟后再次尝试运行更新管理器。"
 msgid "Update manager has been exited with <b>error code: "
 msgstr "更新管理器已退出，<b>错误代码： "
 
-msgid "<b>Reboot is required<b> to complete the upgrade."
-msgstr "<b>需要重新启动<b>才能完成升级。"
+msgid "<b>Reboot is required</b> to complete the upgrade."
+msgstr "<b>需要重新启动</b>才能完成升级。"
 
 msgid "Success. The most recent update has been implemented."
 msgstr "成功。最新的更新已实施。"
@@ -273,8 +273,8 @@ msgstr "完成 >"
 msgid "Do you want to continue ?"
 msgstr "是否要继续？"
 
-msgid "Installing.."
-msgstr "正在安装.."
+msgid "Installing ..."
+msgstr "正在安装 ..."
 
 msgid "Q4OS Update Notifier"
 msgstr "Q4OS 更新通知程序"

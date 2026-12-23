@@ -430,7 +430,7 @@ msgstr "System-Cache aktualisieren ..."
 msgid "Update system cache ... Done"
 msgstr "System-Zwischenspeicher aktualisieren ... Erledigt"
 
-msgid "Upgrade Apt database ..."
+msgid "Update the APT database ..."
 msgstr "Apt-Datenbank upgraden ..."
 
 msgid "Verified ... OK"

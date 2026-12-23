@@ -50,7 +50,7 @@ msgstr "<p>Il login automatico è attivo. Vuoi disattivarlo?</p>"
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>Gli effetti grafici del desktop sono stati disabilitati.</p>"
 
-msgid "<p>Desktop effects have been enabled. Please login again to take changes effect.</p>"
+msgid "<p>Desktop effects have been enabled. Please log in again for the changes to take effect.</p>"
 msgstr "<p>Gli effetti grafici del desktop sono stati abilitati. Per favore fai di nuovo login per attivare i cambiamenti.</p>"
 
 msgid "<p>Do you want to enable Automatic login ?</p>"

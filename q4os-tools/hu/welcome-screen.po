@@ -50,7 +50,7 @@ msgstr "<p>Az automatikus bejelentkezés be van kapcsolva. Szeretnéd kikapcsoln
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr "<p>Asztali effektek letiltásra kerültek.</p>"
 
-msgid "<p>Desktop effects have been enabled. Please login again to take changes effect.</p>"
+msgid "<p>Desktop effects have been enabled. Please log in again for the changes to take effect.</p>"
 msgstr "<p>Az asztali effektek engedélyezve lettek. Jelentkezz be újra, hogy a változások érvénybe lépjenek.</p>"
 
 msgid "<p>Do you want to enable Automatic login ?</p>"

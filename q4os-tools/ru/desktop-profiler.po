@@ -203,7 +203,7 @@ msgstr "Профайлер рабочего стола"
 msgid "Desktop Profiler - install progress"
 msgstr "Профайлер рабочего стола — прогресс установки"
 
-msgid "Desktop Profiler lets you to choose and apply the most appropriate desktop profile for this computer."
+msgid "Desktop Profiler lets you choose and apply the most appropriate desktop profile for this computer."
 msgstr "Профайлер рабочего стола позволяет выбрать и применить наиболее подходящий профиль среды для этого компьютера."
 
 msgid "Desktop environment:"
