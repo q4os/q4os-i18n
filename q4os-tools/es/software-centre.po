@@ -144,7 +144,7 @@ msgid "Package installer"
 msgstr "Instalador de paquetes"
 
 msgid "Q4OS Software Centre"
-msgstr "Centro de Aplicaciones Q4OS."
+msgstr "Centro de Aplicaciones Q4OS"
 
 msgid "Rating"
 msgstr "Clasificación"

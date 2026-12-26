@@ -129,7 +129,7 @@ msgid "Install Applications"
 msgstr "Instalar Aplicaciones"
 
 msgid "Install Proprietary Codecs"
-msgstr "Instalar Codecs Privados"
+msgstr "Instalar Códecs Propietarios"
 
 msgid "KickOff"
 msgstr "KickOff"
