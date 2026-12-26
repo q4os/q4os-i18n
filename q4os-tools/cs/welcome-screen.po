@@ -127,6 +127,9 @@ msgstr "Informace"
 msgid "Install Applications"
 msgstr "Instalovat aplikace"
 
+msgid "Install New Language"
+msgstr "Nainstalovat nový jazyk"
+
 msgid "Install Proprietary Codecs"
 msgstr "Instalovat značkové kodeky"
 

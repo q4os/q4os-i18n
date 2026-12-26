@@ -50,7 +50,7 @@ msgstr ""
 msgid "<p>Desktop effects have been disabled.</p>"
 msgstr ""
 
-msgid "<p>Desktop effects have been enabled. Please login again to take changes effect.</p>"
+msgid "<p>Desktop effects have been enabled. Please log in again for the changes to take effect.</p>"
 msgstr ""
 
 msgid "<p>Do you want to enable Automatic login ?</p>"
@@ -126,6 +126,9 @@ msgid "Info"
 msgstr ""
 
 msgid "Install Applications"
+msgstr ""
+
+msgid "Install New Language"
 msgstr ""
 
 msgid "Install Proprietary Codecs"

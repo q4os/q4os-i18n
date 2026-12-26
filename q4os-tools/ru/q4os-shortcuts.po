@@ -54,6 +54,9 @@ msgstr "Справка"
 msgid "Install Applications"
 msgstr "Установить приложения"
 
+msgid "Install New Language"
+msgstr "Установить новый язык"
+
 msgid "Internet"
 msgstr "Интернет"
 

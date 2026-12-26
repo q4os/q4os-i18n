@@ -129,6 +129,9 @@ msgstr "Info"
 msgid "Install Applications"
 msgstr "Instaluj Aplikacje"
 
+msgid "Install New Language"
+msgstr "Zainstaluj nowy język"
+
 msgid "Install Proprietary Codecs"
 msgstr "Instaluj zastrzeżone kodeki"
 

@@ -53,6 +53,9 @@ msgstr "Hulp"
 msgid "Install Applications"
 msgstr "Programma's installeren"
 
+msgid "Install New Language"
+msgstr "Nieuwe taal installeren"
+
 msgid "Internet"
 msgstr "Internet"
 

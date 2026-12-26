@@ -54,6 +54,9 @@ msgstr "Súgó"
 msgid "Install Applications"
 msgstr "Alkalmazások telepítése"
 
+msgid "Install New Language"
+msgstr "Új nyelv telepítése"
+
 msgid "Internet"
 msgstr "Internet"
 

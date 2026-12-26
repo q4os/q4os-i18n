@@ -52,6 +52,9 @@ msgstr "Nápověda"
 msgid "Install Applications"
 msgstr "Instalovat aplikace"
 
+msgid "Install New Language"
+msgstr "Nainstalovat nový jazyk"
+
 msgid "Internet"
 msgstr "Internet"
 

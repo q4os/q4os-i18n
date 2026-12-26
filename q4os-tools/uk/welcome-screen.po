@@ -127,6 +127,9 @@ msgstr "Інформація"
 msgid "Install Applications"
 msgstr "Встановити програми"
 
+msgid "Install New Language"
+msgstr "Встановити нову мову"
+
 msgid "Install Proprietary Codecs"
 msgstr "Встановити пропрієтарні кодеки"
 

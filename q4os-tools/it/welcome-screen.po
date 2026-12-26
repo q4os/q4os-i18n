@@ -128,6 +128,9 @@ msgstr "Informazioni"
 msgid "Install Applications"
 msgstr "Installa applicazioni"
 
+msgid "Install New Language"
+msgstr "Installa nuova lingua"
+
 msgid "Install Proprietary Codecs"
 msgstr "Installa Codec proprietari"
 

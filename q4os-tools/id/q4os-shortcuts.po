@@ -53,6 +53,9 @@ msgstr "Bantuan"
 msgid "Install Applications"
 msgstr "Pasang Aplikasi"
 
+msgid "Install New Language"
+msgstr "Pasang Bahasa Baru"
+
 msgid "Internet"
 msgstr "Internet"
 

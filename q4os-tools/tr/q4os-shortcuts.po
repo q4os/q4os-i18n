@@ -53,6 +53,9 @@ msgstr "Yardım"
 msgid "Install Applications"
 msgstr "Uygulama Kur"
 
+msgid "Install New Language"
+msgstr "Yeni Dil Yükle"
+
 msgid "Internet"
 msgstr "İnternet"
 

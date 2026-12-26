@@ -127,6 +127,9 @@ msgstr "Information"
 msgid "Install Applications"
 msgstr "Installera program"
 
+msgid "Install New Language"
+msgstr "Installera nytt språk"
+
 msgid "Install Proprietary Codecs"
 msgstr "Installera proprietära kodekar"
 
