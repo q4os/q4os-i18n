@@ -85,9 +85,6 @@ msgstr "<p>Pasang lingkungan <span style=\"font-weight:600\">KDE Plasma</span> s
 msgid "<p>Insufficient hardware detected !</p><p>Your CPU lacks SSE2 support, SSE2 is necessary for required software.</p>"
 msgstr "<p>Perangkat keras tidak memadai!</p><p>CPU Anda tidak mendukung SSE2, sedangkan SSE2 diperlukan oleh perangkat lunak yang dibutuhkan.</p>"
 
-msgid "<p>Insufficient hardware detected !</p><p>Your computer is low in hardware resources for profile you have selected, it's not recommended to install the profile.</p>"
-msgstr "<p>Perangkat keras tidak memadai!</p><p>Sumber daya perangkat keras komputer Anda kurang untuk profil yang Anda pilih, memasang profil ini tidak disarankan.</p>"
-
 msgid "<p>Keep the <span style=\"font-weight:600\">Trinity</span> desktop as default, no Plasma will be installed. You can start Plasma installation later using the Desktop profiler tool.</p>"
 msgstr "<p>Pertahankan desktop <span style=\"font-weight:600\">Trinity</span> sebagai bawaan, Plasma tidak akan dipasang. Anda dapat memulai pemasangan Plasma nanti dengan alat Desktop Profiler.</p>"
 
@@ -562,6 +559,9 @@ msgstr "Desktop Q4OS dasar dengan utilitas umum, alat sistem, dan pustaka."
 msgid "The description cannot be empty."
 msgstr "Deskripsi tidak boleh kosong."
 
+msgid "The disk has %1 GB free. The %2 profile needs about %3 GB. You need to free some disk space."
+msgstr "Disk memiliki ruang kosong %1 GB. Profil %2 memerlukan sekitar %3 GB. Anda perlu mengosongkan ruang disk."
+
 msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced <b>KDE Plasma</b> desktop environment."
 msgstr "Saat ini desktop <b>Trinity</b> yang ringan dan efisien telah terpasang dan dikonfigurasi sebagai bawaan. Namun, pemasang Q4OS mendeteksi bahwa komputer Anda cukup kuat untuk menjalankan lingkungan desktop yang lebih canggih, <b>KDE Plasma</b>."
 
@@ -600,6 +600,9 @@ msgstr "Keadaan sebelum pemasangan:"
 
 msgid "There is not enough free disk space, the profile cannot be installed."
 msgstr "Ruang disk kosong tidak cukup, profil tidak dapat dipasang."
+
+msgid "This computer has %1 MB of memory. The %2 profile needs %3 MB. The system may run slowly."
+msgstr "Komputer ini memiliki memori %1 MB. Profil %2 memerlukan %3 MB. Sistem mungkin berjalan lambat."
 
 msgid "This computer has:"
 msgstr "Komputer ini memiliki:"

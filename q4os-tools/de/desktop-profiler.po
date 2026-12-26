@@ -86,9 +86,6 @@ msgstr "<p>Installieren Sie die <span style=\"font-weight:600\">KDE Plasma</span
 msgid "<p>Insufficient hardware detected !</p><p>Your CPU lacks SSE2 support, SSE2 is necessary for required software.</p>"
 msgstr "<p>Unzureichende Hardware erkannt!</p><p>Ihrer CPU fehlt die SSE2-Unterstützung, SSE2 ist für die benötigte Software notwendig.</p>"
 
-msgid "<p>Insufficient hardware detected !</p><p>Your computer is low in hardware resources for profile you have selected, it's not recommended to install the profile.</p>"
-msgstr "<p>Unzureichende Hardware erkannt!</p><p>Ihr Computer verfügt über zu wenig Hardwareressourcen für das von Ihnen ausgewählte Profil. Es wird nicht empfohlen, das Profil zu installieren.</p>"
-
 msgid "<p>Keep the <span style=\"font-weight:600\">Trinity</span> desktop as default, no Plasma will be installed. You can start Plasma installation later using the Desktop profiler tool.</p>"
 msgstr "<p>Behalten Sie den <span style=\"font-weight:600\">Trinity</span>-Schreibtisch als Voreinstellung, es wird kein Plasma installiert. Sie können die Plasma-Installation später unter Verwendung des Schreibtisch-Werkzeugs starten.</p>"
 
@@ -563,6 +560,9 @@ msgstr "Die Basis-Arbeitsumgebung von Q4OS mit gängigen Werkzeugen, Systemprogr
 msgid "The description cannot be empty."
 msgstr "Die Beschreibung darf nicht leer sein."
 
+msgid "The disk has %1 GB free. The %2 profile needs about %3 GB. You need to free some disk space."
+msgstr "Auf der Festplatte sind %1 GB frei. Das Profil %2 benötigt etwa %3 GB. Sie müssen Speicherplatz freigeben."
+
 msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced <b>KDE Plasma</b> desktop environment."
 msgstr "Der leichtgewichtige und effiziente <b>Trinity</b>-Schreibtisch ist momentan als Voreinstellung installiert und vorkonfiguriert. Dennoch hat das Q4OS-Installationsprogramm automatisch erkannt, dass Ihr Computer leistungsstark genug ist, um mit der fortschrittlicheren <b>KDE Plasma</b>-Schreibtisch-Umgebung zu agieren."
 
@@ -601,6 +601,9 @@ msgstr "Der Zustand vor der Installation:"
 
 msgid "There is not enough free disk space, the profile cannot be installed."
 msgstr "Auf der Festplatte ist nicht genügend Speicherplatz frei, das Profil kann nicht installiert werden."
+
+msgid "This computer has %1 MB of memory. The %2 profile needs %3 MB. The system may run slowly."
+msgstr "Dieser Computer hat %1 MB Arbeitsspeicher. Das Profil %2 benötigt %3 MB. Das System kann langsam laufen."
 
 msgid "This computer has:"
 msgstr "Dieser Computer hat:"

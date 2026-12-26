@@ -86,9 +86,6 @@ msgstr "<p>Installeer de <span style=\"font-weight:600\">KDE Plasma</span>-werko
 msgid "<p>Insufficient hardware detected !</p><p>Your CPU lacks SSE2 support, SSE2 is necessary for required software.</p>"
 msgstr "<p>Onvoldoende krachtige hardware gedetecteerd!</p><p>Uw processor heeft geen SSE2-ondersteuning, wat nodig is voor de vereiste software.</p>"
 
-msgid "<p>Insufficient hardware detected !</p><p>Your computer is low in hardware resources for profile you have selected, it's not recommended to install the profile.</p>"
-msgstr "<p>Onvoldoende krachtige hardware gedetecteerd!</p><p>Uw computer is niet krachtig genoeg voor het gekozen profiel. Gebruik van dit profiel wordt afgeraden.</p>"
-
 msgid "<p>Keep the <span style=\"font-weight:600\">Trinity</span> desktop as default, no Plasma will be installed. You can start Plasma installation later using the Desktop profiler tool.</p>"
 msgstr "<p>Behoud de <span style=\"font-weight:600\">Trinity</span>-werkomgeving. U kunt de Plasma-installatie later starten middels het programma 'Werkomgevingsprofielen'.</p>"
 
@@ -563,6 +560,9 @@ msgstr "De basisdesktop van Q4OS met gangbare hulpprogramma's, systeemgereedscha
 msgid "The description cannot be empty."
 msgstr "De omschrijving mag niet leeg zijn."
 
+msgid "The disk has %1 GB free. The %2 profile needs about %3 GB. You need to free some disk space."
+msgstr "De schijf heeft %1 GB vrij. Het profiel %2 heeft ongeveer %3 GB nodig. U moet schijfruimte vrijmaken."
+
 msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced <b>KDE Plasma</b> desktop environment."
 msgstr "De lichte en efficiënte <b>Trinity</b>-werkomgeving is op dit moment geïnstalleerd en als standaard ingesteld. Het Q4OS-installatieprogramma heeft echter vastgesteld dat uw computer krachtig genoeg is voor de geavanceerdere werkomgeving <b>KDE Plasma</b>."
 
@@ -601,6 +601,9 @@ msgstr "De toestand vóór de installatie:"
 
 msgid "There is not enough free disk space, the profile cannot be installed."
 msgstr "Er is niet genoeg vrije schijfruimte, het profiel kan niet worden geïnstalleerd."
+
+msgid "This computer has %1 MB of memory. The %2 profile needs %3 MB. The system may run slowly."
+msgstr "Deze computer heeft %1 MB geheugen. Het profiel %2 heeft %3 MB nodig. Het systeem kan traag werken."
 
 msgid "This computer has:"
 msgstr "Deze computer heeft:"

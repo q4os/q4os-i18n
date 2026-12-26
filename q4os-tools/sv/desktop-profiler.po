@@ -85,9 +85,6 @@ msgstr "<p>Installera och ange skrivbordsmiljön <span style=\"font-weight:600\"
 msgid "<p>Insufficient hardware detected !</p><p>Your CPU lacks SSE2 support, SSE2 is necessary for required software.</p>"
 msgstr "<p>Otillräcklig hårdvara upptäcktes!</p><p>Din processor saknar stöd för SSE2, vilket krävs för nödvändig programvara.</p>"
 
-msgid "<p>Insufficient hardware detected !</p><p>Your computer is low in hardware resources for profile you have selected, it's not recommended to install the profile.</p>"
-msgstr "<p>Otillräcklig hårdvara upptäcktes!</p><p>Din dator har begränsade hårdvaruresurser för profilen du har valt. Det rekommenderas inte att installera profilen.</p>"
-
 msgid "<p>Keep the <span style=\"font-weight:600\">Trinity</span> desktop as default, no Plasma will be installed. You can start Plasma installation later using the Desktop profiler tool.</p>"
 msgstr "<p>Behåll <span style=\"font-weight:600\">Trinity</span>-skrivbordet som standard utan att installera Plasma. Du kan starta installationen av Plasma senare med verktyget Skrivbordsprofilering.</p>"
 
@@ -562,6 +559,9 @@ msgstr "Grundskrivbordet i Q4OS med vanliga hjälpprogram, systemverktyg och bib
 msgid "The description cannot be empty."
 msgstr "Beskrivningen får inte vara tom."
 
+msgid "The disk has %1 GB free. The %2 profile needs about %3 GB. You need to free some disk space."
+msgstr "Disken har %1 GB ledigt. Profilen %2 behöver ungefär %3 GB. Du behöver frigöra diskutrymme."
+
 msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced <b>KDE Plasma</b> desktop environment."
 msgstr "Det lättviktiga och effektiva <b>Trinity</b>-skrivbordet är installerat och förkonfigurerat som standard just nu. Installationsprogrammet för Q4OS har dock upptäckt att din dator är tillräckligt kraftfull för att köra den mer avancerade skrivbordsmiljön <b>KDE Plasma</b>."
 
@@ -600,6 +600,9 @@ msgstr "Tillståndet före installationen:"
 
 msgid "There is not enough free disk space, the profile cannot be installed."
 msgstr "Det finns inte tillräckligt med ledigt diskutrymme, profilen kan inte installeras."
+
+msgid "This computer has %1 MB of memory. The %2 profile needs %3 MB. The system may run slowly."
+msgstr "Den här datorn har %1 MB minne. Profilen %2 behöver %3 MB. Systemet kan gå långsamt."
 
 msgid "This computer has:"
 msgstr "Den här datorn har:"

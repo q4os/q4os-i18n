@@ -86,9 +86,6 @@ msgstr "<p>Installa e configura l'ambiente desktop <span style=\"font-weight:600
 msgid "<p>Insufficient hardware detected !</p><p>Your CPU lacks SSE2 support, SSE2 is necessary for required software.</p>"
 msgstr "<p>Rilevato hardware incompatibile !</p><p>La CPU non dispone del supporto SSE2, necessario per far funzionare l'applicazione richiesta.</p>"
 
-msgid "<p>Insufficient hardware detected !</p><p>Your computer is low in hardware resources for profile you have selected, it's not recommended to install the profile.</p>"
-msgstr "<p>Rilevato hardware insufficiente !</p><p>Il computer è troppo poco performante per il profilo che hai selezionato, non è consigliabile installare il profilo.</p>"
-
 msgid "<p>Keep the <span style=\"font-weight:600\">Trinity</span> desktop as default, no Plasma will be installed. You can start Plasma installation later using the Desktop profiler tool.</p>"
 msgstr "<p>Mantieni l'ambiente desktop <span style=\"font-weight:600\">Trinity</span> come predefinito, l'ambiente KDE Plasma non verrà installato. Puoi installare KDE Plasma successivamente utilizzando lo strumento Desktop Profiler.</p>"
 
@@ -563,6 +560,9 @@ msgstr "Il desktop Q4OS di base con le utilità comuni, gli strumenti di sistema
 msgid "The description cannot be empty."
 msgstr "La descrizione non può essere vuota."
 
+msgid "The disk has %1 GB free. The %2 profile needs about %3 GB. You need to free some disk space."
+msgstr "Il disco ha %1 GB liberi. Il profilo %2 richiede circa %3 GB. È necessario liberare spazio su disco."
+
 msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced <b>KDE Plasma</b> desktop environment."
 msgstr "Il leggero ed efficiente <b> Trinity</b> desktop è installato e preconfigurato come profilo di default al momento. Tuttavia, l'installatore di Q4OS ha rilevato che il computer è abbastanzapotente per poter eseguire una versione più avanzata <b> KDE Plasma</b> ambiente desktop."
 
@@ -601,6 +601,9 @@ msgstr "Lo stato prima dell'installazione:"
 
 msgid "There is not enough free disk space, the profile cannot be installed."
 msgstr "Lo spazio libero su disco non è sufficiente, il profilo non può essere installato."
+
+msgid "This computer has %1 MB of memory. The %2 profile needs %3 MB. The system may run slowly."
+msgstr "Questo computer ha %1 MB di memoria. Il profilo %2 richiede %3 MB. Il sistema potrebbe funzionare lentamente."
 
 msgid "This computer has:"
 msgstr "Questo computer ha:"

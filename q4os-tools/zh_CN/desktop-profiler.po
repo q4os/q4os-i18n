@@ -85,9 +85,6 @@ msgstr "<p>安装 <span style=\"font-weight:600\">KDE Plasma</span> 环境并设
 msgid "<p>Insufficient hardware detected !</p><p>Your CPU lacks SSE2 support, SSE2 is necessary for required software.</p>"
 msgstr "<p>检测到硬件不足！</p><p>您的 CPU 不支持 SSE2，而所需软件必须使用 SSE2。</p>"
 
-msgid "<p>Insufficient hardware detected !</p><p>Your computer is low in hardware resources for profile you have selected, it's not recommended to install the profile.</p>"
-msgstr "<p>检测到硬件不足！</p><p>对于您选择的配置，本机的硬件资源偏低，不建议安装该配置。</p>"
-
 msgid "<p>Keep the <span style=\"font-weight:600\">Trinity</span> desktop as default, no Plasma will be installed. You can start Plasma installation later using the Desktop profiler tool.</p>"
 msgstr "<p>保留 <span style=\"font-weight:600\">Trinity</span> 桌面为默认，不安装 Plasma。之后您可以随时用桌面配置器 (Desktop Profiler) 工具安装 Plasma。</p>"
 
@@ -562,6 +559,9 @@ msgstr "基础的 Q4OS 桌面，包含常用实用程序、系统工具和库。
 msgid "The description cannot be empty."
 msgstr "说明不能为空。"
 
+msgid "The disk has %1 GB free. The %2 profile needs about %3 GB. You need to free some disk space."
+msgstr "磁盘有 %1 GB 可用空间。%2 配置需要约 %3 GB。您需要释放一些磁盘空间。"
+
 msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced <b>KDE Plasma</b> desktop environment."
 msgstr "目前已安装并预设为默认的是轻量高效的 <b>Trinity</b> 桌面。不过，Q4OS 安装程序检测到您的计算机性能足以运行更先进的 <b>KDE Plasma</b> 桌面环境。"
 
@@ -600,6 +600,9 @@ msgstr "安装前的状态："
 
 msgid "There is not enough free disk space, the profile cannot be installed."
 msgstr "磁盘可用空间不足，无法安装该配置文件。"
+
+msgid "This computer has %1 MB of memory. The %2 profile needs %3 MB. The system may run slowly."
+msgstr "此计算机有 %1 MB 内存。%2 配置需要 %3 MB。系统可能运行缓慢。"
 
 msgid "This computer has:"
 msgstr "此计算机的系统："

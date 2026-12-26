@@ -87,9 +87,6 @@ msgstr "<p>Instale e defina o ambiente <span style=\"font-weight:600\">KDE Plasm
 msgid "<p>Insufficient hardware detected !</p><p>Your CPU lacks SSE2 support, SSE2 is necessary for required software.</p>"
 msgstr "<p>Hardware insuficiente!</p><p>A CPU não oferece suporte a SSE2, requisito do software necessário.</p>"
 
-msgid "<p>Insufficient hardware detected !</p><p>Your computer is low in hardware resources for profile you have selected, it's not recommended to install the profile.</p>"
-msgstr "<p>Hardware insuficiente detectado !</p><p>O seu computador está com poucos recursos de hardware para o perfil que você selecionou, não é recomendado instalar o perfil.</p>"
-
 msgid "<p>Keep the <span style=\"font-weight:600\">Trinity</span> desktop as default, no Plasma will be installed. You can start Plasma installation later using the Desktop profiler tool.</p>"
 msgstr "<p>Mantenha o desktop <span style=\"font-weight:600\">Trinity</span> como padrão; o Plasma não será instalado. Você poderá iniciar a instalação do Plasma mais tarde com a ferramenta Desktop Profiler.</p>"
 
@@ -564,6 +561,9 @@ msgstr "A área de trabalho Q4OS básica com utilitários comuns, ferramentas do
 msgid "The description cannot be empty."
 msgstr "A descrição não pode ficar vazia."
 
+msgid "The disk has %1 GB free. The %2 profile needs about %3 GB. You need to free some disk space."
+msgstr "O disco tem %1 GB livres. O perfil %2 precisa de cerca de %3 GB. Você precisa liberar espaço no disco."
+
 msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced <b>KDE Plasma</b> desktop environment."
 msgstr "No momento, a área de trabalho <b>Trinity</b>, leve e eficiente, está instalada e pré-configurada como padrão. No entanto, o instalador do Q4OS detectou que seu computador é potente o suficiente para executar o ambiente de área de trabalho mais avançado <b>KDE Plasma</b>."
 
@@ -602,6 +602,9 @@ msgstr "O estado antes da instalação:"
 
 msgid "There is not enough free disk space, the profile cannot be installed."
 msgstr "Não há espaço livre suficiente no disco, o perfil não pode ser instalado."
+
+msgid "This computer has %1 MB of memory. The %2 profile needs %3 MB. The system may run slowly."
+msgstr "Este computador tem %1 MB de memória. O perfil %2 precisa de %3 MB. O sistema pode ficar lento."
 
 msgid "This computer has:"
 msgstr "Este computador tem:"

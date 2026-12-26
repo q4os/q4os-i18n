@@ -86,9 +86,6 @@ msgstr "<p><span style=\"font-weight:600\">KDE Plasma</span> 環境を標準と�
 msgid "<p>Insufficient hardware detected !</p><p>Your CPU lacks SSE2 support, SSE2 is necessary for required software.</p>"
 msgstr "<p>ハードウェアの一部がシステム要件を満たしていません！</p><p>お使いのCPUはSSE2に対応していません。必要なソフトウェアを動作させるには、SSE2に対応している必要があります。</p>"
 
-msgid "<p>Insufficient hardware detected !</p><p>Your computer is low in hardware resources for profile you have selected, it's not recommended to install the profile.</p>"
-msgstr "<p>ハードウェアの一部が要件を満たしていません！</p><p>お使いのPCのハードウェア構成は、このプロファイルを使用するには性能が不十分です。インストールしないことをおすすめします。</p>"
-
 msgid "<p>Keep the <span style=\"font-weight:600\">Trinity</span> desktop as default, no Plasma will be installed. You can start Plasma installation later using the Desktop profiler tool.</p>"
 msgstr "<p><span style=\"font-weight:600\">Trinity</span> を標準デスクトップ環境とし、Plasmaはインストールしません。ですが、デスクトッププロファイラーをつかってあとからインストールすることは可能です。</p>"
 
@@ -563,6 +560,9 @@ msgstr "一般的なユーティリティ、システムツール、ライブラ
 msgid "The description cannot be empty."
 msgstr "説明は空にできません。"
 
+msgid "The disk has %1 GB free. The %2 profile needs about %3 GB. You need to free some disk space."
+msgstr "ディスクの空き容量は %1 GB です。%2 プロファイルには約 %3 GB が必要です。ディスクの空き容量を増やしてください。"
+
 msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced <b>KDE Plasma</b> desktop environment."
 msgstr "現在は軽量で効率的な <b>Trinity</b> デスクトップがインストールされ、既定として設定されています。しかし Q4OS インストーラーは、お使いのコンピューターがより高機能な <b>KDE Plasma</b> デスクトップ環境を動作させるのに十分な性能を持っていることを検出しました。"
 
@@ -601,6 +601,9 @@ msgstr "インストール前の状態:"
 
 msgid "There is not enough free disk space, the profile cannot be installed."
 msgstr "ディスクの空き容量が不足しているため、プロファイルをインストールできません。"
+
+msgid "This computer has %1 MB of memory. The %2 profile needs %3 MB. The system may run slowly."
+msgstr "このコンピューターのメモリは %1 MB です。%2 プロファイルには %3 MB が必要です。システムの動作が遅くなる可能性があります。"
 
 msgid "This computer has:"
 msgstr "このコンピューター:"

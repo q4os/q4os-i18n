@@ -85,9 +85,6 @@ msgstr "<p>Nainstalovat prostředí <span style=\"font-weight:600\">KDE Plasma</
 msgid "<p>Insufficient hardware detected !</p><p>Your CPU lacks SSE2 support, SSE2 is necessary for required software.</p>"
 msgstr "<p>Zjištěn nedostatečný hardware!</p><p>Váš procesor nepodporuje SSE2, které požadovaný software vyžaduje.</p>"
 
-msgid "<p>Insufficient hardware detected !</p><p>Your computer is low in hardware resources for profile you have selected, it's not recommended to install the profile.</p>"
-msgstr "<p>Zjištěn nedostatečný hardware!</p><p>Váš počítač má pro zvolený profil málo hardwarových prostředků, instalace profilu se nedoporučuje.</p>"
-
 msgid "<p>Keep the <span style=\"font-weight:600\">Trinity</span> desktop as default, no Plasma will be installed. You can start Plasma installation later using the Desktop profiler tool.</p>"
 msgstr "<p>Ponechat desktop <span style=\"font-weight:600\">Trinity</span> jako výchozí, Plasma se nenainstaluje. Instalaci prostředí Plasma můžete spustit později nástrojem Desktop Profiler.</p>"
 
@@ -562,6 +559,9 @@ msgstr "Základní prostředí Q4OS s běžnými nástroji, systémovými utilit
 msgid "The description cannot be empty."
 msgstr "Popis nesmí být prázdný."
 
+msgid "The disk has %1 GB free. The %2 profile needs about %3 GB. You need to free some disk space."
+msgstr "Na disku je %1 GB volného místa. Profil %2 potřebuje asi %3 GB. Je potřeba uvolnit místo na disku."
+
 msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced <b>KDE Plasma</b> desktop environment."
 msgstr "V tuto chvíli je nainstalován a jako výchozí přednastaven lehký a efektivní desktop <b>Trinity</b>. Instalátor Q4OS však zjistil, že váš počítač je dostatečně výkonný pro pokročilejší desktopové prostředí <b>KDE Plasma</b>."
 
@@ -600,6 +600,9 @@ msgstr "Stav před instalací:"
 
 msgid "There is not enough free disk space, the profile cannot be installed."
 msgstr "Na disku není dost volného místa, profil nelze nainstalovat."
+
+msgid "This computer has %1 MB of memory. The %2 profile needs %3 MB. The system may run slowly."
+msgstr "Tento počítač má %1 MB paměti. Profil %2 potřebuje %3 MB. Systém může běžet pomalu."
 
 msgid "This computer has:"
 msgstr "Tento počítač má:"

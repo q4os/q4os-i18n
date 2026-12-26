@@ -21,3 +21,5 @@ Edited pt_BR catalogs: appsetup2, calamares-debian, cpuqinfo, desktop-profiler, 
   Before / after / reason per string: task record a220 (REPORT.html).
 
 - 2026-12-23 (a224): welcome-screen (autologin on, "Turn off") and appsetup2 (missing packages, administrator account): new strings synced from their packages, 19 languages. Written by Claude, not native-reviewed. Checked: msgfmt -c; copies identical. Not checked: on screen.
+
+- 2026-12-26 (a229, TODO 284): desktop-profiler - two new strings (memory and free disk space named with their figures), the old "low in hardware resources" string removed; synced from q4os-sw-profiler 4.17.2-a2, 19 languages. Written by Claude, not native-reviewed. Seen on screen: English and Czech.

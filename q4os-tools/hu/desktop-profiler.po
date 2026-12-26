@@ -86,9 +86,6 @@ msgstr "<p>Telepítsd és állítsd be a <span style=\"font-weight:600\">KDE Pla
 msgid "<p>Insufficient hardware detected !</p><p>Your CPU lacks SSE2 support, SSE2 is necessary for required software.</p>"
 msgstr "<p>Nem megfelelő hardvert észleltünk !</p><p>A processzorból hiányzik az SSE2 támogatás, az SSE2 szükséges a szükséges szoftverekhez.</p>"
 
-msgid "<p>Insufficient hardware detected !</p><p>Your computer is low in hardware resources for profile you have selected, it's not recommended to install the profile.</p>"
-msgstr "<p>Nem megfelelő hardvert észleltünk !</p><p>A számítógépen kevés hardver erőforrás áll rendelkezésre a kiválasztott profilhoz, nem ajánlott a profil telepítése.</p>"
-
 msgid "<p>Keep the <span style=\"font-weight:600\">Trinity</span> desktop as default, no Plasma will be installed. You can start Plasma installation later using the Desktop profiler tool.</p>"
 msgstr "<p>Maradjon a <span style=\"font-weight:600\">Trinity</span> asztali környezet az alapértelmezett, nem lesz telepítve a Plasma. A Plasma telepítését később az Asztali profilozó eszközzel indíthatod el.</p>"
 
@@ -563,6 +560,9 @@ msgstr "Az alapszintű Q4OS asztal általános segédprogramokkal, rendszereszk�
 msgid "The description cannot be empty."
 msgstr "A leírás nem lehet üres."
 
+msgid "The disk has %1 GB free. The %2 profile needs about %3 GB. You need to free some disk space."
+msgstr "A lemezen %1 GB szabad hely van. A(z) %2 profilhoz körülbelül %3 GB szükséges. Szabadíts fel lemezterületet."
+
 msgid "The lightweight and efficient <b>Trinity</b> desktop is installed and pre-configured as default at the moment. Nevertheless, Q4OS installer has autodetected your computer is powerful enough to operate more advanced <b>KDE Plasma</b> desktop environment."
 msgstr "A könnyű és hatékony <b>Trinity</b> asztali környezet alapértelmezettként van telepítve és előre konfigurálva. Azonban, a Q4OS telepítő automatikusan érzékelte, hogy a számítógép elég erős ahhoz, hogy fejlettebb <b>KDE Plasma</b> asztali környezetet használd."
 
@@ -601,6 +601,9 @@ msgstr "A telepítés előtti állapot:"
 
 msgid "There is not enough free disk space, the profile cannot be installed."
 msgstr "Nincs elég szabad lemezterület, a profil nem telepíthető."
+
+msgid "This computer has %1 MB of memory. The %2 profile needs %3 MB. The system may run slowly."
+msgstr "Ebben a számítógépben %1 MB memória van. A(z) %2 profilhoz %3 MB szükséges. A rendszer lassan futhat."
 
 msgid "This computer has:"
 msgstr "Ezen a számítógépen ez van:"
