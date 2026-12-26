@@ -404,6 +404,9 @@ msgstr "Telepítés tesztelése ... Kész"
 msgid "The application doesn't support this system CPU architecture:"
 msgstr "Az alkalmazás nem támogatja a rendszer CPU-architektúráját:"
 
+msgid "The installation can not be stopped at this step and will be finished."
+msgstr "A telepítés ebben a lépésben nem állítható le, és be fog fejeződni."
+
 msgid "The lock can also be caused by a system update in progress in the background. In this case, you need to wait a few minutes for the package system to complete these operations."
 msgstr "A zárolást a háttérben futó rendszerfrissítés is okozhatja. Ebben az esetben néhány percet várnod kell, amíg a csomagrendszer befejezi ezeket a műveleteket."
 

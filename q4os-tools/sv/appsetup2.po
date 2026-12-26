@@ -402,6 +402,9 @@ msgstr "Testar installationen... Klar"
 msgid "The application doesn't support this system CPU architecture:"
 msgstr "Programmet stöder inte den här datorns processorarkitektur:"
 
+msgid "The installation can not be stopped at this step and will be finished."
+msgstr "Installationen kan inte stoppas i det här steget och kommer att slutföras."
+
 msgid "The lock can also be caused by a system update in progress in the background. In this case, you need to wait a few minutes for the package system to complete these operations."
 msgstr "Låsningen kan också bero på en pågående systemuppdatering i bakgrunden. Vänta i så fall några minuter tills paketsystemet har slutfört dessa åtgärder."
 

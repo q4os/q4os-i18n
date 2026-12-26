@@ -406,6 +406,9 @@ msgstr "A testar a instalação ... Concluído"
 msgid "The application doesn't support this system CPU architecture:"
 msgstr "A aplicação não é compatível com esta arquitetura de CPU do sistema:"
 
+msgid "The installation can not be stopped at this step and will be finished."
+msgstr "A instalação não pode ser interrompida neste passo e será concluída."
+
 msgid "The lock can also be caused by a system update in progress in the background. In this case, you need to wait a few minutes for the package system to complete these operations."
 msgstr "O bloqueio também pode ser causado por uma atualização do sistema em curso em segundo plano. Neste caso, é necessário aguardar alguns minutos para que o sistema de pacotes conclua estas operações."
 

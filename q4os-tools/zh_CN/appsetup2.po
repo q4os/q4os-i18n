@@ -396,6 +396,9 @@ msgstr "正在测试安装 ... 完成"
 msgid "The application doesn't support this system CPU architecture:"
 msgstr "该应用程序不支持本系统的 CPU 架构："
 
+msgid "The installation can not be stopped at this step and will be finished."
+msgstr "安装在此步骤无法停止，将继续完成。"
+
 msgid "The lock can also be caused by a system update in progress in the background. In this case, you need to wait a few minutes for the package system to complete these operations."
 msgstr "该锁定也可能是由后台正在进行的系统更新引起的。在这种情况下，您需要等待几分钟，让软件包系统完成这些操作。"
 

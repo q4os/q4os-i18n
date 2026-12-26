@@ -399,6 +399,9 @@ msgstr "Vérification de l'installation … Terminée"
 msgid "The application doesn't support this system CPU architecture:"
 msgstr "L'application ne prend pas en charge l'architecture du processeur de ce système :"
 
+msgid "The installation can not be stopped at this step and will be finished."
+msgstr "L'installation ne peut pas être arrêtée à cette étape et sera terminée."
+
 msgid "The lock can also be caused by a system update in progress in the background. In this case, you need to wait a few minutes for the package system to complete these operations."
 msgstr "Le verrou peut aussi être dû à une mise à jour du système en cours en arrière-plan. Dans ce cas, attendez quelques minutes que le système de paquets termine ces opérations."
 

@@ -395,6 +395,9 @@ msgstr "בודק את ההתקנה בהדמיה ... הושלם"
 msgid "The application doesn't support this system CPU architecture:"
 msgstr "היישום אינו תומך בארכיטקטורת המעבד של מערכת זו:"
 
+msgid "The installation can not be stopped at this step and will be finished."
+msgstr "לא ניתן לעצור את ההתקנה בשלב זה, והיא תושלם."
+
 msgid "The lock can also be caused by a system update in progress in the background. In this case, you need to wait a few minutes for the package system to complete these operations."
 msgstr "הנעילה עלולה להיגרם גם מעדכון מערכת המתבצע ברקע. במקרה כזה יש להמתין כמה דקות עד שמערכת החבילות תשלים את הפעולות."
 

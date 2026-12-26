@@ -60,9 +60,6 @@ msgstr ""
 msgid "<p>Internet connection is inactive or very slow. Installer needs to download application packages from Q4OS Internet sources. Setup cannot continue ...</p>"
 msgstr ""
 
-msgid "<p>No system access permissions, you are not in \"sudo\" group !</p><p> Canceling installation ...</p>"
-msgstr ""
-
 msgid "<p>Package system is busy, not ready to install now. Setup cannot continue.</p><p>The lock is caused, very probably, by ongoing background system updates. If this is the case, you have to wait a moment for package system to finish these operations. Please make sure you are not installing another application and repeat setup few minutes later.</p><p>Cleaning and canceling now ...</p>"
 msgstr ""
 
@@ -75,10 +72,16 @@ msgstr ""
 msgid "<p>Simulation not successful, sorry, I cannot install now.</p><p>Cleaning and canceling ...</p>"
 msgstr ""
 
+msgid "<p>The application needs packages that are not available for this system:</p><p><b>%1</b></p><p>You need to get a version of the application made for this system.</p><p>Cleaning and canceling ...</p>"
+msgstr ""
+
 msgid "<p>Warning: Canceling installation during this phase could result in package system failure.</p><p>Are you really sure, you want to interrupt the install process now ?</p>"
 msgstr ""
 
 msgid "<p>You may not run setup under root !</p><p> Canceling installation ...</p>"
+msgstr ""
+
+msgid "<p>You need an administrator account to install applications.</p><p> Canceling installation ...</p>"
 msgstr ""
 
 msgid "Adding security keys ..."
@@ -393,6 +396,9 @@ msgstr ""
 msgid "The application doesn't support this system CPU architecture:"
 msgstr ""
 
+msgid "The installation can not be stopped at this step and will be finished."
+msgstr ""
+
 msgid "The lock can also be caused by a system update in progress in the background. In this case, you need to wait a few minutes for the package system to complete these operations."
 msgstr ""
 
@@ -420,7 +426,7 @@ msgstr ""
 msgid "Update system cache ... Done"
 msgstr ""
 
-msgid "Upgrade Apt database ..."
+msgid "Update the APT database ..."
 msgstr ""
 
 msgid "Verified ... OK"

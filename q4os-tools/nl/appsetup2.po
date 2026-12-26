@@ -399,6 +399,9 @@ msgstr "De installatietest is geslaagd."
 msgid "The application doesn't support this system CPU architecture:"
 msgstr "De toepassing ondersteunt de CPU-architectuur van dit systeem niet:"
 
+msgid "The installation can not be stopped at this step and will be finished."
+msgstr "De installatie kan in deze stap niet worden gestopt en wordt voltooid."
+
 msgid "The lock can also be caused by a system update in progress in the background. In this case, you need to wait a few minutes for the package system to complete these operations."
 msgstr "De vergrendeling kan ook worden veroorzaakt door een systeemupdate op de achtergrond. Wacht in dat geval enkele minuten tot het pakketsysteem deze bewerkingen heeft voltooid."
 

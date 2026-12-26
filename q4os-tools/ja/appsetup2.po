@@ -396,6 +396,9 @@ msgstr "インストールをテストしています ... 完了"
 msgid "The application doesn't support this system CPU architecture:"
 msgstr "このアプリケーションは、このシステムの CPU アーキテクチャに対応していません:"
 
+msgid "The installation can not be stopped at this step and will be finished."
+msgstr "この段階ではインストールを中止できません。インストールは最後まで実行されます。"
+
 msgid "The lock can also be caused by a system update in progress in the background. In this case, you need to wait a few minutes for the package system to complete these operations."
 msgstr "このロックは、バックグラウンドで進行中のシステム更新が原因の場合もあります。その場合は、パッケージシステムの処理が完了するまで数分お待ちください。"
 

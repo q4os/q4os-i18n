@@ -396,6 +396,9 @@ msgstr "Menguji pemasangan ... Selesai"
 msgid "The application doesn't support this system CPU architecture:"
 msgstr "Aplikasi tidak mendukung arsitektur CPU sistem ini:"
 
+msgid "The installation can not be stopped at this step and will be finished."
+msgstr "Instalasi tidak dapat dihentikan pada langkah ini dan akan diselesaikan."
+
 msgid "The lock can also be caused by a system update in progress in the background. In this case, you need to wait a few minutes for the package system to complete these operations."
 msgstr "Kunci juga dapat disebabkan oleh pembaruan sistem yang sedang berjalan di latar belakang. Jika demikian, Anda perlu menunggu beberapa menit sampai sistem paket menyelesaikan operasi tersebut."
 

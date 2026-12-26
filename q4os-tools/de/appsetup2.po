@@ -403,6 +403,9 @@ msgstr "Testen der Installation ... Erledigt"
 msgid "The application doesn't support this system CPU architecture:"
 msgstr "Die Anwendung unterstützt diese System-CPU-Architektur nicht:"
 
+msgid "The installation can not be stopped at this step and will be finished."
+msgstr "Die Installation kann in diesem Schritt nicht angehalten werden und wird abgeschlossen."
+
 msgid "The lock can also be caused by a system update in progress in the background. In this case, you need to wait a few minutes for the package system to complete these operations."
 msgstr "Die Sperre kann auch durch eine im Hintergrund laufende Systemaktualisierung verursacht werden. In diesem Fall müssen Sie ein paar Minuten warten, bis das Paketsystem diese Operationen abgeschlossen hat."
 

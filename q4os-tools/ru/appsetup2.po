@@ -403,6 +403,9 @@ msgstr "Проверяется установка… Готово"
 msgid "The application doesn't support this system CPU architecture:"
 msgstr "Приложение не поддерживает архитектуру этого системного процессора:"
 
+msgid "The installation can not be stopped at this step and will be finished."
+msgstr "Установку нельзя остановить на этом шаге, она будет завершена."
+
 msgid "The lock can also be caused by a system update in progress in the background. In this case, you need to wait a few minutes for the package system to complete these operations."
 msgstr "Блокировка также может быть вызвана обновлением системы, выполняемым в фоновом режиме. В этом случае необходимо подождать несколько минут, пока система пакетов завершит эти операции."
 
