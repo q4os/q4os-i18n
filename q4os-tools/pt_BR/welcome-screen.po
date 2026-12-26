@@ -127,7 +127,7 @@ msgid "Info"
 msgstr "Info"
 
 msgid "Install Applications"
-msgstr "Instalar Aplicações"
+msgstr "Instalar aplicativos"
 
 msgid "Install New Language"
 msgstr "Instalar novo idioma"
@@ -142,7 +142,7 @@ msgid "KickOff type menu"
 msgstr "Menu do tipo KickOff"
 
 msgid "Menu items organized by Applications"
-msgstr "Itens de menu organizados por Aplicações"
+msgstr "Itens de menu organizados por Aplicativos"
 
 msgid "Menu items organized by Categories"
 msgstr "Itens de menu organizados por Categorias"
@@ -286,7 +286,7 @@ msgstr "etiquetaTexto1"
 #~ msgstr "Formulário1"
 
 msgid "<p>No web browser is installed yet.</p><p>Please install one first, for example with Install Applications.</p>"
-msgstr "<p>Ainda não há nenhum navegador web instalado.</p><p>Instale um primeiro, por exemplo com \"Instalar Aplicações\".</p>"
+msgstr "<p>Ainda não há nenhum navegador web instalado.</p><p>Instale um primeiro, por exemplo com \"Instalar aplicativos\".</p>"
 
 msgid "Sign in"
 msgstr "Entrar"
