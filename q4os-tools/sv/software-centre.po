@@ -133,6 +133,9 @@ msgstr "De flesta program visas först när programlistan har uppdaterats. Vill 
 msgid "Not installed:"
 msgstr "Inte installerat:"
 
+msgid "Nothing found. More applications: %1"
+msgstr "Inget hittades. Fler program: %1"
+
 msgid "Open Flathub repository in the preferred web browser"
 msgstr "Öppna programförrådet Flathub i din föredragna webbläsare"
 

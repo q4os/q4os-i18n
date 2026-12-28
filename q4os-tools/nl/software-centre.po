@@ -134,6 +134,9 @@ msgstr "De meeste toepassingen worden pas getoond nadat de lijst met toepassinge
 msgid "Not installed:"
 msgstr "Niet geïnstalleerd:"
 
+msgid "Nothing found. More applications: %1"
+msgstr "Niets gevonden. Meer toepassingen: %1"
+
 msgid "Open Flathub repository in the preferred web browser"
 msgstr "De Flathub-opslagplaats openen in de voorkeurswebbrowser"
 

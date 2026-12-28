@@ -135,6 +135,9 @@ msgstr "Większość aplikacji jest widoczna dopiero po zaktualizowaniu listy ap
 msgid "Not installed:"
 msgstr "Niezainstalowany:"
 
+msgid "Nothing found. More applications: %1"
+msgstr "Nic nie znaleziono. Więcej programów: %1"
+
 msgid "Open Flathub repository in the preferred web browser"
 msgstr "Otwórz repozytorium Flathub w preferowanej przeglądarce internetowej"
 

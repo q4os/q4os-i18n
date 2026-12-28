@@ -133,6 +133,9 @@ msgstr "大多数应用程序在更新应用程序列表后才会显示。您要
 msgid "Not installed:"
 msgstr "未安装："
 
+msgid "Nothing found. More applications: %1"
+msgstr "未找到。更多应用程序：%1"
+
 msgid "Open Flathub repository in the preferred web browser"
 msgstr "在首选网页浏览器中打开 Flathub 仓库"
 

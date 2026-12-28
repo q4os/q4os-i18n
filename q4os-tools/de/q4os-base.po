@@ -263,6 +263,10 @@ msgid "Web Browser"
 msgstr "Webbrowser"
 
 #, sh-format
+msgid "Windows Drive"
+msgstr "Windows-Laufwerk"
+
+#, sh-format
 msgid "Wireless network card detected, WiFi support enabled."
 msgstr "Drahtlose Netzwerkkarte erkannt, WiFi-Unterstützung aktiviert."
 
@@ -295,12 +299,20 @@ msgid "You are going to edit Start Menu."
 msgstr "Sie werden das Startmenü bearbeiten."
 
 #, sh-format
+msgid "You can open the files on this drive, but not change them. Windows was not shut down completely and still uses the drive."
+msgstr "Sie können die Dateien auf diesem Laufwerk öffnen, aber nicht ändern. Windows wurde nicht vollständig heruntergefahren und benutzt das Laufwerk noch."
+
+#, sh-format
 msgid "You can review and install them in the <b>Hardware info</b> tool, on its <b>Drivers</b> tab."
 msgstr "Sie können sie im Werkzeug <b>Hardware-Information</b> auf der Registerkarte <b>Treiber</b> einsehen und installieren."
 
 #, sh-format
 msgid "Text may be hard to read on this screen. Do you want to open the screen setup and scaling tool?"
 msgstr "Der Text ist auf diesem Bildschirm möglicherweise schwer lesbar. Möchten Sie das Werkzeug für Bildschirmeinrichtung und Skalierung öffnen?"
+
+#, sh-format
+msgid "You need to start Windows and choose \"Restart\" there, not \"Shut down\"."
+msgstr "Sie müssen Windows starten und dort „Neu starten“ wählen, nicht „Herunterfahren“."
 
 #, sh-format
 msgid "You will be able to create new custom submenus/folders structure and fill it with desired menu entries. You can create new shortcuts using right mouse click, or drag&drop icons from start menu or desktop into the MenuEditor window."

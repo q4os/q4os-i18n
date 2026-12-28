@@ -134,6 +134,9 @@ msgstr "A legtöbb alkalmazás csak az alkalmazáslista frissítése után jelen
 msgid "Not installed:"
 msgstr "Nincs telepítve:"
 
+msgid "Nothing found. More applications: %1"
+msgstr "Nincs találat. További alkalmazások: %1"
+
 msgid "Open Flathub repository in the preferred web browser"
 msgstr "Nyisd meg a Flathub tárolót a kívánt böngészőben"
 

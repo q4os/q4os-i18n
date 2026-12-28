@@ -134,6 +134,9 @@ msgstr "La maggior parte delle applicazioni viene mostrata solo dopo l'aggiornam
 msgid "Not installed:"
 msgstr "Non installato:"
 
+msgid "Nothing found. More applications: %1"
+msgstr "Nessun risultato. Altre applicazioni: %1"
+
 msgid "Open Flathub repository in the preferred web browser"
 msgstr "Apri il repository Flathub nel web browser preferito"
 

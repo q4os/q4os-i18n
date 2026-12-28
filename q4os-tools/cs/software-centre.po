@@ -133,6 +133,9 @@ msgstr "Většina aplikací se zobrazí až po aktualizaci seznamu aplikací. Ch
 msgid "Not installed:"
 msgstr "Nenainstalováno:"
 
+msgid "Nothing found. More applications: %1"
+msgstr "Nic nenalezeno. Další aplikace: %1"
+
 msgid "Open Flathub repository in the preferred web browser"
 msgstr "Otevřít repozitář Flathub v preferovaném webovém prohlížeči"
 

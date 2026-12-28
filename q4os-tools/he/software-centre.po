@@ -134,6 +134,9 @@ msgstr "רוב היישומים מוצגים רק לאחר עדכון רשימת
 msgid "Not installed:"
 msgstr "לא מותקן:"
 
+msgid "Nothing found. More applications: %1"
+msgstr "לא נמצא דבר. יישומים נוספים: %1"
+
 msgid "Open Flathub repository in the preferred web browser"
 msgstr "פתיחת מאגר Flathub בדפדפן האינטרנט המועדף"
 

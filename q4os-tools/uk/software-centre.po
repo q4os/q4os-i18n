@@ -133,6 +133,9 @@ msgstr "Більшість програм показуються лише піс
 msgid "Not installed:"
 msgstr "Не встановлено:"
 
+msgid "Nothing found. More applications: %1"
+msgstr "Нічого не знайдено. Інші програми: %1"
+
 msgid "Open Flathub repository in the preferred web browser"
 msgstr "Відкрити сховище Flathub у бажаному веббраузері"
 

@@ -262,6 +262,10 @@ msgid "Web Browser"
 msgstr "Веб-браузер"
 
 #, sh-format
+msgid "Windows Drive"
+msgstr "Диск Windows"
+
+#, sh-format
 msgid "Wireless network card detected, WiFi support enabled."
 msgstr "Беспроводная сетевая карта обнаружена, поддержка Wi-Fi включена."
 
@@ -294,12 +298,20 @@ msgid "You are going to edit Start Menu."
 msgstr "Вы собираетесь изменить Главное меню."
 
 #, sh-format
+msgid "You can open the files on this drive, but not change them. Windows was not shut down completely and still uses the drive."
+msgstr "Файлы на этом диске можно открывать, но не изменять. Windows завершила работу не полностью и всё ещё использует диск."
+
+#, sh-format
 msgid "You can review and install them in the <b>Hardware info</b> tool, on its <b>Drivers</b> tab."
 msgstr "Вы можете просмотреть и установить их в инструменте <b>Сведения об оборудовании</b>, на вкладке <b>Драйверы</b>."
 
 #, sh-format
 msgid "Text may be hard to read on this screen. Do you want to open the screen setup and scaling tool?"
 msgstr "Текст на этом экране может быть трудно читать. Открыть инструмент настройки и масштабирования экрана?"
+
+#, sh-format
+msgid "You need to start Windows and choose \"Restart\" there, not \"Shut down\"."
+msgstr "Вам нужно запустить Windows и выбрать там «Перезагрузка», а не «Завершение работы»."
 
 #, sh-format
 msgid "You will be able to create new custom submenus/folders structure and fill it with desired menu entries. You can create new shortcuts using right mouse click, or drag&drop icons from start menu or desktop into the MenuEditor window."

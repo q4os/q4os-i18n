@@ -133,6 +133,9 @@ msgstr "Uygulamaların çoğu ancak uygulama listesi güncellendikten sonra gös
 msgid "Not installed:"
 msgstr "Kurulu değil:"
 
+msgid "Nothing found. More applications: %1"
+msgstr "Hiçbir şey bulunamadı. Diğer uygulamalar: %1"
+
 msgid "Open Flathub repository in the preferred web browser"
 msgstr "Flathub deposunu tercih edilen web tarayıcısında aç"
 

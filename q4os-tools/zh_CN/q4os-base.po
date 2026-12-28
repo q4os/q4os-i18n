@@ -262,6 +262,10 @@ msgid "Web Browser"
 msgstr "网页浏览器"
 
 #, sh-format
+msgid "Windows Drive"
+msgstr "Windows 驱动器"
+
+#, sh-format
 msgid "Wireless network card detected, WiFi support enabled."
 msgstr "检测到无线网卡，已启用 WiFi 支持。"
 
@@ -294,12 +298,20 @@ msgid "You are going to edit Start Menu."
 msgstr "您即将编辑开始菜单。"
 
 #, sh-format
+msgid "You can open the files on this drive, but not change them. Windows was not shut down completely and still uses the drive."
+msgstr "您可以打开此驱动器上的文件，但无法更改。Windows 没有完全关机，仍在使用该驱动器。"
+
+#, sh-format
 msgid "You can review and install them in the <b>Hardware info</b> tool, on its <b>Drivers</b> tab."
 msgstr "您可以在<b>硬件信息</b>工具的<b>驱动程序</b>选项卡中查看并安装它们。"
 
 #, sh-format
 msgid "Text may be hard to read on this screen. Do you want to open the screen setup and scaling tool?"
 msgstr "此屏幕上的文字可能难以阅读。是否打开屏幕设置和缩放工具？"
+
+#, sh-format
+msgid "You need to start Windows and choose \"Restart\" there, not \"Shut down\"."
+msgstr "您需要启动 Windows，并在其中选择“重启”，而不是“关机”。"
 
 #, sh-format
 msgid "You will be able to create new custom submenus/folders structure and fill it with desired menu entries. You can create new shortcuts using right mouse click, or drag&drop icons from start menu or desktop into the MenuEditor window."

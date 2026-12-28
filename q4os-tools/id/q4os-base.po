@@ -262,6 +262,10 @@ msgid "Web Browser"
 msgstr "Peramban Web"
 
 #, sh-format
+msgid "Windows Drive"
+msgstr "Drive Windows"
+
+#, sh-format
 msgid "Wireless network card detected, WiFi support enabled."
 msgstr "Kartu jaringan nirkabel terdeteksi, dukungan WiFi diaktifkan."
 
@@ -294,12 +298,20 @@ msgid "You are going to edit Start Menu."
 msgstr "Anda akan mengedit Menu Start."
 
 #, sh-format
+msgid "You can open the files on this drive, but not change them. Windows was not shut down completely and still uses the drive."
+msgstr "Anda dapat membuka berkas di drive ini, tetapi tidak dapat mengubahnya. Windows tidak dimatikan sepenuhnya dan masih menggunakan drive ini."
+
+#, sh-format
 msgid "You can review and install them in the <b>Hardware info</b> tool, on its <b>Drivers</b> tab."
 msgstr "Anda dapat meninjau dan menginstalnya di alat <b>Info perangkat keras</b>, pada tab <b>Driver</b>."
 
 #, sh-format
 msgid "Text may be hard to read on this screen. Do you want to open the screen setup and scaling tool?"
 msgstr "Teks mungkin sulit dibaca di layar ini. Apakah Anda ingin membuka alat pengaturan dan penskalaan layar?"
+
+#, sh-format
+msgid "You need to start Windows and choose \"Restart\" there, not \"Shut down\"."
+msgstr "Anda perlu menjalankan Windows dan memilih \"Mulai ulang\" di sana, bukan \"Matikan\"."
 
 #, sh-format
 msgid "You will be able to create new custom submenus/folders structure and fill it with desired menu entries. You can create new shortcuts using right mouse click, or drag&drop icons from start menu or desktop into the MenuEditor window."

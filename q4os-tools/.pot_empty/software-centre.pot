@@ -131,6 +131,9 @@ msgstr ""
 msgid "Not installed:"
 msgstr ""
 
+msgid "Nothing found. More applications: %1"
+msgstr ""
+
 msgid "Open Flathub repository in the preferred web browser"
 msgstr ""
 

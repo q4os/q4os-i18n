@@ -262,6 +262,10 @@ msgid "Web Browser"
 msgstr ""
 
 #, sh-format
+msgid "Windows Drive"
+msgstr ""
+
+#, sh-format
 msgid "Wireless network card detected, WiFi support enabled."
 msgstr ""
 
@@ -294,11 +298,19 @@ msgid "You are going to edit Start Menu."
 msgstr ""
 
 #, sh-format
+msgid "You can open the files on this drive, but not change them. Windows was not shut down completely and still uses the drive."
+msgstr ""
+
+#, sh-format
 msgid "You can review and install them in the <b>Hardware info</b> tool, on its <b>Drivers</b> tab."
 msgstr ""
 
 #, sh-format
 msgid "You may want to enlarge text and widgets size to improve readability. Click OK to run a configuration tool for screen setup and scaling."
+msgstr ""
+
+#, sh-format
+msgid "You need to start Windows and choose \"Restart\" there, not \"Shut down\"."
 msgstr ""
 
 #, sh-format

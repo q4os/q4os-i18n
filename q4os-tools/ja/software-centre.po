@@ -133,6 +133,9 @@ msgstr "ほとんどのアプリケーションは、アプリケーション一
 msgid "Not installed:"
 msgstr "未インストール:"
 
+msgid "Nothing found. More applications: %1"
+msgstr "見つかりません。その他のアプリ: %1"
+
 msgid "Open Flathub repository in the preferred web browser"
 msgstr "既定のウェブブラウザーで Flathub リポジトリを開く"
 

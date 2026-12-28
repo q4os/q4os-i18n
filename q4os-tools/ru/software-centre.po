@@ -134,6 +134,9 @@ msgstr "Большинство приложений отображается т�
 msgid "Not installed:"
 msgstr "Не установлено:"
 
+msgid "Nothing found. More applications: %1"
+msgstr "Ничего не найдено. Другие приложения: %1"
+
 msgid "Open Flathub repository in the preferred web browser"
 msgstr "Открыть репозиторий Flathub в предпочитаемом веб-браузере"
 

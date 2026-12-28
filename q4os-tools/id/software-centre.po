@@ -133,6 +133,9 @@ msgstr "Sebagian besar aplikasi baru ditampilkan setelah daftar aplikasi diperba
 msgid "Not installed:"
 msgstr "Belum terpasang:"
 
+msgid "Nothing found. More applications: %1"
+msgstr "Tidak ditemukan. Aplikasi lainnya: %1"
+
 msgid "Open Flathub repository in the preferred web browser"
 msgstr "Buka repositori Flathub di peramban web pilihan"
 
