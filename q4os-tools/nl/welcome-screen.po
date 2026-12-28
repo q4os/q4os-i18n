@@ -128,9 +128,6 @@ msgstr "Informatie"
 msgid "Install Applications"
 msgstr "Programma's installeren"
 
-msgid "Install New Language"
-msgstr "Nieuwe taal installeren"
-
 msgid "Install Proprietary Codecs"
 msgstr "Extra codecs installeren"
 

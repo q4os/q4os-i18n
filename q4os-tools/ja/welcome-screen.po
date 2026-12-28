@@ -128,9 +128,6 @@ msgstr "情報"
 msgid "Install Applications"
 msgstr "アプリケーションをインストール"
 
-msgid "Install New Language"
-msgstr "新しい言語をインストール"
-
 msgid "Install Proprietary Codecs"
 msgstr "プロプライエタリなコーデックをインストール"
 

@@ -128,9 +128,6 @@ msgstr "Információk"
 msgid "Install Applications"
 msgstr "Alkalmazások telepítése"
 
-msgid "Install New Language"
-msgstr "Új nyelv telepítése"
-
 msgid "Install Proprietary Codecs"
 msgstr "Zárt kodekek telepítése"
 

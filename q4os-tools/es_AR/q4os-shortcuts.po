@@ -53,9 +53,6 @@ msgstr "Ayuda"
 msgid "Install Applications"
 msgstr "Instalar aplicaciones"
 
-msgid "Install New Language"
-msgstr "Instalar nuevo idioma"
-
 msgid "Internet"
 msgstr "Internet"
 

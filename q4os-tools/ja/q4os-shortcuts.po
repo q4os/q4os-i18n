@@ -53,9 +53,6 @@ msgstr "ヘルプ"
 msgid "Install Applications"
 msgstr "アプリケーションをインストール"
 
-msgid "Install New Language"
-msgstr "新しい言語をインストール"
-
 msgid "Internet"
 msgstr "インターネット"
 

@@ -128,9 +128,6 @@ msgstr "מידע"
 msgid "Install Applications"
 msgstr "התקנת אפליקציה"
 
-msgid "Install New Language"
-msgstr "התקנת שפה חדשה"
-
 msgid "Install Proprietary Codecs"
 msgstr "התקנת קודקים קניניים"
 

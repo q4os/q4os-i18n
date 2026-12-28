@@ -52,9 +52,6 @@ msgstr "עזרה"
 msgid "Install Applications"
 msgstr "התקנת יישומים"
 
-msgid "Install New Language"
-msgstr "התקנת שפה חדשה"
-
 msgid "Internet"
 msgstr "אינטרנט"
 

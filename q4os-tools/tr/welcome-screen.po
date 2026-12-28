@@ -127,9 +127,6 @@ msgstr "Bilgi"
 msgid "Install Applications"
 msgstr "Uygulama Kur"
 
-msgid "Install New Language"
-msgstr "Yeni Dil Yükle"
-
 msgid "Install Proprietary Codecs"
 msgstr "Sahipli Kodekleri Kur"
 
