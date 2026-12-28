@@ -39,6 +39,10 @@ msgid "Broadcom WiFi driver"
 msgstr "Broadcom WiFi illesztőprogram"
 
 #, sh-format
+msgid "Cancel"
+msgstr "Mégse"
+
+#, sh-format
 msgid "Check Internet connection, please."
 msgstr "Kérjük, ellenőrizd az internetkapcsolatot."
 
@@ -179,6 +183,10 @@ msgid "No desktop profile has been applied yet. It's highly recommended to run <
 msgstr "Nincs vagy még nem alkalmaztál Asztali profil-t . Erősen ajánlott az <b>Asztali profilkészítő</b> eszköz futtatása és a rendelkezésre álló profilok egyikének mielőbbi alkalmazása."
 
 #, sh-format
+msgid "No web browser is installed. You need to install one to open web pages."
+msgstr "Nincs telepítve webböngésző. Weboldalak megnyitásához telepítened kell egyet."
+
+#, sh-format
 msgid "Package system is busy now, setup cannot continue. You will be asked for ${APD} installation at the next login, or you can install anytime from Software centre."
 msgstr "A csomagkezelő rendszer most foglalt, a telepítés nem folytatható. A ${APD} telepítésére a következő bejelentkezéskor rákérdezünk, vagy bármikor telepítheted a szoftverközpontból."
 
@@ -215,6 +223,10 @@ msgid "Setup cannot continue."
 msgstr "A telepítés nem folytatható."
 
 #, sh-format
+msgid "Software Centre"
+msgstr "Szoftverközpont"
+
+#, sh-format
 msgid "Sound card not detected, system sound was disabled."
 msgstr "A hangkártya nem lett felismerve, a rendszerhangot letiltottuk."
 
@@ -245,6 +257,10 @@ msgstr "Letöltés nem lehetséges, ellenőrizd az internetkapcsolatot. A nyelvi
 #, sh-format
 msgid "Unable to update, check Internet connection please."
 msgstr "Nem lehet frissíteni, ellenőrizd az internetkapcsolatot."
+
+#, sh-format
+msgid "Web Browser"
+msgstr "Webböngésző"
 
 #, sh-format
 msgid "Wireless network card detected, WiFi support enabled."

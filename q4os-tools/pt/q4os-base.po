@@ -40,6 +40,10 @@ msgid "Broadcom WiFi driver"
 msgstr "Controlador WiFi Broadcom"
 
 #, sh-format
+msgid "Cancel"
+msgstr "Cancelar"
+
+#, sh-format
 msgid "Check Internet connection, please."
 msgstr "Verifique a ligação à Internet."
 
@@ -180,6 +184,10 @@ msgid "No desktop profile has been applied yet. It's highly recommended to run <
 msgstr "Nenhum perfil de ambiente de trabalho foi aplicado ainda. É altamente recomendável executar a ferramenta <b>Perfil do ambiente de trabalho</b> e aplicar um dos perfis disponíveis o mais rápido possível."
 
 #, sh-format
+msgid "No web browser is installed. You need to install one to open web pages."
+msgstr "Não há nenhum navegador de Internet instalado. Precisa de instalar um para abrir páginas web."
+
+#, sh-format
 msgid "Package system is busy now, setup cannot continue. You will be asked for ${APD} installation at the next login, or you can install anytime from Software centre."
 msgstr "O sistema de pacotes está ocupado agora, a configuração não pode continuar. Será solicitado a instalar o ${APD} no próximo início de sessão, ou pode instalar a qualquer momento a partir do Centro de software."
 
@@ -216,6 +224,10 @@ msgid "Setup cannot continue."
 msgstr "A instalação não pode continuar."
 
 #, sh-format
+msgid "Software Centre"
+msgstr "Centro de software"
+
+#, sh-format
 msgid "Sound card not detected, system sound was disabled."
 msgstr "Placa de som não detectada, o som do sistema foi desativado."
 
@@ -246,6 +258,10 @@ msgstr "Não é possível fazer a transferência, verifique a ligação com a In
 #, sh-format
 msgid "Unable to update, check Internet connection please."
 msgstr "Não é possível atualizar, verifique a ligação à Internet."
+
+#, sh-format
+msgid "Web Browser"
+msgstr "Navegador de Internet"
 
 #, sh-format
 msgid "Wireless network card detected, WiFi support enabled."

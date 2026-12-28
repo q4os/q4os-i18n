@@ -38,6 +38,10 @@ msgid "Broadcom WiFi driver"
 msgstr "Driver WiFi Broadcom"
 
 #, sh-format
+msgid "Cancel"
+msgstr "Annulla"
+
+#, sh-format
 msgid "Check Internet connection, please."
 msgstr "Verifica la connessione ad Internet, per favore."
 
@@ -178,6 +182,10 @@ msgid "No desktop profile has been applied yet. It's highly recommended to run <
 msgstr "Nessun profilo desktop è stato ancora configurato. Ti raccomandiamo di far partire lo strumento <b>Desktop Profiler</b> e scegliere un profilo il prima possibile."
 
 #, sh-format
+msgid "No web browser is installed. You need to install one to open web pages."
+msgstr "Nessun browser web è installato. È necessario installarne uno per aprire le pagine web."
+
+#, sh-format
 msgid "Package system is busy now, setup cannot continue. You will be asked for ${APD} installation at the next login, or you can install anytime from Software centre."
 msgstr "Il sistema di gestione dei pacchetti è occupato in questo momento. Ti verrà chiesto di installare ${APD} al prossimo login, o puoi farlo manualmente dal Centro Programmi di Q4OS in qualunque momento."
 
@@ -214,6 +222,10 @@ msgid "Setup cannot continue."
 msgstr "La configurazione non può continuare."
 
 #, sh-format
+msgid "Software Centre"
+msgstr "Centro Programmi"
+
+#, sh-format
 msgid "Sound card not detected, system sound was disabled."
 msgstr "Scheda audio non rilevata, suoni disabilitati."
 
@@ -244,6 +256,10 @@ msgstr "Impossibile effettuare il download, verifica la connessione ad Internet.
 #, sh-format
 msgid "Unable to update, check Internet connection please."
 msgstr "Impossibile effettuare l'aggiornamento, verifica la connessione ad Internet."
+
+#, sh-format
+msgid "Web Browser"
+msgstr "Browser Web"
 
 #, sh-format
 msgid "Wireless network card detected, WiFi support enabled."

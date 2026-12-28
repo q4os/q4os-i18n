@@ -38,6 +38,10 @@ msgid "Broadcom WiFi driver"
 msgstr "Broadcom WiFi 驱动程序"
 
 #, sh-format
+msgid "Cancel"
+msgstr "取消"
+
+#, sh-format
 msgid "Check Internet connection, please."
 msgstr "请检查网络连接。"
 
@@ -178,6 +182,10 @@ msgid "No desktop profile has been applied yet. It's highly recommended to run <
 msgstr "尚未应用任何桌面配置文件。强烈建议尽快运行 <b>Desktop Profiler</b> 工具并应用一个可用的配置文件。"
 
 #, sh-format
+msgid "No web browser is installed. You need to install one to open web pages."
+msgstr "没有安装网页浏览器。您需要安装一个才能打开网页。"
+
+#, sh-format
 msgid "Package system is busy now, setup cannot continue. You will be asked for ${APD} installation at the next login, or you can install anytime from Software centre."
 msgstr "软件包系统当前正忙，安装无法继续。系统将在下次登录时询问您是否安装 ${APD}，您也可以随时从软件中心安装。"
 
@@ -214,6 +222,10 @@ msgid "Setup cannot continue."
 msgstr "安装无法继续。"
 
 #, sh-format
+msgid "Software Centre"
+msgstr "软件中心"
+
+#, sh-format
 msgid "Sound card not detected, system sound was disabled."
 msgstr "未检测到声卡，系统声音已禁用。"
 
@@ -244,6 +256,10 @@ msgstr "无法下载，请检查网络连接。您可以稍后通过桌面图标
 #, sh-format
 msgid "Unable to update, check Internet connection please."
 msgstr "无法更新，请检查网络连接。"
+
+#, sh-format
+msgid "Web Browser"
+msgstr "网页浏览器"
 
 #, sh-format
 msgid "Wireless network card detected, WiFi support enabled."

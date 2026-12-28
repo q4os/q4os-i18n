@@ -38,6 +38,10 @@ msgid "Broadcom WiFi driver"
 msgstr "Driver WiFi Broadcom"
 
 #, sh-format
+msgid "Cancel"
+msgstr "Batal"
+
+#, sh-format
 msgid "Check Internet connection, please."
 msgstr "Silakan periksa koneksi Internet Anda."
 
@@ -178,6 +182,10 @@ msgid "No desktop profile has been applied yet. It's highly recommended to run <
 msgstr "Belum ada profil desktop yang diterapkan. Sangat disarankan untuk menjalankan alat <b>Desktop Profiler</b> dan menerapkan salah satu profil yang tersedia sesegera mungkin."
 
 #, sh-format
+msgid "No web browser is installed. You need to install one to open web pages."
+msgstr "Tidak ada peramban web yang terpasang. Anda perlu memasang satu untuk membuka halaman web."
+
+#, sh-format
 msgid "Package system is busy now, setup cannot continue. You will be asked for ${APD} installation at the next login, or you can install anytime from Software centre."
 msgstr "Sistem paket sedang sibuk sekarang, penyiapan tidak dapat dilanjutkan. Anda akan diminta untuk menginstal ${APD} pada login berikutnya, atau Anda dapat menginstalnya kapan saja dari Pusat Perangkat Lunak."
 
@@ -214,6 +222,10 @@ msgid "Setup cannot continue."
 msgstr "Penyiapan tidak dapat dilanjutkan."
 
 #, sh-format
+msgid "Software Centre"
+msgstr "Pusat Perangkat Lunak"
+
+#, sh-format
 msgid "Sound card not detected, system sound was disabled."
 msgstr "Kartu suara tidak terdeteksi, suara sistem dinonaktifkan."
 
@@ -244,6 +256,10 @@ msgstr "Tidak dapat mengunduh, silakan periksa koneksi Internet. Anda dapat deng
 #, sh-format
 msgid "Unable to update, check Internet connection please."
 msgstr "Tidak dapat memperbarui, silakan periksa koneksi Internet."
+
+#, sh-format
+msgid "Web Browser"
+msgstr "Peramban Web"
 
 #, sh-format
 msgid "Wireless network card detected, WiFi support enabled."

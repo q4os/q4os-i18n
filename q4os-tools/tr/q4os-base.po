@@ -38,6 +38,10 @@ msgid "Broadcom WiFi driver"
 msgstr "Broadcom WiFi sürücüsü"
 
 #, sh-format
+msgid "Cancel"
+msgstr "İptal"
+
+#, sh-format
 msgid "Check Internet connection, please."
 msgstr "Lütfen İnternet bağlantınızı kontrol edin."
 
@@ -178,6 +182,10 @@ msgid "No desktop profile has been applied yet. It's highly recommended to run <
 msgstr "Henüz bir masaüstü profili uygulanmadı. <b>Desktop Profiler</b> aracını çalıştırmanız ve mevcut profillerden birini mümkün olan en kısa sürede uygulamanız şiddetle önerilir."
 
 #, sh-format
+msgid "No web browser is installed. You need to install one to open web pages."
+msgstr "Yüklü bir web tarayıcısı yok. Web sayfalarını açmak için bir tane yüklemeniz gerekiyor."
+
+#, sh-format
 msgid "Package system is busy now, setup cannot continue. You will be asked for ${APD} installation at the next login, or you can install anytime from Software centre."
 msgstr "Paket sistemi şu anda meşgul, kurulum devam edemiyor. Bir sonraki girişte ${APD} kurulumu için sorulacaksınız veya istediğiniz zaman Yazılım Merkezi'nden yükleyebilirsiniz."
 
@@ -214,6 +222,10 @@ msgid "Setup cannot continue."
 msgstr "Kurulum devam edemiyor."
 
 #, sh-format
+msgid "Software Centre"
+msgstr "Yazılım Merkezi"
+
+#, sh-format
 msgid "Sound card not detected, system sound was disabled."
 msgstr "Ses kartı algılanamadı, sistem sesi devre dışı bırakıldı."
 
@@ -244,6 +256,10 @@ msgstr "İndirilemiyor, lütfen İnternet bağlantınızı kontrol edin. Dil pak
 #, sh-format
 msgid "Unable to update, check Internet connection please."
 msgstr "Güncellenemiyor, lütfen İnternet bağlantınızı kontrol edin."
+
+#, sh-format
+msgid "Web Browser"
+msgstr "Web Tarayıcısı"
 
 #, sh-format
 msgid "Wireless network card detected, WiFi support enabled."

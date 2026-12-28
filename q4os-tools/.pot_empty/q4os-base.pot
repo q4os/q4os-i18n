@@ -38,6 +38,10 @@ msgid "Broadcom WiFi driver"
 msgstr ""
 
 #, sh-format
+msgid "Cancel"
+msgstr ""
+
+#, sh-format
 msgid "Check Internet connection, please."
 msgstr ""
 
@@ -178,6 +182,10 @@ msgid "No desktop profile has been applied yet. It's highly recommended to run <
 msgstr ""
 
 #, sh-format
+msgid "No web browser is installed. You need to install one to open web pages."
+msgstr ""
+
+#, sh-format
 msgid "Package system is busy now, setup cannot continue. You will be asked for ${APD} installation at the next login, or you can install anytime from Software centre."
 msgstr ""
 
@@ -214,6 +222,10 @@ msgid "Setup cannot continue."
 msgstr ""
 
 #, sh-format
+msgid "Software Centre"
+msgstr ""
+
+#, sh-format
 msgid "Sound card not detected, system sound was disabled."
 msgstr ""
 
@@ -243,6 +255,10 @@ msgstr ""
 
 #, sh-format
 msgid "Unable to update, check Internet connection please."
+msgstr ""
+
+#, sh-format
+msgid "Web Browser"
 msgstr ""
 
 #, sh-format
