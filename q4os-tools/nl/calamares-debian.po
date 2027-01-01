@@ -237,3 +237,19 @@ msgstr "Het werkomgevingsprofiel is niet toegepast."
 msgctxt "FinishedPage|"
 msgid "You need to apply it in Desktop Profiler after the restart."
 msgstr "U moet het na de herstart toepassen in Werkomgevingsprofielen."
+
+msgctxt "GeneralRequirements|"
+msgid "Use the Q4OS Install-CD on this computer."
+msgstr "Gebruik op deze computer de Q4OS Install-CD."
+
+msgctxt "EncryptWidget|"
+msgid "When the PC starts, the keyboard is an English (US) one and some characters of this passphrase are on other keys. Use only these letters and digits: %1"
+msgstr "Bij het opstarten van de pc is het toetsenbord Engels (VS) en zitten sommige tekens van deze wachtwoordzin op andere toetsen. Gebruik alleen deze letters en cijfers: %1"
+
+msgctxt "EncryptWidget|"
+msgid "If you mistype the passphrase when the PC starts, you need to restart the PC and type it again."
+msgstr "Als u bij het opstarten van de pc een typefout maakt in de wachtwoordzin, moet u de pc opnieuw opstarten en de wachtwoordzin opnieuw typen."
+
+msgctxt "ChoicePage|"
+msgid "<strong>Install alongside</strong><br/>You need at least %1 GB of free space in the existing system."
+msgstr "<strong>Installeer ernaast</strong><br/>U hebt minstens %1 GB vrije ruimte nodig in het bestaande systeem."

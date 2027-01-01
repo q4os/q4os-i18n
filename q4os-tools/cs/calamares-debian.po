@@ -234,3 +234,19 @@ msgstr "Profil desktopu nebyl použit."
 msgctxt "FinishedPage|"
 msgid "You need to apply it in Desktop Profiler after the restart."
 msgstr "Po restartu jej musíte použít v nástroji Desktop Profiler."
+
+msgctxt "GeneralRequirements|"
+msgid "Use the Q4OS Install-CD on this computer."
+msgstr "Na tomto počítači použijte Q4OS Install-CD."
+
+msgctxt "EncryptWidget|"
+msgid "When the PC starts, the keyboard is an English (US) one and some characters of this passphrase are on other keys. Use only these letters and digits: %1"
+msgstr "Při startu počítače je klávesnice anglická (USA) a některé znaky této heslové fráze jsou na jiných klávesách. Použijte jen tato písmena a číslice: %1"
+
+msgctxt "EncryptWidget|"
+msgid "If you mistype the passphrase when the PC starts, you need to restart the PC and type it again."
+msgstr "Pokud heslovou frázi při startu počítače zadáte špatně, musíte počítač restartovat a zadat ji znovu."
+
+msgctxt "ChoicePage|"
+msgid "<strong>Install alongside</strong><br/>You need at least %1 GB of free space in the existing system."
+msgstr "<strong>Nainstalovat vedle</strong><br/>Ve stávajícím systému potřebujete alespoň %1 GB volného místa."

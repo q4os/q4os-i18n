@@ -233,3 +233,19 @@ msgstr "Профіль стільниці не було застосовано."
 msgctxt "FinishedPage|"
 msgid "You need to apply it in Desktop Profiler after the restart."
 msgstr "Вам потрібно застосувати його в Desktop Profiler після перезавантаження."
+
+msgctxt "GeneralRequirements|"
+msgid "Use the Q4OS Install-CD on this computer."
+msgstr "Використовуйте на цьому комп'ютері Q4OS Install-CD."
+
+msgctxt "EncryptWidget|"
+msgid "When the PC starts, the keyboard is an English (US) one and some characters of this passphrase are on other keys. Use only these letters and digits: %1"
+msgstr "Під час запуску комп'ютера діє англійська (США) розкладка, і деякі символи цієї ключової фрази містяться на інших клавішах. Використовуйте лише ці літери та цифри: %1"
+
+msgctxt "EncryptWidget|"
+msgid "If you mistype the passphrase when the PC starts, you need to restart the PC and type it again."
+msgstr "Якщо під час запуску комп'ютера ви помилитеся у ключовій фразі, потрібно перезавантажити комп'ютер і ввести її знову."
+
+msgctxt "ChoicePage|"
+msgid "<strong>Install alongside</strong><br/>You need at least %1 GB of free space in the existing system."
+msgstr "<strong>Встановити поруч</strong><br/>В наявній системі потрібно щонайменше %1 ГБ вільного місця."

@@ -235,3 +235,19 @@ msgstr "Skrivbordsprofilen tillämpades inte."
 msgctxt "FinishedPage|"
 msgid "You need to apply it in Desktop Profiler after the restart."
 msgstr "Du behöver tillämpa den i Skrivbordsprofilering efter omstarten."
+
+msgctxt "GeneralRequirements|"
+msgid "Use the Q4OS Install-CD on this computer."
+msgstr "Använd Q4OS Install-CD på den här datorn."
+
+msgctxt "EncryptWidget|"
+msgid "When the PC starts, the keyboard is an English (US) one and some characters of this passphrase are on other keys. Use only these letters and digits: %1"
+msgstr "När datorn startar är tangentbordet engelskt (USA) och vissa tecken i lösenordet finns på andra tangenter. Använd bara dessa bokstäver och siffror: %1"
+
+msgctxt "EncryptWidget|"
+msgid "If you mistype the passphrase when the PC starts, you need to restart the PC and type it again."
+msgstr "Om du skriver fel lösenord när datorn startar måste du starta om datorn och skriva det igen."
+
+msgctxt "ChoicePage|"
+msgid "<strong>Install alongside</strong><br/>You need at least %1 GB of free space in the existing system."
+msgstr "<strong>Installera på sidan av</strong><br/>Du behöver minst %1 GB ledigt utrymme i det befintliga systemet."

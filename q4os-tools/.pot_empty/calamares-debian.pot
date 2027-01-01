@@ -224,3 +224,19 @@ msgstr ""
 msgctxt "FinishedPage|"
 msgid "You need to apply it in Desktop Profiler after the restart."
 msgstr ""
+
+msgctxt "GeneralRequirements|"
+msgid "Use the Q4OS Install-CD on this computer."
+msgstr ""
+
+msgctxt "EncryptWidget|"
+msgid "When the PC starts, the keyboard is an English (US) one and some characters of this passphrase are on other keys. Use only these letters and digits: %1"
+msgstr ""
+
+msgctxt "EncryptWidget|"
+msgid "If you mistype the passphrase when the PC starts, you need to restart the PC and type it again."
+msgstr ""
+
+msgctxt "ChoicePage|"
+msgid "<strong>Install alongside</strong><br/>You need at least %1 GB of free space in the existing system."
+msgstr ""
