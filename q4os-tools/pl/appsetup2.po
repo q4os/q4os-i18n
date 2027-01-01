@@ -237,9 +237,6 @@ msgstr "Flatpak jest zajęty, właśnie instalowana jest inna aplikacja."
 msgid "Flatpak is installed, but the Flathub repository isn't included. Please add Flathub repository first. Canceling installation ..."
 msgstr "Flatpak jest zainstalowany, ale brakuje repozytorium Flathub. Najpierw dodaj repozytorium Flathub. Anulowanie instalacji ..."
 
-msgid "Flatpak is not installed, so cancelling installation. Please install flatpak package first ..."
-msgstr "Flatpak nie jest zainstalowany, instalacja zostaje anulowana. Najpierw zainstaluj pakiet flatpak ..."
-
 msgid "Flatpak isn't installed ... Cancel !"
 msgstr "Flatpak nie jest zainstalowany ... Anulowanie !"
 
@@ -451,6 +448,9 @@ msgstr "Ostrzeżenie: proc_lock już działa, próba ponownego uruchomienia qpro
 
 msgid "You are trying to install flatpak based software."
 msgstr "Próbujesz zainstalować oprogramowanie w formacie flatpak."
+
+msgid "You need to install Flatpak to continue. You find it in the Software Centre."
+msgstr "Aby kontynuować, musisz zainstalować Flatpak. Znajdziesz go w Centrum Oprogramowania."
 
 msgid "already installed, exiting ..."
 msgstr "jest już zainstalowany, kończenie ..."

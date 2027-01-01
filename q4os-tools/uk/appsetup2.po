@@ -231,9 +231,6 @@ msgstr "Flatpak зайнятий, саме зараз встановлюєтьс
 msgid "Flatpak is installed, but the Flathub repository isn't included. Please add Flathub repository first. Canceling installation ..."
 msgstr "Flatpak встановлено, але сховище Flathub не додано. Спочатку додайте сховище Flathub. Скасування встановлення ..."
 
-msgid "Flatpak is not installed, so cancelling installation. Please install flatpak package first ..."
-msgstr "Flatpak не встановлено, тому встановлення скасовується. Спочатку встановіть пакунок flatpak ..."
-
 msgid "Flatpak isn't installed ... Cancel !"
 msgstr "Flatpak не встановлено ... Скасовано !"
 
@@ -443,6 +440,9 @@ msgstr "Увага: proc_lock вже працює, спроба перезапу
 
 msgid "You are trying to install flatpak based software."
 msgstr "Ви намагаєтеся встановити програму у форматі flatpak."
+
+msgid "You need to install Flatpak to continue. You find it in the Software Centre."
+msgstr "Щоб продовжити, потрібно встановити Flatpak. Він є в Центрі програм."
 
 msgid "already installed, exiting ..."
 msgstr "вже встановлено, вихід ..."

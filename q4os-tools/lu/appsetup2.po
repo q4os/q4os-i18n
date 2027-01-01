@@ -227,9 +227,6 @@ msgstr ""
 msgid "Flatpak is installed, but the Flathub repository isn't included. Please add Flathub repository first. Canceling installation ..."
 msgstr ""
 
-msgid "Flatpak is not installed, so cancelling installation. Please install flatpak package first ..."
-msgstr ""
-
 msgid "Flatpak isn't installed ... Cancel !"
 msgstr ""
 
@@ -435,6 +432,9 @@ msgid "Warning: proc_lock is already running, trying to rerun qprocess !"
 msgstr ""
 
 msgid "You are trying to install flatpak based software."
+msgstr ""
+
+msgid "You need to install Flatpak to continue. You find it in the Software Centre."
 msgstr ""
 
 msgid "already installed, exiting ..."

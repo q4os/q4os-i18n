@@ -230,9 +230,6 @@ msgstr "Flatpak je zaneprázdněn, právě se instaluje jiná aplikace."
 msgid "Flatpak is installed, but the Flathub repository isn't included. Please add Flathub repository first. Canceling installation ..."
 msgstr "Flatpak je nainstalován, ale chybí repozitář Flathub. Nejprve prosím přidejte repozitář Flathub. Instalace se ruší ..."
 
-msgid "Flatpak is not installed, so cancelling installation. Please install flatpak package first ..."
-msgstr "Flatpak není nainstalován, instalace se proto ruší. Nejprve prosím nainstalujte balíček flatpak ..."
-
 msgid "Flatpak isn't installed ... Cancel !"
 msgstr "Flatpak není nainstalován ... Zrušeno !"
 
@@ -442,6 +439,9 @@ msgstr "Varování: proc_lock již běží, pokus o opětovné spuštění qproc
 
 msgid "You are trying to install flatpak based software."
 msgstr "Pokoušíte se nainstalovat software ve formátu flatpak."
+
+msgid "You need to install Flatpak to continue. You find it in the Software Centre."
+msgstr "Pro pokračování je potřeba nainstalovat Flatpak. Najdete jej v Centru softwaru."
 
 msgid "already installed, exiting ..."
 msgstr "je již nainstalován, ukončuji ..."

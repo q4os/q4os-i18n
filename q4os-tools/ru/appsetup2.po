@@ -238,9 +238,6 @@ msgstr "Фреймворк Flatpak занят, в данный момент ус
 msgid "Flatpak is installed, but the Flathub repository isn't included. Please add Flathub repository first. Canceling installation ..."
 msgstr "Flatpak установлен, но репозиторий Flathub не включён. Пожалуйста, сначала добавьте репозиторий Flathub. Установка отменяется…"
 
-msgid "Flatpak is not installed, so cancelling installation. Please install flatpak package first ..."
-msgstr "Flatpak не установлен, поэтому установка отменяется. Пожалуйста, сначала установите пакет flatpak…"
-
 msgid "Flatpak isn't installed ... Cancel !"
 msgstr "Flatpak не установлен… Отмена!"
 
@@ -450,6 +447,9 @@ msgstr "Предупреждение: proc_lock уже запущен, попы�
 
 msgid "You are trying to install flatpak based software."
 msgstr "Вы пытаетесь установить программное обеспечение на основе flatpak."
+
+msgid "You need to install Flatpak to continue. You find it in the Software Centre."
+msgstr "Чтобы продолжить, необходимо установить Flatpak. Он находится в Центре программного обеспечения."
 
 msgid "already installed, exiting ..."
 msgstr "уже установлено, выход…"

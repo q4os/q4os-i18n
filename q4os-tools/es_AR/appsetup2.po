@@ -238,9 +238,6 @@ msgstr "El marco Flatpak está ocupado, se está instalando otro programa en est
 msgid "Flatpak is installed, but the Flathub repository isn't included. Please add Flathub repository first. Canceling installation ..."
 msgstr "Flatpak está instalado, pero el repositorio Flathub no está incluido. Por favor, añadí primero el repositorio Flathub. Cancelando la instalación ..."
 
-msgid "Flatpak is not installed, so cancelling installation. Please install flatpak package first ..."
-msgstr "Flatpak no está instalado, por lo que se cancela la instalación. Por favor, instalá primero el paquete flatpak ..."
-
 msgid "Flatpak isn't installed ... Cancel !"
 msgstr "Flatpak no está instalado ... ¡Cancelar !"
 
@@ -450,6 +447,9 @@ msgstr "Advertencia: proc_lock ya se está ejecutando, ¡intentando volver a eje
 
 msgid "You are trying to install flatpak based software."
 msgstr "Estás intentando instalar software basado en flatpak."
+
+msgid "You need to install Flatpak to continue. You find it in the Software Centre."
+msgstr "Debe instalar Flatpak para continuar. Lo encontrará en el Centro de Software."
 
 msgid "already installed, exiting ..."
 msgstr "ya instalado, saliendo ..."

@@ -239,9 +239,6 @@ msgstr "A Flatpak keretrendszer elfoglalt, egy másik alkalmazás telepítése f
 msgid "Flatpak is installed, but the Flathub repository isn't included. Please add Flathub repository first. Canceling installation ..."
 msgstr "A Flatpak telepítve van, de a Flathub tároló nincs benne. Kérlek, először add hozzá a Flathub tárolót. Telepítés törlése ..."
 
-msgid "Flatpak is not installed, so cancelling installation. Please install flatpak package first ..."
-msgstr "A Flatpak nincs telepítve, ezért a telepítést törlöm. Kérlek, először telepítsd a flatpak csomagot ..."
-
 msgid "Flatpak isn't installed ... Cancel !"
 msgstr "A Flatpak nincs telepítve ... Mégse !"
 
@@ -451,6 +448,9 @@ msgstr "Figyelmeztetés: a proc_lock már fut, kísérlet a qprocess újraindít
 
 msgid "You are trying to install flatpak based software."
 msgstr "Flatpak alapú szoftvert próbálsz telepíteni."
+
+msgid "You need to install Flatpak to continue. You find it in the Software Centre."
+msgstr "A folytatáshoz telepítenie kell a Flatpakot. A Szoftverközpontban találja meg."
 
 msgid "already installed, exiting ..."
 msgstr "már telepítve, kilépés ..."

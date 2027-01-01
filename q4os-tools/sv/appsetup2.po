@@ -237,9 +237,6 @@ msgstr "Flatpak-ramverket är upptaget eftersom ett annat program installeras ju
 msgid "Flatpak is installed, but the Flathub repository isn't included. Please add Flathub repository first. Canceling installation ..."
 msgstr "Flatpak är installerat, men programförrådet Flathub är inte tillagt. Lägg till programförrådet Flathub först. Avbryter installationen..."
 
-msgid "Flatpak is not installed, so cancelling installation. Please install flatpak package first ..."
-msgstr "Flatpak är inte installerat, så installationen avbryts. Installera paketet flatpak först..."
-
 msgid "Flatpak isn't installed ... Cancel !"
 msgstr "Flatpak är inte installerat... Avbryter!"
 
@@ -449,6 +446,9 @@ msgstr "Varning: proc_lock körs redan, försöker köra om qprocess!"
 
 msgid "You are trying to install flatpak based software."
 msgstr "Du försöker installera Flatpak-baserad programvara."
+
+msgid "You need to install Flatpak to continue. You find it in the Software Centre."
+msgstr "Du måste installera Flatpak för att fortsätta. Du hittar det i Programcentral."
 
 msgid "already installed, exiting ..."
 msgstr "redan installerat, avslutar..."
