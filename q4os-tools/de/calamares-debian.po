@@ -250,3 +250,7 @@ msgstr "Wenn Sie sich beim Start des PCs beim Passwort vertippen, müssen Sie de
 msgctxt "ChoicePage|"
 msgid "<strong>Install alongside</strong><br/>You need at least %1 GB of free space in the existing system."
 msgstr "<strong>Parallel dazu installieren</strong><br/>Sie benötigen mindestens %1 GB freien Speicherplatz im vorhandenen System."
+
+msgctxt "ChoicePage|"
+msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
+msgstr "<strong>Ersetze eine Partition</strong><br/>Ersetzt eine Partition durch %1 oder verwendet den freien Speicherplatz auf dem Datenträger."

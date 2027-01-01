@@ -250,3 +250,7 @@ msgstr "Если при запуске компьютера вы ошибёте�
 msgctxt "ChoicePage|"
 msgid "<strong>Install alongside</strong><br/>You need at least %1 GB of free space in the existing system."
 msgstr "<strong>Установить рядом</strong><br/>В существующей системе нужно не менее %1 ГБ свободного места."
+
+msgctxt "ChoicePage|"
+msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
+msgstr "<strong>Заменить раздел</strong><br/>Заменяет раздел на %1 или использует свободное место на диске."

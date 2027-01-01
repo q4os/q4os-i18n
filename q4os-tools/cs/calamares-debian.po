@@ -250,3 +250,7 @@ msgstr "Pokud heslovou frázi při startu počítače zadáte špatně, musíte 
 msgctxt "ChoicePage|"
 msgid "<strong>Install alongside</strong><br/>You need at least %1 GB of free space in the existing system."
 msgstr "<strong>Nainstalovat vedle</strong><br/>Ve stávajícím systému potřebujete alespoň %1 GB volného místa."
+
+msgctxt "ChoicePage|"
+msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
+msgstr "<strong>Nahradit oddíl</strong><br/>Původní oddíl bude nahrazen %1, nebo se použije volné místo na disku."

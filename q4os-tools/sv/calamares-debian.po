@@ -251,3 +251,7 @@ msgstr "Om du skriver fel lösenord när datorn startar måste du starta om dato
 msgctxt "ChoicePage|"
 msgid "<strong>Install alongside</strong><br/>You need at least %1 GB of free space in the existing system."
 msgstr "<strong>Installera på sidan av</strong><br/>Du behöver minst %1 GB ledigt utrymme i det befintliga systemet."
+
+msgctxt "ChoicePage|"
+msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
+msgstr "<strong>Ersätt en partition</strong><br/>Ersätter en partition med %1 eller använder det lediga utrymmet på disken."

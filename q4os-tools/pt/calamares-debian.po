@@ -251,3 +251,7 @@ msgstr "Se se enganar a escrever a frase-chave no arranque do PC, tem de reinici
 msgctxt "ChoicePage|"
 msgid "<strong>Install alongside</strong><br/>You need at least %1 GB of free space in the existing system."
 msgstr "<strong>Instalar paralelamente</strong><br/>Precisa de pelo menos %1 GB de espaço livre no sistema existente."
+
+msgctxt "ChoicePage|"
+msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
+msgstr "<strong>Substituir a partição</strong><br/>Substitui uma partição por %1 ou utiliza o espaço livre no disco."

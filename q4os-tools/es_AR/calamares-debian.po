@@ -253,3 +253,7 @@ msgstr "Si se equivoca al escribir la contraseña de cifrado al arrancar el PC, 
 msgctxt "ChoicePage|"
 msgid "<strong>Install alongside</strong><br/>You need at least %1 GB of free space in the existing system."
 msgstr "<strong>Instalar junto a otra partición</strong><br/>Necesita al menos %1 GB de espacio libre en el sistema existente."
+
+msgctxt "ChoicePage|"
+msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
+msgstr "<strong>Reemplazar una partición</strong><br/>Reemplaza una partición con %1 o usa el espacio libre del disco."

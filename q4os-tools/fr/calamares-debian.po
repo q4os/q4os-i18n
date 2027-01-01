@@ -252,3 +252,7 @@ msgstr "Si vous faites une erreur en saisissant la phrase secrète au démarrage
 msgctxt "ChoicePage|"
 msgid "<strong>Install alongside</strong><br/>You need at least %1 GB of free space in the existing system."
 msgstr "<strong>Installer à côté</strong><br/>Vous avez besoin d'au moins %1 Go d'espace libre dans le système existant."
+
+msgctxt "ChoicePage|"
+msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
+msgstr "<strong>Remplacer une partition</strong><br/>Remplace une partition par %1 ou utilise l'espace libre du disque."

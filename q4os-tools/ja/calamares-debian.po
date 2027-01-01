@@ -249,3 +249,7 @@ msgstr "PC の起動時にパスフレーズを打ち間違えた場合は、PC 
 msgctxt "ChoicePage|"
 msgid "<strong>Install alongside</strong><br/>You need at least %1 GB of free space in the existing system."
 msgstr "<strong>共存してインストール</strong><br/>既存のシステムに %1 GB 以上の空き容量が必要です。"
+
+msgctxt "ChoicePage|"
+msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
+msgstr "<strong>パーティションの置換</strong><br/>パーティションを %1 に置き換えるか、ディスクの空き領域を使用します。"

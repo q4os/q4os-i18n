@@ -253,3 +253,7 @@ msgstr "Se si sbaglia a digitare la frase di accesso all'avvio del PC, è necess
 msgctxt "ChoicePage|"
 msgid "<strong>Install alongside</strong><br/>You need at least %1 GB of free space in the existing system."
 msgstr "<strong>Installare a fianco</strong><br/>Servono almeno %1 GB di spazio libero nel sistema esistente."
+
+msgctxt "ChoicePage|"
+msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
+msgstr "<strong>Sostituire una partizione</strong><br/>Sostituisce una partizione con %1 oppure usa lo spazio libero sul disco."

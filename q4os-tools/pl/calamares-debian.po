@@ -255,3 +255,7 @@ msgstr "Jeśli podczas uruchamiania komputera wpiszesz hasło z błędem, musisz
 msgctxt "ChoicePage|"
 msgid "<strong>Install alongside</strong><br/>You need at least %1 GB of free space in the existing system."
 msgstr "<strong>Zainstaluj obok siebie</strong><br/>Potrzebujesz co najmniej %1 GB wolnego miejsca w istniejącym systemie."
+
+msgctxt "ChoicePage|"
+msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
+msgstr "<strong>Zastąp partycję</strong><br/>Zastępuje partycję systemem %1 lub używa wolnego miejsca na dysku."

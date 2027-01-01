@@ -249,3 +249,7 @@ msgstr "如果电脑启动时输错密码，您需要重新启动电脑并再次
 msgctxt "ChoicePage|"
 msgid "<strong>Install alongside</strong><br/>You need at least %1 GB of free space in the existing system."
 msgstr "<strong>并存安装</strong><br/>现有系统中至少需要 %1 GB 可用空间。"
+
+msgctxt "ChoicePage|"
+msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
+msgstr "<strong>取代一个分区</strong><br/>以 %1 替代一个分区，或使用磁盘上的可用空间。"

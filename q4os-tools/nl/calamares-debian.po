@@ -253,3 +253,7 @@ msgstr "Als u bij het opstarten van de pc een typefout maakt in de wachtwoordzin
 msgctxt "ChoicePage|"
 msgid "<strong>Install alongside</strong><br/>You need at least %1 GB of free space in the existing system."
 msgstr "<strong>Installeer ernaast</strong><br/>U hebt minstens %1 GB vrije ruimte nodig in het bestaande systeem."
+
+msgctxt "ChoicePage|"
+msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
+msgstr "<strong>Vervang een partitie</strong><br/>Vervangt een partitie door %1 of gebruikt de vrije ruimte op de schijf."

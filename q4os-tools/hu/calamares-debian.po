@@ -253,3 +253,7 @@ msgstr "Ha a számítógép indulásakor elgépeli a jelmondatot, újra kell ind
 msgctxt "ChoicePage|"
 msgid "<strong>Install alongside</strong><br/>You need at least %1 GB of free space in the existing system."
 msgstr "<strong>Meglévő mellé telepíteni</strong><br/>Legalább %1 GB szabad helyre van szükség a meglévő rendszerben."
+
+msgctxt "ChoicePage|"
+msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
+msgstr "<strong>A partíció lecserélése</strong><br/>Lecserél egy partíciót a következővel: %1, vagy a lemez szabad területét használja."

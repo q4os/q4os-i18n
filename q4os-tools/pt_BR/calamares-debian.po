@@ -253,3 +253,7 @@ msgstr "Se você errar a frase-chave quando o PC for ligado, será preciso reini
 msgctxt "ChoicePage|"
 msgid "<strong>Install alongside</strong><br/>You need at least %1 GB of free space in the existing system."
 msgstr "<strong>Instalar lado a lado</strong><br/>Você precisa de pelo menos %1 GB de espaço livre no sistema existente."
+
+msgctxt "ChoicePage|"
+msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
+msgstr "<strong>Substituir uma partição</strong><br/>Substitui uma partição por %1 ou usa o espaço livre no disco."

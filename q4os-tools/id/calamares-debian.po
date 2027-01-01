@@ -249,3 +249,7 @@ msgstr "Jika Anda salah mengetik kata sandi saat PC dinyalakan, Anda perlu memul
 msgctxt "ChoicePage|"
 msgid "<strong>Install alongside</strong><br/>You need at least %1 GB of free space in the existing system."
 msgstr "<strong>Instal berdampingan dengan</strong><br/>Anda memerlukan setidaknya %1 GB ruang kosong di sistem yang sudah ada."
+
+msgctxt "ChoicePage|"
+msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
+msgstr "<strong>Ganti sebuah partisi</strong><br/>Ganti partisi dengan %1, atau gunakan ruang kosong pada diska."

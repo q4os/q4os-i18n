@@ -249,3 +249,7 @@ msgstr "אם תהיה טעות בהקלדת מילת הצופן בהפעלת ה�
 msgctxt "ChoicePage|"
 msgid "<strong>Install alongside</strong><br/>You need at least %1 GB of free space in the existing system."
 msgstr "<strong>התקנה לצד</strong><br/>נדרשים לפחות %1 ג״ב של מקום פנוי במערכת הקיימת."
+
+msgctxt "ChoicePage|"
+msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
+msgstr "<strong>החלפת מחיצה</strong><br/>החלפת מחיצה ב־%1, או שימוש במקום הפנוי בכונן."
