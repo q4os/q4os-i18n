@@ -257,3 +257,7 @@ msgstr "<strong>Installare a fianco</strong><br/>Servono almeno %1 GB di spazio 
 msgctxt "ChoicePage|"
 msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
 msgstr "<strong>Sostituire una partizione</strong><br/>Sostituisce una partizione con %1 oppure usa lo spazio libero sul disco."
+
+msgctxt "ChoicePage|"
+msgid "Windows was not shut down completely. You need to start Windows and choose Restart instead of Shut down."
+msgstr "Windows non è stato arrestato completamente. È necessario avviare Windows e scegliere Riavvia il sistema invece di Arresta il sistema."

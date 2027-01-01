@@ -259,3 +259,7 @@ msgstr "<strong>Zainstaluj obok siebie</strong><br/>Potrzebujesz co najmniej %1 
 msgctxt "ChoicePage|"
 msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
 msgstr "<strong>Zastąp partycję</strong><br/>Zastępuje partycję systemem %1 lub używa wolnego miejsca na dysku."
+
+msgctxt "ChoicePage|"
+msgid "Windows was not shut down completely. You need to start Windows and choose Restart instead of Shut down."
+msgstr "System Windows nie został całkowicie zamknięty. Musisz uruchomić Windows i wybrać Uruchom ponownie zamiast Zamknij."

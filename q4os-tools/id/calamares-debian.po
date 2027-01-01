@@ -253,3 +253,7 @@ msgstr "<strong>Instal berdampingan dengan</strong><br/>Anda memerlukan setidakn
 msgctxt "ChoicePage|"
 msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
 msgstr "<strong>Ganti sebuah partisi</strong><br/>Ganti partisi dengan %1, atau gunakan ruang kosong pada diska."
+
+msgctxt "ChoicePage|"
+msgid "Windows was not shut down completely. You need to start Windows and choose Restart instead of Shut down."
+msgstr "Windows tidak dimatikan sepenuhnya. Anda perlu menyalakan Windows dan memilih Mulai ulang, bukan Matikan."

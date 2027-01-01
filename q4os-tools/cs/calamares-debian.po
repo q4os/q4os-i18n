@@ -254,3 +254,7 @@ msgstr "<strong>Nainstalovat vedle</strong><br/>Ve stávajícím systému potře
 msgctxt "ChoicePage|"
 msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
 msgstr "<strong>Nahradit oddíl</strong><br/>Původní oddíl bude nahrazen %1, nebo se použije volné místo na disku."
+
+msgctxt "ChoicePage|"
+msgid "Windows was not shut down completely. You need to start Windows and choose Restart instead of Shut down."
+msgstr "Systém Windows nebyl úplně vypnut. Musíte spustit Windows a zvolit Restartovat místo Vypnout."

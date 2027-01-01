@@ -253,3 +253,7 @@ msgstr "<strong>并存安装</strong><br/>现有系统中至少需要 %1 GB 可�
 msgctxt "ChoicePage|"
 msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
 msgstr "<strong>取代一个分区</strong><br/>以 %1 替代一个分区，或使用磁盘上的可用空间。"
+
+msgctxt "ChoicePage|"
+msgid "Windows was not shut down completely. You need to start Windows and choose Restart instead of Shut down."
+msgstr "Windows 没有完全关机。您需要启动 Windows，并选择“重启”而不是“关机”。"

@@ -257,3 +257,7 @@ msgstr "<strong>Instalar lado a lado</strong><br/>Você precisa de pelo menos %1
 msgctxt "ChoicePage|"
 msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
 msgstr "<strong>Substituir uma partição</strong><br/>Substitui uma partição por %1 ou usa o espaço livre no disco."
+
+msgctxt "ChoicePage|"
+msgid "Windows was not shut down completely. You need to start Windows and choose Restart instead of Shut down."
+msgstr "O Windows não foi desligado por completo. Você precisa iniciar o Windows e escolher Reiniciar em vez de Desligar."

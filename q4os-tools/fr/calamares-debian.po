@@ -256,3 +256,7 @@ msgstr "<strong>Installer à côté</strong><br/>Vous avez besoin d'au moins %1 
 msgctxt "ChoicePage|"
 msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
 msgstr "<strong>Remplacer une partition</strong><br/>Remplace une partition par %1 ou utilise l'espace libre du disque."
+
+msgctxt "ChoicePage|"
+msgid "Windows was not shut down completely. You need to start Windows and choose Restart instead of Shut down."
+msgstr "Windows n'a pas été complètement arrêté. Vous devez démarrer Windows et choisir Redémarrer au lieu d'Arrêter."

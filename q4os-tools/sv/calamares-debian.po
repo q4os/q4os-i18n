@@ -255,3 +255,7 @@ msgstr "<strong>Installera på sidan av</strong><br/>Du behöver minst %1 GB led
 msgctxt "ChoicePage|"
 msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
 msgstr "<strong>Ersätt en partition</strong><br/>Ersätter en partition med %1 eller använder det lediga utrymmet på disken."
+
+msgctxt "ChoicePage|"
+msgid "Windows was not shut down completely. You need to start Windows and choose Restart instead of Shut down."
+msgstr "Windows stängdes inte av helt. Du behöver starta Windows och välja Starta om i stället för Stäng av."

@@ -254,3 +254,7 @@ msgstr "<strong>Установить рядом</strong><br/>В существу
 msgctxt "ChoicePage|"
 msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
 msgstr "<strong>Заменить раздел</strong><br/>Заменяет раздел на %1 или использует свободное место на диске."
+
+msgctxt "ChoicePage|"
+msgid "Windows was not shut down completely. You need to start Windows and choose Restart instead of Shut down."
+msgstr "Работа Windows не была завершена полностью. Нужно запустить Windows и выбрать «Перезагрузка» вместо «Завершение работы»."

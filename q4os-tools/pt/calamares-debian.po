@@ -255,3 +255,7 @@ msgstr "<strong>Instalar paralelamente</strong><br/>Precisa de pelo menos %1 GB 
 msgctxt "ChoicePage|"
 msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
 msgstr "<strong>Substituir a partição</strong><br/>Substitui uma partição por %1 ou utiliza o espaço livre no disco."
+
+msgctxt "ChoicePage|"
+msgid "Windows was not shut down completely. You need to start Windows and choose Restart instead of Shut down."
+msgstr "O Windows não foi encerrado por completo. Precisa de iniciar o Windows e escolher Reiniciar em vez de Encerrar."

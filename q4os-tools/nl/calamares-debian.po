@@ -257,3 +257,7 @@ msgstr "<strong>Installeer ernaast</strong><br/>U hebt minstens %1 GB vrije ruim
 msgctxt "ChoicePage|"
 msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
 msgstr "<strong>Vervang een partitie</strong><br/>Vervangt een partitie door %1 of gebruikt de vrije ruimte op de schijf."
+
+msgctxt "ChoicePage|"
+msgid "Windows was not shut down completely. You need to start Windows and choose Restart instead of Shut down."
+msgstr "Windows is niet volledig afgesloten. U moet Windows starten en Opnieuw opstarten kiezen in plaats van Afsluiten."

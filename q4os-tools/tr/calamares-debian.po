@@ -253,3 +253,7 @@ msgstr "<strong>Yanına kur</strong><br/>Mevcut sistemde en az %1 GB boş alana 
 msgctxt "ChoicePage|"
 msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
 msgstr "<strong>Bölümü başkasıyla değiştir</strong><br/>Bir bölümü %1 ile değiştirir veya diskteki boş alanı kullanır."
+
+msgctxt "ChoicePage|"
+msgid "Windows was not shut down completely. You need to start Windows and choose Restart instead of Shut down."
+msgstr "Windows tamamen kapatılmadı. Windows'u başlatmanız ve Kapat yerine Yeniden başlat seçeneğini seçmeniz gerekir."

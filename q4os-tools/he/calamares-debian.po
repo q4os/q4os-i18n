@@ -253,3 +253,7 @@ msgstr "<strong>התקנה לצד</strong><br/>נדרשים לפחות %1 ג״ב
 msgctxt "ChoicePage|"
 msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
 msgstr "<strong>החלפת מחיצה</strong><br/>החלפת מחיצה ב־%1, או שימוש במקום הפנוי בכונן."
+
+msgctxt "ChoicePage|"
+msgid "Windows was not shut down completely. You need to start Windows and choose Restart instead of Shut down."
+msgstr "Windows לא כובה לגמרי. יש להפעיל את Windows ולבחור ״הפעלה מחדש״ במקום ״כיבוי״."

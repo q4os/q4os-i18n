@@ -253,3 +253,7 @@ msgstr "<strong>共存してインストール</strong><br/>既存のシステ�
 msgctxt "ChoicePage|"
 msgid "<strong>Replace a partition</strong><br/>Replaces a partition with %1, or uses the free space on the disk."
 msgstr "<strong>パーティションの置換</strong><br/>パーティションを %1 に置き換えるか、ディスクの空き領域を使用します。"
+
+msgctxt "ChoicePage|"
+msgid "Windows was not shut down completely. You need to start Windows and choose Restart instead of Shut down."
+msgstr "Windows は完全にはシャットダウンされていません。Windows を起動し、「シャットダウン」ではなく「再起動」を選ぶ必要があります。"
