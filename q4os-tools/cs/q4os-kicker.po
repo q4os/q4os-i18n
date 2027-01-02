@@ -71,3 +71,13 @@ msgstr "Změnit nastavení účtu"
 
 msgid "Drag applications here, or right-click one and choose \"Pin to Start\"."
 msgstr "Přetáhněte sem aplikace nebo na některou klikněte pravým tlačítkem a zvolte „Připnout na Start“."
+
+#. Taskbar entries (the pins; the other ones only where Trinity lacks them)
+msgid "Pin to Taskbar"
+msgstr "Připnout na panel úloh"
+
+msgid "Unpin from Taskbar"
+msgstr "Odepnout z panelu úloh"
+
+msgid "Start New Instance"
+msgstr "Spustit novou instanci"

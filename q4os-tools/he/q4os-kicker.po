@@ -526,3 +526,52 @@ msgstr "אחרים"
 #. Drop as soon as this edition's tde-i18n translates it.
 msgid "Search:"
 msgstr "חיפוש:"
+
+#. Taskbar entries (the pins; the other ones only where Trinity lacks them)
+msgid "Pin to Taskbar"
+msgstr "הצמד לשורת המשימות"
+
+msgid "Unpin from Taskbar"
+msgstr "בטל הצמדה משורת המשימות"
+
+msgid "Start New Instance"
+msgstr "הפעל מופע חדש"
+
+msgid "Move Task Button"
+msgstr "הזז את לחצן המשימה"
+
+msgid "Move to Beginning"
+msgstr "הזז להתחלה"
+
+msgid "Move Left"
+msgstr "הזז שמאלה"
+
+msgid "Move Right"
+msgstr "הזז ימינה"
+
+msgid "Move to End"
+msgstr "הזז לסוף"
+
+msgid "T&ile"
+msgstr "&פריסה"
+
+msgid "&Left"
+msgstr "&שמאל"
+
+msgid "&Right"
+msgstr "&ימין"
+
+msgid "&Top"
+msgstr "&למעלה"
+
+msgid "Top &Left"
+msgstr "למעלה &משמאל"
+
+msgid "Top &Right"
+msgstr "למ&עלה מימין"
+
+msgid "Bottom L&eft"
+msgstr "למטה משמ&אל"
+
+msgid "&Bottom R&ight"
+msgstr "למ&טה מימין"

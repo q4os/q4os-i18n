@@ -71,3 +71,37 @@ msgstr "Kontoeinstellungen ändern"
 
 msgid "Drag applications here, or right-click one and choose \"Pin to Start\"."
 msgstr "Ziehen Sie Anwendungen hierher oder klicken Sie mit der rechten Maustaste auf eine und wählen Sie „An Start anheften“."
+
+#. Taskbar entries (the pins; the other ones only where Trinity lacks them)
+msgid "Pin to Taskbar"
+msgstr "An Taskleiste anheften"
+
+msgid "Unpin from Taskbar"
+msgstr "Von Taskleiste lösen"
+
+msgid "Start New Instance"
+msgstr "Neue Instanz starten"
+
+msgid "T&ile"
+msgstr "Anord&nen"
+
+msgid "&Left"
+msgstr "&Links"
+
+msgid "&Right"
+msgstr "&Rechts"
+
+msgid "&Top"
+msgstr "&Oben"
+
+msgid "Top &Left"
+msgstr "Oben l&inks"
+
+msgid "Top &Right"
+msgstr "Oben r&echts"
+
+msgid "Bottom L&eft"
+msgstr "&Unten links"
+
+msgid "&Bottom R&ight"
+msgstr "Unten re&chts"

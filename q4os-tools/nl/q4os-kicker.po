@@ -77,3 +77,13 @@ msgstr "Sleep toepassingen hierheen, of klik met de rechtermuisknop op een toepa
 #. drop once those editions' tde-i18n translates it.
 msgid "Log out"
 msgstr "Afmelden"
+
+#. Taskbar entries (the pins; the other ones only where Trinity lacks them)
+msgid "Pin to Taskbar"
+msgstr "Aan taakbalk vastmaken"
+
+msgid "Unpin from Taskbar"
+msgstr "Van taakbalk losmaken"
+
+msgid "Start New Instance"
+msgstr "Nieuw exemplaar starten"

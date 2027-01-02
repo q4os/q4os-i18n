@@ -71,3 +71,52 @@ msgstr "Cambiar la configuración de la cuenta"
 
 msgid "Drag applications here, or right-click one and choose \"Pin to Start\"."
 msgstr "Arrastra aplicaciones aquí, o haz clic derecho en una y elige \"Anclar a Inicio\"."
+
+#. Taskbar entries (the pins; the other ones only where Trinity lacks them)
+msgid "Pin to Taskbar"
+msgstr "Anclar a la barra de tareas"
+
+msgid "Unpin from Taskbar"
+msgstr "Desanclar de la barra de tareas"
+
+msgid "Start New Instance"
+msgstr "Iniciar nueva instancia"
+
+msgid "Move Task Button"
+msgstr "Mover botón de tarea"
+
+msgid "Move to Beginning"
+msgstr "Mover al principio"
+
+msgid "Move Left"
+msgstr "Mover a la izquierda"
+
+msgid "Move Right"
+msgstr "Mover a la derecha"
+
+msgid "Move to End"
+msgstr "Mover al final"
+
+msgid "T&ile"
+msgstr "Mosa&ico"
+
+msgid "&Left"
+msgstr "&Izquierda"
+
+msgid "&Right"
+msgstr "&Derecha"
+
+msgid "&Top"
+msgstr "&Arriba"
+
+msgid "Top &Left"
+msgstr "Arriba a la i&zquierda"
+
+msgid "Top &Right"
+msgstr "Arriba a la de&recha"
+
+msgid "Bottom L&eft"
+msgstr "Abajo a la iz&quierda"
+
+msgid "&Bottom R&ight"
+msgstr "A&bajo a la derecha"

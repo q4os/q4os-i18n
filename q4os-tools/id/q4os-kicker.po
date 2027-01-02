@@ -86,3 +86,52 @@ msgstr "Folder Jaringan"
 #. Drop as soon as this edition's tde-i18n translates it.
 msgid "Lock"
 msgstr "Kunci"
+
+#. Taskbar entries (the pins; the other ones only where Trinity lacks them)
+msgid "Pin to Taskbar"
+msgstr "Sematkan ke bilah tugas"
+
+msgid "Unpin from Taskbar"
+msgstr "Lepaskan sematan dari bilah tugas"
+
+msgid "Start New Instance"
+msgstr "Mulai instans baru"
+
+msgid "Move Task Button"
+msgstr "Pindahkan tombol tugas"
+
+msgid "Move to Beginning"
+msgstr "Pindahkan ke awal"
+
+msgid "Move Left"
+msgstr "Pindahkan ke kiri"
+
+msgid "Move Right"
+msgstr "Pindahkan ke kanan"
+
+msgid "Move to End"
+msgstr "Pindahkan ke akhir"
+
+msgid "T&ile"
+msgstr "&Ubin"
+
+msgid "&Left"
+msgstr "&Kiri"
+
+msgid "&Right"
+msgstr "Ka&nan"
+
+msgid "&Top"
+msgstr "&Atas"
+
+msgid "Top &Left"
+msgstr "Kiri a&tas"
+
+msgid "Top &Right"
+msgstr "Kanan ata&s"
+
+msgid "Bottom L&eft"
+msgstr "Kiri &bawah"
+
+msgid "&Bottom R&ight"
+msgstr "Kanan ba&wah"

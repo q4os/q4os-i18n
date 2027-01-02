@@ -209,3 +209,13 @@ msgstr "Спящий режим"
 #. drop once those editions' tde-i18n translates it.
 msgid "Videos"
 msgstr "Видео"
+
+#. Taskbar entries (the pins; the other ones only where Trinity lacks them)
+msgid "Pin to Taskbar"
+msgstr "Закрепить на панели задач"
+
+msgid "Unpin from Taskbar"
+msgstr "Открепить от панели задач"
+
+msgid "Start New Instance"
+msgstr "Запустить новый экземпляр"

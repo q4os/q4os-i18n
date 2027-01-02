@@ -526,3 +526,52 @@ msgstr "Egyéb"
 #. Drop as soon as this edition's tde-i18n translates it.
 msgid "Search:"
 msgstr "Keresés:"
+
+#. Taskbar entries (the pins; the other ones only where Trinity lacks them)
+msgid "Pin to Taskbar"
+msgstr "Rögzítés a tálcán"
+
+msgid "Unpin from Taskbar"
+msgstr "Rögzítés feloldása a tálcán"
+
+msgid "Start New Instance"
+msgstr "Új példány indítása"
+
+msgid "Move Task Button"
+msgstr "Feladatgomb áthelyezése"
+
+msgid "Move to Beginning"
+msgstr "Áthelyezés az elejére"
+
+msgid "Move Left"
+msgstr "Mozgatás balra"
+
+msgid "Move Right"
+msgstr "Mozgatás jobbra"
+
+msgid "Move to End"
+msgstr "Áthelyezés a végére"
+
+msgid "T&ile"
+msgstr "&Mozaik"
+
+msgid "&Left"
+msgstr "&Balra"
+
+msgid "&Right"
+msgstr "&Jobbra"
+
+msgid "&Top"
+msgstr "&Fent"
+
+msgid "Top &Left"
+msgstr "Ba&lra fent"
+
+msgid "Top &Right"
+msgstr "J&obbra fent"
+
+msgid "Bottom L&eft"
+msgstr "B&alra lent"
+
+msgid "&Bottom R&ight"
+msgstr "Jobbra l&ent"

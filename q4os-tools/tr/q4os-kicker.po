@@ -526,3 +526,52 @@ msgstr "Diğerleri"
 #. Drop as soon as this edition's tde-i18n translates it.
 msgid "Search:"
 msgstr "Ara:"
+
+#. Taskbar entries (the pins; the other ones only where Trinity lacks them)
+msgid "Pin to Taskbar"
+msgstr "Görev çubuğuna sabitle"
+
+msgid "Unpin from Taskbar"
+msgstr "Görev çubuğundan kaldır"
+
+msgid "Start New Instance"
+msgstr "Yeni örnek başlat"
+
+msgid "Move Task Button"
+msgstr "Görev düğmesini taşı"
+
+msgid "Move to Beginning"
+msgstr "Başa taşı"
+
+msgid "Move Left"
+msgstr "Sola taşı"
+
+msgid "Move Right"
+msgstr "Sağa taşı"
+
+msgid "Move to End"
+msgstr "Sona taşı"
+
+msgid "T&ile"
+msgstr "&Döşe"
+
+msgid "&Left"
+msgstr "&Sol"
+
+msgid "&Right"
+msgstr "S&ağ"
+
+msgid "&Top"
+msgstr "&Üst"
+
+msgid "Top &Left"
+msgstr "S&ol üst"
+
+msgid "Top &Right"
+msgstr "Sa&ğ üst"
+
+msgid "Bottom L&eft"
+msgstr "So&l alt"
+
+msgid "&Bottom R&ight"
+msgstr "Sağ al&t"

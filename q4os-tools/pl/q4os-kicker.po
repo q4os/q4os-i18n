@@ -71,3 +71,13 @@ msgstr "Zmień ustawienia konta"
 
 msgid "Drag applications here, or right-click one and choose \"Pin to Start\"."
 msgstr "Przeciągnij tutaj aplikacje albo kliknij jedną z nich prawym przyciskiem i wybierz „Przypnij do menu Start”."
+
+#. Taskbar entries (the pins; the other ones only where Trinity lacks them)
+msgid "Pin to Taskbar"
+msgstr "Przypnij do paska zadań"
+
+msgid "Unpin from Taskbar"
+msgstr "Odepnij od paska zadań"
+
+msgid "Start New Instance"
+msgstr "Uruchom nową instancję"

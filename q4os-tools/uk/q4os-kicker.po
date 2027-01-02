@@ -71,3 +71,13 @@ msgstr "Змінити параметри облікового запису"
 
 msgid "Drag applications here, or right-click one and choose \"Pin to Start\"."
 msgstr "Перетягніть сюди програми або клацніть програму правою кнопкою миші й виберіть «Закріпити в меню „Пуск“»."
+
+#. Taskbar entries (the pins; the other ones only where Trinity lacks them)
+msgid "Pin to Taskbar"
+msgstr "Закріпити на панелі завдань"
+
+msgid "Unpin from Taskbar"
+msgstr "Відкріпити від панелі завдань"
+
+msgid "Start New Instance"
+msgstr "Запустити новий екземпляр"

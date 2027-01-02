@@ -71,3 +71,52 @@ msgstr "更改帐户设置"
 
 msgid "Drag applications here, or right-click one and choose \"Pin to Start\"."
 msgstr "将应用程序拖到这里，或右键单击某个应用程序并选择“固定到开始菜单”。"
+
+#. Taskbar entries (the pins; the other ones only where Trinity lacks them)
+msgid "Pin to Taskbar"
+msgstr "固定到任务栏"
+
+msgid "Unpin from Taskbar"
+msgstr "从任务栏取消固定"
+
+msgid "Start New Instance"
+msgstr "启动新实例"
+
+msgid "Move Task Button"
+msgstr "移动任务按钮"
+
+msgid "Move to Beginning"
+msgstr "移到开头"
+
+msgid "Move Left"
+msgstr "左移"
+
+msgid "Move Right"
+msgstr "右移"
+
+msgid "Move to End"
+msgstr "移到末尾"
+
+msgid "T&ile"
+msgstr "平铺(&I)"
+
+msgid "&Left"
+msgstr "左(&L)"
+
+msgid "&Right"
+msgstr "右(&R)"
+
+msgid "&Top"
+msgstr "上(&T)"
+
+msgid "Top &Left"
+msgstr "左上(&E)"
+
+msgid "Top &Right"
+msgstr "右上(&G)"
+
+msgid "Bottom L&eft"
+msgstr "左下(&F)"
+
+msgid "&Bottom R&ight"
+msgstr "右下(&B)"

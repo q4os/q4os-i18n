@@ -526,3 +526,52 @@ msgstr ""
 #. Dropped per language once Trinity translates it.
 msgid "Search:"
 msgstr ""
+
+#. Taskbar entries (the pins; the other ones only where Trinity lacks them)
+msgid "Pin to Taskbar"
+msgstr ""
+
+msgid "Unpin from Taskbar"
+msgstr ""
+
+msgid "Start New Instance"
+msgstr ""
+
+msgid "Move Task Button"
+msgstr ""
+
+msgid "Move to Beginning"
+msgstr ""
+
+msgid "Move Left"
+msgstr ""
+
+msgid "Move Right"
+msgstr ""
+
+msgid "Move to End"
+msgstr ""
+
+msgid "T&ile"
+msgstr ""
+
+msgid "&Left"
+msgstr ""
+
+msgid "&Right"
+msgstr ""
+
+msgid "&Top"
+msgstr ""
+
+msgid "Top &Left"
+msgstr ""
+
+msgid "Top &Right"
+msgstr ""
+
+msgid "Bottom L&eft"
+msgstr ""
+
+msgid "&Bottom R&ight"
+msgstr ""

@@ -181,3 +181,52 @@ msgstr "Documentation"
 #. Drop as soon as this edition's tde-i18n translates it.
 msgid "Others"
 msgstr "Autres"
+
+#. Taskbar entries (the pins; the other ones only where Trinity lacks them)
+msgid "Pin to Taskbar"
+msgstr "Épingler à la barre des tâches"
+
+msgid "Unpin from Taskbar"
+msgstr "Détacher de la barre des tâches"
+
+msgid "Start New Instance"
+msgstr "Démarrer une nouvelle instance"
+
+msgid "Move Task Button"
+msgstr "Déplacer le bouton de tâche"
+
+msgid "Move to Beginning"
+msgstr "Déplacer au début"
+
+msgid "Move Left"
+msgstr "Déplacer vers la gauche"
+
+msgid "Move Right"
+msgstr "Déplacer vers la droite"
+
+msgid "Move to End"
+msgstr "Déplacer à la fin"
+
+msgid "T&ile"
+msgstr "Mosaï&que"
+
+msgid "&Left"
+msgstr "&Gauche"
+
+msgid "&Right"
+msgstr "&Droite"
+
+msgid "&Top"
+msgstr "&Haut"
+
+msgid "Top &Left"
+msgstr "Haut à g&auche"
+
+msgid "Top &Right"
+msgstr "Haut à dr&oite"
+
+msgid "Bottom L&eft"
+msgstr "Bas à ga&uche"
+
+msgid "&Bottom R&ight"
+msgstr "&Bas à droite"

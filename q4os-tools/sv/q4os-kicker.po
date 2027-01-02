@@ -534,3 +534,52 @@ msgstr "Övrigt"
 #. Dropped per language once Trinity translates it.
 msgid "Search:"
 msgstr "Sök:"
+
+#. Taskbar entries (the pins; the other ones only where Trinity lacks them)
+msgid "Pin to Taskbar"
+msgstr "Fäst i aktivitetsfältet"
+
+msgid "Unpin from Taskbar"
+msgstr "Lossa från aktivitetsfältet"
+
+msgid "Start New Instance"
+msgstr "Starta ny instans"
+
+msgid "Move Task Button"
+msgstr "Flytta aktivitetsknappen"
+
+msgid "Move to Beginning"
+msgstr "Flytta till början"
+
+msgid "Move Left"
+msgstr "Flytta åt vänster"
+
+msgid "Move Right"
+msgstr "Flytta åt höger"
+
+msgid "Move to End"
+msgstr "Flytta till slutet"
+
+msgid "T&ile"
+msgstr "Sida v&id sida"
+
+msgid "&Left"
+msgstr "&Vänster"
+
+msgid "&Right"
+msgstr "&Höger"
+
+msgid "&Top"
+msgstr "&Överst"
+
+msgid "Top &Left"
+msgstr "Överst t&ill vänster"
+
+msgid "Top &Right"
+msgstr "Överst till hö&ger"
+
+msgid "Bottom L&eft"
+msgstr "Nederst till vä&nster"
+
+msgid "&Bottom R&ight"
+msgstr "N&ederst till höger"

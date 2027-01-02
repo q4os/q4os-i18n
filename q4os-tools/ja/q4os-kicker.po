@@ -526,3 +526,52 @@ msgstr "その他"
 #. Drop as soon as this edition's tde-i18n translates it.
 msgid "Search:"
 msgstr "検索:"
+
+#. Taskbar entries (the pins; the other ones only where Trinity lacks them)
+msgid "Pin to Taskbar"
+msgstr "タスクバーにピン留めする"
+
+msgid "Unpin from Taskbar"
+msgstr "タスクバーからピン留めを外す"
+
+msgid "Start New Instance"
+msgstr "新しいインスタンスを起動"
+
+msgid "Move Task Button"
+msgstr "タスクボタンを移動"
+
+msgid "Move to Beginning"
+msgstr "先頭へ移動"
+
+msgid "Move Left"
+msgstr "左へ移動"
+
+msgid "Move Right"
+msgstr "右へ移動"
+
+msgid "Move to End"
+msgstr "末尾へ移動"
+
+msgid "T&ile"
+msgstr "タイル(&I)"
+
+msgid "&Left"
+msgstr "左(&L)"
+
+msgid "&Right"
+msgstr "右(&R)"
+
+msgid "&Top"
+msgstr "上(&T)"
+
+msgid "Top &Left"
+msgstr "左上(&E)"
+
+msgid "Top &Right"
+msgstr "右上(&G)"
+
+msgid "Bottom L&eft"
+msgstr "左下(&F)"
+
+msgid "&Bottom R&ight"
+msgstr "右下(&B)"
