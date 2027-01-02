@@ -52,7 +52,7 @@ jobs:
         run: |
           apt-get update
           apt-get install -y \
-            git build-essential devscripts debhelper gettext fakeroot lintian dpkg-dev
+            git build-essential devscripts debhelper gettext rsync fakeroot lintian dpkg-dev
 
       - name: Checkout source
         uses: actions/checkout@v4
