@@ -44,7 +44,7 @@ msgstr "Segnalibri"
 msgid "Files"
 msgstr "File"
 
-#. Bourbon 10 menu layout (a176)
+#. Bourbon 10 menu layout
 msgid "Recently added"
 msgstr "Aggiunte di recente"
 

@@ -44,7 +44,7 @@ msgstr "ブックマーク"
 msgid "Files"
 msgstr "ファイル"
 
-#. Bourbon 10 menu layout (a176)
+#. Bourbon 10 menu layout
 msgid "Recently added"
 msgstr "最近追加されたもの"
 
@@ -73,456 +73,456 @@ msgid "Drag applications here, or right-click one and choose \"Pin to Start\"."
 msgstr "ここにアプリケーションをドラッグするか、右クリックして「スタートにピン留めする」を選んでください。"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "User&nbsp;<b>%1</b>&nbsp;on&nbsp;<b>%2</b>"
 msgstr "ユーザ&nbsp;<b>%1</b>&nbsp;(<b>%2</b>)"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Most commonly used applications and documents"
 msgstr "よく使うアプリケーションとドキュメント"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "List of installed applications"
 msgstr "インストール済みアプリケーションの一覧"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Information and configuration of your system, access to personal files, network resources and connected disk drives"
 msgstr "システムの情報と設定、個人ファイル、ネットワークリソース、接続されたディスクドライブへのアクセス"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Recently used applications and documents"
 msgstr "最近使ったアプリケーションとドキュメント"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "<qt>Logout, switch user, switch off or reset, suspend of the system"
 msgstr "<qt>ログアウト、ユーザの切り替え、電源オフ、再起動、システムのサスペンド"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "<p align=\"center\"> <u>F</u>avorites</p>"
 msgstr "<p align=\"center\"> お気に入り(<u>F</u>)</p>"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "<p align=\"center\"><u>H</u>istory</p>"
 msgstr "<p align=\"center\">履歴(<u>H</u>)</p>"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "<p align=\"center\"> <u>C</u>omputer</p>"
 msgstr "<p align=\"center\"> コンピュータ(<u>C</u>)</p>"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "<p align=\"center\"><u>A</u>pplications</p>"
 msgstr "<p align=\"center\">アプリケーション(<u>A</u>)</p>"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "<p align=\"center\"><u>L</u>eave</p>"
 msgstr "<p align=\"center\">終了(<u>L</u>)</p>"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Search Internet"
 msgstr "インターネットを検索"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Applications, Contacts and Documents"
 msgstr "アプリケーション、連絡先、ドキュメント"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Start '%1'"
 msgstr "'%1' を起動"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Start '%1' (current)"
 msgstr "'%1' を起動 (現在)"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Restart and boot directly into '%1'"
 msgstr "再起動して直接 '%1' を起動"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Start a parallel session"
 msgstr "並行セッションを開始"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Lock screen and start a parallel session"
 msgstr "画面をロックして並行セッションを開始"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Switch to Session of User '%1'"
 msgstr "ユーザ '%1' のセッションに切り替え"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Session: %1"
 msgstr "セッション: %1"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "New Applications"
 msgstr "新しいアプリケーション"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Session"
 msgstr "セッション"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Log out"
 msgstr "ログアウト"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "End current session"
 msgstr "現在のセッションを終了"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Lock"
 msgstr "ロック"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Lock computer screen"
 msgstr "画面をロック"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Save current Session for next login"
 msgstr "現在のセッションを次回ログイン用に保存"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Manage parallel sessions"
 msgstr "並行セッションを管理"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "System"
 msgstr "システム"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Shutdown"
 msgstr "シャットダウン"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Turn off computer"
 msgstr "コンピュータの電源を切る"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "&Restart"
 msgstr "再起動(&R)"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Restart computer and boot the default system"
 msgstr "コンピュータを再起動して既定のシステムを起動"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Start Operating System"
 msgstr "オペレーティングシステムを起動"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Restart and boot another operating system"
 msgstr "再起動して別のオペレーティングシステムを起動"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "System Folders"
 msgstr "システムフォルダ"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "My Documents"
 msgstr "マイドキュメント"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Network Folders"
 msgstr "ネットワークフォルダ"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "<center><b>%1</b></center>\nYou do not have permission to execute this command."
 msgstr "<center><b>%1</b></center>\nこのコマンドを実行する権限がありません。"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "<center><b>%1</b></center>\nCould not run the specified command."
 msgstr "<center><b>%1</b></center>\n指定されたコマンドを実行できませんでした。"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "<center><b>%1</b></center>\nThe specified command does not exist."
 msgstr "<center><b>%1</b></center>\n指定されたコマンドは存在しません。"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Documents"
 msgstr "ドキュメント"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Send Email to %1"
 msgstr "%1 にメールを送信"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Open Addressbook at %1"
 msgstr "%1 のアドレス帳を開く"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "- Add ext:type to specify a file extension."
 msgstr "- ファイル拡張子を指定するには ext:種類 を追加します。"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "- When searching for a phrase, add quotes."
 msgstr "- フレーズを検索するには引用符で囲みます。"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "- To exclude search terms, use the minus symbol in front."
 msgstr "- 検索語を除外するには前にマイナス記号を付けます。"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "- To search for optional terms, use OR."
 msgstr "- いずれかの語を検索するには OR を使います。"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "- You can use upper and lower case."
 msgstr "- 大文字と小文字のどちらも使えます。"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Search Quick Tips"
 msgstr "検索のヒント"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "%1 = %2"
 msgstr "%1 = %2"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Open Local File: %1"
 msgstr "ローカルファイルを開く: %1"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Open Local Dir: %1"
 msgstr "ローカルフォルダを開く: %1"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Open Remote Location: %1"
 msgstr "リモートの場所を開く: %1"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Run '%1'"
 msgstr "'%1' を実行"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "No matches found"
 msgstr "一致するものはありません"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "%1 (top %2 of %3)"
 msgstr "%1 (%3 件中上位 %2 件)"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Do you really want to reset the computer and boot Microsoft Windows"
 msgstr "コンピュータを再起動して Microsoft Windows を起動しますか"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Start Windows Confirmation"
 msgstr "Windows 起動の確認"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Start Windows"
 msgstr "Windows を起動"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Could not start Tomboy."
 msgstr "Tomboy を起動できませんでした。"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Remove From Favorites"
 msgstr "お気に入りから削除"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Add to Favorites"
 msgstr "お気に入りに追加"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Advanced"
 msgstr "詳細"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Clear Recently Used Applications"
 msgstr "最近使ったアプリケーションを消去"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Clear Recently Used Documents"
 msgstr "最近使ったドキュメントを消去"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Media"
 msgstr "メディア"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "(%1 available)"
 msgstr "(%1 空き)"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Directory: %1"
 msgstr "フォルダ: %1"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Suspend"
 msgstr "サスペンド"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Freeze"
 msgstr "フリーズ"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Put the computer in software idle mode"
 msgstr "コンピュータをソフトウェアアイドルモードにする"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Standby"
 msgstr "スタンバイ"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Pause without logging out"
 msgstr "ログアウトせずに一時停止"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Suspend to RAM"
 msgstr "RAM へサスペンド"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Hibernate"
 msgstr "ハイバネート"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Suspend to Disk"
 msgstr "ディスクへサスペンド"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Hybrid Suspend"
 msgstr "ハイブリッドサスペンド"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Suspend to RAM + Disk"
 msgstr "RAM とディスクへサスペンド"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Suspend failed"
 msgstr "サスペンドに失敗しました"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Notes"
 msgstr "メモ"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Emails"
 msgstr "メール"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Music"
 msgstr "音楽"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Browsing History"
 msgstr "閲覧履歴"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Chat Logs"
 msgstr "チャットログ"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Feeds"
 msgstr "フィード"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Pictures"
 msgstr "画像"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Videos"
 msgstr "ビデオ"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Documentation"
 msgstr "ドキュメンテーション"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Others"
 msgstr "その他"
 
 #. TEMPORARY: Trinity kicker msgid, untranslated in Trinity for this language.
-#. Drop as soon as this edition's tde-i18n translates it (check_trinity_overlap.sh).
+#. Drop as soon as this edition's tde-i18n translates it.
 msgid "Search:"
 msgstr "検索:"

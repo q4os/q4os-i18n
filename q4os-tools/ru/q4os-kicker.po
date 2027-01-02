@@ -44,7 +44,7 @@ msgstr "Закладки"
 msgid "Files"
 msgstr "Файлы"
 
-#. Bourbon 10 menu layout (a176)
+#. Bourbon 10 menu layout
 msgid "Recently added"
 msgstr "Недавно добавленные"
 
@@ -74,138 +74,138 @@ msgstr "Перетащите сюда приложения или щёлкнит
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
-#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+#. drop once those editions' tde-i18n translates it.
 msgid "%1 = %2"
 msgstr "%1 = %2"
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
-#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+#. drop once those editions' tde-i18n translates it.
 msgid "&Restart"
 msgstr "Пе&резагрузить"
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
-#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+#. drop once those editions' tde-i18n translates it.
 msgid "Browsing History"
 msgstr "История просмотра"
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
-#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+#. drop once those editions' tde-i18n translates it.
 msgid "Chat Logs"
 msgstr "Журналы чатов"
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
-#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+#. drop once those editions' tde-i18n translates it.
 msgid "Documentation"
 msgstr "Документы"
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
-#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+#. drop once those editions' tde-i18n translates it.
 msgid "Emails"
 msgstr "Почта"
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
-#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+#. drop once those editions' tde-i18n translates it.
 msgid "End current session"
 msgstr "Завершить текущий сеанс"
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
-#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+#. drop once those editions' tde-i18n translates it.
 msgid "Feeds"
 msgstr "Ленты новостей"
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
-#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+#. drop once those editions' tde-i18n translates it.
 msgid "Freeze"
 msgstr "Программная приостановка"
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
-#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+#. drop once those editions' tde-i18n translates it.
 msgid "Hibernate"
 msgstr "Гибернация"
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
-#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+#. drop once those editions' tde-i18n translates it.
 msgid "Hybrid Suspend"
 msgstr "Гибридный сон"
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
-#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+#. drop once those editions' tde-i18n translates it.
 msgid "Lock computer screen"
 msgstr "Заблокировать экран"
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
-#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+#. drop once those editions' tde-i18n translates it.
 msgid "Log out"
 msgstr "Завершить сеанс"
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
-#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+#. drop once those editions' tde-i18n translates it.
 msgid "Music"
 msgstr "Музыка"
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
-#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+#. drop once those editions' tde-i18n translates it.
 msgid "Notes"
 msgstr "Заметки"
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
-#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+#. drop once those editions' tde-i18n translates it.
 msgid "Others"
 msgstr "Другое"
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
-#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+#. drop once those editions' tde-i18n translates it.
 msgid "Pictures"
 msgstr "Картинки"
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
-#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+#. drop once those editions' tde-i18n translates it.
 msgid "Put the computer in software idle mode"
 msgstr "Перевести компьютер в режим программной приостановки"
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
-#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+#. drop once those editions' tde-i18n translates it.
 msgid "Restart computer and boot the default system"
 msgstr "Перезагрузиться и загрузить систему по умолчанию"
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
-#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+#. drop once those editions' tde-i18n translates it.
 msgid "Search:"
 msgstr "Поиск:"
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
-#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+#. drop once those editions' tde-i18n translates it.
 msgid "Suspend to RAM + Disk"
 msgstr "Засыпание на Диск + в память"
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
-#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+#. drop once those editions' tde-i18n translates it.
 msgid "Suspend"
 msgstr "Спящий режим"
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
-#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+#. drop once those editions' tde-i18n translates it.
 msgid "Videos"
 msgstr "Видео"

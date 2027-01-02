@@ -44,7 +44,7 @@ msgstr "Bladwijzers"
 msgid "Files"
 msgstr "Bestanden"
 
-#. Bourbon 10 menu layout (a176)
+#. Bourbon 10 menu layout
 msgid "Recently added"
 msgstr "Recent toegevoegd"
 
@@ -74,6 +74,6 @@ msgstr "Sleep toepassingen hierheen, of klik met de rechtermuisknop op een toepa
 
 #. TEMPORARY: Trinity kicker msgid, translated in Trinity only from 14.1.5 (trixie) on - carried for
 #. bookworm 14.1.1 and noble 14.1.2 (text from Trinity's own 14.1.5 catalog). Shadowed where Trinity has it;
-#. drop once those editions' tde-i18n translates it (check_trinity_overlap.sh).
+#. drop once those editions' tde-i18n translates it.
 msgid "Log out"
 msgstr "Afmelden"

@@ -11,6 +11,8 @@ This repository holds the translation sources only. Each catalog is compiled and
 | cpuqinfo | q4os-cpuq |
 | desktop-profiler | q4os-sw-profiler |
 | q4os-base | q4os-base |
+| q4os-account | q4os-account |
+| q4os-kicker | kicker-trinity (the start menu) |
 | q4os_lookswitcher | lookswitcher-trinity |
 | q4os_screenscaler | q4os-screenscaler |
 | software-centre | q4os-swcentre |
@@ -29,3 +31,15 @@ This repository holds the translation sources only. Each catalog is compiled and
 - Mark machine translated entries as `#, fuzzy` until a native speaker has read them.
 - Check your file with `msgfmt -c --check-format <file>.po`.
 - Forks made before 2024 have an older history. Please start from a fresh fork.
+
+## Building
+
+The package built from this repository is empty, it only replaces older versions that contained the translations. To build it, install the build dependencies listed in `debian/control` and run:
+
+```
+dpkg-buildpackage -b -uc -us
+```
+
+## License
+
+GNU GPL version 2 or later, see [LICENSE](LICENSE). The translators are named in the files.

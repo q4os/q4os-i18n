@@ -1,184 +1,55 @@
 q4os-i18n (3.17.6-a1) UNRELEASED; urgency=medium
 
   [ Q4OS Team ]
-  * Stop shipping q4os-base.mo: q4os-base 4.31.15 compiles and installs that
-    domain itself now, from its own src/po corpus, at the same /usr/share/locale
-    path. It was the last catalog shipped from here: the package is empty from
-    this version on, a transitional package that can be removed.
-    The .po sources stay here so volunteers keep translating them with the rest;
-    the 18 languages q4os-base ships (Czech and Hebrew are new) are synced back
-    here complete, the regenerated template is merged into the other languages.
-  * New catalog for the volunteers: wificonnect, the WiFi connection tool of the
-    first login. q4os-wificonnect-common compiles and ships it; template and its
-    18 languages are mirrored here.
-  * calamares-debian synced from q4os_live_calamares: six new languages (he, id,
-    ja, tr, uk, zh_CN), the eight fuzzy ones reviewed and unmarked.
-  * q4os-shortcuts is used now: a_q4os/apply_shortcuts.sh writes its translations
-    into the .desktop and .directory files of a package source tree
-    (Name[xx]=, GenericName[xx]=, Comment[xx]=); first applied to q4os-base 4.31.15.
-    Its template is regenerated without the names of wallpapers, themes and icon
-    sets and without entries that no longer exist: 42 strings instead of 111.
+  * The package is empty now, a transitional package that can be removed:
+    q4os-base ships its own translations. The sources of all translations stay
+    here for the translators.
+  * New catalog: wificonnect
+  * Calamares: six new languages (he, id, ja, tr, uk, zh_CN)
+  * q4os-shortcuts: names of wallpapers, themes and icon sets removed from the
+    template
 
  -- Q4OS Team <devteam@q4os.org>  Mon, 05 Oct 2026 18:00:00 +0200
 
 q4os-i18n (3.17.5-a1) UNRELEASED; urgency=medium
 
   [ Q4OS Team ]
-  * Stop shipping appsetup2.mo: q4os-setup-common 4.10.0 compiles and installs
-    that domain itself now, from its own common/po corpus, at /usr/share/locale
-    plus symlinks at the /opt/trinity/share/locale path this package used - the
-    same move desktop-profiler, welcome-screen and software-centre made.
-    The .po sources stay here so volunteers keep translating them with the rest;
-    the 18 languages q4os-setup ships are synced back here complete.
+  * appsetup2 is shipped by q4os-setup-common now
 
  -- Q4OS Team <devteam@q4os.org>  Sat, 03 Oct 2026 12:00:00 +0200
 
 q4os-i18n (3.17.4-a1) UNRELEASED; urgency=medium
 
   [ Q4OS Team ]
-  * Stop shipping desktop-profiler.mo: q4os-sw-profiler-common compiles and
-    installs that domain itself now, from its own common/po corpus, at
-    /usr/share/locale plus symlinks at the /opt/trinity/share/locale path this
-    package used - the same move cpuqinfo, update-manager and um_config made.
-    The .po sources stay here so volunteers keep translating them with the rest;
-    the 18 languages the profiler ships (cs de es es_AR fr he hu id it ja nl pl
-    pt pt_BR ru tr uk zh_CN) are synced back here complete.
-  * Stop shipping welcome-screen.mo the same way: q4os-welcome-common 4.4.0 installs
-    it, at the same /usr/share/locale path this package used, completed in the same 18
-    languages and synced back here.
-  * Stop shipping software-centre.mo the same way: q4os-swcentre-common 4.6.0 installs
-    it (regenerated template, completed in the same 18 languages, synced back here),
-    /usr/share/locale plus the /opt/trinity/share/locale symlinks.
+  * desktop-profiler is shipped by q4os-sw-profiler-common now, welcome-screen
+    by q4os-welcome-common and software-centre by q4os-swcentre-common
 
  -- Q4OS Team <devteam@q4os.org>  Thu, 24 Sep 2026 21:40:00 +0200
 
 q4os-i18n (3.17.3-a1) UNRELEASED; urgency=medium
 
   [ Q4OS Team ]
-  * Stop shipping cpuqinfo.mo: q4os-cpuq-common compiles and installs that
-    domain itself now, from its own common/po corpus, at the same
-    /usr/share/locale path - the same move update-manager and um_config made.
-    The .po sources stay here so volunteers keep translating them with the rest.
+  * cpuqinfo is shipped by q4os-cpuq-common now
 
  -- Q4OS Team <devteam@q4os.org>  Sat, 20 Sep 2026 12:00:00 +0200
 
 q4os-i18n (3.17.2-a1) UNRELEASED; urgency=medium
 
   [ Q4OS Team ]
-  * Version bump for public release build.
-  * Synced q4os-tools/.pot_empty/update-manager.pot with q4os-updater's
-    current source (two new msgids: "Hide details", added for the Plasma
-    updater window's details-toggle button now actually reflecting its
-    state; and the reworded Trinity-tray-icon-under-Plasma notice text,
-    replacing the now-unused old wording). Propagated into all 174
-    q4os-tools/<lang>/update-manager.po files via msgmerge -U (same
-    mechanism as a_q4os/locales_update.sh) - existing translations
-    preserved via msgmerge's own matching, only the changed/new msgids
-    are now untranslated. This is a source-only, translator-facing sync:
-    buildfs.sh already drops this package's own compiled
-    update-manager.mo/um_config.mo before packaging (q4os-updater-common
-    ships its own compiled catalogs instead), so no rebuild of this
-    package is needed for this change to take effect anywhere.
-  * Note for later: q4os-updater's own common/po/ (a curated 16-language
-    subset, decoupled from this tree since q4os-updater commit bc879f7)
-    was NOT touched here and still lacks these two strings - it needs its
-    own separate sync before they'll actually show translated in a built
-    q4os-updater-common/-plasma binary.
-  * Refreshed q4os-tools/.pot_empty/q4os-screenscaler.pot against the
-    package's current source (stale since 2019): the "Reset" button was
-    retexted to "Defaults", and a new reset-confirmation dialog string
-    ("Reset screen scaling configuration to system defaults now?") was
-    added - 18 msgids total, up from 17. Propagated into all 174
-    q4os-tools/<lang>/q4os-screenscaler.po files via msgmerge -U (same
-    mechanism as a_q4os/locales_update.sh) - existing translations
-    preserved via msgmerge's own matching, only the changed/new msgids
-    are now untranslated (or fuzzy, for the reworded confirmation
-    string).
-  * q4os-screenscaler now compiles and ships its own q4os-screenscaler.mo
-    directly (same /opt/trinity/share/locale/<lang>/LC_MESSAGES/ path
-    this package used to install to), so buildfs.sh now drops this
-    package's own copy to avoid a file conflict - same treatment
-    update-manager/um_config already got. The .po source stays here for
-    volunteers.
-  * Filled in full q4os-screenscaler translations for id, ja, tr, uk and
-    zh_CN (previously empty stubs here), matching the same 5 languages
-    update-manager/um_config got filled in for previously - brings
-    q4os-screenscaler's translated-language set in line with
-    q4os-updater's own curated 16-language set.
-  * Closed the remaining q4os-screenscaler translation gaps in the other
-    11 languages (de es es_AR fr hu it nl pl pt pt_BR ru): "Defaults" was
-    universally untranslated, and the reset-confirmation dialog string
-    carried a stale fuzzy auto-match (missing the "now?" wording) that
-    msgfmt was silently dropping from every one of these 11 - plus a few
-    older pre-existing gaps (Designer-placeholder "Form (ui_form1)"/
-    "Form1" in es/fr/pl, "Ruler [cm]:" in es, and two more stale fuzzy
-    markers on already-correct pl translations). Every real string in
-    all 16 bundled languages is now translated and non-fuzzy.
-  * Added q4os-tools/.pot_empty/lookswitcher-trinity.pot (brand-new
-    domain - lookswitcher-trinity has never had a .pot/.po here before,
-    confirmed via git log --all) for the module's single translatable
-    string, "Launching Look Switcher...". Propagated into all 174
-    q4os-tools/<lang>/lookswitcher-trinity.po files (same "Creating"
-    mechanism a_q4os/locales_update.sh uses for a new domain: copy the
-    pot, set charset UTF-8 and Language: <code>); filled in real
-    translations for the same 16-language curated set used by
-    update-manager/q4os-screenscaler (de es es_AR fr hu id it ja nl pl pt
-    pt_BR ru tr uk zh_CN), verified byte-identical to
-    lookswitcher-trinity's own po/<lang>/lookswitcher-trinity.po; the
-    other 158 language dirs are left as untranslated stubs for
-    volunteers, matching the existing q4os-screenscaler.po pattern in
-    minor language dirs.
-  * lookswitcher-trinity now compiles and ships its own
-    lookswitcher-trinity.mo directly (same /opt/trinity/share/locale/
-    <lang>/LC_MESSAGES/ path), so buildfs.sh now drops this package's
-    own copy to avoid a file conflict - same treatment update-manager/
-    um_config/q4os-screenscaler already got. The .po source stays here
-    for volunteers.
-  * Fix: renamed q4os-tools/<lang>/q4os-screenscaler.po ->
-    q4os_screenscaler.po and q4os-tools/<lang>/lookswitcher-trinity.po ->
-    q4os_lookswitcher.po (plus the two .pot_empty templates), and updated
-    buildfs.sh's drop lines to match. Both domains' bundled catalogs were
-    being compiled and installed under the wrong name in their owning
-    packages - TDE's KGenericFactoryBase::setupTranslations() looks up
-    the catalog by the exact TDEInstance name given to each module's
-    KGenericFactory (KcmScreenscalerConfigFactory("q4os_screenscaler"),
-    KcmLookswitcherLauncherFactory("q4os_lookswitcher")), not the source/
-    package name, and gettext catalog lookup is an exact filename match.
-    Caught via a live-desktop screenshot showing lookswitcher-trinity's
-    "Launching Look Switcher..." staying in English while the rest of a
-    German desktop translated correctly. This package's own copies were
-    already unused (dropped by buildfs.sh before packaging either way),
-    so this is a rename-only, no-functional-change commit here - the
-    actual runtime fix lives in q4os-screenscaler's and
-    lookswitcher-trinity's own repos.
+  * Update Manager and Screen scaler: new and changed texts in all languages
+  * Screen scaler: translation completed in 16 languages
+  * New catalog: q4os_lookswitcher, translated into 16 languages
+  * q4os-screenscaler and lookswitcher-trinity ship their own translations now
+  * Catalogs renamed to q4os_screenscaler and q4os_lookswitcher, the names the
+    programs look for
 
  -- Q4OS Team <devteam@q4os.org>  Sun, 09 Aug 2026 19:42:16 +0200
 
 q4os-i18n (3.16.3-a1) UNRELEASED; urgency=medium
 
   [ Q4OS Team ]
-  * q4os-updater-common now compiles and ships its own Trinity
-    localization for the update-manager/um_config domains directly, at
-    the same /opt/trinity/share/locale/<lang>/LC_MESSAGES/ path this
-    package used to install to - so this package must stop shipping the
-    same two files itself, or the two packages would fight over the same
-    installed path. The q4os-tools/<lang>/{update-manager,um_config}.po
-    sources themselves stay right here, alongside every other domain's -
-    volunteers keep translating them in this same tree with Poedit, same
-    as always (the coupling to q4os-updater was only ever by domain-name
-    convention, never a build dependency, so nothing else changes for
-    translators). Only the compiled .mo output for these two domains is
-    now dropped before packaging (buildfs.sh, same treatment
-    calamares-debian/q4os-shortcuts already got) - it would just be a
-    duplicate of what q4os-updater-common now ships itself.
-  * q4os-updater-plasma's 3 Qt5 binaries now also compile and ship their
-    own translation catalogs (converted from these exact same
-    q4os-tools/<lang>/{update-manager,um_config}.po files via lconvert at
-    q4os-updater's own build time) - nothing new here for volunteers to
-    learn or sync, the same .po sources now feed both toolkits.
-  * Filled in full update-manager/um_config translations for ja, zh_CN,
-    id, tr and uk (previously empty stubs here), matching the same new
-    languages q4os-updater just added its own build side for.
+  * update-manager and um_config are shipped by q4os-updater-common now
+  * Update Manager: translations for id, ja, tr, uk and zh_CN
 
   [ Andrei Stepanov ]
   * Update Russian translation

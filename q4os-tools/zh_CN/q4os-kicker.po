@@ -44,7 +44,7 @@ msgstr "书签"
 msgid "Files"
 msgstr "文件"
 
-#. Bourbon 10 menu layout (a176)
+#. Bourbon 10 menu layout
 msgid "Recently added"
 msgstr "最近添加"
 
